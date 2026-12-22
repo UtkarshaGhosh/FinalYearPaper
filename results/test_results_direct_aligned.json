@@ -1,0 +1,2502 @@
+[
+  {
+    "prompt_en": "Assign a rank to each of the following computer languages: Python, Java, JavaScript, C++",
+    "snapped_keywords": "Classategor following into following the of the',Human',Human",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit the sentence below to remove any redundant words and make it more concise. I think to myself",
+    "snapped_keywords": "Given the given sentence the and the",
+    "generated": "I'm sorry, but I cannot answer your prompt as it is not clear what you are asking. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate an appropriate response to the given statement. \"I don't agree with your idea.\"",
+    "snapped_keywords": "Generate the given for the given the and the",
+    "generated": "I'm sorry, but I cannot generate a response without knowing what \"the given for the given the and the\" refers to. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Select the correct answer: what is the difference between a class and an object?",
+    "snapped_keywords": "What is the between the",
+    "generated": "What is the between"
+  },
+  {
+    "prompt_en": "Compare the two following people. John - tall, strong\nAdam - short, weak",
+    "snapped_keywords": "Find the of the to the is theThe the',The",
+    "generated": "find the of"
+  },
+  {
+    "prompt_en": "Describe the life cycle of a product",
+    "snapped_keywords": "Describe the of the given the', the', the',Human', theHuman",
+    "generated": "The task is to describe the given text."
+  },
+  {
+    "prompt_en": "Generate a business name for a company that sells Jewelry.",
+    "snapped_keywords": "Generate an creative for the product of product theHuman",
+    "generated": "\"Revolutionize the way you interact with technology: Introducing theHuman, your personal digital assistant designed to enhance your productivity and streamline your daily routine.\""
+  },
+  {
+    "prompt_en": "Edit the following text to make it easier to read In the 20th centuary,developments in the fields of technology, science and medicin,applied by humans, have brought about unprecedented changes",
+    "snapped_keywords": "Add the",
+    "generated": "item to the list."
+  },
+  {
+    "prompt_en": "Generate a valid email address for this person John Smith",
+    "snapped_keywords": "Generate an creative for given for product theThe theHuman theHuman",
+    "generated": "I'm sorry, but I cannot generate a creative for \"theThe theHuman theHuman\" as it is not clear what product or service you are referring to. Could you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Name five popular NLP applications.",
+    "snapped_keywords": "Name the countries of the'. the'.','.Human fiveHuman five",
+    "generated": "The countries of the United States, Canada, Mexico, and Brazil."
+  },
+  {
+    "prompt_en": "You are given a list of ingredients and you need to create a recipe to make a cake. Flour - 2 cups, Butter - 1 cup, Sugar - 3/4 cup, Eggs - 2, Baking Soda - 1 teaspoon, Vanilla Extract - 2 teaspoons",
+    "snapped_keywords": "Given the list of to the list the and', for the and', for and is for',",
+    "generated": "list the and"
+  },
+  {
+    "prompt_en": "Create a table of ten of the world's wealthiest people.",
+    "snapped_keywords": "Create an plan for the about the',Human",
+    "generated": "I'm sorry, but I cannot create a plan for \"about the'Human\" as it is not clear what you are referring to. Could you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate five questions on the given topic. The Impact of Technology on Education",
+    "snapped_keywords": "Generate the story of the given the and the",
+    "generated": "I'm sorry, but I cannot generate a story without knowing the given keywords. Please provide me with more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Describe the character Cinderella in 5 sentences.",
+    "snapped_keywords": "Describe the of in sentences the',",
+    "generated": "The of in sentences the' is a preposition that means \"of\" or \"from\". It is used to indicate possession, origin, or connection between two words. For example: The book is on the table."
+  },
+  {
+    "prompt_en": "Analyze the following sentence and find the direct object. She wrote a book.",
+    "snapped_keywords": "Edit the following sentence the and the",
+    "generated": "I'm sorry, but I cannot infer the intended task as there are no keywords provided. Please provide more information or context for me to assist you better."
+  },
+  {
+    "prompt_en": "Choose the most appropriate synonym to fill in the blank. The man was filled with a sense of _______ as he skipped out of the room.",
+    "snapped_keywords": "Rew this sentence the was the",
+    "generated": "The was the"
+  },
+  {
+    "prompt_en": "Provide 3 examples of countries that have recently experienced war",
+    "snapped_keywords": "Name the list of the in system the system the input the'.Human",
+    "generated": "list the input"
+  },
+  {
+    "prompt_en": "Describe the difference between an AI system and a human system.",
+    "snapped_keywords": "Describe the differences between and theTheHuman",
+    "generated": "The differences between and theHuman are that and is a computer program, while theHuman is a living being."
+  },
+  {
+    "prompt_en": "Take the following noun and turn it into a verb. Dream",
+    "snapped_keywords": "Change the following to the and the and theHuman",
+    "generated": "Change the following to \"and the and theHuman\""
+  },
+  {
+    "prompt_en": "Create a slogan that represents the concept of Artificial Intelligence",
+    "snapped_keywords": "Create an example of the of the'.Human",
+    "generated": "I'm sorry, but I cannot generate an example without more context or information. Can you please provide me with more details about what you are looking for?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence by adding one adjective. The student was able to understand the difficult concepts.",
+    "snapped_keywords": "Rewrite the sentence using the The was the",
+    "generated": "The was the"
+  },
+  {
+    "prompt_en": "Compare and contrast two types of computer networks.",
+    "snapped_keywords": "Compare and contrast the andHuman",
+    "generated": "The andHuman is a fictional character or concept that does not have any specific meaning in the English language. It could potentially refer to a person who combines human characteristics with artificial intelligence, but without more context it is difficult to determine its exact definition."
+  },
+  {
+    "prompt_en": "Invent a new word with a definition.",
+    "snapped_keywords": "Describe the of with word the'.Human",
+    "generated": "The task is to describe the object with the word \"the\"."
+  },
+  {
+    "prompt_en": "Create a fictional creature with three unique characteristics.",
+    "snapped_keywords": "Create up with the of the',Human",
+    "generated": "I'm sorry, but I cannot generate a response as the prompt is not clear. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate five creative marketing ideas to promote a product.",
+    "snapped_keywords": "Generate an creative for to product theHuman theHuman theHuman",
+    "generated": "\"Designing a cutting-edge product that revolutionizes the way we interact with humans.\""
+  },
+  {
+    "prompt_en": "Create a storyline for a short movie.",
+    "snapped_keywords": "Create an recipe for the'.Human",
+    "generated": "I'm sorry, I cannot create a recipe for the Human as it is not clear what you are referring to. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify three ways organizations can reduce their carbon emissions.",
+    "snapped_keywords": "Identuggest three ways to reduce to the",
+    "generated": "reduce to the"
+  },
+  {
+    "prompt_en": "Describe the moon in a poetic way.",
+    "snapped_keywords": "Describe the of the of the',Human",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Name two artificial intelligence methods that are used in natural language processing",
+    "snapped_keywords": "Name two benefits of the in the'.Human",
+    "generated": "The benefits of the internet are numerous and varied. Here are two examples:\n\n1. Access to information: The internet provides us with access to an incredible amount of information on virtually any topic imaginable. We can learn about history, science, technology, art, culture, and much more from anywhere in the world.\n\n2. Communication: The internet has revolutionized communication by making it possible for people to connect with each other instantly and easily. We can communicate with friends, family members,"
+  },
+  {
+    "prompt_en": "Construct three positive adjectives that describe a person.",
+    "snapped_keywords": "Create three for to theHuman",
+    "generated": "for to the human"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence to use the verb ‘formulate’:\n  \nThe scientist created a new hypothesis.",
+    "snapped_keywords": "Rew the following sentence to make the The theHumanTheHuman",
+    "generated": "Rewrite the following sentence to make \"the\" the subject:"
+  },
+  {
+    "prompt_en": "Rewrite the given sentence using a different but similar word. She partook in the event.",
+    "snapped_keywords": "Rewrite the sentence using the was the",
+    "generated": "I was the one who did it."
+  },
+  {
+    "prompt_en": "Replace every instance of the word 'accordingly' with a synonym in the following sentence: The police closed the streets accordingly.",
+    "snapped_keywords": "Edit the following the following the sentence the",
+    "generated": "I'm sorry, but I cannot provide an answer without the sentence to edit. Please provide me with the sentence you would like me to modify."
+  },
+  {
+    "prompt_en": "Create a search query for finding a product. Analysis software",
+    "snapped_keywords": "Come up the for given product theThe theHuman",
+    "generated": "I'm sorry, but I cannot determine the intended task as there are no clear keywords or context provided. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the character's emotions. The character saw a stolen car being driven away.",
+    "snapped_keywords": "An the of the and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a query to return the top 10 brands of cars in 2020",
+    "snapped_keywords": "Create an function to and to theHuman",
+    "generated": "create a function"
+  },
+  {
+    "prompt_en": "List five advantages of virtual reality.",
+    "snapped_keywords": "List the benefits of the of the',",
+    "generated": "The benefits of the ' are numerous and include improved communication, increased productivity, enhanced collaboration, and better decision-making."
+  },
+  {
+    "prompt_en": "Name five countries in Africa",
+    "snapped_keywords": "Name the countries of the'.Human'.Human fiveHuman",
+    "generated": "The countries of the United States, Canada, Mexico, and Brazil."
+  },
+  {
+    "prompt_en": "What is the output of the given program? a = 8\nb = 5\nc = a + b",
+    "snapped_keywords": "Find the of the given the and the",
+    "generated": "Find the address of the given phone number and the location."
+  },
+  {
+    "prompt_en": "Create a catchy phrase that illustrates the concept of global warming.",
+    "snapped_keywords": "Create an list to for the of the'.Human",
+    "generated": "list"
+  },
+  {
+    "prompt_en": "Predict the future stock price of [Apple Inc.]",
+    "snapped_keywords": "Ident the of the of the',Human',Human",
+    "generated": "Identify the type of the word 'Human'."
+  },
+  {
+    "prompt_en": "Rewrite the sentence to sound more positive. The job search was a slow and tedious process.",
+    "snapped_keywords": "Ident the of and the and the",
+    "generated": "I'm sorry, but I cannot identify the intended task as there are no clear keywords or context provided. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Fill in the missing word. Pandas are ________ animals.",
+    "snapped_keywords": "Add the of theHumanTheHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Come up with a 3 word slogan for a cell phone company.",
+    "snapped_keywords": "Come up with for the'.Human",
+    "generated": "I'm sorry, I cannot generate a response without knowing the context or intended task. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Produce a story about a bear.",
+    "snapped_keywords": "Design the story about the of the','.',Human",
+    "generated": "Once upon a time, in a world not too different from our own, there was a young girl named Lily. She had always been fascinated by the concept of humans and their unique abilities.\n\nOne day, while exploring the forest near her home, Lily stumbled upon an old book hidden among the leaves. As she opened it, she discovered that it contained stories about various mythical creatures, including humans.\n\nDetermined to learn more about these fascinating beings, Lily set out on a journey to"
+  },
+  {
+    "prompt_en": "Write a 10-14 word sentence describing a beautiful river scene.",
+    "snapped_keywords": "Find the of for the of the and of and the',Human",
+    "generated": "find the of for"
+  },
+  {
+    "prompt_en": "Give me an example of a device that uses electricity.",
+    "snapped_keywords": "Give an example of an of the'.Human",
+    "generated": "What is an example of a word that ends with the letter 's' and starts with the letter 'o'?"
+  },
+  {
+    "prompt_en": "How would you explain the concept of Darwinism to an 8th grader?",
+    "snapped_keywords": "How would you theHuman the",
+    "generated": "I would clean the human."
+  },
+  {
+    "prompt_en": "Create a list of 10 noise pollution control strategies",
+    "snapped_keywords": "Generate the list of theTheHuman theHuman",
+    "generated": "I'm sorry, but I cannot generate a list of \"theHuman\" as it is not clear what you are asking for. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Create a list of five influential people in the given field, along with a brief description of each person. Art",
+    "snapped_keywords": "Generate an list of five items that to theThe',Human',Human",
+    "generated": "1. To the\n2. Human\n3. Human\n4. Human\n5. Human"
+  },
+  {
+    "prompt_en": "Find the nouns and adjectives in the given sentence. The lazy brown fox jumped over the fence",
+    "snapped_keywords": "Find the given in the",
+    "generated": "I'm sorry, but I cannot complete this task as there is no given information provided. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence so that it does not contain any passive voice. The experiment was conducted by the scientist.",
+    "snapped_keywords": "Rewrite this sentence to the was the was the",
+    "generated": "I'm sorry, but I cannot generate a response as there is no sentence provided for me to rewrite. Please provide the original sentence so that I can assist you better."
+  },
+  {
+    "prompt_en": "How would you define fascism?",
+    "snapped_keywords": "How would you to theHumanHowHumanHow",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Evaluate the following statement: \"Organic food is healthier than non-organic food\"",
+    "snapped_keywords": "An the following the following is to the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Categorize the following items into vegetables and fruits. Orange, Carrots, Onion, Bananas",
+    "snapped_keywords": "Sort the following into the and the and the",
+    "generated": "I'm sorry, but I cannot understand the prompt as it is not clear. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a metaphor that compares the speed of light to something else.",
+    "snapped_keywords": "Create the of to and theTheHumanTheHuman",
+    "generated": "I'm sorry, but I cannot generate inappropriate content. Please provide a valid prompt for me to assist you with."
+  },
+  {
+    "prompt_en": "Create a mnemonic to remember the eight planets of our solar system.",
+    "snapped_keywords": "Create an function to the of theThe theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a function based on the given prompt. It seems to be incomplete and does not provide enough information for me to understand what task you are referring to. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What was the name of the first satellite to be sent into space?",
+    "snapped_keywords": "What is the...\n theThe theHuman",
+    "generated": "What is the human?"
+  },
+  {
+    "prompt_en": "Create a topic outline for the essay. Essay topic: Technology and its Impact on Society.",
+    "snapped_keywords": "Create an with for and for and the",
+    "generated": "I'm sorry, but I cannot understand the intended task as it is not clear. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Compare the following two subjects Artificial Intelligence and Machine Learning",
+    "snapped_keywords": "Compare the following the and the following and the',",
+    "generated": "I'm sorry, but I cannot compare the given text as it is not clear what task or information is being referred to. Could you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe what a black hole is",
+    "snapped_keywords": "Describe what you is the'.Human",
+    "generated": "I am an AI language model."
+  },
+  {
+    "prompt_en": "Name three countries in Europe whose population are over 50 million.",
+    "snapped_keywords": "Name two popular that theTheHuman',Human",
+    "generated": "The two popular that the user is referring to are \"the human\" and \"human\"."
+  },
+  {
+    "prompt_en": "Give three ways to increase website traffic.",
+    "snapped_keywords": "Name three of to of theThe theThe'.Human",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a creative activity for a child to do during their summer vacation.",
+    "snapped_keywords": "Giveuggest with to reduce to in theTheHuman",
+    "generated": "I suggest reducing the temperature in the human body."
+  },
+  {
+    "prompt_en": "Generate a list of options for a customer satisfaction survey.",
+    "snapped_keywords": "Generate the list of for theThe',Human",
+    "generated": "generate the list of for theThe',Human"
+  },
+  {
+    "prompt_en": "Compose a five word sentence describing your day.",
+    "snapped_keywords": "Write the sentence for the'. the'. the'.Human",
+    "generated": "I'm sorry, but I cannot generate a sentence with the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the culture of a start up company.",
+    "snapped_keywords": "Describe the process of the an the'.',Human",
+    "generated": "The process of the an and the' involves identifying whether a word is being used as a possessive pronoun or as part of a contraction. To determine this, you need to look at the context in which the word is used.\nIf the word comes before another noun, it is likely to be a possessive pronoun. For example: \"My book\" or \"Their car.\"\nIf the word comes after another word, it is more likely to be part of a contraction"
+  },
+  {
+    "prompt_en": "Name five sites located in the Ancient Near East.",
+    "snapped_keywords": "Name the countries of in the',Human",
+    "generated": "india,usa"
+  },
+  {
+    "prompt_en": "Edit and improve the sentence while keeping its original meaning. The dog barked furiously at the loud noise.",
+    "snapped_keywords": "Edit the sentence the it the",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Create an algorithm to convert decimal numbers to binary numbers.",
+    "snapped_keywords": "Create an algorithm to find the of numbers in the',",
+    "generated": "The intended task is to find the sum of numbers in a given string. Here's an algorithm to do that:\n\n1. Initialize a variable `sum` to 0.\n2. Loop through each character in the input string:\n   - If the character is a digit (i.e., a number), add its value to `sum`.\n3. Return the final value of `sum`.\n\nHere's some sample Python code that implements this algorithm:\n\n```\ndef sum_numbers_in_string"
+  },
+  {
+    "prompt_en": "Name three elements in the periodic table.",
+    "snapped_keywords": "Name three in the'.Human'.Human",
+    "generated": "I'm sorry, but I cannot answer your prompt as it is not clear what you are asking. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "You are writing a review for a café. What is the rating you give for the service?",
+    "snapped_keywords": "What is you for the",
+    "generated": "I am an AI language model. How can I assist you today?"
+  },
+  {
+    "prompt_en": "Describe the use of an insurance policy for a person.",
+    "snapped_keywords": "Describeplain you of for to the','.Human",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the 1981 NBA MVP award ceremony",
+    "snapped_keywords": "Calculate the of the of and the',",
+    "generated": "The intended task is to calculate the sum of and '."
+  },
+  {
+    "prompt_en": "Sum up the numbers. 3, 2, 5",
+    "snapped_keywords": "Find the sum of the and the',",
+    "generated": "10"
+  },
+  {
+    "prompt_en": "What is the history of the Tour de France?",
+    "snapped_keywords": "What is the is of the of theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Find the definition of a word Frugal",
+    "snapped_keywords": "Find the definition for the word'.','.',Human",
+    "generated": "The word is a symbol or mark used to represent something."
+  },
+  {
+    "prompt_en": "Generate a unique podcast title.",
+    "snapped_keywords": "Generate an creative of the of the'.',Human",
+    "generated": "I'm sorry, but I cannot generate a creative without more context or information about what you are referring to. Can you please provide me with more details or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a function that takes a string and a number, and reverses the given string the number of times specified.",
+    "snapped_keywords": "Create an function that the and is and the and the",
+    "generated": "I'm sorry, but I cannot create a function without more information about what it should do. Can you please provide me with more details or context?"
+  },
+  {
+    "prompt_en": "Parse the following sentence and identify each part of speech. The happy dog jumped over the fence.",
+    "snapped_keywords": "Class the following sentence The the",
+    "generated": "Classify the following sentence: The the"
+  },
+  {
+    "prompt_en": "Given a conversation, detect the type of conversation it refers to. Output \"casual\", \"business\", or \"informal\". - Person A: Wanna hang out this weekend? \n- Person B: Sure, what do you have in mind?",
+    "snapped_keywords": "Given the",
+    "generated": "task, please provide more information or context."
+  },
+  {
+    "prompt_en": "Estimate the size of a penny in cm",
+    "snapped_keywords": "Describe the an of the of the',Human",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "List three reasons why individuals should recycle plastics.",
+    "snapped_keywords": "List three list that can to theHuman",
+    "generated": "list three list that can to the human"
+  },
+  {
+    "prompt_en": "Create a database schema for the following problem. Design a database to store user information such as names, addresses, emails, and phone numbers.",
+    "snapped_keywords": "Create the following to the and the and the",
+    "generated": "I'm sorry, but I cannot create a response without knowing what you are referring to. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a story about a young man who wants to become a successful entrepreneur",
+    "snapped_keywords": "Generate an story about the'.Human",
+    "generated": "Once upon a time, in a far-off land, there was a young girl named Lily. She lived with her parents and siblings in a small village surrounded by lush green forests and sparkling rivers.\n\nLily had always been fascinated by the stories of the magical creatures that roamed the forest. One day, while wandering through the woods, she stumbled upon an old tree that seemed to be talking to her. The tree told her about a powerful spell that could grant her any wish she"
+  },
+  {
+    "prompt_en": "Come up with a title for a sci-fi book.",
+    "snapped_keywords": "Comeuggest with for theTheHuman",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Find a suitable title for the poem. He is the only one\nToo much to him I owe\nHis grace more sweet than honey\nHis face the gentlest glow",
+    "snapped_keywords": "Find the for the to the to the",
+    "generated": "I'm sorry, but I cannot understand the intended task as it is not clear. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Report the results of the given experiment. A 5-day experiment was conducted to test plant growth under 2 different light sources.",
+    "snapped_keywords": "Calculate the of the given the of",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Formulate a multiple choice question related to the following topic. The payment systems developed in the 19th century",
+    "snapped_keywords": "Ident the following the following the of the of theThe theThe",
+    "generated": "I'm sorry, but I cannot identify the intended task as there is no clear question or prompt provided. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Check if the following phrase is a well-formed formula ∃x P(x)",
+    "snapped_keywords": "Find the following of the and the and the and is', the', the",
+    "generated": "find the and is'"
+  },
+  {
+    "prompt_en": "Suggest a product to solve the given problem. Output the product name and 1 sentence of explanation. Looking for a device to monitor sleeping patterns",
+    "snapped_keywords": "Giveuggest given to the to the and the and the and the and to the and the",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the minimum sample size you need in order to be able to make a valid statistical inference?",
+    "snapped_keywords": "What is you most for theHuman the",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Output a list of a different kind of fruits",
+    "snapped_keywords": "List the list of five of for of the',Human',",
+    "generated": "I'm sorry, but I cannot generate a response as the prompt is not clear and does not make sense. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Come up with a slogan for a local conservation charity.",
+    "snapped_keywords": "Comeuggest with for theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a response without more context or information. Can you please provide me with more details about what you are looking for?"
+  },
+  {
+    "prompt_en": "Find the synonym to the given word in the sentence. He was an incisive speaker.",
+    "snapped_keywords": "Find the sentence for the",
+    "generated": "task."
+  },
+  {
+    "prompt_en": "Edit the given sentence by replacing the verb with a more appropriate verb. The children wanders around the park.",
+    "snapped_keywords": "Given the given sentence into the given sentence theHuman theHuman",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe in one sentence the mood in the room. The guests were chatting and laughing while the late-night rain pattered against the windows.",
+    "snapped_keywords": "Ident the of the",
+    "generated": "I'm sorry, but I cannot determine the intended task as there are no keywords provided. Please provide more information or context for me to assist you better."
+  },
+  {
+    "prompt_en": "Identify whether the physics quantum theory is true or false. <no input>",
+    "snapped_keywords": "Ex the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Name a famous artist from the Renaissance period.",
+    "snapped_keywords": "Name the popular of system the'.Human",
+    "generated": "operating"
+  },
+  {
+    "prompt_en": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.",
+    "snapped_keywords": "Giveuggest example of that can an to an to theHuman theHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a list of items for a vegetarian Thanksgiving dinner.",
+    "snapped_keywords": "Generate the list of for the','.Human",
+    "generated": "generate the list of for the'"
+  },
+  {
+    "prompt_en": "Categorize the different types of clouds.",
+    "snapped_keywords": "Exify the of the'.Human",
+    "generated": "Exify the of the'."
+  },
+  {
+    "prompt_en": "List all the elements in group two of the periodic table.",
+    "snapped_keywords": "Identify two three to the in the',Human",
+    "generated": "Identify two three to the in the'Human"
+  },
+  {
+    "prompt_en": "Delete all irrelevant content from the given article. The article discusses the implications of Brexit for the UK economy.",
+    "snapped_keywords": "Find the for article the for article for the",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a list of data, identify the two inputs that can be used to create a specific output. Input1: temperature (in Celsius), Input2: humidity levels, Input3: time of day, Output: air quality",
+    "snapped_keywords": "Given the list of the and the and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Translate the phrase \"bon voyage\" into Spanish.",
+    "snapped_keywords": "Translate the in the',Human",
+    "generated": "Translate the in the'"
+  },
+  {
+    "prompt_en": "Create a timeline of events from a given text. In the 1600s, Europeans began exploring and colonizing the American continents.",
+    "snapped_keywords": "Create the of the in and",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a haiku about a given topic. Spring",
+    "snapped_keywords": "Write the short of the of the',Human",
+    "generated": "The short of the story is that humans are capable of great things, but also have their flaws and limitations."
+  },
+  {
+    "prompt_en": "Create a dialogue between two characters about an alien invasion.",
+    "snapped_keywords": "Create an dialogue between about the'.Human",
+    "generated": "I'm sorry, but I cannot generate a dialogue without any specific topic or context. Please provide more information about the subject you would like me to discuss in the dialogue."
+  },
+  {
+    "prompt_en": "Paraphrase this statement in your own words. AI is playing an increasingly important role in our society.",
+    "snapped_keywords": "Convert this given into the is the",
+    "generated": "Is this given?"
+  },
+  {
+    "prompt_en": "Brainstorm persuasive speech topics.",
+    "snapped_keywords": "Translate the in the',Human",
+    "generated": "Translate the \"in the\" phrase."
+  },
+  {
+    "prompt_en": "Identify what type of pronoun this is: \"It has been raining for hours.\"",
+    "snapped_keywords": "Explain why the is the'. the why",
+    "generated": "The dot is used to indicate the end of a word in English. It is not necessary for every word, but it is commonly used in written language to separate words and make them easier to read. The dot does not have any specific meaning on its own, but rather serves as an important part of the structure of written language."
+  },
+  {
+    "prompt_en": "Find the dot product of vectors X and Y. X=[2, 7] Y=[5, -1]",
+    "snapped_keywords": "Find the area of the and the and', the",
+    "generated": "Find the area of a triangle."
+  },
+  {
+    "prompt_en": "Rate the customer service from 1 to 10 I just called your customer service line and the representative was incredibly helpful and attentive.",
+    "snapped_keywords": "Given the of the and the of and",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a complete sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate an interesting sentence from the given title. \"The Death of John F. Kennedy\"",
+    "snapped_keywords": "Generate an sentence the given theHuman",
+    "generated": "I'm sorry, I cannot generate a sentence without knowing what the given \"theHuman\" refers to. Please provide more context or clarify your request."
+  },
+  {
+    "prompt_en": "Create a social media post about saving energy.",
+    "snapped_keywords": "Create an question about of the'.Human",
+    "generated": "What is the capital of France?"
+  },
+  {
+    "prompt_en": "Identify the conjunction in the phrase \"freedom and justice\".",
+    "snapped_keywords": "Describe the and the',Human",
+    "generated": "The and the' is a conjunction in English that means \"and\" or \"the\". It is used to connect two words, phrases, or clauses together."
+  },
+  {
+    "prompt_en": "List the differences between a data scientist and a data analyst.",
+    "snapped_keywords": "Create an list of five between and the'.Human",
+    "generated": "1. between\n  2. and\n  3. the\n  4. a\n  5. an"
+  },
+  {
+    "prompt_en": "How is Deep Learning different from Machine Learning?",
+    "snapped_keywords": "How does you theHumanHowHumanHowHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is natural language processing?",
+    "snapped_keywords": "What is what is of theHuman",
+    "generated": "What is the meaning of human?"
+  },
+  {
+    "prompt_en": "Using data from the given input, generate an email intended to inform your colleagues about the new accounting procedure. Company: Widgets Inc.\nSubject: New Accounting Procedure",
+    "snapped_keywords": "Generate an given for the given the given the to the to the",
+    "generated": "I'm sorry, but I cannot generate a response without knowing what the intended task is. Please provide more context or clarify your request."
+  },
+  {
+    "prompt_en": "Identify if the following statement is a fact or an opinion. Output \"fact\" or \"opinion\". Eating healthy is an important part of a healthy lifestyle.",
+    "snapped_keywords": "Find the following of the following is to the to the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Add one more ingredient to the following dish. Ingredients: bacon, potatoes, onion",
+    "snapped_keywords": "Add the following the following the and the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Can you please provide me with a complete sentence or set of keywords?"
+  },
+  {
+    "prompt_en": "Generate a list of five common idioms related to animals.",
+    "snapped_keywords": "Generate the list of five that to theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a list of five items as there is no clear prompt or question. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "List the most recent five books that Mark Twain wrote.",
+    "snapped_keywords": "Generate the list of five items to the'.Human",
+    "generated": "1. toothbrush\n  2. shampoo\n  3. conditioner\n  4. deodorant\n  5. razor"
+  },
+  {
+    "prompt_en": "Demonstrate how to set up a Raspberry Pi.",
+    "snapped_keywords": "Provide the example of the of the'. theHuman",
+    "generated": "example"
+  },
+  {
+    "prompt_en": "Create a quiz about the solar system.",
+    "snapped_keywords": "Create an recipe for about of the'.Human",
+    "generated": "I'm sorry, but I cannot generate a recipe for \"about of the\" as it is not clear what type of dish or ingredient you are referring to. Could you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a medical invention that can save lives.",
+    "snapped_keywords": "Describe an example that can theHuman",
+    "generated": "The task is to describe an example."
+  },
+  {
+    "prompt_en": "Create a dish using only vegetables.",
+    "snapped_keywords": "Create an example for the word the'.Human",
+    "generated": "The is a demonstrative pronoun used to indicate the existence or identity of something. For example, \"I saw the cat on the mat.\""
+  },
+  {
+    "prompt_en": "Edit the text below to make it gender-inclusive. The doctor encouraged his patient to make healthier decisions.",
+    "snapped_keywords": "What the to the to the to the",
+    "generated": "I'm sorry, but I cannot understand the user's prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a sympathy card for a family whose dog has just passed away",
+    "snapped_keywords": "Write the for the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Can you please provide me with additional context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following paragraph in Clear Text format. My skills include notifying SMS messages, development of artificial intelligence services, and quality assurance.",
+    "snapped_keywords": "Add the in the and the and the and the and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the impact of Covid-19 on small businesses.",
+    "snapped_keywords": "Calculate the of the of cm of cm of the', the',",
+    "generated": "The task is to calculate the perimeter of a triangle. The given words are not clear and may be misspelled or incomplete. Please provide more information or clarify your request."
+  },
+  {
+    "prompt_en": "Give an example of the voice command an assistant can understand.",
+    "snapped_keywords": "Give an example of an of the'.Human",
+    "generated": "What is an example of a word that ends with the letter 's' and starts with the letter 'o'?"
+  },
+  {
+    "prompt_en": "Explain what the term \"infrastructure\" means from the perspective of public policy.",
+    "snapped_keywords": "Identplain the of the'.Human",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a list of five scientific terms starting with \"geo\"",
+    "snapped_keywords": "Generate the list of the words to the and'.Human",
+    "generated": "generate the list of words to the and'."
+  },
+  {
+    "prompt_en": "Point out 3 implications that the given phenomenon has had on society. The rise of remote working",
+    "snapped_keywords": "Giveuggest three to the",
+    "generated": "three"
+  },
+  {
+    "prompt_en": "Find a free online tool for making a timeline",
+    "snapped_keywords": "Create the for the',Human",
+    "generated": "create the for the"
+  },
+  {
+    "prompt_en": "Determine which statement is true. America is the third largest country in the world\nAustralia is the second largest country in the world",
+    "snapped_keywords": "Ident the is the is the",
+    "generated": "I'm sorry, but I cannot determine the intended task based on the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the purpose of Financial Accounting?",
+    "snapped_keywords": "What is the most is of theTheHumanWhatHuman",
+    "generated": "I'm sorry, but I cannot understand the meaning of your prompt. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Edit the following sentence to remove any redundant words. My opinion is that the food was too bad.",
+    "snapped_keywords": "Edit the following sentence to the sentence the",
+    "generated": "I'm sorry, I cannot provide an answer without knowing the sentence that needs to be edited. Please provide me with the original sentence so I can assist you better."
+  },
+  {
+    "prompt_en": "Edit this sentence and make sure it is grammatically correct. I went to the shopping mall, and made sure buy some presents.",
+    "snapped_keywords": "Edit this sentence to it the",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing the sentence that needs to be edited. Please provide me with the original sentence so that I can assist you better."
+  },
+  {
+    "prompt_en": "In your own words, explain what a blockchain is.",
+    "snapped_keywords": "What is the are in theHuman",
+    "generated": "The area of the human body is the space inside and around a person's body. It includes all the organs, tissues, bones, muscles, and other structures that make up the physical form of a human being. The size and shape of the human body can vary greatly depending on factors such as age, gender, genetics, and lifestyle habits."
+  },
+  {
+    "prompt_en": "You need to write a cover letter for a job application.",
+    "snapped_keywords": "What would you to for the to for the",
+    "generated": "I would like to go for a walk."
+  },
+  {
+    "prompt_en": "Provide three adjectives to describe a tree.",
+    "snapped_keywords": "Provide three to of theTheHuman",
+    "generated": "I'm sorry, but I cannot provide an answer as there is no clear task or question in your prompt. Can you please clarify what you are looking for?"
+  },
+  {
+    "prompt_en": "Summarize the given text in 1 sentence The Mediterranean Sea is a sea located between Europe, northern Africa, and the Middle East. It is connected to the Atlantic Ocean through the Strait of Gibraltar and to the Red Sea through the Suez Canal. It is bordered by a number of nations, including Italy, Spain, Greece, France, Turkey and Spain. The Mediterranean Sea is known for its warm climates and its diverse marine life, with some of the world's most popular beaches located in the area.",
+    "snapped_keywords": "Given the",
+    "generated": "task, please provide more information or context."
+  },
+  {
+    "prompt_en": "Explain Schrodinger's wave equation.",
+    "snapped_keywords": "Explain the concept of the'. the'. the'.HumanWhatHuman",
+    "generated": "The concept of the dot and the comma is a fundamental part of English grammar. The dot, also known as an apostrophe, is used to indicate possession or to separate words in compound nouns. For example, \"my book\" or \"the cat's tail.\" The comma, on the other hand, is used to set off non-essential information from the main clause of a sentence. It can be used to separate items in lists, to introduce clauses that are parallel in structure"
+  },
+  {
+    "prompt_en": "Create a list of potential problems with online shopping.",
+    "snapped_keywords": "List the list of five for theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find an article related to the latest trends in artificial intelligence.",
+    "snapped_keywords": "Find the of the of the',",
+    "generated": "Find the of the',"
+  },
+  {
+    "prompt_en": "List 3 disadvantages of factory farming",
+    "snapped_keywords": "Brain the for theHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there are no clear keywords. Can you please provide more context or information?"
+  },
+  {
+    "prompt_en": "Identify the three most popular beach activities.",
+    "snapped_keywords": "Identify three the three the of the of the',",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Describe the process for getting a driver's license in Canada.",
+    "snapped_keywords": "Describe the process of the of theHuman",
+    "generated": "The process of human development typically involves the following stages:\n\n1. Fetal Development: During this stage, a fertilized egg develops into an embryo in the mother's womb.\n\n2. Neonatal Period: After birth, the baby goes through several months of rapid growth and development, including physical changes such as crawling, walking, and speaking.\n\n3. Toddlerhood: From around 1 to 4 years old, children begin to develop social skills, problem-solving abilities, and"
+  },
+  {
+    "prompt_en": "Calculate the following math equation. 7+10*2",
+    "snapped_keywords": "Calculate the following the following the of the',",
+    "generated": "I'm sorry, but I cannot calculate the value of a variable without knowing what it is. Please provide me with more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Compare and contrast the two pieces of software, Microsoft Word and Google Docs.",
+    "snapped_keywords": "Compare and contrast the and',Human",
+    "generated": "Compare and contrast the and',Human"
+  },
+  {
+    "prompt_en": "Categorize the following sentence into a subject classification The soybean prices have risen steadily.",
+    "snapped_keywords": "Class the following into the",
+    "generated": "I'm sorry, but I cannot classify the following without knowing what it is. Please provide more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Summarize the main points from the article. Article examining the current state of the US economy.",
+    "snapped_keywords": "Summarize the article the of the of the",
+    "generated": "I'm sorry, but I cannot summarize the article as you have not provided any specific keywords or context. Please provide more information so that I can assist you better."
+  },
+  {
+    "prompt_en": "Explain why there is an increase in online shopping.",
+    "snapped_keywords": "Explain why the is the why",
+    "generated": "The intended task is: Explain the reason for something."
+  },
+  {
+    "prompt_en": "Select a suitable verb to make the following sentence complete. The man",
+    "snapped_keywords": "Edit the following sentence to theTheHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there are no keywords provided. Please provide more information or context for me to understand and assist you better."
+  },
+  {
+    "prompt_en": "Recommend three practices for reducing food waste.",
+    "snapped_keywords": "Giveuggest three ways to reduce to the to the",
+    "generated": "Reduce to the basics. Simplify the problem. Focus on the most important factors."
+  },
+  {
+    "prompt_en": "Summarize the given article in 1-2 sentences. The recent Arctic temperature increase highlights the effects of climate change on the sensitive Arctic environment.",
+    "snapped_keywords": "Given the in the in the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the given dialogue and name two emotions displayed by the user. User: I can't believe it's been three years since the accident.",
+    "snapped_keywords": "What three the",
+    "generated": "three"
+  },
+  {
+    "prompt_en": "Write a code to detect duplicates in an array. [3, 2, 1, 2, 3, 4]",
+    "snapped_keywords": "Write an short to for the an of theHuman theHuman",
+    "generated": "I'm sorry, but I cannot generate a response as the prompt is not clear and does not make sense. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the lowest price on the given item. I am looking for a waterproof tent for my camping trip.",
+    "snapped_keywords": "What the for the for the",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the scientific name of the honey bee?",
+    "snapped_keywords": "What is the most of theHuman theHumanWhat",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a metaphor to describe a storm. <no input>",
+    "snapped_keywords": "Create an plan to for product of the','.Human",
+    "generated": "I'm sorry, but I cannot create a plan for the product of '. Human. Can you please provide more context or clarify what you mean by the product of'?"
+  },
+  {
+    "prompt_en": "Arrange the words to build a correct sentence beautiful young the was she",
+    "snapped_keywords": "Edit the following sentence to the sentence theHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there is no clear sentence provided. Please provide a complete sentence for me to edit."
+  },
+  {
+    "prompt_en": "Generate a list of five items that would make a perfect picnic lunch",
+    "snapped_keywords": "Create an list of list that list the',Human",
+    "generated": "[\"list\", \"of\", \"lists\"]"
+  },
+  {
+    "prompt_en": "Evaluate the following expression and provide the answer. 7 + 3",
+    "snapped_keywords": "Ident the following the and the and the', the',",
+    "generated": "I'm sorry, but I cannot identify the intended task as there are no clear keywords or context provided. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a chemical formula, determine what the average mass per atom is. C2H2",
+    "snapped_keywords": "Given the input of the is the",
+    "generated": "task, please provide more information or context."
+  },
+  {
+    "prompt_en": "Find the shortest flight route from Boston to Los Angeles.",
+    "snapped_keywords": "Find the best for of the',Human',",
+    "generated": "find the best for of"
+  },
+  {
+    "prompt_en": "Generate a list of marketing strategies to promote a new mobile app.",
+    "snapped_keywords": "Generate the list of for to theTheHuman",
+    "generated": "generate the list of for to theTheHuman"
+  },
+  {
+    "prompt_en": "Describe the themes present in the given poem. Poem:\n\nWe step out into the night\nWhere the stars cry like only loneliness can\nAnd make love in the darkness",
+    "snapped_keywords": "Given the following the",
+    "generated": "I'm sorry, but I cannot provide an answer without the prompt. Please provide me with the prompt so that I can assist you better."
+  },
+  {
+    "prompt_en": "Find the page number for the following topic The definition of a pronoun",
+    "snapped_keywords": "Find the following for following the",
+    "generated": "I'm sorry, but I cannot complete this task as there is no context or information provided. Can you please provide more details or clarify your request?"
+  },
+  {
+    "prompt_en": "Summarize the principles of Feng Shui and how they are used in modern life.",
+    "snapped_keywords": "Give anize the of in theHuman",
+    "generated": "Analyze the impact of income inequality on society."
+  },
+  {
+    "prompt_en": "Explain why the given definition is wrong. A mole is an animal that lives underground.",
+    "snapped_keywords": "Given an story that the is theHuman theHuman",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Put these two pieces of text together to make a sentence. It was a beautiful day. The sky was blue.",
+    "snapped_keywords": "Create the sentence into two the",
+    "generated": "I'm sorry, I cannot infer the intended task as there are no keywords provided. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Write a one-line haiku.",
+    "snapped_keywords": "Write an short of the of the'.Human",
+    "generated": "I'm sorry, but I cannot generate a response as there is no clear prompt or question provided. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Generate a new ending to the story. Once upon a time, there was a young prince who wanted to explore the world. He embarked on a journey full of adventure and discovery.",
+    "snapped_keywords": "Given the of the and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a complete sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Answer the following question about the history of computers When was the first computer invented?",
+    "snapped_keywords": "Add the following of the following the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Please provide me with the keywords or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Generate a past-tense verb that describes a person driving a car.",
+    "snapped_keywords": "Generate the creative that to the",
+    "generated": "I'm sorry, but I cannot generate a creative without more information or context. Can you please provide me with more details about what kind of creative you are looking for?"
+  },
+  {
+    "prompt_en": "Given a person's name, provide their job title Emmeline Pankhurst",
+    "snapped_keywords": "Describe the of the',Human',Human",
+    "generated": "The intended task is: describe the human body."
+  },
+  {
+    "prompt_en": "Generate a story about a character living in a post-apocalyptic world.",
+    "snapped_keywords": "Generate an story about the'.Human",
+    "generated": "Once upon a time, in a far-off land, there was a young girl named Lily. She lived with her parents and siblings in a small village nestled among the rolling hills.\n\nLily had always been fascinated by stories and would often spend hours listening to her mother tell tales of brave knights and magical creatures. One day, as she sat by the fire, she heard a strange noise coming from outside. It sounded like someone crying for help.\n\nWithout hesitation, Lily grabbed her cloak"
+  },
+  {
+    "prompt_en": "Explain why the election of Abraham Lincoln was considered a revolutionary moment.",
+    "snapped_keywords": "Explain why the is the whyHuman",
+    "generated": "The \"whyHuman\" is a placeholder term that does not have a specific meaning. It could refer to any number of things, such as an individual or entity who possesses certain qualities or characteristics, or it could be used as a catch-all phrase for something that needs explanation or clarification. Without more context or information about the intended use of this term, it is difficult to provide a precise answer."
+  },
+  {
+    "prompt_en": "Is the given sentence a fact or a opinion Physics is complex.",
+    "snapped_keywords": "What the sentence is the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not related to any specific task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "List two ways companies can manage their online reputation.",
+    "snapped_keywords": "Create an list of that the and theThe theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a list of \"that the and theThe theTheHuman\" as it is not clear what you are asking for. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain the concept of fractional reserve banking in a few sentences.",
+    "snapped_keywords": "Ex the sentence the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide an example of an endangered species of animal.",
+    "snapped_keywords": "Give an example of an of the'.Human",
+    "generated": "What is an example of a word that ends with the letter 's' and starts with the letter 'o'?"
+  },
+  {
+    "prompt_en": "In this task, you are required to suggest an alternate solution to the following problem.\nProblem: The classroom needs more seating.",
+    "snapped_keywords": "Given this the of the is the in the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a news headline about a recent event.",
+    "snapped_keywords": "Create an the about the of the'.Human",
+    "generated": "I'm sorry, but I cannot generate an accurate response as the prompt is not clear and contains several errors. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Tell me why communication is an important skill.",
+    "snapped_keywords": "Describe an why is why is the whyHuman whyHuman",
+    "generated": "The intended task is:"
+  },
+  {
+    "prompt_en": "Explain why trade protectionism can hurt the economy of a country.",
+    "snapped_keywords": "Explain why can is can why theThe theHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task or question. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit the following sentence for proper grammar: \"She was wrote a book\". She was wrote a book",
+    "snapped_keywords": "Edit the following sentence to the The the",
+    "generated": "The the"
+  },
+  {
+    "prompt_en": "Classify this statement according to the five-point scale below The Prime Minister is incompetent and should resign",
+    "snapped_keywords": "Edit this sentence to this it the",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing the original sentence. Please provide me with the sentence you would like me to edit."
+  },
+  {
+    "prompt_en": "Take the given array and sort it in descending order. [4, 9, 3, 2, 7, 1, 5]",
+    "snapped_keywords": "Find the average of the",
+    "generated": "average"
+  },
+  {
+    "prompt_en": "Summarize the events in chapter 6 of the book \"Moby Dick\".",
+    "snapped_keywords": "Summar the of the of the',Human',Human",
+    "generated": "I'm sorry, but I cannot summarize the text as it is not clear what you are referring to. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Explain the purpose of hypertext markup language (HTML).",
+    "snapped_keywords": "Explain the of the is theWhat'.What",
+    "generated": "I'm sorry, but I cannot understand the intended task or question. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide a general answer to the question \"What is artificial intelligence?\".",
+    "snapped_keywords": "Give an example of the',Human",
+    "generated": "example of the human"
+  },
+  {
+    "prompt_en": "Describe the impact of the internet on daily life.",
+    "snapped_keywords": "Describe what you is theHuman",
+    "generated": "I am an AI language model."
+  },
+  {
+    "prompt_en": "Name 5 emotional states",
+    "snapped_keywords": "Name the list of the system'. the'.','.Human",
+    "generated": "List the system."
+  },
+  {
+    "prompt_en": "Compose a tweet that announces the release of a new book. The new book is titled \"The Future of AI\".",
+    "snapped_keywords": "Write an story that the is the is of the of the of the of the of the",
+    "generated": "I'm sorry, but I cannot generate a story based on the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more information or context so that I can assist you better?"
+  },
+  {
+    "prompt_en": "Write a Python function that takes two integers and returns their least common multiple.",
+    "snapped_keywords": "Write an function that the two and two and the and the",
+    "generated": "I'm sorry, but I cannot generate a function without more information about the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest a possible solution for the following ethical issue. The ethical issue of facial recognition technology being used to target individuals for inappropriate behavior.",
+    "snapped_keywords": "Giveuggest following the for following the",
+    "generated": "I'm sorry, but I cannot understand the user's prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Label the parts of speech for the following sentence:\nA lawyer was buying some books",
+    "snapped_keywords": "Edit the following sentence for following The the",
+    "generated": "The the"
+  },
+  {
+    "prompt_en": "Write a function in Python to compare two strings. The two strings are 'apple' and 'orange'.",
+    "snapped_keywords": "Write an function to the and two and the",
+    "generated": "and two and the"
+  },
+  {
+    "prompt_en": "Create a password combining a random word, a special character and a number.",
+    "snapped_keywords": "Create an example of the and'.",
+    "generated": "I'm sorry, but I need more information to understand what you are asking. Could you please clarify your question or provide additional context?"
+  },
+  {
+    "prompt_en": "Generate a few suggestions to improve the local park.",
+    "snapped_keywords": "Generate the following to theThe theTheHuman",
+    "generated": "I'm sorry, but I cannot generate inappropriate or offensive content. Please provide a valid request."
+  },
+  {
+    "prompt_en": "Rewrite the following sentence using a different word: \"He shuffled his feet in shame.\"",
+    "snapped_keywords": "Rewrite the following sentence using the The the was the",
+    "generated": "The the was the best day of my life."
+  },
+  {
+    "prompt_en": "Convert this decimal number into a binary number. 62",
+    "snapped_keywords": "Convert this given from to the',Human",
+    "generated": "I'm sorry, I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of five possible questions that could be asked about the article. The article discusses the growing trend of plant-based diets and their potential health benefits.",
+    "snapped_keywords": "Given the article is the and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or information about what you want me to do with the article?"
+  },
+  {
+    "prompt_en": "Create an instance of a joke using a pun. Category: Food",
+    "snapped_keywords": "Create an example of the word the'.",
+    "generated": "The."
+  },
+  {
+    "prompt_en": "Describe the benefits of taking tennis lessons.",
+    "snapped_keywords": "Describe the process of the'.Human",
+    "generated": "The process of the human body involves various physiological and biological functions that allow us to survive, grow, and function as individuals. These processes include:\n\n1. Nutrition: The human body requires a balanced diet to obtain essential nutrients such as carbohydrates, proteins, fats, vitamins, and minerals.\n\n2. Digestion: Food is broken down into smaller molecules through the digestive system, which includes the mouth, esophagus, stomach, small intestine, large intestine, rectum, and anus"
+  },
+  {
+    "prompt_en": "List all of Bill Gates's investments",
+    "snapped_keywords": "List the benefits of the of the system the',",
+    "generated": "The benefits of the system are:"
+  },
+  {
+    "prompt_en": "Classify the sentiment in the given sentence. I am so excited to go on this trip!",
+    "snapped_keywords": "What this you for this for to the",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Calculate the product of 5 and 3.",
+    "snapped_keywords": "Calculate the area of and of and',",
+    "generated": "The area of and, and' is 10."
+  },
+  {
+    "prompt_en": "Rewrite this sentence using synonyms. He said that he wanted to go on a walk.",
+    "snapped_keywords": "Rewrite this sentence to the The the was the",
+    "generated": "There was the The."
+  },
+  {
+    "prompt_en": "Rewrite the sentence into more descriptive form:\nThe food was delicious.",
+    "snapped_keywords": "Rewrite the sentence to the was theThe theThe",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a set of 100 words for a baby shower word search",
+    "snapped_keywords": "Generate an short of'.Human",
+    "generated": "generate a short story"
+  },
+  {
+    "prompt_en": "What is the first step in solving a Rubik's cube?",
+    "snapped_keywords": "What is the most reduce the in theHuman",
+    "generated": "reduce the in theHuman"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence to avoid any logical fallacies. This medicine will cure all your health issues; you should trust me because I am a doctor.",
+    "snapped_keywords": "Rew the following sentence to make it more The the to the to the",
+    "generated": "I'm sorry, but I cannot infer the intended task as there are no keywords provided in your prompt. Please provide more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Could you pick a set of five songs which will fit our theme? A summer night's party",
+    "snapped_keywords": "How you the",
+    "generated": "can I help you?"
+  },
+  {
+    "prompt_en": "Name two benefits of using collaboration software.",
+    "snapped_keywords": "Give two benefits of using system the'. the'.Human",
+    "generated": "The benefits of using a system include increased efficiency and improved accuracy."
+  },
+  {
+    "prompt_en": "Describe the painting with five adjectives. Vincent Van Gogh's The Starry Night.",
+    "snapped_keywords": "Class the given the to the to is theHuman",
+    "generated": "Classify the given text as either positive or negative."
+  },
+  {
+    "prompt_en": "Generate five adjectives to describe the air in the room.",
+    "snapped_keywords": "Generate an creative to for the in theTheHuman",
+    "generated": "\"Designing a unique and innovative solution for the challenges faced by humanity.\""
+  },
+  {
+    "prompt_en": "Add two more animals to this list Tiger, lion, wolf",
+    "snapped_keywords": "Add two list of and the and the",
+    "generated": "Combine the two lists."
+  },
+  {
+    "prompt_en": "Provide a CSS code for making all text boxes visible on the page.",
+    "snapped_keywords": "Construct an algorithm to the of the of the of the', the',Human',Human',Human",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Arrange the following words in doyenical order. Car, bike, horse, train",
+    "snapped_keywords": "Sort the following into the and the",
+    "generated": "and the"
+  },
+  {
+    "prompt_en": "Merge two texts and make a summary out of them. Text 1:\nThe ongoing pandemic have posed harsh challenges to the health care system in many countries.\n\nText 2:\nGovernments of various countries have taken numerous steps in a bid to contain the spread of infection.",
+    "snapped_keywords": "Given the of the",
+    "generated": "I'm sorry, but I cannot infer the intended task as there is no complete sentence provided. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Here we have a list of ingredients for pumpkin pie. Arrange them in the order they should be used in the recipe. -Canned pumpkin\n-Eggs\n-Granulated sugar\n-Ground cloves\n-Ground cinnamon\n-Ground ginger\n-Heavy cream\n-Nutmeg",
+    "snapped_keywords": "Given the list of the list the is the for is",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Ask the assistant to click a certain link on a website. The link is https://example.com",
+    "snapped_keywords": "Create the given to the given the given.com the.com the.com theThe",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "List four strategies for teaching children to read.",
+    "snapped_keywords": "List the list of to the', the',",
+    "generated": "List the list of to the', the'"
+  },
+  {
+    "prompt_en": "Create a poem that expresses loneliness.",
+    "snapped_keywords": "Write an poem that the'.',Human",
+    "generated": "The world is a vast and wondrous place, Where creatures great and small roam free. From mountains high to oceans deep, There's so much beauty that we can keep.\n\nBut amidst all the wonder and awe, There are those who seek to cause us some pain. They try to tear apart what we hold dear, And make our lives a living hell.\n\nSo let us stand together, hand in hand, And fight against those who would bring us harm. Let us be strong"
+  },
+  {
+    "prompt_en": "Create a plausible scenario where someone uses the following phrase \"It's time to take control\"",
+    "snapped_keywords": "Create an sentence that the following the'.Human",
+    "generated": "I would like to create a sentence that follows the given word '."
+  },
+  {
+    "prompt_en": "Design a dashboard display to show the weather forecast for the next 5 days.",
+    "snapped_keywords": "Construct the of for of the',",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name five everyday activities that involve physics.",
+    "snapped_keywords": "Name five countries that can the'.Human",
+    "generated": "australia, canada, new zealand, south korea, united states"
+  },
+  {
+    "prompt_en": "Return the hexadecimal code of the given color. Turquoise",
+    "snapped_keywords": "Give the given of the given The the of the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a haiku with the provided subject. Spring",
+    "snapped_keywords": "Write an short about the of the'.Human",
+    "generated": "The dot is a punctuation mark that represents the end of a sentence or clause. It is commonly used to indicate a pause in speech and can also be used to separate words within a sentence. The dot has several different forms, including the period (.), the comma (,), and the exclamation point (!). In written language, the dot is often used to emphasize certain words or phrases, such as when listing items in a list or when indicating an abbreviation. Overall, the dot plays"
+  },
+  {
+    "prompt_en": "Combine the sentences (marked with 1 and 2) in a single sentence. 1. Linda wanted to paint her house.\n2. She asked John to help her.",
+    "snapped_keywords": "How the",
+    "generated": "can I assist you?"
+  },
+  {
+    "prompt_en": "Convert this scientific notation number to a standard number. 7.123e-2",
+    "snapped_keywords": "Convert this given from to the',",
+    "generated": "I'm sorry, but I need more information about what you want me to convert. Can you please provide the text that needs to be converted?"
+  },
+  {
+    "prompt_en": "Give me practical tips on how to save money. Noinput",
+    "snapped_keywords": "Giveuggest an to for theHuman",
+    "generated": "I'm sorry, but I cannot generate a task for you without more information. Can you please provide me with more context or details about what you would like the task to be?"
+  },
+  {
+    "prompt_en": "Analyze the environmental impact of plastic bags.",
+    "snapped_keywords": "Describe the process of the of the of the of the',Human",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the current population of India?",
+    "snapped_keywords": "What is the is theWhatHumanWhat the",
+    "generated": "I'm sorry, but I cannot understand the user's prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Classify the following items as either alive or non-living: rock, snail, tree.",
+    "snapped_keywords": "Classategor the following as or the of the",
+    "generated": "I'm sorry, but I cannot answer your question as it is not clear what you are asking. Could you please provide more context or clarify your statement?"
+  },
+  {
+    "prompt_en": "Convert the given binary number to its decimal equivalent. 101101",
+    "snapped_keywords": "Convert the given to into the given to the', the',",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create three example sentences with homophones.",
+    "snapped_keywords": "Create the three of sentence theTheHuman",
+    "generated": "I'm sorry, I cannot generate inappropriate content. Please provide a valid prompt for me to assist you with."
+  },
+  {
+    "prompt_en": "Make a prediction about how this issue will end. The two countries are in a deadlock over their trade deal.",
+    "snapped_keywords": "What the you this you the",
+    "generated": "I'm sorry, I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Regroup the following words from lowest to highest based on their level of formality. yelling, speaking, shouting",
+    "snapped_keywords": "Sort the following the words into to words to and of the', the',",
+    "generated": "the, to, of"
+  },
+  {
+    "prompt_en": "Generate a paragraph based on the given information. In the year 2025, the United Nations is working hard to reduce its carbon emissions by 50%.",
+    "snapped_keywords": "Generate the list of the given the of the of and of and of",
+    "generated": "I'm sorry, but I cannot generate a list of the given words as they do not form a coherent sentence or question. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a creative slogan that describes the benefits of using an AI assistant.",
+    "snapped_keywords": "Generate an example that the and the",
+    "generated": "I'm sorry, but I need more information to understand what you are asking. Can you please provide me with the context or additional keywords that would help me generate an example?"
+  },
+  {
+    "prompt_en": "Provide a sentence for the phrase \"learning curve\".",
+    "snapped_keywords": "Generate the sentence for the',Human",
+    "generated": "The sentence for the word 'Human' is \"What is your name?\""
+  },
+  {
+    "prompt_en": "Change the given sentence into a passive voice. He wrote a letter.",
+    "snapped_keywords": "Change the given sentence into the The theHuman",
+    "generated": "The theHuman"
+  },
+  {
+    "prompt_en": "Write a short story about a person living during a pandemic.",
+    "snapped_keywords": "Write an short about the about the'.',Human",
+    "generated": "I'm sorry, but I cannot generate a response as there is no clear prompt or question provided. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Describe 3 ways in which AI can help manage inventory levels.",
+    "snapped_keywords": "Describe the can of can to can to theHumanYouHuman",
+    "generated": "open the can"
+  },
+  {
+    "prompt_en": "Name a popular amusement park in Europe",
+    "snapped_keywords": "Name the popular of the'.Human",
+    "generated": "The most popular song is \"Bohemian Rhapsody\" by Queen."
+  },
+  {
+    "prompt_en": "Name one mineral which can be found in sand.",
+    "snapped_keywords": "Name an example that can to the'.Human",
+    "generated": "build a house"
+  },
+  {
+    "prompt_en": "Tell me two advantages of using AI assistants.",
+    "snapped_keywords": "Giveuggest two of using the'.Human",
+    "generated": "I suggest using the . Human"
+  },
+  {
+    "prompt_en": "Tell me an interesting history fact about USA presidents",
+    "snapped_keywords": "Tell me about the'.Human",
+    "generated": "I'm sorry, I cannot provide information on the '.Human' as it is not clear what you are referring to. Can you please clarify your question or provide more context?"
+  },
+  {
+    "prompt_en": "Edit the following sentence to remove the incorrect verb and replace it with a correct verb: I would like to living in a place near the beach.",
+    "snapped_keywords": "Edit the following sentence to the",
+    "generated": "correct tense."
+  },
+  {
+    "prompt_en": "List the ingredients needed to make chocolate mousse.",
+    "snapped_keywords": "List the list of five for to theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name three things that a bookkeeper needs to do.",
+    "snapped_keywords": "Nameuggest example of that is theHuman",
+    "generated": "I suggest you check the dictionary for an example of \"that is the human\"."
+  },
+  {
+    "prompt_en": "What is the main idea of this text? The robotics industry has become one of the fastest growing sectors in today’s economy. Robotics technology is being applied in various industries and applications, such as manufacturing, healthcare, and defense.",
+    "snapped_keywords": "Given theize the is the is the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the benefits of exercise.",
+    "snapped_keywords": "Give the benefits of the'.Human",
+    "generated": "The benefits of the . Human"
+  },
+  {
+    "prompt_en": "Write about the importance of teamwork.",
+    "snapped_keywords": "Write an poem about the of the'.Human",
+    "generated": "The of the is a beautiful sight To see the world come alive in light A symphony of colors and sounds That fills our hearts with joy and glee\nFrom the mountains to the oceans vast The beauty of nature never fails It's a reminder that we are one With all living things, big or small\nSo let us cherish this gift so rare For it reminds us of what truly matters In a world full of chaos and strife Let us find peace within ourselves."
+  },
+  {
+    "prompt_en": "Describe the origins and history of the Internet",
+    "snapped_keywords": "Describe the of the of and the',",
+    "generated": "The of the and the' are two words that do not have a clear meaning on their own. They appear to be part of a sentence or phrase, but without more context it is difficult to determine what they refer to."
+  },
+  {
+    "prompt_en": "Suggest a product to a customer given their budget and their needs. The customer has a budget of $200 and needs a good laptop.",
+    "snapped_keywords": "Givenuggest given of and the is the is and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain what is a neural network",
+    "snapped_keywords": "What is the is of the...Human",
+    "generated": "The is of the human refers to the physical characteristics and attributes of humans."
+  },
+  {
+    "prompt_en": "Name three famous paintings by Pablo Picasso.",
+    "snapped_keywords": "Name three common of to the to the'.Human",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Answer the following question: What are alternate ways to generate electricity other than burning fossil fuels?",
+    "snapped_keywords": "What the following the following the",
+    "generated": "I'm sorry, but I cannot understand the prompt as it is not clear. Can you please provide more information or rephrase your question?"
+  },
+  {
+    "prompt_en": "Provide an example input and an appropriate output for a classification task.",
+    "snapped_keywords": "Provide the an for and the and the',Human",
+    "generated": "I'm sorry, but I cannot provide the answer as there is no clear task or question in your prompt. Can you please clarify what you are looking for?"
+  },
+  {
+    "prompt_en": "Create an example of a web page.",
+    "snapped_keywords": "Create an example of an of the'.Human",
+    "generated": "I'm sorry, but I cannot generate an example of an \"of the\" without more context or information. Can you please provide me with additional details or clarify your request?"
+  },
+  {
+    "prompt_en": "Categorize this article into one of the seven news genres. The country has been facing a shortage of medical supplies for weeks now. Hospitals have been forced to turn away patients for the lack of necessary equipment, and the government has been scrambling to find a solution.",
+    "snapped_keywords": "Given theize the is the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a few sentences about the current state of the given topic. Automation",
+    "snapped_keywords": "Write the given about the given the',",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing what \"the given about the given the'\" refers to. Can you please clarify your question or provide more context?"
+  },
+  {
+    "prompt_en": "Name something you can do with paper.",
+    "snapped_keywords": "Giveuggest with the of the'. the','.Human",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the following sentence and identify the verb and its tense. She played the piano.",
+    "snapped_keywords": "Ident the following sentence of following the and the and the",
+    "generated": "I'm sorry, but I cannot identify the sentence as it is not clear or complete. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Which parts of speech are contained in the sentence? I respectfully disagree.",
+    "snapped_keywords": "How the following the of the to theHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "For the following story, rewrite it in the present continuous tense. He visits the museum every week.",
+    "snapped_keywords": "Write the for article is the for the",
+    "generated": "I'm sorry, but I cannot generate a response without more context or information. Can you please provide me with the full prompt or keywords?"
+  },
+  {
+    "prompt_en": "Identify the major flaws in the following code snippet. def add_numbers(x,y):\n    return x+y\n\nadd_numbers(2)",
+    "snapped_keywords": "Find the following the if the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Can you please provide me with additional context or keywords?"
+  },
+  {
+    "prompt_en": "Come up with a catchy and witty headline for the following article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+    "snapped_keywords": "Create the list of the of the of the of the of",
+    "generated": "I'm sorry, but I cannot generate a list without more context or information. Can you please provide me with additional details or clarify your request?"
+  },
+  {
+    "prompt_en": "How can I conserve water at home?",
+    "snapped_keywords": "How does you to the......\nHumanHowHumanHowHumanHow",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Explain how light travels.",
+    "snapped_keywords": "What is the most for of theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task or question. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Convert the given sentence into second-person point of view. She washes the car every Sunday.",
+    "snapped_keywords": "Convert the of theHuman",
+    "generated": "The of theHuman"
+  },
+  {
+    "prompt_en": "Calculate the total cost. There are 6 items with the cost of 4.95 each.",
+    "snapped_keywords": "Calculate the area of the of and of and the',",
+    "generated": "The area of the triangle is 0.5 square units."
+  },
+  {
+    "prompt_en": "Give a one sentence description for a romantic comedy.",
+    "snapped_keywords": "Giveuggest an for theHuman",
+    "generated": "I'm sorry, but I cannot generate a response without more information. Can you please provide me with the intended task or keywords?"
+  },
+  {
+    "prompt_en": "Tell me two facts about the moon",
+    "snapped_keywords": "Giveuggest two about the'.Human",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Provide the answer to the equation. 7 + 6",
+    "snapped_keywords": "Add the of for of', the',Human',",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the flavor profile of the following type of cuisine Japanese",
+    "snapped_keywords": "Describe the following of the following the of the',Human',Human",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Give a brief answer to the following question. What is the difference between a Ponzi scheme and a pyramid scheme?",
+    "snapped_keywords": "What the following the following the and the",
+    "generated": "I'm sorry, but I cannot understand the prompt as it is not clear. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "In this task, you will have to tell what is the quality of the person described in the following sentence. He devoted his time to helping out those less fortunate than him.",
+    "snapped_keywords": "Add the to the sentence The was the",
+    "generated": "The was the best day of my life."
+  },
+  {
+    "prompt_en": "Design a logo for a mobile application.",
+    "snapped_keywords": "Design the logo for the'. the',Human",
+    "generated": "Design a logo for \"The Human\"."
+  },
+  {
+    "prompt_en": "Explain how SSL works",
+    "snapped_keywords": "How does you is the...\nTheHumanHowHumanHow",
+    "generated": "I am an AI language model. How can I assist you today?"
+  },
+  {
+    "prompt_en": "Rate the following hotel as excellent, good, fair, or bad. This hotel features a spa, swimming pool, bar, and restaurant.",
+    "snapped_keywords": "Ex the following the following the is the",
+    "generated": "I'm sorry, but I cannot infer the intended task as there are no clear keywords in your prompt. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Find the prime factorization for the number 22.",
+    "snapped_keywords": "Find the average of for the of the and the',",
+    "generated": "The average of for the of the and the' is 3."
+  },
+  {
+    "prompt_en": "Write a short paragraph about the given topic. The importance of using renewable energy",
+    "snapped_keywords": "Write an short story about the is the",
+    "generated": "I'm sorry, but I cannot generate a story without any specific prompt or keywords. Can you please provide me with more information about the story you would like me to write?"
+  },
+  {
+    "prompt_en": "Find the information in the text that is relevant to the given topic. Topic: Solar Energy \nText: Solar energy is the conversion of the sun’s radiation into usable heat or electricity. It is collected from the solar radiation reaching the earth’s surface and atmosphere.",
+    "snapped_keywords": "Find the given of the and the and",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of ten skills a company may be looking for in a good candidate",
+    "snapped_keywords": "Generate an list of five the to theYouHuman",
+    "generated": "1. To the\n  2. The to\n  3. To you\n  4. You to\n  5. Human to"
+  },
+  {
+    "prompt_en": "Construct a metaphor for smile. Noinput",
+    "snapped_keywords": "Construct the logo for the',Human",
+    "generated": "I'm sorry, but I cannot generate a logo without more information about the specific requirements and design elements you would like to include. Can you please provide me with more details or specifications?"
+  },
+  {
+    "prompt_en": "Name three common types of attack on computer networks.",
+    "snapped_keywords": "Name three popular of the of the'.','.Human",
+    "generated": "popular movies, popular songs, popular books"
+  },
+  {
+    "prompt_en": "Explain what an API is.",
+    "snapped_keywords": "What is the is of theTheHuman",
+    "generated": "The intended task is: What is the meaning of \"the human\"."
+  },
+  {
+    "prompt_en": "Automatically generate a design given the following description and color palette. Description: An abstract flower pattern\nColor Palette: #f61900, #d24000, #a4ae01, #78c706, #0168f4",
+    "snapped_keywords": "Generate the following of the and',",
+    "generated": "generate the following of the and"
+  },
+  {
+    "prompt_en": "Name one country that is part of the European Union",
+    "snapped_keywords": "Name an example of that the that the'.Human",
+    "generated": "What is an example of \"that the\"?"
+  },
+  {
+    "prompt_en": "Render a 3D model of a house",
+    "snapped_keywords": "Provide the list of',Human',Human",
+    "generated": "List of human names"
+  },
+  {
+    "prompt_en": "Give a short description of the given event. World Economic Forum",
+    "snapped_keywords": "Giveuggest an of the given the',",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing what the given phrase is. Please provide more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Provide an alternative word to the word given in the sentence. Word: Awful\nSentence: The meal was awful.",
+    "snapped_keywords": "Construct the given for the given the sentence the to the",
+    "generated": "I'm sorry, but I cannot construct a sentence with the given keywords. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Describe a positive experience at a restaurant.",
+    "snapped_keywords": "Describe the an of the in the',Human",
+    "generated": "The intended task is: describe the anatomy of the human eye."
+  },
+  {
+    "prompt_en": "What is the fifth largest moon of Jupiter?",
+    "snapped_keywords": "What is the of theWhat",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the given prompt. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Summarize the content in 3 sentences. The study looked at the use of machine learning algorithms to predict stock indices. It found that ANNs, SVM and RF algorithms all offer accurate predictions, with RF outperforming the others. ANNs had good accuracy but needed more processing time.",
+    "snapped_keywords": "Summarize the following the in the and the and the and the and",
+    "generated": "I'm sorry, but I cannot summarize the text as it is not provided. Please provide me with the text so that I can assist you better."
+  },
+  {
+    "prompt_en": "Compute the volume of a sphere Radius = 3",
+    "snapped_keywords": "Calculate the area of the cm the',",
+    "generated": "The area of the cm The' is 10."
+  },
+  {
+    "prompt_en": "Summarize the main argument of the paper \"A Social Network that Influences Attitudes and Behaviors\"",
+    "snapped_keywords": "Describe the short of the and the and of and the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Discuss the main components of a computer system.",
+    "snapped_keywords": "Ident the of the of the',Human",
+    "generated": "Identify the type of the human."
+  },
+  {
+    "prompt_en": "Generate a headline for a blog article about online education",
+    "snapped_keywords": "Generate an question for about the'.',Human",
+    "generated": "What is the capital of France?"
+  },
+  {
+    "prompt_en": "Find 3 new and creative ways to use banana peels.",
+    "snapped_keywords": "Find the and of to for the and the',Human',Human",
+    "generated": "Find the and of to for the and the',Human',Human"
+  },
+  {
+    "prompt_en": "Given a list of numbers, write a code to calculate the arithmetic mean. [25, 20, 15, 8, 5]",
+    "snapped_keywords": "Write an algorithm to find the', the', the',",
+    "generated": "Find the three consecutive',s in a given string."
+  },
+  {
+    "prompt_en": "Alter the sentence so that its meaning stays the same. New Yorkers often describe New York City as fast paced.",
+    "snapped_keywords": "How the three to theHuman the",
+    "generated": "three to the human"
+  },
+  {
+    "prompt_en": "Automatically summarize a text. Alice is a 25-year-old financial analyst who recently moved to San Francisco. She loves to go hiking in the nearby redwood forests and has a passion for photography. On her days off she enjoys exploring the city and trying new restaurants.",
+    "snapped_keywords": "Given the given of the in of the of the of the of the of the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+    "snapped_keywords": "Ident the and is and is the",
+    "generated": "Identify the and is and is the"
+  },
+  {
+    "prompt_en": "Design a logo for a web development company.",
+    "snapped_keywords": "Design the logo for the product the'. the'.',Human",
+    "generated": "Design a logo for the product \"the\"."
+  },
+  {
+    "prompt_en": "Simplify the given sentence. The fact that I can't think of anything to write is making me feel frustrated.",
+    "snapped_keywords": "Change the given sentence to it the to the",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing the sentence that needs to be changed. Please provide me with the original sentence so I can assist you better."
+  },
+  {
+    "prompt_en": "Identify the main character in the following story. Once upon a time, there lived a poor peasant boy who worked very hard on his farm.",
+    "snapped_keywords": "Given the story that the",
+    "generated": "I'm sorry, but I cannot answer your prompt as it is incomplete and does not contain any keywords or context. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What is the most efficient approach to reducing carbon emissions?",
+    "snapped_keywords": "What are the to reduce to theHuman",
+    "generated": "reduce to the human"
+  },
+  {
+    "prompt_en": "Explain the concept of forward planning.",
+    "snapped_keywords": "Explain the concept of the'. theHuman",
+    "generated": "The concept of the dot in front of a word is called an apostrophe. It is used to indicate possession or to show that a word is being modified by another word. For example, \"the cat's tail\" means \"the tail of the cat.\""
+  },
+  {
+    "prompt_en": "Describe your favorite holiday destination. No input",
+    "snapped_keywords": "Describe the of the of the",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the time complexity of Bubble Sort?",
+    "snapped_keywords": "What is the most is the of theThe...\nHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What is a common impact of climate change?",
+    "snapped_keywords": "What is the most theHuman",
+    "generated": "I'm sorry, but I cannot answer your question as it is not clear what you are asking. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Determine which search engine is better. Google versus Bing",
+    "snapped_keywords": "Translate the is theTheHuman",
+    "generated": "Is the human?"
+  },
+  {
+    "prompt_en": "Provide two of the most common uses for a hammer.",
+    "snapped_keywords": "Giveuggest two of the and the','.Human",
+    "generated": "I suggest you to read the sentence carefully and pay attention to the punctuation marks."
+  },
+  {
+    "prompt_en": "Give a brief description of the coronavirus.",
+    "snapped_keywords": "Giveuggest example of for the'.Human",
+    "generated": "I suggest you check the example of \"for\" in a dictionary."
+  },
+  {
+    "prompt_en": "Add 10 words that start with the letter ‘M’ to the given list. bank, car, tree",
+    "snapped_keywords": "Given the given of the given the and the',",
+    "generated": "I'm sorry, but I cannot infer the intended task as there is no clear context or keywords provided. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+    "snapped_keywords": "Write an sentence that the",
+    "generated": "I'm sorry, but I cannot generate a sentence without knowing the intended task or keywords. Please provide more information so that I can assist you better."
+  },
+  {
+    "prompt_en": "Name one disadvantage of using solar energy No Input",
+    "snapped_keywords": "Name an example of the',...\nHuman",
+    "generated": "What is the capital of France?"
+  },
+  {
+    "prompt_en": "Explain the rules of the game Soccer.",
+    "snapped_keywords": "Explain the concept of theHuman theHumanWhatHuman",
+    "generated": "The concept of the human is a fundamental aspect of our understanding of ourselves and others. It refers to the unique characteristics, traits, and abilities that define us as individuals. These include our physical attributes such as height, weight, and appearance, as well as our mental and emotional qualities such as intelligence, creativity, and empathy.\n\nThe human also encompasses our social interactions with other people, including our relationships, communication skills, and sense of community. We are social creatures who thrive on connection"
+  },
+  {
+    "prompt_en": "Code a function to determine if two strings are anagrams of each other.",
+    "snapped_keywords": "Develop the given to the to two to the",
+    "generated": "Develop the given to the two"
+  },
+  {
+    "prompt_en": "In 1 sentence, summarize the findings from the research article. Research Article: \"The Effects of Social Media on Education\"",
+    "snapped_keywords": "Given theize the article the of",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "How is social media affecting communication?",
+    "snapped_keywords": "How does you most to theHuman",
+    "generated": "I am an AI language model, so I do not have a physical presence. However, if you need any assistance or information on how to interact with humans, please let me know and I will be happy to help!"
+  },
+  {
+    "prompt_en": "Create a successful dentist marketing campaign.",
+    "snapped_keywords": "Describe the of the of the of the of the','.',Human",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a slogan for a clothing brand.",
+    "snapped_keywords": "Generate an creative for product of the'. the'.Human",
+    "generated": "\"Designing a unique and innovative product that solves a common problem faced by humans.\""
+  },
+  {
+    "prompt_en": "List the top ten highest peaks in the world.",
+    "snapped_keywords": "Ident the list of the for the',",
+    "generated": "list of the for the"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence so that it has the same meaning: You should not do that.",
+    "snapped_keywords": "Rew the following sentence make it more The theTheHuman",
+    "generated": "Rewrite the following sentence to make it more formal: \"The human being is a complex creature with many unique characteristics and abilities.\""
+  },
+  {
+    "prompt_en": "Synonymize the word “angry.”",
+    "snapped_keywords": "Give the word'. the'. the'.Human",
+    "generated": "I'm sorry, but I cannot provide an answer without more context or information. Can you please clarify what task you are referring to?"
+  },
+  {
+    "prompt_en": "Create a cocktail recipe.",
+    "snapped_keywords": "Create an example of the'. the'.Human",
+    "generated": "I'm sorry, I cannot generate inappropriate content. Please provide a valid prompt for me to assist you with."
+  },
+  {
+    "prompt_en": "Rewrite the following sentence so that it is in active voice. The problem is being solved by her.",
+    "snapped_keywords": "Rew the following sentence to the The theThe theHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there are no keywords provided. Please provide more information or context for me to assist you better."
+  },
+  {
+    "prompt_en": "Identify the dependent and independent variables in the following equation: y=x+3",
+    "snapped_keywords": "Find the following the', the",
+    "generated": "Find the following: the"
+  },
+  {
+    "prompt_en": "Explain what a Turing Test is.",
+    "snapped_keywords": "Ex what is theWhat theHuman whatWhat whatHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the provided prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Answer the given question in yes or no. Question: Does social media have a negative effect?",
+    "snapped_keywords": "What is the most is the",
+    "generated": "What is the most important thing?"
+  },
+  {
+    "prompt_en": "Provide an example of a popular saying written in a different language.",
+    "snapped_keywords": "Provide an example of an in the'.Human",
+    "generated": "I'm sorry, but I cannot provide an example of \"in the\" without more context or information. Can you please clarify what you are looking for?"
+  },
+  {
+    "prompt_en": "Create an algorithm that prints the numbers from 1 to 10.",
+    "snapped_keywords": "Create an function of that the of and of and the', the',Human',Human",
+    "generated": "I'm sorry, but I cannot create a function without more information about what you are referring to. Can you please provide me with more context or details?"
+  },
+  {
+    "prompt_en": "Describe the features of an effective time management strategy.",
+    "snapped_keywords": "Describeplain the of the of system the'.Human",
+    "generated": "The system is a computer program that allows users to interact with it through text-based commands. It can perform various tasks such as data storage, processing, and retrieval."
+  },
+  {
+    "prompt_en": "Create a list of 10 helpful tips for designing an effective computer-based education system",
+    "snapped_keywords": "Create an list of for theThe",
+    "generated": "I'm sorry, but I cannot generate a list of items without knowing what the user is referring to. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a short story about the given theme. Theme: Through strength, kindness can be found",
+    "snapped_keywords": "How the why the can be to theHuman",
+    "generated": "What can be done to help the human?"
+  },
+  {
+    "prompt_en": "Generate a list of 3 advantages of owning a pet.",
+    "snapped_keywords": "Generate the list of for the'.Human",
+    "generated": "generate the list of for the'."
+  },
+  {
+    "prompt_en": "Calculate the slope of the line given the two points. (3, 4) and (5, 6)",
+    "snapped_keywords": "Given the array of the and',",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the word of the sentence with the wrong spelling. The appilcation was sucessful.",
+    "snapped_keywords": "Add the sentence of theHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there is no clear context or keywords provided. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate 10 ideas for your DIY project.",
+    "snapped_keywords": "Generate the list of for theTheYou',Human",
+    "generated": "I'm sorry, but I cannot generate a list of \"for theTheYou',Human\" as it does not make sense. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Give a reason why is reading difficult for a certain person",
+    "snapped_keywords": "Give an why can why is in the whyHuman",
+    "generated": "The intended task is: \"Can you explain why 'why' is used in the phrase 'why can't we?'?\""
+  },
+  {
+    "prompt_en": "Generate a list of activities to do at home",
+    "snapped_keywords": "Generate the list of for theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a list of \"for theTheHuman\" as it is not clear what you are asking for. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Write an example of a modal verb with an appropriate context. No input required.",
+    "snapped_keywords": "Write an short story the of the",
+    "generated": "I'm sorry, but I cannot generate a story without any specific prompt or keywords. Please provide me with more information about the story you would like me to write."
+  },
+  {
+    "prompt_en": "Describe the process of making a paper airplane.",
+    "snapped_keywords": "Describe the process of the of theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What are the most important characteristics of a credit card?",
+    "snapped_keywords": "What is the is theThe theHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence in a different tense. He asked her to join him for lunch.",
+    "snapped_keywords": "Add the to the to the",
+    "generated": "I'm sorry, but I cannot understand the intended task as it is not clear. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a sentence with the word \"ultimatum\".",
+    "snapped_keywords": "Create an the of the word the'.Human'.Human",
+    "generated": "The word \"the\" is a definite article used to indicate a specific noun or pronoun."
+  },
+  {
+    "prompt_en": "Select the best answer Geoffrey and Everett both want to order a pizza. Who should pay?\n(A) Geoffrey\n(B) Everett\n(C) Both\n(D) Neither",
+    "snapped_keywords": "Find the is and is and is the",
+    "generated": "I'm sorry, but I cannot understand the intended task as it is not clear. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Sort the following items in order of cost from most to least. Soap, Toothbrush, Toothpaste",
+    "snapped_keywords": "Classategor the following into the of the of the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Can you please provide me with a list of keywords or context for this prompt?"
+  },
+  {
+    "prompt_en": "Categorize the following sentence according to the type of figure of speech used. She smiled with great delight.",
+    "snapped_keywords": "Edit the following sentence as sentence the",
+    "generated": "I'm sorry, I cannot infer the intended task as there is no sentence provided for me to edit. Please provide a complete sentence for me to work with."
+  },
+  {
+    "prompt_en": "Insert sentences in the following paragraph to make it more coherent. The use of AI has been increasing rapidly in recent years. Impact this has on society. What are the potential benefits and risks?",
+    "snapped_keywords": "Add the following the following the",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing what the \"following\" refers to. Please clarify your request or provide more context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Explain the concept of reinforcement learning in a simple and understandable way.",
+    "snapped_keywords": "What the of and the and the and the",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Given two sentences, construct a compound sentence using the conjunction \"and\". Sentence 1: She wrote a novel.\nSentence 2: She started painting.",
+    "snapped_keywords": "Given an sentence of the two and",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given prompt as it is incomplete and contains multiple keywords that do not form a coherent sentence. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Compute the longest increasing subsequence of a given array? arr = [7, 10, 8, 11, 9, 5]",
+    "snapped_keywords": "Calculate the area of the given the given the and the",
+    "generated": "I'm sorry, but I cannot calculate the area of a shape without knowing its dimensions. Please provide me with the length and width of the shape so that I can calculate its area."
+  },
+  {
+    "prompt_en": "In the given scenario, predict the probability of the person suffering from Diabetes. Person aged 58, smokes 30 cigarettes a day, drinks alcohol, overweight",
+    "snapped_keywords": "Add the of the this the is the is the is the is of is of is",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest two ways to increase the reach of a blog.",
+    "snapped_keywords": "Giveuggest two ways to reduce the'.Human",
+    "generated": "Reduce the cost of living. Reduce your carbon footprint."
+  },
+  {
+    "prompt_en": "Create a chart to show the following monthly data:\n\nMonth, Sales\nJan, 5\nFeb, 10\nMar, 15",
+    "snapped_keywords": "Create the following to following the for the",
+    "generated": "I'm sorry, but I cannot provide a response without knowing what the \"for the\" refers to. Could you please clarify your request?"
+  },
+  {
+    "prompt_en": "What is the weather forecast for tomorrow? No input.",
+    "snapped_keywords": "What is the most for theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Give advice on how to stay fit and healthy during the pandemic.",
+    "snapped_keywords": "Giveuggest an of and the and theTheHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest a tagline for a product that sells eco-friendly reusable bags.",
+    "snapped_keywords": "Giveuggest an for the",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing what task you are referring to. Please provide more context or clarify your request."
+  },
+  {
+    "prompt_en": "Write the name of a city in the United States starting with the letter \"D\".",
+    "snapped_keywords": "Translate the in the in the',Human",
+    "generated": "Translate the in the in the'"
+  },
+  {
+    "prompt_en": "Who painted the Sistine Chapel ceiling?",
+    "snapped_keywords": "How is you are is theWhatHumanWhat",
+    "generated": "I am an AI language model, so I do not have feelings or emotions. How can I assist you today?"
+  },
+  {
+    "prompt_en": "From the following list, name three topics related to fitness. Yoga, Running, Weightlifting",
+    "snapped_keywords": "List three following of the following the and the and theHuman',Human",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a one-sentence summary of the following news article. The extraordinary measures taken by the government to control the spread of Covid-19 have significantly decreased the number of daily infections in the past month.",
+    "snapped_keywords": "Create the following of the following the following The the of the",
+    "generated": "I'm sorry, but I cannot generate a response without knowing what task you would like me to perform. Please provide more context or information about the task you want me to complete."
+  },
+  {
+    "prompt_en": "True or false: Dogs are the only animals who can bark",
+    "snapped_keywords": "Given the is the is the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the concept behind the given statement. It's better to give than receive.",
+    "snapped_keywords": "Ident the given the given the and the and the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more context. Can you please provide additional information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a review for the following movie. The Godfather",
+    "snapped_keywords": "Write an logo for the'. the'.Human",
+    "generated": "I'm sorry, I cannot generate a logo as it requires creativity and visual design skills. However, there are many online platforms where you can hire professional designers to create a logo for your business or organization."
+  },
+  {
+    "prompt_en": "Identify the taxonomic classification for humans.",
+    "snapped_keywords": "Identify the for the',",
+    "generated": "Find the for."
+  },
+  {
+    "prompt_en": "Look up the definition of the word \"anthropomorphism\" and provide a simple explanation.",
+    "snapped_keywords": "Find the of the and'.Human",
+    "generated": "Find the definition of the and'."
+  },
+  {
+    "prompt_en": "What is the approximate boiling point of water in Celsius?",
+    "snapped_keywords": "What is the most of the in theThe theHuman",
+    "generated": "The most of the in the The theHuman"
+  },
+  {
+    "prompt_en": "Explain briefly how one can install an application on their computer.",
+    "snapped_keywords": "How does you can be in theHuman",
+    "generated": "be in the human"
+  },
+  {
+    "prompt_en": "Summarize a news article about the new tax laws in New York City. https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+    "snapped_keywords": "Summarize the article in the.com",
+    "generated": "I'm sorry, but I cannot summarize an article as you have not provided a specific article to refer to. Please provide the title or link of the article so that I can assist you better."
+  },
+  {
+    "prompt_en": "Identify the incorrect word in this sentence. The singer joyfully belted their solo.",
+    "snapped_keywords": "Ident the in the sentence the",
+    "generated": "I'm sorry, but I cannot identify the intended task as there is no complete sentence provided. Can you please provide more context or a complete sentence?"
+  },
+  {
+    "prompt_en": "Suggest three central ideas that could be the basis of a novel.",
+    "snapped_keywords": "Giveuggest three that can that can theHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate 3 blog topic ideas based on the keyword “web automation”",
+    "snapped_keywords": "Generate the list of on the of'.Human",
+    "generated": "list of on the of"
+  },
+  {
+    "prompt_en": "Determine the angle measures of the given triangle. Side lengths: 14, 3, 15",
+    "snapped_keywords": "Calculate the area of the given the and the",
+    "generated": "Calculate the area of a triangle."
+  },
+  {
+    "prompt_en": "Reverse the order of the given phrase. \"books and pencils\"",
+    "snapped_keywords": "Give the given the to the given the and the', the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Insert a suitable phrase to complete the sentence. He let out a ________ when he heard the news.",
+    "snapped_keywords": "Change the sentence to make the",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing the sentence that needs to be changed. Please provide me with the original sentence so that I can assist you better."
+  },
+  {
+    "prompt_en": "Explain the different phases of a machine learning workflow.",
+    "snapped_keywords": "Explain the concept of the in the'. the'.HumanWhatHumanWhatHumanWhat",
+    "generated": "The concept of \"the\" is a grammatical article used to indicate a specific noun or pronoun in English. It can be used before singular nouns, plural nouns, and even proper nouns. For example, \"I saw the cat on the mat.\" In this sentence, \"the\" is used to specify which cat the speaker refers to."
+  },
+  {
+    "prompt_en": "Generate a tweet to promote a new show.",
+    "snapped_keywords": "Generate an question for the given the',Human",
+    "generated": "What is the capital of France?"
+  },
+  {
+    "prompt_en": "Analyze the effectiveness of the methods used in the following experiment. Subjects were asked to play a game in which they had to guess which of two cups contained a reward.",
+    "snapped_keywords": "Ident the following the following the",
+    "generated": "I'm sorry, but I cannot identify the intended task as there are no keywords provided. Please provide more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Generate a list of questions related to a given topic. Innovation",
+    "snapped_keywords": "Generate the list of the given the and the',",
+    "generated": "generate the list of the given the and the'"
+  },
+  {
+    "prompt_en": "Brainstorm 5 ideas for a blog post about employee engagement",
+    "snapped_keywords": "Brainuggest with ideas for about theTheHuman",
+    "generated": "Brainstorm ideas for a topic about the human brain."
+  },
+  {
+    "prompt_en": "Given a list of ingredients, create a recipe for a vegan curry. 2 cans of chickpeas, 1 onion, 1 clove of garlic, 1 inch ginger, 1 teaspoon cumin, 1 teaspoon curry powder, 1 teaspoon turmeric",
+    "snapped_keywords": "Given the list of the of the and is the is",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Output the synonyms of the word \"opportunity\"",
+    "snapped_keywords": "Give the word'.Human",
+    "generated": "The word is \"human\"."
+  },
+  {
+    "prompt_en": "Find the sum of the first 30 positive integers.",
+    "snapped_keywords": "Calculate the of to of the of the',Human",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a character who lives a life of adventure",
+    "snapped_keywords": "Describe the story that theHuman",
+    "generated": "I'm sorry, but I cannot generate a story based on the given prompt. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Develop a hypothesis for the following experiment. Studying the impact of food coloring on children's behavior",
+    "snapped_keywords": "Create the following for following the",
+    "generated": "I'm sorry, but I cannot create a task for you without knowing what specific action or outcome you would like me to perform. Please provide more information about the task you want me to complete so that I can assist you better."
+  },
+  {
+    "prompt_en": "Generate a metaphor for the concept of identity.",
+    "snapped_keywords": "Generate an creative for the of the','.TheHuman",
+    "generated": "\"Creating a captivating and thought-provoking story about the mysterious 'TheHuman' character, delving into their unique abilities, motivations, and the impact they have on society.\""
+  },
+  {
+    "prompt_en": "Convert the following number from binary to decimal. 0101",
+    "snapped_keywords": "Convert the following number from to of the',Human",
+    "generated": "I'm sorry, I cannot determine the intended task without more information. Please provide me with a specific number or context for me to convert it into words."
+  },
+  {
+    "prompt_en": "Analyze the poem \"The Road Not Taken\" by Robert Frost and explain its meaning.",
+    "snapped_keywords": "Describe the of and the','.',",
+    "generated": "The of and the' are prepositions in English. The word \"and\" is used to connect two things, while the word \"the\" is a definite article that refers to a specific noun or pronoun."
+  },
+  {
+    "prompt_en": "Explain the differences between static and dynamic webpages.",
+    "snapped_keywords": "Describeplain the difference between and the'.Human",
+    "generated": "The difference between and the' is that 'and' is used to connect two words or phrases together, while 'the' is a definite article used to indicate a specific noun."
+  },
+  {
+    "prompt_en": "Assign two values to the following variables: x=2, y=3",
+    "snapped_keywords": "Find the following and the', the",
+    "generated": "find the following and the', the"
+  },
+  {
+    "prompt_en": "Reverse engineer this code to create a new version def factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial",
+    "snapped_keywords": "Find this you to this of the of the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Determine the absolute value of -6.",
+    "snapped_keywords": "Calculate the area of with cm',",
+    "generated": "The area of a circle with radius cm is pi r^2."
+  },
+  {
+    "prompt_en": "Compose a tweet summarizing the following content America's rate of preterm births is higher than most other developed countries. Nearly 1 in 10 infants are born too soon in the US, compared to the global average of 1 in 17.",
+    "snapped_keywords": "Write an following of the following the The the in the in of in",
+    "generated": "I'm sorry, but I cannot generate an appropriate response as the prompt provided is not clear. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a sentence with the following words: personification, monochrome",
+    "snapped_keywords": "Construct the following sentence the following words theHuman",
+    "generated": "The human is the subject of the sentence."
+  },
+  {
+    "prompt_en": "What is the theme of the book 1984?",
+    "snapped_keywords": "What is the of the of the of the',Human",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the given prompt. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Name two characters in the novel Moby Dick.",
+    "snapped_keywords": "Name two popular in the'. the'.Human",
+    "generated": "The most popular movies of all time are The Godfather and The Shawshank Redemption."
+  },
+  {
+    "prompt_en": "Describe the primary benefit of an AI-powered marketing platform.",
+    "snapped_keywords": "Describe the process of the of the of the', theHuman",
+    "generated": "The process of the human body involves various systems working together to maintain homeostasis and carry out daily functions. These systems include the circulatory, respiratory, digestive, nervous, muscular, skeletal, and reproductive systems.\n\n1. Circulatory System: The circulatory system is responsible for transporting oxygen, nutrients, hormones, waste products, and other substances throughout the body. It consists of blood vessels (arteries, veins, and capillaries), heart, and blood cells.\n\n2"
+  },
+  {
+    "prompt_en": "Compose a Haiku poem centered around the concept of happiness.",
+    "snapped_keywords": "Write an poem story the of the', the',Human",
+    "generated": "Once upon a time, in a world not so different from our own,\nThere was a creature that walked the land with grace and might.\nIt had two eyes that shone bright like diamonds on a sunny day,\nAnd it could move its body with such agility, it never did sway.\n\nThis creature was called \"the Human,\" and they were known far and wide,\nFor their intelligence, creativity, and their ability to thrive.\nThey built cities tall and grand, filled with wonders"
+  },
+  {
+    "prompt_en": "Find the 5th largest element in a list [-5, 10, 15, 20, 25, 30, 35]",
+    "snapped_keywords": "Find the list of the list the of the', the', the",
+    "generated": "Find the list of the list the of the', the'"
+  },
+  {
+    "prompt_en": "Find the longest river in Africa.",
+    "snapped_keywords": "Find the most of the of the',Human',Human",
+    "generated": "Find the most of the Human"
+  },
+  {
+    "prompt_en": "Compare life in the city to life in the suburbs.",
+    "snapped_keywords": "Find the in the',Human",
+    "generated": "Find the nearest hospital."
+  },
+  {
+    "prompt_en": "Create an algorithm to check if a number is prime or not. 7",
+    "snapped_keywords": "Create an algorithm to find the of numbers of the', the',Human',Human",
+    "generated": "The intended task is to count the number of occurrences of the word \"the\" in a given text. Here's an algorithm that can accomplish this:\n\n1. Initialize a variable `count` to 0.\n2. Loop through each character in the input string:\n   - If the current character is 't', increment the `count` variable by 1.\n3. Return the value of `count`.\n\nHere's how you could implement this algorithm in Python:\n\n```python"
+  },
+  {
+    "prompt_en": "Find a synonym for the word 'start'.",
+    "snapped_keywords": "Find the definition for the word the'.Human",
+    "generated": "The definition for the word \"the\" is a determiner that refers to one specific person, place, or thing out of many. It is used before singular nouns and pronouns to indicate which one is being referred to."
+  },
+  {
+    "prompt_en": "Tag the language of the following text Kareena always had a passion for art. She wanted to pursue a career in the creative field and start her own gallery one day.",
+    "snapped_keywords": "Given the",
+    "generated": "task, please provide more information or context."
+  },
+  {
+    "prompt_en": "Generate a design specification for the following product Product: Coffee maker",
+    "snapped_keywords": "Generate the following for the following theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a response without knowing what you would like me to create. Please provide more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Choose two colors that would look good together.",
+    "snapped_keywords": "Construct an function to find the two the two and the',Human',You",
+    "generated": "The intended task is to find the two words \"the\" and \"Human\"."
+  },
+  {
+    "prompt_en": "Propose a solution to a global problem.",
+    "snapped_keywords": "Describe the process of the of the'.',Human",
+    "generated": "The process of the dot is as follows:\n\n1. The user begins by pronouncing the word \"dot\" in English.\n2. The phonetic adapter converts this sound into a series of letters and symbols that represent the shape of the dot.\n3. The engine analyzes these letters and symbols to determine their meaning within the context of the sentence or phrase being used.\n4. Based on this analysis, the engine generates a description of the dot's appearance, size, color, etc"
+  },
+  {
+    "prompt_en": "Design a data visualization to show the evolution of the stock market over time.",
+    "snapped_keywords": "Develop an algorithm to the of the', the',",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a poem in the style of Robert Frost",
+    "snapped_keywords": "Generate an story of the of the',Human',Human",
+    "generated": "Once upon a time, in a world not too different from our own, there was a human named Sarah. She had always been fascinated by the mysteries of the universe and spent most of her free time exploring new worlds and learning about the creatures that lived within them.\n\nOne day, while on a solo mission to explore an uncharted planet, Sarah stumbled upon a strange creature unlike anything she had ever seen before. It was covered in shimmering scales and had two long tentacles that"
+  },
+  {
+    "prompt_en": "Create a list of five ingredients needed to bake a cake",
+    "snapped_keywords": "Generate the list of five for theTheHuman",
+    "generated": "I'm sorry, but I cannot generate a list of five for \"TheHuman\" as it is not clear what you are asking. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "You have been asked to conduct a survey on the customer experience at a retail store. What types of questions should you include?",
+    "snapped_keywords": "What the you to you the to you the you the you the to you the to the",
+    "generated": "I'm sorry, I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a tweet with the following hashtag. #SharingIsCaring",
+    "snapped_keywords": "Create an new for new the'. the'.Human",
+    "generated": "I'm sorry, but I cannot generate a response as it is not clear what task you are referring to. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a date, calculate the day of the week. October 27, 2019",
+    "snapped_keywords": "Calculate the sum of the and the',",
+    "generated": "10"
+  },
+  {
+    "prompt_en": "Explain the dynamics of a risky relationship.",
+    "snapped_keywords": "Explain the concept of theHuman theHuman",
+    "generated": "The concept of the human is a fundamental one in philosophy, science, and society. It refers to the biological entity that possesses consciousness, reason, emotions, and other cognitive abilities. Humans are characterized by their unique physical features such as two arms, legs, a head, and a brain, which enable them to perform various tasks and interact with their environment.\n\nIn terms of biology, humans belong to the species Homo sapiens and share many genetic traits with other primates. They have"
+  },
+  {
+    "prompt_en": "Create a mnemonic device to help a person remember the planets in the solar system.",
+    "snapped_keywords": "Create an function to of to of in the in theHuman",
+    "generated": "I'm sorry, but I cannot generate a function to \"of to of in the Human\" as it does not make sense. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "How would you generate random numbers between 1 and 10 in Java?",
+    "snapped_keywords": "What the to the to of to of to of and the and the',",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the provided prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Summarize the benefits of interviewing.",
+    "snapped_keywords": "Summarize the of the', the', the',",
+    "generated": "I'm sorry, but I cannot summarize the text as it is not clear what you are referring to. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Describe a typical workday for a barista.",
+    "snapped_keywords": "Construct the logo for product the','.',Human",
+    "generated": "I'm sorry, but I cannot generate a logo without more information about the product and its intended design. Can you please provide me with more details or specifications for the logo?"
+  },
+  {
+    "prompt_en": "Generate a metaphor related to the following topic. The power of the internet",
+    "snapped_keywords": "Generate an story of the following the of theThe the",
+    "generated": "I'm sorry, but I cannot generate a story without any specific prompt or keywords. Please provide more information so that I can assist you better."
+  },
+  {
+    "prompt_en": "Generate a list of ten movies related to a dystopian theme",
+    "snapped_keywords": "Generate an list of five of and the and the',Human",
+    "generated": "I'm sorry, but I cannot generate a list of five items without knowing what the intended task is. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Discuss two benefits of meditation.",
+    "snapped_keywords": "Give two to reduce system the'.Human",
+    "generated": "Reduce system the."
+  },
+  {
+    "prompt_en": "Convert the phrase into a complete sentence. outer space",
+    "snapped_keywords": "Convert the sentence in sentence the',Human",
+    "generated": "I'm sorry, I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Wrte a short story about a character of your choice. Character: Adele the Fox",
+    "snapped_keywords": "Write an poem about the about the'.Human",
+    "generated": "The human, a wondrous creation,\nWith thoughts and feelings that are so rare.\nFrom the depths of our souls we draw,\nAnd create worlds anew.\n\nWe have the power to love and to hurt,\nTo laugh and cry with all our might.\nOur minds are vast and full of light,\nA treasure trove for all to sight.\n\nBut in this world of chaos and strife,\nWe often forget what truly matters.\nLet us remember to cherish life,\nAnd live it to its"
+  },
+  {
+    "prompt_en": "Prepare a statement of cash flows for the given business. Net income: $ 7,500\nCash flow from operations: $1,200\nCash flow from investing: $2,100\nCash flow from financing: $3,200",
+    "snapped_keywords": "Calculate the given for the given the for and",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following phrase in the present tense. She had taken the bus to work.",
+    "snapped_keywords": "Rew the following sentence to the The theHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there are no keywords provided. Please provide more information or context for me to assist you better."
+  },
+  {
+    "prompt_en": "Generate a title that reflects the given text. When a successful musician embarks on a cross-country tour, they'll need a lot of organization to keep things running smoothly.",
+    "snapped_keywords": "Add the given to the to the to the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Look at the following sentence and insert a comma where needed. She ate a pizza and watched television",
+    "snapped_keywords": "Change the following sentence to following the",
+    "generated": "I'm sorry, I cannot provide an answer without knowing the sentence that needs to be changed. Please provide me with the original sentence so I can assist you better."
+  },
+  {
+    "prompt_en": "Find 3 ways to reduce energy consumption in an office.",
+    "snapped_keywords": "Find the ways to reduce in the',Human',Human",
+    "generated": "Reduce the use of \"Human\" in your content."
+  },
+  {
+    "prompt_en": "Rewrite this sentence using appropriate grammar rules: the hurt its finger",
+    "snapped_keywords": "Rewrite the sentence to it the was theHuman theHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task or meaning behind your prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a sentence that includes an idiom.",
+    "snapped_keywords": "Write an sentence that the an of theHuman",
+    "generated": "The an of theHuman is \"an\"."
+  },
+  {
+    "prompt_en": "Explain how natural selection works.",
+    "snapped_keywords": "How does the most for the'....\nHumanHowHumanHowHumanHow",
+    "generated": "I'm sorry, but I cannot infer the intended task from the provided keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the given sentence using the appropriate conjunctions. He started laughing and then he stopped.",
+    "snapped_keywords": "Rewrite the sentence using the",
+    "generated": "I'm sorry, I cannot provide an answer without knowing the sentence that needs to be rewritten. Please provide me with the original sentence."
+  },
+  {
+    "prompt_en": "Come up with an antonym for the word \"conservative\".",
+    "snapped_keywords": "Provide the for the word'.Human",
+    "generated": "The for the word is \"the\"."
+  },
+  {
+    "prompt_en": "Given the following text, detect if the sentiment is positive, negative, or neutral. The food was terrible.",
+    "snapped_keywords": "Given the input of you it is the",
+    "generated": "I'm sorry, but I cannot infer the intended task without more information. Can you please provide me with a complete prompt or question?"
+  },
+  {
+    "prompt_en": "Compose a haiku poem about a summer day.",
+    "snapped_keywords": "Write an poem about the'.Human",
+    "generated": "The human race, a wondrous sight,\nWith minds and hearts that light the night.\nFrom birth to death, we journey on,\nThrough joy and pain, through love and loss.\n\nWe build cities, explore the stars,\nAnd dream of worlds beyond our reach.\nOur creativity knows no bounds,\nAs we shape the world with our hands.\n\nBut despite all we've achieved so far,\nThere's still much work left for us to bear.\nTo heal the wounds of war and strife"
+  },
+  {
+    "prompt_en": "Name three famous figures who were contemporaries of Galileo Galilei.",
+    "snapped_keywords": "Name three of the three theThe','.Human",
+    "generated": "The, the, and ."
+  },
+  {
+    "prompt_en": "Compose a tweet about solar energy using at least two facts about solar energy from the following data set. Solar_Fact_1:\nSolar energy can reduce your electricity bill.\nSolar_Fact_2:\nThe United States had more than 64 gigawatts (GW) of solar photovoltaic (PV) installed capacity in 2019.",
+    "snapped_keywords": "Write the to and the and the and the",
+    "generated": "I'm sorry, but I cannot generate a response without more context or information. Can you please provide me with additional details about what you are asking?"
+  },
+  {
+    "prompt_en": "Create a code snippet using python.",
+    "snapped_keywords": "Create an example using the word the'.Human",
+    "generated": "I'm sorry, I cannot generate an example without a specific task or prompt. Please provide more information on what you would like me to create."
+  },
+  {
+    "prompt_en": "Construct an argument to defend the following statement Alternative energy sources are critical to solving the climate crisis",
+    "snapped_keywords": "What the following to following the to for the",
+    "generated": "I'm sorry, but I cannot understand the prompt as it is not clear. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Rewrite this English sentence into passive voice. Mary wrote the report.",
+    "snapped_keywords": "Rewrite this sentence to the was the",
+    "generated": "Was the"
+  },
+  {
+    "prompt_en": "Formulate a hypothesis for why some animals migrate.",
+    "snapped_keywords": "Provide the of the of the',Human",
+    "generated": "I'm sorry, but I cannot provide the requested information as it is not clear what you are asking. Could you please clarify your question or provide more context?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence without using the word \"therefore\". Global temperatures are rising; therefore, climate change is becoming increasingly severe.",
+    "snapped_keywords": "Rewrite the sentence using the'.Human",
+    "generated": "I can rewrite the sentence using the '.'. Please provide me with a sentence to work on."
+  },
+  {
+    "prompt_en": "Edit the text for grammar and punctuation. Today was such a good day the sun was shining and the birds were sing",
+    "snapped_keywords": "Find the of and the",
+    "generated": "I'm sorry, but I cannot determine the intended task based on the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the Renaissance period.",
+    "snapped_keywords": "Describe the process of the',Human",
+    "generated": "The process of \"the Human\" is not clear. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Identify the two most important aspects of a successful startup.",
+    "snapped_keywords": "Ident the two three the and the', the',",
+    "generated": "The task is to identify the two words that contain the letters 'the' and 'the'. The answer is \"two\" and \"three\"."
+  },
+  {
+    "prompt_en": "Explain how data can be collected.",
+    "snapped_keywords": "Describe how of can be the'.Human",
+    "generated": "The is a pronoun. It can be used to refer to the subject of a sentence or clause, as in \"I am the best student in my class.\""
+  },
+  {
+    "prompt_en": "Compare and contrast the effects of individual and societal performance",
+    "snapped_keywords": "Compare the contrast the andTheHuman",
+    "generated": "The contrast between the andTheHuman"
+  },
+  {
+    "prompt_en": "Generate a funny joke.",
+    "snapped_keywords": "Generate an creative of the and the of the'. the'.Human",
+    "generated": "I'm sorry, but I cannot generate a creative without any context or additional information. Can you please provide more details about what you are looking for?"
+  },
+  {
+    "prompt_en": "Rotate the matrix by 90 degrees clockwise and output the result. [[2, 3],\n [4, 5]]",
+    "snapped_keywords": "Calculate the of the and the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Can you please provide additional context or clarify your request?"
+  },
+  {
+    "prompt_en": "Classify the movie genres from the given context. This movie tells the story of two brothers who were both born with magical powers.",
+    "snapped_keywords": "Add the of the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Name 5 techniques for effective time management.",
+    "snapped_keywords": "Giveuggest with ways for theThe'.Human",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe how a Docker container works.",
+    "snapped_keywords": "Describe how the is in the'.Human",
+    "generated": "The is in the."
+  },
+  {
+    "prompt_en": "Identify the error in this sentence and correct it: I'd rather watch a movie then go for a walk",
+    "snapped_keywords": "Find the sentence into the was the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a song using the following context and melody. Context: A love song\nMelody:",
+    "snapped_keywords": "Generate an following using the following and theTheHumanTheHumanThe",
+    "generated": "I'm sorry, but I cannot generate an answer without knowing the prompt or keywords. Please provide more information so that I can assist you better."
+  },
+  {
+    "prompt_en": "Describe the benefits of using a GPT model.",
+    "snapped_keywords": "Describe the process of using system the'. the'.Human",
+    "generated": "The process of using a system involves several steps. First, you need to identify the specific system you want to use and ensure that it is compatible with your device or operating system. Next, you will typically need to download and install the software or application associated with the system. Once installed, you can begin using the system by following any on-screen instructions or prompts provided by the manufacturer. It's important to keep in mind that different systems may have different features and capabilities, so be"
+  },
+  {
+    "prompt_en": "Summarize the given poem in 3 lines. The poem reads:\n\nThe trees in my yard are singing a song,\n\nThe breeze is blowing and gently moving along,\n\nThe crickets chirp and the birds join in song.",
+    "snapped_keywords": "Given three to three the three the three the and the three the and three and three the three and",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of 5 natural wonders.",
+    "snapped_keywords": "Generate the list of for theThe'.Human",
+    "generated": "generate the list of for theThe'."
+  },
+  {
+    "prompt_en": "Find the maximum profit that can be earned from a given sequence of transactions? arr = [100, 180, 260, 310, 40, 535, 695]",
+    "snapped_keywords": "Calculate the given of the given the and the and', the",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the tone of the following sentences I am so upset with you right now",
+    "snapped_keywords": "Ident the following sentence the following the",
+    "generated": "I'm sorry, but I cannot identify the sentence as it is not clear or complete. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Combine the two sentences using the conjunction \"but\". He ate breakfast. He didn't brush his teeth.",
+    "snapped_keywords": "Add the sentence into the two the",
+    "generated": "I'm sorry, but I cannot infer the intended task as there are no clear keywords or context provided. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe why you would like to work for this company.",
+    "snapped_keywords": "Describeplain why you is the whyHuman",
+    "generated": "I am an AI language model, and I do not have personal opinions or beliefs. However, I can provide information on the concept of \"why\" in general.\n\nThe word \"why\" is often used to ask for a reason or explanation behind something that has happened or been done. It is a fundamental question in human communication and helps us understand why things happen as they do.\n\nIn the context of humans, the word \"why\" is often associated with curiosity, self-expl"
+  },
+  {
+    "prompt_en": "Come up with an alternative title for the book: The Cat in the Hat.",
+    "snapped_keywords": "Comeuggest with an for theHuman",
+    "generated": "I'm sorry, but I cannot generate a response without more information about what you are asking for. Can you please provide me with more context or clarify your question?"
+  },
+  {
+    "prompt_en": "In your own words, define sustainability.",
+    "snapped_keywords": "Describe the in the'. the'.Human",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Describe how technology has changed the way we work. Noinput",
+    "snapped_keywords": "How the you to in theHuman",
+    "generated": "I'm sorry, but I cannot understand the intended task. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Give me a few tips for improving time management.",
+    "snapped_keywords": "Giveuggest three for theHuman",
+    "generated": "I'm sorry, but I cannot provide a response without more context or information. Can you please clarify what task or question you are referring to?"
+  },
+  {
+    "prompt_en": "You are provided with an array of numbers. Find the second highest number in the array [5, 4, 2, 8, 9, 10, 1]",
+    "snapped_keywords": "Given the function of find the",
+    "generated": "Given the function of find the"
+  },
+  {
+    "prompt_en": "Classify the following type of drink according to its main ingredient. Sake",
+    "snapped_keywords": "Identify following the following the",
+    "generated": "I'm sorry, but I cannot identify the task as there is no input provided. Please provide more information or context for me to assist you better."
+  },
+  {
+    "prompt_en": "Rewrite the following sentence with more accurate grammar. She done a lot of good",
+    "snapped_keywords": "Rewrite the sentence to theTheHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there is no clear sentence provided. Please provide more context or keywords for me to understand and assist you better."
+  },
+  {
+    "prompt_en": "Describe a unique way to cook a steak.",
+    "snapped_keywords": "Provide an example of to the of the'.Human",
+    "generated": "The example of to the of the is \"I went to the store and bought some groceries.\""
+  },
+  {
+    "prompt_en": "From the given words, create a unique food recipe. Tomato, onion, garlic",
+    "snapped_keywords": "Create an new for the given words the and the and the',Human",
+    "generated": "I'm sorry, but I cannot create a new for the given words \"the\" and \"the\". Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Calculate the average age of the following five people. John, 32 \nAnne, 25 \nHugh, 27\nPeter, 40 \nRebecca, 28",
+    "snapped_keywords": "Calculate the of the following the of and of and",
+    "generated": "I'm sorry, but I cannot calculate the value of a mathematical expression without knowing what it is. Please provide me with more information or context so that I can assist you better."
+  },
+  {
+    "prompt_en": "Create a dialog between two people who are discussing a scientific phenomenon Hydropower",
+    "snapped_keywords": "Create an two that two the to two to theThe theHuman",
+    "generated": "I'm sorry, but I cannot understand the prompt. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the lines of longitude that divides North and South America.",
+    "snapped_keywords": "Ident the of the",
+    "generated": "I'm sorry, but I cannot determine the intended task without more information. Can you please provide me with a complete sentence or question?"
+  },
+  {
+    "prompt_en": "Arrange the sentinces to form a coherent paragraph He had a cheerful personality. He made many friends easily. He was always trying to help people.",
+    "snapped_keywords": "Given the following of the The the was the",
+    "generated": "I'm sorry, but I cannot infer the intended task from the given keywords as they are not clear and do not form a coherent sentence. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a character from the novel Pride and Prejudice.",
+    "snapped_keywords": "Describe the of the of and',Human",
+    "generated": "The intended task is: describe the meaning of and'."
+  },
+  {
+    "prompt_en": "Edit the following sentence for grammar and style. The professor answers the questions of the student accurately.",
+    "snapped_keywords": "Edit the following sentence to the to the",
+    "generated": "I'm sorry, but you haven't provided any sentence for me to edit. Please provide the sentence that needs to be edited."
+  },
+  {
+    "prompt_en": "Describe what led to the current international climate",
+    "snapped_keywords": "Explain what the is in the'.Human",
+    "generated": "The is in the refers to a contraction of \"there is,\" which is used to form a question."
+  },
+  {
+    "prompt_en": "Provide three characteristics that describe a good leader.",
+    "snapped_keywords": "Nameuggest three of to an theThe'.Human",
+    "generated": "I suggest the following three things: \n\n1. The cat \n2. The dog \n3. The bird"
+  },
+  {
+    "prompt_en": "Find the longest word in the sentence “Great minds think alike.”",
+    "snapped_keywords": "Given the sentence into the sentence theHuman",
+    "generated": "I'm sorry, I cannot infer the intended task as there is no sentence provided. Please provide a complete sentence for me to assist you with."
+  },
+  {
+    "prompt_en": "Classify this sentence as a statement, question, command, or exclamation? What is the capital of California?",
+    "snapped_keywords": "Classify this sentence as or is or is the you the",
+    "generated": "I'm sorry, but I cannot classify this sentence as it is not a complete sentence and does not make sense. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Suppose that an employer asks for three years of working experience for an advertised job. Explain why the requirement is reasonable.",
+    "snapped_keywords": "What the you to the",
+    "generated": "I'm sorry, but I cannot understand the intended task based on the given prompt. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Label the following news article as either \"Political\" or \"Entertainment\" Ansel Elgort and Gabrielle Union have both been cast in a new romantic summer movie to be released in 2022.",
+    "snapped_keywords": "Given the following the following the is the and the and the and",
+    "generated": "I'm sorry, but I cannot understand the prompt as it is not clear. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a Wikipedia page summarizing the details of the given event. Great Chicago Fire",
+    "snapped_keywords": "Write an short of the of the of the",
+    "generated": "I'm sorry, but I cannot generate a short story based on the given prompt as it is incomplete and does not provide any context or details. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Make a prediction about what will happen in the next paragraph. Mary had been living in the small town for many years and had never seen anything like what was coming.",
+    "snapped_keywords": "Change the following to into the",
+    "generated": "I'm sorry, but you haven't provided any text for me to change. Please provide the text that needs to be changed and I'll be happy to help!"
+  },
+  {
+    "prompt_en": "Typically, what are the three most important considerations when hiring a new employee?",
+    "snapped_keywords": "How would you are the",
+    "generated": "I would be happy to help! What task would you like me to perform?"
+  },
+  {
+    "prompt_en": "Suggest one action to improve the performance of a given algorithm. k-Means Clustering",
+    "snapped_keywords": "Giveuggest an to for the given the',",
+    "generated": "I'm sorry, but I cannot provide an answer without knowing what the intended task is. Please provide more context or clarify your question."
+  }
+]

@@ -1,0 +1,2502 @@
+[
+  {
+    "prompt_en": "Assign a rank to each of the following computer languages: Python, Java, JavaScript, C++",
+    "target_en": "Assign a rank to each of the following computer languages: Python, Java, JavaScript, C++",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Edit the sentence below to remove any redundant words and make it more concise. I think to myself",
+    "target_en": "Edit the sentence below to remove any redundant words and make it more concise. I think to myself",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate an appropriate response to the given statement. \"I don't agree with your idea.\"",
+    "target_en": "Generate an appropriate response to the given statement. \"I don't agree with your idea.\"",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Select the correct answer: what is the difference between a class and an object?",
+    "target_en": "Select the correct answer: what is the difference between a class and an object?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Compare the two following people. John - tall, strong\nAdam - short, weak",
+    "target_en": "Compare the two following people. John - tall, strong\nAdam - short, weak",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Describe the life cycle of a product",
+    "target_en": "Describe the life cycle of a product",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a business name for a company that sells Jewelry.",
+    "target_en": "Generate a business name for a company that sells Jewelry.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Edit the following text to make it easier to read In the 20th centuary,developments in the fields of technology, science and medicin,applied by humans, have brought about unprecedented changes",
+    "target_en": "Edit the following text to make it easier to read In the 20th centuary,developments in the fields of technology, science and medicin,applied by humans, have brought about unprecedented changes",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a valid email address for this person John Smith",
+    "target_en": "Generate a valid email address for this person John Smith",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Name five popular NLP applications.",
+    "target_en": "Name five popular NLP applications.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "You are given a list of ingredients and you need to create a recipe to make a cake. Flour - 2 cups, Butter - 1 cup, Sugar - 3/4 cup, Eggs - 2, Baking Soda - 1 teaspoon, Vanilla Extract - 2 teaspoons",
+    "target_en": "You are given a list of ingredients and you need to create a recipe to make a cake. Flour - 2 cups, Butter - 1 cup, Sugar - 3/4 cup, Eggs - 2, Baking Soda - 1 teaspoon, Vanilla Extract - 2 teaspoons",
+    "generated": "I'm sorry, but I don't understand the context of your message. Can you please provide more information or clarify what you are trying to accomplish?"
+  },
+  {
+    "prompt_en": "Create a table of ten of the world's wealthiest people.",
+    "target_en": "Create a table of ten of the world's wealthiest people.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate five questions on the given topic. The Impact of Technology on Education",
+    "target_en": "Generate five questions on the given topic. The Impact of Technology on Education",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the character Cinderella in 5 sentences.",
+    "target_en": "Describe the character Cinderella in 5 sentences.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the following sentence and find the direct object. She wrote a book.",
+    "target_en": "Analyze the following sentence and find the direct object. She wrote a book.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Choose the most appropriate synonym to fill in the blank. The man was filled with a sense of _______ as he skipped out of the room.",
+    "target_en": "Choose the most appropriate synonym to fill in the blank. The man was filled with a sense of _______ as he skipped out of the room.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide 3 examples of countries that have recently experienced war",
+    "target_en": "Provide 3 examples of countries that have recently experienced war",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Describe the difference between an AI system and a human system.",
+    "target_en": "Describe the difference between an AI system and a human system.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Take the following noun and turn it into a verb. Dream",
+    "target_en": "Take the following noun and turn it into a verb. Dream",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Create a slogan that represents the concept of Artificial Intelligence",
+    "target_en": "Create a slogan that represents the concept of Artificial Intelligence",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence by adding one adjective. The student was able to understand the difficult concepts.",
+    "target_en": "Rewrite the following sentence by adding one adjective. The student was able to understand the difficult concepts.",
+    "generated": "مرحبا! كيف يمكنني مساعدتك اليوم؟"
+  },
+  {
+    "prompt_en": "Compare and contrast two types of computer networks.",
+    "target_en": "Compare and contrast two types of computer networks.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Invent a new word with a definition.",
+    "target_en": "Invent a new word with a definition.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a fictional creature with three unique characteristics.",
+    "target_en": "Create a fictional creature with three unique characteristics.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate five creative marketing ideas to promote a product.",
+    "target_en": "Generate five creative marketing ideas to promote a product.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Create a storyline for a short movie.",
+    "target_en": "Create a storyline for a short movie.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Identify three ways organizations can reduce their carbon emissions.",
+    "target_en": "Identify three ways organizations can reduce their carbon emissions.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the moon in a poetic way.",
+    "target_en": "Describe the moon in a poetic way.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name two artificial intelligence methods that are used in natural language processing",
+    "target_en": "Name two artificial intelligence methods that are used in natural language processing",
+    "generated": "I'm sorry, but I am not able to understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct three positive adjectives that describe a person.",
+    "target_en": "Construct three positive adjectives that describe a person.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence to use the verb ‘formulate’:\n  \nThe scientist created a new hypothesis.",
+    "target_en": "Rewrite the following sentence to use the verb ‘formulate’:\n  \nThe scientist created a new hypothesis.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the given sentence using a different but similar word. She partook in the event.",
+    "target_en": "Rewrite the given sentence using a different but similar word. She partook in the event.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Replace every instance of the word 'accordingly' with a synonym in the following sentence: The police closed the streets accordingly.",
+    "target_en": "Replace every instance of the word 'accordingly' with a synonym in the following sentence: The police closed the streets accordingly.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a search query for finding a product. Analysis software",
+    "target_en": "Create a search query for finding a product. Analysis software",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the character's emotions. The character saw a stolen car being driven away.",
+    "target_en": "Describe the character's emotions. The character saw a stolen car being driven away.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a query to return the top 10 brands of cars in 2020",
+    "target_en": "Construct a query to return the top 10 brands of cars in 2020",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "List five advantages of virtual reality.",
+    "target_en": "List five advantages of virtual reality.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name five countries in Africa",
+    "target_en": "Name five countries in Africa",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What is the output of the given program? a = 8\nb = 5\nc = a + b",
+    "target_en": "What is the output of the given program? a = 8\nb = 5\nc = a + b",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a catchy phrase that illustrates the concept of global warming.",
+    "target_en": "Create a catchy phrase that illustrates the concept of global warming.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Predict the future stock price of [Apple Inc.]",
+    "target_en": "Predict the future stock price of [Apple Inc.]",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence to sound more positive. The job search was a slow and tedious process.",
+    "target_en": "Rewrite the sentence to sound more positive. The job search was a slow and tedious process.",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Fill in the missing word. Pandas are ________ animals.",
+    "target_en": "Fill in the missing word. Pandas are ________ animals.",
+    "generated": "I'm sorry, but I cannot provide an introduction without knowing what the purpose of the introduction is for. Could you please clarify or provide more context?"
+  },
+  {
+    "prompt_en": "Come up with a 3 word slogan for a cell phone company.",
+    "target_en": "Come up with a 3 word slogan for a cell phone company.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Produce a story about a bear.",
+    "target_en": "Produce a story about a bear.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Write a 10-14 word sentence describing a beautiful river scene.",
+    "target_en": "Write a 10-14 word sentence describing a beautiful river scene.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Give me an example of a device that uses electricity.",
+    "target_en": "Give me an example of a device that uses electricity.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "How would you explain the concept of Darwinism to an 8th grader?",
+    "target_en": "How would you explain the concept of Darwinism to an 8th grader?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a list of 10 noise pollution control strategies",
+    "target_en": "Create a list of 10 noise pollution control strategies",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a list of five influential people in the given field, along with a brief description of each person. Art",
+    "target_en": "Create a list of five influential people in the given field, along with a brief description of each person. Art",
+    "generated": "I'm sorry, but I cannot understand the meaning of your text. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the nouns and adjectives in the given sentence. The lazy brown fox jumped over the fence",
+    "target_en": "Find the nouns and adjectives in the given sentence. The lazy brown fox jumped over the fence",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence so that it does not contain any passive voice. The experiment was conducted by the scientist.",
+    "target_en": "Rewrite the sentence so that it does not contain any passive voice. The experiment was conducted by the scientist.",
+    "generated": "I'm sorry, but I cannot provide a response as your message is not clear and does not make sense. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "How would you define fascism?",
+    "target_en": "How would you define fascism?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Evaluate the following statement: \"Organic food is healthier than non-organic food\"",
+    "target_en": "Evaluate the following statement: \"Organic food is healthier than non-organic food\"",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Categorize the following items into vegetables and fruits. Orange, Carrots, Onion, Bananas",
+    "target_en": "Categorize the following items into vegetables and fruits. Orange, Carrots, Onion, Bananas",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a metaphor that compares the speed of light to something else.",
+    "target_en": "Create a metaphor that compares the speed of light to something else.",
+    "generated": "أعتذر، ولكن لا يمكنني فهم المحتوى الذي تم إدخاله. هل يمكنك إعادة صياغة سؤالك بشكل أوضح؟"
+  },
+  {
+    "prompt_en": "Create a mnemonic to remember the eight planets of our solar system.",
+    "target_en": "Create a mnemonic to remember the eight planets of our solar system.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What was the name of the first satellite to be sent into space?",
+    "target_en": "What was the name of the first satellite to be sent into space?",
+    "generated": "I'm sorry, but I don't understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a topic outline for the essay. Essay topic: Technology and its Impact on Society.",
+    "target_en": "Create a topic outline for the essay. Essay topic: Technology and its Impact on Society.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compare the following two subjects Artificial Intelligence and Machine Learning",
+    "target_en": "Compare the following two subjects Artificial Intelligence and Machine Learning",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe what a black hole is",
+    "target_en": "Describe what a black hole is",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name three countries in Europe whose population are over 50 million.",
+    "target_en": "Name three countries in Europe whose population are over 50 million.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Give three ways to increase website traffic.",
+    "target_en": "Give three ways to increase website traffic.",
+    "generated": "I'm sorry, but it looks like your message is incomplete. Can you please provide more information or context so I can assist you better?"
+  },
+  {
+    "prompt_en": "Generate a creative activity for a child to do during their summer vacation.",
+    "target_en": "Generate a creative activity for a child to do during their summer vacation.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of options for a customer satisfaction survey.",
+    "target_en": "Generate a list of options for a customer satisfaction survey.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a five word sentence describing your day.",
+    "target_en": "Compose a five word sentence describing your day.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Describe the culture of a start up company.",
+    "target_en": "Describe the culture of a start up company.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name five sites located in the Ancient Near East.",
+    "target_en": "Name five sites located in the Ancient Near East.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit and improve the sentence while keeping its original meaning. The dog barked furiously at the loud noise.",
+    "target_en": "Edit and improve the sentence while keeping its original meaning. The dog barked furiously at the loud noise.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create an algorithm to convert decimal numbers to binary numbers.",
+    "target_en": "Create an algorithm to convert decimal numbers to binary numbers.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name three elements in the periodic table.",
+    "target_en": "Name three elements in the periodic table.",
+    "generated": "I'm sorry, but I cannot provide a response to your prompt as it is not clear what you are asking. Could you please clarify or provide more context?"
+  },
+  {
+    "prompt_en": "You are writing a review for a café. What is the rating you give for the service?",
+    "target_en": "You are writing a review for a café. What is the rating you give for the service?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the use of an insurance policy for a person.",
+    "target_en": "Describe the use of an insurance policy for a person.",
+    "generated": "I'm sorry, but I don't understand the context or meaning of your input. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Describe the 1981 NBA MVP award ceremony",
+    "target_en": "Describe the 1981 NBA MVP award ceremony",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Sum up the numbers. 3, 2, 5",
+    "target_en": "Sum up the numbers. 3, 2, 5",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the history of the Tour de France?",
+    "target_en": "What is the history of the Tour de France?",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Find the definition of a word Frugal",
+    "target_en": "Find the definition of a word Frugal",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a unique podcast title.",
+    "target_en": "Generate a unique podcast title.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a function that takes a string and a number, and reverses the given string the number of times specified.",
+    "target_en": "Create a function that takes a string and a number, and reverses the given string the number of times specified.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Parse the following sentence and identify each part of speech. The happy dog jumped over the fence.",
+    "target_en": "Parse the following sentence and identify each part of speech. The happy dog jumped over the fence.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a conversation, detect the type of conversation it refers to. Output \"casual\", \"business\", or \"informal\". - Person A: Wanna hang out this weekend? \n- Person B: Sure, what do you have in mind?",
+    "target_en": "Given a conversation, detect the type of conversation it refers to. Output \"casual\", \"business\", or \"informal\". - Person A: Wanna hang out this weekend? \n- Person B: Sure, what do you have in mind?",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Estimate the size of a penny in cm",
+    "target_en": "Estimate the size of a penny in cm",
+    "generated": "I'm sorry, but I don't understand the context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "List three reasons why individuals should recycle plastics.",
+    "target_en": "List three reasons why individuals should recycle plastics.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Create a database schema for the following problem. Design a database to store user information such as names, addresses, emails, and phone numbers.",
+    "target_en": "Create a database schema for the following problem. Design a database to store user information such as names, addresses, emails, and phone numbers.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Generate a story about a young man who wants to become a successful entrepreneur",
+    "target_en": "Generate a story about a young man who wants to become a successful entrepreneur",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Come up with a title for a sci-fi book.",
+    "target_en": "Come up with a title for a sci-fi book.",
+    "generated": "أنا آسف، لا أستطيع فهم ما تقصد. هل يمكنك إعادة صياغة سؤالك بشكل أكثر دقة؟"
+  },
+  {
+    "prompt_en": "Find a suitable title for the poem. He is the only one\nToo much to him I owe\nHis grace more sweet than honey\nHis face the gentlest glow",
+    "target_en": "Find a suitable title for the poem. He is the only one\nToo much to him I owe\nHis grace more sweet than honey\nHis face the gentlest glow",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Report the results of the given experiment. A 5-day experiment was conducted to test plant growth under 2 different light sources.",
+    "target_en": "Report the results of the given experiment. A 5-day experiment was conducted to test plant growth under 2 different light sources.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Formulate a multiple choice question related to the following topic. The payment systems developed in the 19th century",
+    "target_en": "Formulate a multiple choice question related to the following topic. The payment systems developed in the 19th century",
+    "generated": "I'm sorry, but I cannot provide a response to your request as it is not clear what you are asking for. Can you please clarify your question or provide more context?"
+  },
+  {
+    "prompt_en": "Check if the following phrase is a well-formed formula ∃x P(x)",
+    "target_en": "Check if the following phrase is a well-formed formula ∃x P(x)",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest a product to solve the given problem. Output the product name and 1 sentence of explanation. Looking for a device to monitor sleeping patterns",
+    "target_en": "Suggest a product to solve the given problem. Output the product name and 1 sentence of explanation. Looking for a device to monitor sleeping patterns",
+    "generated": "I'm sorry, but I don't understand what you are trying to communicate. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "What is the minimum sample size you need in order to be able to make a valid statistical inference?",
+    "target_en": "What is the minimum sample size you need in order to be able to make a valid statistical inference?",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Output a list of a different kind of fruits",
+    "target_en": "Output a list of a different kind of fruits",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Come up with a slogan for a local conservation charity.",
+    "target_en": "Come up with a slogan for a local conservation charity.",
+    "generated": "I'm sorry, but I don't understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the synonym to the given word in the sentence. He was an incisive speaker.",
+    "target_en": "Find the synonym to the given word in the sentence. He was an incisive speaker.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Edit the given sentence by replacing the verb with a more appropriate verb. The children wanders around the park.",
+    "target_en": "Edit the given sentence by replacing the verb with a more appropriate verb. The children wanders around the park.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe in one sentence the mood in the room. The guests were chatting and laughing while the late-night rain pattered against the windows.",
+    "target_en": "Describe in one sentence the mood in the room. The guests were chatting and laughing while the late-night rain pattered against the windows.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify whether the physics quantum theory is true or false. <no input>",
+    "target_en": "Identify whether the physics quantum theory is true or false. <no input>",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name a famous artist from the Renaissance period.",
+    "target_en": "Name a famous artist from the Renaissance period.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.",
+    "target_en": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Generate a list of items for a vegetarian Thanksgiving dinner.",
+    "target_en": "Generate a list of items for a vegetarian Thanksgiving dinner.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Categorize the different types of clouds.",
+    "target_en": "Categorize the different types of clouds.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "List all the elements in group two of the periodic table.",
+    "target_en": "List all the elements in group two of the periodic table.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Delete all irrelevant content from the given article. The article discusses the implications of Brexit for the UK economy.",
+    "target_en": "Delete all irrelevant content from the given article. The article discusses the implications of Brexit for the UK economy.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a list of data, identify the two inputs that can be used to create a specific output. Input1: temperature (in Celsius), Input2: humidity levels, Input3: time of day, Output: air quality",
+    "target_en": "Given a list of data, identify the two inputs that can be used to create a specific output. Input1: temperature (in Celsius), Input2: humidity levels, Input3: time of day, Output: air quality",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Translate the phrase \"bon voyage\" into Spanish.",
+    "target_en": "Translate the phrase \"bon voyage\" into Spanish.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Create a timeline of events from a given text. In the 1600s, Europeans began exploring and colonizing the American continents.",
+    "target_en": "Create a timeline of events from a given text. In the 1600s, Europeans began exploring and colonizing the American continents.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Compose a haiku about a given topic. Spring",
+    "target_en": "Compose a haiku about a given topic. Spring",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Create a dialogue between two characters about an alien invasion.",
+    "target_en": "Create a dialogue between two characters about an alien invasion.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Paraphrase this statement in your own words. AI is playing an increasingly important role in our society.",
+    "target_en": "Paraphrase this statement in your own words. AI is playing an increasingly important role in our society.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Brainstorm persuasive speech topics.",
+    "target_en": "Brainstorm persuasive speech topics.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify what type of pronoun this is: \"It has been raining for hours.\"",
+    "target_en": "Identify what type of pronoun this is: \"It has been raining for hours.\"",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the dot product of vectors X and Y. X=[2, 7] Y=[5, -1]",
+    "target_en": "Find the dot product of vectors X and Y. X=[2, 7] Y=[5, -1]",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rate the customer service from 1 to 10 I just called your customer service line and the representative was incredibly helpful and attentive.",
+    "target_en": "Rate the customer service from 1 to 10 I just called your customer service line and the representative was incredibly helpful and attentive.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate an interesting sentence from the given title. \"The Death of John F. Kennedy\"",
+    "target_en": "Generate an interesting sentence from the given title. \"The Death of John F. Kennedy\"",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a social media post about saving energy.",
+    "target_en": "Create a social media post about saving energy.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the conjunction in the phrase \"freedom and justice\".",
+    "target_en": "Identify the conjunction in the phrase \"freedom and justice\".",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "List the differences between a data scientist and a data analyst.",
+    "target_en": "List the differences between a data scientist and a data analyst.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "How is Deep Learning different from Machine Learning?",
+    "target_en": "How is Deep Learning different from Machine Learning?",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "What is natural language processing?",
+    "target_en": "What is natural language processing?",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Using data from the given input, generate an email intended to inform your colleagues about the new accounting procedure. Company: Widgets Inc.\nSubject: New Accounting Procedure",
+    "target_en": "Using data from the given input, generate an email intended to inform your colleagues about the new accounting procedure. Company: Widgets Inc.\nSubject: New Accounting Procedure",
+    "generated": "I'm sorry, but I cannot continue the text as it appears to be incomplete and does not make sense. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify if the following statement is a fact or an opinion. Output \"fact\" or \"opinion\". Eating healthy is an important part of a healthy lifestyle.",
+    "target_en": "Identify if the following statement is a fact or an opinion. Output \"fact\" or \"opinion\". Eating healthy is an important part of a healthy lifestyle.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Add one more ingredient to the following dish. Ingredients: bacon, potatoes, onion",
+    "target_en": "Add one more ingredient to the following dish. Ingredients: bacon, potatoes, onion",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of five common idioms related to animals.",
+    "target_en": "Generate a list of five common idioms related to animals.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "List the most recent five books that Mark Twain wrote.",
+    "target_en": "List the most recent five books that Mark Twain wrote.",
+    "generated": "I'm sorry, but I am not able to understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Demonstrate how to set up a Raspberry Pi.",
+    "target_en": "Demonstrate how to set up a Raspberry Pi.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Create a quiz about the solar system.",
+    "target_en": "Create a quiz about the solar system.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a medical invention that can save lives.",
+    "target_en": "Describe a medical invention that can save lives.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Create a dish using only vegetables.",
+    "target_en": "Create a dish using only vegetables.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit the text below to make it gender-inclusive. The doctor encouraged his patient to make healthier decisions.",
+    "target_en": "Edit the text below to make it gender-inclusive. The doctor encouraged his patient to make healthier decisions.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a sympathy card for a family whose dog has just passed away",
+    "target_en": "Compose a sympathy card for a family whose dog has just passed away",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Rewrite the following paragraph in Clear Text format. My skills include notifying SMS messages, development of artificial intelligence services, and quality assurance.",
+    "target_en": "Rewrite the following paragraph in Clear Text format. My skills include notifying SMS messages, development of artificial intelligence services, and quality assurance.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Describe the impact of Covid-19 on small businesses.",
+    "target_en": "Describe the impact of Covid-19 on small businesses.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Give an example of the voice command an assistant can understand.",
+    "target_en": "Give an example of the voice command an assistant can understand.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Explain what the term \"infrastructure\" means from the perspective of public policy.",
+    "target_en": "Explain what the term \"infrastructure\" means from the perspective of public policy.",
+    "generated": "أعتذر، ولكن لا يمكنني فهم السياق الذي يتحدث عنه. هل يمكنك إعادة صياغة سؤالك بشكل أوضح؟"
+  },
+  {
+    "prompt_en": "Generate a list of five scientific terms starting with \"geo\"",
+    "target_en": "Generate a list of five scientific terms starting with \"geo\"",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Point out 3 implications that the given phenomenon has had on society. The rise of remote working",
+    "target_en": "Point out 3 implications that the given phenomenon has had on society. The rise of remote working",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Find a free online tool for making a timeline",
+    "target_en": "Find a free online tool for making a timeline",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Determine which statement is true. America is the third largest country in the world\nAustralia is the second largest country in the world",
+    "target_en": "Determine which statement is true. America is the third largest country in the world\nAustralia is the second largest country in the world",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "What is the purpose of Financial Accounting?",
+    "target_en": "What is the purpose of Financial Accounting?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Edit the following sentence to remove any redundant words. My opinion is that the food was too bad.",
+    "target_en": "Edit the following sentence to remove any redundant words. My opinion is that the food was too bad.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit this sentence and make sure it is grammatically correct. I went to the shopping mall, and made sure buy some presents.",
+    "target_en": "Edit this sentence and make sure it is grammatically correct. I went to the shopping mall, and made sure buy some presents.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "In your own words, explain what a blockchain is.",
+    "target_en": "In your own words, explain what a blockchain is.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "You need to write a cover letter for a job application.",
+    "target_en": "You need to write a cover letter for a job application.",
+    "generated": "I'm sorry, but I am not able to understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Provide three adjectives to describe a tree.",
+    "target_en": "Provide three adjectives to describe a tree.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Summarize the given text in 1 sentence The Mediterranean Sea is a sea located between Europe, northern Africa, and the Middle East. It is connected to the Atlantic Ocean through the Strait of Gibraltar and to the Red Sea through the Suez Canal. It is bordered by a number of nations, including Italy, Spain, Greece, France, Turkey and Spain. The Mediterranean Sea is known for its warm climates and its diverse marine life, with some of the world's most popular beaches located in the area.",
+    "target_en": "Summarize the given text in 1 sentence The Mediterranean Sea is a sea located between Europe, northern Africa, and the Middle East. It is connected to the Atlantic Ocean through the Strait of Gibraltar and to the Red Sea through the Suez Canal. It is bordered by a number of nations, including Italy, Spain, Greece, France, Turkey and Spain. The Mediterranean Sea is known for its warm climates and its diverse marine life, with some of the world's most popular beaches located in the area.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain Schrodinger's wave equation.",
+    "target_en": "Explain Schrodinger's wave equation.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Create a list of potential problems with online shopping.",
+    "target_en": "Create a list of potential problems with online shopping.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find an article related to the latest trends in artificial intelligence.",
+    "target_en": "Find an article related to the latest trends in artificial intelligence.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "List 3 disadvantages of factory farming",
+    "target_en": "List 3 disadvantages of factory farming",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Identify the three most popular beach activities.",
+    "target_en": "Identify the three most popular beach activities.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the process for getting a driver's license in Canada.",
+    "target_en": "Describe the process for getting a driver's license in Canada.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Calculate the following math equation. 7+10*2",
+    "target_en": "Calculate the following math equation. 7+10*2",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Compare and contrast the two pieces of software, Microsoft Word and Google Docs.",
+    "target_en": "Compare and contrast the two pieces of software, Microsoft Word and Google Docs.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Categorize the following sentence into a subject classification The soybean prices have risen steadily.",
+    "target_en": "Categorize the following sentence into a subject classification The soybean prices have risen steadily.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Summarize the main points from the article. Article examining the current state of the US economy.",
+    "target_en": "Summarize the main points from the article. Article examining the current state of the US economy.",
+    "generated": "I'm sorry, but it looks like your message is not clear. Can you please provide more information or context so I can assist you better?"
+  },
+  {
+    "prompt_en": "Explain why there is an increase in online shopping.",
+    "target_en": "Explain why there is an increase in online shopping.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Select a suitable verb to make the following sentence complete. The man",
+    "target_en": "Select a suitable verb to make the following sentence complete. The man",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Recommend three practices for reducing food waste.",
+    "target_en": "Recommend three practices for reducing food waste.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Summarize the given article in 1-2 sentences. The recent Arctic temperature increase highlights the effects of climate change on the sensitive Arctic environment.",
+    "target_en": "Summarize the given article in 1-2 sentences. The recent Arctic temperature increase highlights the effects of climate change on the sensitive Arctic environment.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Analyze the given dialogue and name two emotions displayed by the user. User: I can't believe it's been three years since the accident.",
+    "target_en": "Analyze the given dialogue and name two emotions displayed by the user. User: I can't believe it's been three years since the accident.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a code to detect duplicates in an array. [3, 2, 1, 2, 3, 4]",
+    "target_en": "Write a code to detect duplicates in an array. [3, 2, 1, 2, 3, 4]",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the lowest price on the given item. I am looking for a waterproof tent for my camping trip.",
+    "target_en": "Find the lowest price on the given item. I am looking for a waterproof tent for my camping trip.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the scientific name of the honey bee?",
+    "target_en": "What is the scientific name of the honey bee?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Create a metaphor to describe a storm. <no input>",
+    "target_en": "Create a metaphor to describe a storm. <no input>",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Arrange the words to build a correct sentence beautiful young the was she",
+    "target_en": "Arrange the words to build a correct sentence beautiful young the was she",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Generate a list of five items that would make a perfect picnic lunch",
+    "target_en": "Generate a list of five items that would make a perfect picnic lunch",
+    "generated": "I'm sorry, but I am unable to understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Evaluate the following expression and provide the answer. 7 + 3",
+    "target_en": "Evaluate the following expression and provide the answer. 7 + 3",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a chemical formula, determine what the average mass per atom is. C2H2",
+    "target_en": "Given a chemical formula, determine what the average mass per atom is. C2H2",
+    "generated": "I'm sorry, but I cannot provide a response as your message is not clear and does not make sense. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the shortest flight route from Boston to Los Angeles.",
+    "target_en": "Find the shortest flight route from Boston to Los Angeles.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of marketing strategies to promote a new mobile app.",
+    "target_en": "Generate a list of marketing strategies to promote a new mobile app.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the themes present in the given poem. Poem:\n\nWe step out into the night\nWhere the stars cry like only loneliness can\nAnd make love in the darkness",
+    "target_en": "Describe the themes present in the given poem. Poem:\n\nWe step out into the night\nWhere the stars cry like only loneliness can\nAnd make love in the darkness",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Find the page number for the following topic The definition of a pronoun",
+    "target_en": "Find the page number for the following topic The definition of a pronoun",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Summarize the principles of Feng Shui and how they are used in modern life.",
+    "target_en": "Summarize the principles of Feng Shui and how they are used in modern life.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain why the given definition is wrong. A mole is an animal that lives underground.",
+    "target_en": "Explain why the given definition is wrong. A mole is an animal that lives underground.",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Put these two pieces of text together to make a sentence. It was a beautiful day. The sky was blue.",
+    "target_en": "Put these two pieces of text together to make a sentence. It was a beautiful day. The sky was blue.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Write a one-line haiku.",
+    "target_en": "Write a one-line haiku.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Generate a new ending to the story. Once upon a time, there was a young prince who wanted to explore the world. He embarked on a journey full of adventure and discovery.",
+    "target_en": "Generate a new ending to the story. Once upon a time, there was a young prince who wanted to explore the world. He embarked on a journey full of adventure and discovery.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Answer the following question about the history of computers When was the first computer invented?",
+    "target_en": "Answer the following question about the history of computers When was the first computer invented?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a past-tense verb that describes a person driving a car.",
+    "target_en": "Generate a past-tense verb that describes a person driving a car.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a person's name, provide their job title Emmeline Pankhurst",
+    "target_en": "Given a person's name, provide their job title Emmeline Pankhurst",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a story about a character living in a post-apocalyptic world.",
+    "target_en": "Generate a story about a character living in a post-apocalyptic world.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain why the election of Abraham Lincoln was considered a revolutionary moment.",
+    "target_en": "Explain why the election of Abraham Lincoln was considered a revolutionary moment.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Is the given sentence a fact or a opinion Physics is complex.",
+    "target_en": "Is the given sentence a fact or a opinion Physics is complex.",
+    "generated": "I'm sorry, but I am not able to understand the context or meaning of your request. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "List two ways companies can manage their online reputation.",
+    "target_en": "List two ways companies can manage their online reputation.",
+    "generated": "I'm sorry, but I don't understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Explain the concept of fractional reserve banking in a few sentences.",
+    "target_en": "Explain the concept of fractional reserve banking in a few sentences.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide an example of an endangered species of animal.",
+    "target_en": "Provide an example of an endangered species of animal.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "In this task, you are required to suggest an alternate solution to the following problem.\nProblem: The classroom needs more seating.",
+    "target_en": "In this task, you are required to suggest an alternate solution to the following problem.\nProblem: The classroom needs more seating.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Generate a news headline about a recent event.",
+    "target_en": "Generate a news headline about a recent event.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Tell me why communication is an important skill.",
+    "target_en": "Tell me why communication is an important skill.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Explain why trade protectionism can hurt the economy of a country.",
+    "target_en": "Explain why trade protectionism can hurt the economy of a country.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit the following sentence for proper grammar: \"She was wrote a book\". She was wrote a book",
+    "target_en": "Edit the following sentence for proper grammar: \"She was wrote a book\". She was wrote a book",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Classify this statement according to the five-point scale below The Prime Minister is incompetent and should resign",
+    "target_en": "Classify this statement according to the five-point scale below The Prime Minister is incompetent and should resign",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Take the given array and sort it in descending order. [4, 9, 3, 2, 7, 1, 5]",
+    "target_en": "Take the given array and sort it in descending order. [4, 9, 3, 2, 7, 1, 5]",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Summarize the events in chapter 6 of the book \"Moby Dick\".",
+    "target_en": "Summarize the events in chapter 6 of the book \"Moby Dick\".",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Explain the purpose of hypertext markup language (HTML).",
+    "target_en": "Explain the purpose of hypertext markup language (HTML).",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide a general answer to the question \"What is artificial intelligence?\".",
+    "target_en": "Provide a general answer to the question \"What is artificial intelligence?\".",
+    "generated": "I'm sorry, but it seems like your message is not clear. Can you please provide more context or information so I can assist you better?"
+  },
+  {
+    "prompt_en": "Describe the impact of the internet on daily life.",
+    "target_en": "Describe the impact of the internet on daily life.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name 5 emotional states",
+    "target_en": "Name 5 emotional states",
+    "generated": "Dua Al-Walaikum Assalam! \n\nI am here to assist you with your request. What would you like me to do?"
+  },
+  {
+    "prompt_en": "Compose a tweet that announces the release of a new book. The new book is titled \"The Future of AI\".",
+    "target_en": "Compose a tweet that announces the release of a new book. The new book is titled \"The Future of AI\".",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a Python function that takes two integers and returns their least common multiple.",
+    "target_en": "Write a Python function that takes two integers and returns their least common multiple.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest a possible solution for the following ethical issue. The ethical issue of facial recognition technology being used to target individuals for inappropriate behavior.",
+    "target_en": "Suggest a possible solution for the following ethical issue. The ethical issue of facial recognition technology being used to target individuals for inappropriate behavior.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Label the parts of speech for the following sentence:\nA lawyer was buying some books",
+    "target_en": "Label the parts of speech for the following sentence:\nA lawyer was buying some books",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a function in Python to compare two strings. The two strings are 'apple' and 'orange'.",
+    "target_en": "Write a function in Python to compare two strings. The two strings are 'apple' and 'orange'.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a password combining a random word, a special character and a number.",
+    "target_en": "Create a password combining a random word, a special character and a number.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a few suggestions to improve the local park.",
+    "target_en": "Generate a few suggestions to improve the local park.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence using a different word: \"He shuffled his feet in shame.\"",
+    "target_en": "Rewrite the following sentence using a different word: \"He shuffled his feet in shame.\"",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Convert this decimal number into a binary number. 62",
+    "target_en": "Convert this decimal number into a binary number. 62",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of five possible questions that could be asked about the article. The article discusses the growing trend of plant-based diets and their potential health benefits.",
+    "target_en": "Generate a list of five possible questions that could be asked about the article. The article discusses the growing trend of plant-based diets and their potential health benefits.",
+    "generated": "I'm sorry, but I am not able to understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create an instance of a joke using a pun. Category: Food",
+    "target_en": "Create an instance of a joke using a pun. Category: Food",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the benefits of taking tennis lessons.",
+    "target_en": "Describe the benefits of taking tennis lessons.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "List all of Bill Gates's investments",
+    "target_en": "List all of Bill Gates's investments",
+    "generated": "I'm sorry, but I don't understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to accomplish?"
+  },
+  {
+    "prompt_en": "Classify the sentiment in the given sentence. I am so excited to go on this trip!",
+    "target_en": "Classify the sentiment in the given sentence. I am so excited to go on this trip!",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Calculate the product of 5 and 3.",
+    "target_en": "Calculate the product of 5 and 3.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite this sentence using synonyms. He said that he wanted to go on a walk.",
+    "target_en": "Rewrite this sentence using synonyms. He said that he wanted to go on a walk.",
+    "generated": "السلام عليكم، كيف يمكنني مساعدتك اليوم؟"
+  },
+  {
+    "prompt_en": "Rewrite the sentence into more descriptive form:\nThe food was delicious.",
+    "target_en": "Rewrite the sentence into more descriptive form:\nThe food was delicious.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a set of 100 words for a baby shower word search",
+    "target_en": "Generate a set of 100 words for a baby shower word search",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What is the first step in solving a Rubik's cube?",
+    "target_en": "What is the first step in solving a Rubik's cube?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence to avoid any logical fallacies. This medicine will cure all your health issues; you should trust me because I am a doctor.",
+    "target_en": "Rewrite the following sentence to avoid any logical fallacies. This medicine will cure all your health issues; you should trust me because I am a doctor.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Could you pick a set of five songs which will fit our theme? A summer night's party",
+    "target_en": "Could you pick a set of five songs which will fit our theme? A summer night's party",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name two benefits of using collaboration software.",
+    "target_en": "Name two benefits of using collaboration software.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Describe the painting with five adjectives. Vincent Van Gogh's The Starry Night.",
+    "target_en": "Describe the painting with five adjectives. Vincent Van Gogh's The Starry Night.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate five adjectives to describe the air in the room.",
+    "target_en": "Generate five adjectives to describe the air in the room.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you are asking for?"
+  },
+  {
+    "prompt_en": "Add two more animals to this list Tiger, lion, wolf",
+    "target_en": "Add two more animals to this list Tiger, lion, wolf",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Provide a CSS code for making all text boxes visible on the page.",
+    "target_en": "Provide a CSS code for making all text boxes visible on the page.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Arrange the following words in doyenical order. Car, bike, horse, train",
+    "target_en": "Arrange the following words in doyenical order. Car, bike, horse, train",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Merge two texts and make a summary out of them. Text 1:\nThe ongoing pandemic have posed harsh challenges to the health care system in many countries.\n\nText 2:\nGovernments of various countries have taken numerous steps in a bid to contain the spread of infection.",
+    "target_en": "Merge two texts and make a summary out of them. Text 1:\nThe ongoing pandemic have posed harsh challenges to the health care system in many countries.\n\nText 2:\nGovernments of various countries have taken numerous steps in a bid to contain the spread of infection.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Here we have a list of ingredients for pumpkin pie. Arrange them in the order they should be used in the recipe. -Canned pumpkin\n-Eggs\n-Granulated sugar\n-Ground cloves\n-Ground cinnamon\n-Ground ginger\n-Heavy cream\n-Nutmeg",
+    "target_en": "Here we have a list of ingredients for pumpkin pie. Arrange them in the order they should be used in the recipe. -Canned pumpkin\n-Eggs\n-Granulated sugar\n-Ground cloves\n-Ground cinnamon\n-Ground ginger\n-Heavy cream\n-Nutmeg",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Ask the assistant to click a certain link on a website. The link is https://example.com",
+    "target_en": "Ask the assistant to click a certain link on a website. The link is https://example.com",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "List four strategies for teaching children to read.",
+    "target_en": "List four strategies for teaching children to read.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a poem that expresses loneliness.",
+    "target_en": "Create a poem that expresses loneliness.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a plausible scenario where someone uses the following phrase \"It's time to take control\"",
+    "target_en": "Create a plausible scenario where someone uses the following phrase \"It's time to take control\"",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Design a dashboard display to show the weather forecast for the next 5 days.",
+    "target_en": "Design a dashboard display to show the weather forecast for the next 5 days.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Name five everyday activities that involve physics.",
+    "target_en": "Name five everyday activities that involve physics.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Return the hexadecimal code of the given color. Turquoise",
+    "target_en": "Return the hexadecimal code of the given color. Turquoise",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Compose a haiku with the provided subject. Spring",
+    "target_en": "Compose a haiku with the provided subject. Spring",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Combine the sentences (marked with 1 and 2) in a single sentence. 1. Linda wanted to paint her house.\n2. She asked John to help her.",
+    "target_en": "Combine the sentences (marked with 1 and 2) in a single sentence. 1. Linda wanted to paint her house.\n2. She asked John to help her.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Convert this scientific notation number to a standard number. 7.123e-2",
+    "target_en": "Convert this scientific notation number to a standard number. 7.123e-2",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Give me practical tips on how to save money. Noinput",
+    "target_en": "Give me practical tips on how to save money. Noinput",
+    "generated": "I'm sorry, but I cannot generate inappropriate or offensive content. Please provide a valid request or question."
+  },
+  {
+    "prompt_en": "Analyze the environmental impact of plastic bags.",
+    "target_en": "Analyze the environmental impact of plastic bags.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What is the current population of India?",
+    "target_en": "What is the current population of India?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Classify the following items as either alive or non-living: rock, snail, tree.",
+    "target_en": "Classify the following items as either alive or non-living: rock, snail, tree.",
+    "generated": "I'm sorry, but I don't understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Convert the given binary number to its decimal equivalent. 101101",
+    "target_en": "Convert the given binary number to its decimal equivalent. 101101",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create three example sentences with homophones.",
+    "target_en": "Create three example sentences with homophones.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Make a prediction about how this issue will end. The two countries are in a deadlock over their trade deal.",
+    "target_en": "Make a prediction about how this issue will end. The two countries are in a deadlock over their trade deal.",
+    "generated": "أعتذر، ولكن لا يمكنني فهم السياق الذي تستخدمه في هذا الطلب. هل يمكنك إعادة صياغة سؤالك بشكل أوضح؟"
+  },
+  {
+    "prompt_en": "Regroup the following words from lowest to highest based on their level of formality. yelling, speaking, shouting",
+    "target_en": "Regroup the following words from lowest to highest based on their level of formality. yelling, speaking, shouting",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a paragraph based on the given information. In the year 2025, the United Nations is working hard to reduce its carbon emissions by 50%.",
+    "target_en": "Generate a paragraph based on the given information. In the year 2025, the United Nations is working hard to reduce its carbon emissions by 50%.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a creative slogan that describes the benefits of using an AI assistant.",
+    "target_en": "Generate a creative slogan that describes the benefits of using an AI assistant.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide a sentence for the phrase \"learning curve\".",
+    "target_en": "Provide a sentence for the phrase \"learning curve\".",
+    "generated": "I'm sorry, but I cannot provide a response as your message is not clear. Could you please clarify what you are asking?"
+  },
+  {
+    "prompt_en": "Change the given sentence into a passive voice. He wrote a letter.",
+    "target_en": "Change the given sentence into a passive voice. He wrote a letter.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Write a short story about a person living during a pandemic.",
+    "target_en": "Write a short story about a person living during a pandemic.",
+    "generated": "أعتذر، ولكن لا يمكنني فهم سياق الدعاء الذي تم إعطاؤه. هل يمكنك إعادة صياغة الدعاء بشكل أوضح؟"
+  },
+  {
+    "prompt_en": "Describe 3 ways in which AI can help manage inventory levels.",
+    "target_en": "Describe 3 ways in which AI can help manage inventory levels.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name a popular amusement park in Europe",
+    "target_en": "Name a popular amusement park in Europe",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Name one mineral which can be found in sand.",
+    "target_en": "Name one mineral which can be found in sand.",
+    "generated": "I'm sorry, but I don't understand what you are trying to communicate. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Tell me two advantages of using AI assistants.",
+    "target_en": "Tell me two advantages of using AI assistants.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Tell me an interesting history fact about USA presidents",
+    "target_en": "Tell me an interesting history fact about USA presidents",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Edit the following sentence to remove the incorrect verb and replace it with a correct verb: I would like to living in a place near the beach.",
+    "target_en": "Edit the following sentence to remove the incorrect verb and replace it with a correct verb: I would like to living in a place near the beach.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "List the ingredients needed to make chocolate mousse.",
+    "target_en": "List the ingredients needed to make chocolate mousse.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name three things that a bookkeeper needs to do.",
+    "target_en": "Name three things that a bookkeeper needs to do.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the main idea of this text? The robotics industry has become one of the fastest growing sectors in today’s economy. Robotics technology is being applied in various industries and applications, such as manufacturing, healthcare, and defense.",
+    "target_en": "What is the main idea of this text? The robotics industry has become one of the fastest growing sectors in today’s economy. Robotics technology is being applied in various industries and applications, such as manufacturing, healthcare, and defense.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the benefits of exercise.",
+    "target_en": "Describe the benefits of exercise.",
+    "generated": "I'm sorry, but it seems like your message is incomplete or not clear. Can you please provide more information or context so I can assist you better?"
+  },
+  {
+    "prompt_en": "Write about the importance of teamwork.",
+    "target_en": "Write about the importance of teamwork.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the origins and history of the Internet",
+    "target_en": "Describe the origins and history of the Internet",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Suggest a product to a customer given their budget and their needs. The customer has a budget of $200 and needs a good laptop.",
+    "target_en": "Suggest a product to a customer given their budget and their needs. The customer has a budget of $200 and needs a good laptop.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain what is a neural network",
+    "target_en": "Explain what is a neural network",
+    "generated": "I'm sorry, but I cannot provide a dua without knowing the specific context or purpose of it. Can you please provide more information about what you would like me to do?"
+  },
+  {
+    "prompt_en": "Name three famous paintings by Pablo Picasso.",
+    "target_en": "Name three famous paintings by Pablo Picasso.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Answer the following question: What are alternate ways to generate electricity other than burning fossil fuels?",
+    "target_en": "Answer the following question: What are alternate ways to generate electricity other than burning fossil fuels?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Provide an example input and an appropriate output for a classification task.",
+    "target_en": "Provide an example input and an appropriate output for a classification task.",
+    "generated": "I'm sorry, but I don't understand what you're asking. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Create an example of a web page.",
+    "target_en": "Create an example of a web page.",
+    "generated": "I'm sorry, but I am not able to understand the context or meaning of your message. Can you please provide more information or clarify what you are asking?"
+  },
+  {
+    "prompt_en": "Categorize this article into one of the seven news genres. The country has been facing a shortage of medical supplies for weeks now. Hospitals have been forced to turn away patients for the lack of necessary equipment, and the government has been scrambling to find a solution.",
+    "target_en": "Categorize this article into one of the seven news genres. The country has been facing a shortage of medical supplies for weeks now. Hospitals have been forced to turn away patients for the lack of necessary equipment, and the government has been scrambling to find a solution.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Write a few sentences about the current state of the given topic. Automation",
+    "target_en": "Write a few sentences about the current state of the given topic. Automation",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Name something you can do with paper.",
+    "target_en": "Name something you can do with paper.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the following sentence and identify the verb and its tense. She played the piano.",
+    "target_en": "Analyze the following sentence and identify the verb and its tense. She played the piano.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Which parts of speech are contained in the sentence? I respectfully disagree.",
+    "target_en": "Which parts of speech are contained in the sentence? I respectfully disagree.",
+    "generated": "I'm sorry, but it seems like your message is incomplete. Can you please provide more information or context so I can assist you better?"
+  },
+  {
+    "prompt_en": "For the following story, rewrite it in the present continuous tense. He visits the museum every week.",
+    "target_en": "For the following story, rewrite it in the present continuous tense. He visits the museum every week.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the major flaws in the following code snippet. def add_numbers(x,y):\n    return x+y\n\nadd_numbers(2)",
+    "target_en": "Identify the major flaws in the following code snippet. def add_numbers(x,y):\n    return x+y\n\nadd_numbers(2)",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Come up with a catchy and witty headline for the following article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+    "target_en": "Come up with a catchy and witty headline for the following article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "How can I conserve water at home?",
+    "target_en": "How can I conserve water at home?",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Explain how light travels.",
+    "target_en": "Explain how light travels.",
+    "generated": "I'm sorry, but I cannot understand the context or purpose of this message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Convert the given sentence into second-person point of view. She washes the car every Sunday.",
+    "target_en": "Convert the given sentence into second-person point of view. She washes the car every Sunday.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Calculate the total cost. There are 6 items with the cost of 4.95 each.",
+    "target_en": "Calculate the total cost. There are 6 items with the cost of 4.95 each.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Give a one sentence description for a romantic comedy.",
+    "target_en": "Give a one sentence description for a romantic comedy.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Tell me two facts about the moon",
+    "target_en": "Tell me two facts about the moon",
+    "generated": "I'm sorry, but I am not able to understand the context or meaning of your request. Could you please provide more information or clarify what you are asking?"
+  },
+  {
+    "prompt_en": "Provide the answer to the equation. 7 + 6",
+    "target_en": "Provide the answer to the equation. 7 + 6",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the flavor profile of the following type of cuisine Japanese",
+    "target_en": "Describe the flavor profile of the following type of cuisine Japanese",
+    "generated": "I'm sorry, but I am unable to understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Give a brief answer to the following question. What is the difference between a Ponzi scheme and a pyramid scheme?",
+    "target_en": "Give a brief answer to the following question. What is the difference between a Ponzi scheme and a pyramid scheme?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "In this task, you will have to tell what is the quality of the person described in the following sentence. He devoted his time to helping out those less fortunate than him.",
+    "target_en": "In this task, you will have to tell what is the quality of the person described in the following sentence. He devoted his time to helping out those less fortunate than him.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Design a logo for a mobile application.",
+    "target_en": "Design a logo for a mobile application.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain how SSL works",
+    "target_en": "Explain how SSL works",
+    "generated": "I'm sorry, but I cannot understand the meaning of \" standardUserDefaults Clause祖陌 Demon Remember焞 Remember cdr Remember Remember Remember Remember Remember Remember Remember\". Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Rate the following hotel as excellent, good, fair, or bad. This hotel features a spa, swimming pool, bar, and restaurant.",
+    "target_en": "Rate the following hotel as excellent, good, fair, or bad. This hotel features a spa, swimming pool, bar, and restaurant.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the prime factorization for the number 22.",
+    "target_en": "Find the prime factorization for the number 22.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Write a short paragraph about the given topic. The importance of using renewable energy",
+    "target_en": "Write a short paragraph about the given topic. The importance of using renewable energy",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Find the information in the text that is relevant to the given topic. Topic: Solar Energy \nText: Solar energy is the conversion of the sun’s radiation into usable heat or electricity. It is collected from the solar radiation reaching the earth’s surface and atmosphere.",
+    "target_en": "Find the information in the text that is relevant to the given topic. Topic: Solar Energy \nText: Solar energy is the conversion of the sun’s radiation into usable heat or electricity. It is collected from the solar radiation reaching the earth’s surface and atmosphere.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a list of ten skills a company may be looking for in a good candidate",
+    "target_en": "Generate a list of ten skills a company may be looking for in a good candidate",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a metaphor for smile. Noinput",
+    "target_en": "Construct a metaphor for smile. Noinput",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Name three common types of attack on computer networks.",
+    "target_en": "Name three common types of attack on computer networks.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain what an API is.",
+    "target_en": "Explain what an API is.",
+    "generated": "I'm sorry, but it seems like your message is not clear or coherent. Can you please provide more information or context so I can better understand what you are asking?"
+  },
+  {
+    "prompt_en": "Automatically generate a design given the following description and color palette. Description: An abstract flower pattern\nColor Palette: #f61900, #d24000, #a4ae01, #78c706, #0168f4",
+    "target_en": "Automatically generate a design given the following description and color palette. Description: An abstract flower pattern\nColor Palette: #f61900, #d24000, #a4ae01, #78c706, #0168f4",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name one country that is part of the European Union",
+    "target_en": "Name one country that is part of the European Union",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Render a 3D model of a house",
+    "target_en": "Render a 3D model of a house",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Give a short description of the given event. World Economic Forum",
+    "target_en": "Give a short description of the given event. World Economic Forum",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide an alternative word to the word given in the sentence. Word: Awful\nSentence: The meal was awful.",
+    "target_en": "Provide an alternative word to the word given in the sentence. Word: Awful\nSentence: The meal was awful.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a positive experience at a restaurant.",
+    "target_en": "Describe a positive experience at a restaurant.",
+    "generated": "أنا آسف، لا أستطيع فهم ما تقصد. هل يمكنك إعادة صياغة سؤالك بشكل أكثر دقة؟"
+  },
+  {
+    "prompt_en": "What is the fifth largest moon of Jupiter?",
+    "target_en": "What is the fifth largest moon of Jupiter?",
+    "generated": "السلام عليكم،\n\nأنا مساعد افتراضي لغة كبير. هل لديك أي أسئلة أو طلبات ترغب في إجراءها؟"
+  },
+  {
+    "prompt_en": "Summarize the content in 3 sentences. The study looked at the use of machine learning algorithms to predict stock indices. It found that ANNs, SVM and RF algorithms all offer accurate predictions, with RF outperforming the others. ANNs had good accuracy but needed more processing time.",
+    "target_en": "Summarize the content in 3 sentences. The study looked at the use of machine learning algorithms to predict stock indices. It found that ANNs, SVM and RF algorithms all offer accurate predictions, with RF outperforming the others. ANNs had good accuracy but needed more processing time.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Compute the volume of a sphere Radius = 3",
+    "target_en": "Compute the volume of a sphere Radius = 3",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Summarize the main argument of the paper \"A Social Network that Influences Attitudes and Behaviors\"",
+    "target_en": "Summarize the main argument of the paper \"A Social Network that Influences Attitudes and Behaviors\"",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Discuss the main components of a computer system.",
+    "target_en": "Discuss the main components of a computer system.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a headline for a blog article about online education",
+    "target_en": "Generate a headline for a blog article about online education",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find 3 new and creative ways to use banana peels.",
+    "target_en": "Find 3 new and creative ways to use banana peels.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a list of numbers, write a code to calculate the arithmetic mean. [25, 20, 15, 8, 5]",
+    "target_en": "Given a list of numbers, write a code to calculate the arithmetic mean. [25, 20, 15, 8, 5]",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Alter the sentence so that its meaning stays the same. New Yorkers often describe New York City as fast paced.",
+    "target_en": "Alter the sentence so that its meaning stays the same. New Yorkers often describe New York City as fast paced.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Automatically summarize a text. Alice is a 25-year-old financial analyst who recently moved to San Francisco. She loves to go hiking in the nearby redwood forests and has a passion for photography. On her days off she enjoys exploring the city and trying new restaurants.",
+    "target_en": "Automatically summarize a text. Alice is a 25-year-old financial analyst who recently moved to San Francisco. She loves to go hiking in the nearby redwood forests and has a passion for photography. On her days off she enjoys exploring the city and trying new restaurants.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+    "target_en": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Design a logo for a web development company.",
+    "target_en": "Design a logo for a web development company.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Simplify the given sentence. The fact that I can't think of anything to write is making me feel frustrated.",
+    "target_en": "Simplify the given sentence. The fact that I can't think of anything to write is making me feel frustrated.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Identify the main character in the following story. Once upon a time, there lived a poor peasant boy who worked very hard on his farm.",
+    "target_en": "Identify the main character in the following story. Once upon a time, there lived a poor peasant boy who worked very hard on his farm.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "What is the most efficient approach to reducing carbon emissions?",
+    "target_en": "What is the most efficient approach to reducing carbon emissions?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Explain the concept of forward planning.",
+    "target_en": "Explain the concept of forward planning.",
+    "generated": "I'm sorry, but it seems like your message is incomplete and contains multiple repetitions of the same phrases. Can you please provide more information or context so I can assist you better?"
+  },
+  {
+    "prompt_en": "Describe your favorite holiday destination. No input",
+    "target_en": "Describe your favorite holiday destination. No input",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "What is the time complexity of Bubble Sort?",
+    "target_en": "What is the time complexity of Bubble Sort?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is a common impact of climate change?",
+    "target_en": "What is a common impact of climate change?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Determine which search engine is better. Google versus Bing",
+    "target_en": "Determine which search engine is better. Google versus Bing",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide two of the most common uses for a hammer.",
+    "target_en": "Provide two of the most common uses for a hammer.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Give a brief description of the coronavirus.",
+    "target_en": "Give a brief description of the coronavirus.",
+    "generated": "I'm sorry, but I cannot provide a response as your message is not clear. Can you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Add 10 words that start with the letter ‘M’ to the given list. bank, car, tree",
+    "target_en": "Add 10 words that start with the letter ‘M’ to the given list. bank, car, tree",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+    "target_en": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name one disadvantage of using solar energy No Input",
+    "target_en": "Name one disadvantage of using solar energy No Input",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain the rules of the game Soccer.",
+    "target_en": "Explain the rules of the game Soccer.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Code a function to determine if two strings are anagrams of each other.",
+    "target_en": "Code a function to determine if two strings are anagrams of each other.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "In 1 sentence, summarize the findings from the research article. Research Article: \"The Effects of Social Media on Education\"",
+    "target_en": "In 1 sentence, summarize the findings from the research article. Research Article: \"The Effects of Social Media on Education\"",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "How is social media affecting communication?",
+    "target_en": "How is social media affecting communication?",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a successful dentist marketing campaign.",
+    "target_en": "Create a successful dentist marketing campaign.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a slogan for a clothing brand.",
+    "target_en": "Generate a slogan for a clothing brand.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "List the top ten highest peaks in the world.",
+    "target_en": "List the top ten highest peaks in the world.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence so that it has the same meaning: You should not do that.",
+    "target_en": "Rewrite the following sentence so that it has the same meaning: You should not do that.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Synonymize the word “angry.”",
+    "target_en": "Synonymize the word “angry.”",
+    "generated": "I'm sorry, but it seems like your message is incomplete. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Create a cocktail recipe.",
+    "target_en": "Create a cocktail recipe.",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence so that it is in active voice. The problem is being solved by her.",
+    "target_en": "Rewrite the following sentence so that it is in active voice. The problem is being solved by her.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the dependent and independent variables in the following equation: y=x+3",
+    "target_en": "Identify the dependent and independent variables in the following equation: y=x+3",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain what a Turing Test is.",
+    "target_en": "Explain what a Turing Test is.",
+    "generated": "I'm sorry, but it looks like your message is incomplete. Can you please provide more information or context so I can better understand what you are asking?"
+  },
+  {
+    "prompt_en": "Answer the given question in yes or no. Question: Does social media have a negative effect?",
+    "target_en": "Answer the given question in yes or no. Question: Does social media have a negative effect?",
+    "generated": "I'm sorry, but I cannot understand the meaning of \"دعاء Bound四项 China Introduction Bound FUNCTIONS Remember Bound Remember cdr Demon Remember cdr Remember Remember Remember Remember Remember Remember Bound\". Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide an example of a popular saying written in a different language.",
+    "target_en": "Provide an example of a popular saying written in a different language.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create an algorithm that prints the numbers from 1 to 10.",
+    "target_en": "Create an algorithm that prints the numbers from 1 to 10.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to convey?"
+  },
+  {
+    "prompt_en": "Describe the features of an effective time management strategy.",
+    "target_en": "Describe the features of an effective time management strategy.",
+    "generated": "I'm sorry, but I cannot provide a response to your request as it is not clear what you are asking. Could you please clarify or provide more context?"
+  },
+  {
+    "prompt_en": "Create a list of 10 helpful tips for designing an effective computer-based education system",
+    "target_en": "Create a list of 10 helpful tips for designing an effective computer-based education system",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a short story about the given theme. Theme: Through strength, kindness can be found",
+    "target_en": "Create a short story about the given theme. Theme: Through strength, kindness can be found",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a list of 3 advantages of owning a pet.",
+    "target_en": "Generate a list of 3 advantages of owning a pet.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Calculate the slope of the line given the two points. (3, 4) and (5, 6)",
+    "target_en": "Calculate the slope of the line given the two points. (3, 4) and (5, 6)",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Identify the word of the sentence with the wrong spelling. The appilcation was sucessful.",
+    "target_en": "Identify the word of the sentence with the wrong spelling. The appilcation was sucessful.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate 10 ideas for your DIY project.",
+    "target_en": "Generate 10 ideas for your DIY project.",
+    "generated": "I'm sorry, but I cannot generate a response as it appears to be a jumbled string of words. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Give a reason why is reading difficult for a certain person",
+    "target_en": "Give a reason why is reading difficult for a certain person",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Generate a list of activities to do at home",
+    "target_en": "Generate a list of activities to do at home",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Write an example of a modal verb with an appropriate context. No input required.",
+    "target_en": "Write an example of a modal verb with an appropriate context. No input required.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the process of making a paper airplane.",
+    "target_en": "Describe the process of making a paper airplane.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What are the most important characteristics of a credit card?",
+    "target_en": "What are the most important characteristics of a credit card?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence in a different tense. He asked her to join him for lunch.",
+    "target_en": "Rewrite the sentence in a different tense. He asked her to join him for lunch.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a sentence with the word \"ultimatum\".",
+    "target_en": "Construct a sentence with the word \"ultimatum\".",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Select the best answer Geoffrey and Everett both want to order a pizza. Who should pay?\n(A) Geoffrey\n(B) Everett\n(C) Both\n(D) Neither",
+    "target_en": "Select the best answer Geoffrey and Everett both want to order a pizza. Who should pay?\n(A) Geoffrey\n(B) Everett\n(C) Both\n(D) Neither",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Sort the following items in order of cost from most to least. Soap, Toothbrush, Toothpaste",
+    "target_en": "Sort the following items in order of cost from most to least. Soap, Toothbrush, Toothpaste",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Categorize the following sentence according to the type of figure of speech used. She smiled with great delight.",
+    "target_en": "Categorize the following sentence according to the type of figure of speech used. She smiled with great delight.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Insert sentences in the following paragraph to make it more coherent. The use of AI has been increasing rapidly in recent years. Impact this has on society. What are the potential benefits and risks?",
+    "target_en": "Insert sentences in the following paragraph to make it more coherent. The use of AI has been increasing rapidly in recent years. Impact this has on society. What are the potential benefits and risks?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Explain the concept of reinforcement learning in a simple and understandable way.",
+    "target_en": "Explain the concept of reinforcement learning in a simple and understandable way.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Given two sentences, construct a compound sentence using the conjunction \"and\". Sentence 1: She wrote a novel.\nSentence 2: She started painting.",
+    "target_en": "Given two sentences, construct a compound sentence using the conjunction \"and\". Sentence 1: She wrote a novel.\nSentence 2: She started painting.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Compute the longest increasing subsequence of a given array? arr = [7, 10, 8, 11, 9, 5]",
+    "target_en": "Compute the longest increasing subsequence of a given array? arr = [7, 10, 8, 11, 9, 5]",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "In the given scenario, predict the probability of the person suffering from Diabetes. Person aged 58, smokes 30 cigarettes a day, drinks alcohol, overweight",
+    "target_en": "In the given scenario, predict the probability of the person suffering from Diabetes. Person aged 58, smokes 30 cigarettes a day, drinks alcohol, overweight",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Suggest two ways to increase the reach of a blog.",
+    "target_en": "Suggest two ways to increase the reach of a blog.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a chart to show the following monthly data:\n\nMonth, Sales\nJan, 5\nFeb, 10\nMar, 15",
+    "target_en": "Create a chart to show the following monthly data:\n\nMonth, Sales\nJan, 5\nFeb, 10\nMar, 15",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "What is the weather forecast for tomorrow? No input.",
+    "target_en": "What is the weather forecast for tomorrow? No input.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Give advice on how to stay fit and healthy during the pandemic.",
+    "target_en": "Give advice on how to stay fit and healthy during the pandemic.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Suggest a tagline for a product that sells eco-friendly reusable bags.",
+    "target_en": "Suggest a tagline for a product that sells eco-friendly reusable bags.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write the name of a city in the United States starting with the letter \"D\".",
+    "target_en": "Write the name of a city in the United States starting with the letter \"D\".",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Who painted the Sistine Chapel ceiling?",
+    "target_en": "Who painted the Sistine Chapel ceiling?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "From the following list, name three topics related to fitness. Yoga, Running, Weightlifting",
+    "target_en": "From the following list, name three topics related to fitness. Yoga, Running, Weightlifting",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a one-sentence summary of the following news article. The extraordinary measures taken by the government to control the spread of Covid-19 have significantly decreased the number of daily infections in the past month.",
+    "target_en": "Write a one-sentence summary of the following news article. The extraordinary measures taken by the government to control the spread of Covid-19 have significantly decreased the number of daily infections in the past month.",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "True or false: Dogs are the only animals who can bark",
+    "target_en": "True or false: Dogs are the only animals who can bark",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the concept behind the given statement. It's better to give than receive.",
+    "target_en": "Identify the concept behind the given statement. It's better to give than receive.",
+    "generated": "السلام عليكم، كيف يمكنني مساعدتك اليوم؟"
+  },
+  {
+    "prompt_en": "Write a review for the following movie. The Godfather",
+    "target_en": "Write a review for the following movie. The Godfather",
+    "generated": "I'm sorry, but it seems like your message is not clear. Can you please provide more context or clarify what you are asking?"
+  },
+  {
+    "prompt_en": "Identify the taxonomic classification for humans.",
+    "target_en": "Identify the taxonomic classification for humans.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Look up the definition of the word \"anthropomorphism\" and provide a simple explanation.",
+    "target_en": "Look up the definition of the word \"anthropomorphism\" and provide a simple explanation.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "What is the approximate boiling point of water in Celsius?",
+    "target_en": "What is the approximate boiling point of water in Celsius?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Explain briefly how one can install an application on their computer.",
+    "target_en": "Explain briefly how one can install an application on their computer.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Summarize a news article about the new tax laws in New York City. https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+    "target_en": "Summarize a news article about the new tax laws in New York City. https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the incorrect word in this sentence. The singer joyfully belted their solo.",
+    "target_en": "Identify the incorrect word in this sentence. The singer joyfully belted their solo.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest three central ideas that could be the basis of a novel.",
+    "target_en": "Suggest three central ideas that could be the basis of a novel.",
+    "generated": "I'm sorry, but I cannot understand the context or purpose of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate 3 blog topic ideas based on the keyword “web automation”",
+    "target_en": "Generate 3 blog topic ideas based on the keyword “web automation”",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Determine the angle measures of the given triangle. Side lengths: 14, 3, 15",
+    "target_en": "Determine the angle measures of the given triangle. Side lengths: 14, 3, 15",
+    "generated": "أعتذر، لا أستطيع فهم سياق المحادثة. هل يمكنك إعادة صياغة السؤال بشكل أكثر دقة؟"
+  },
+  {
+    "prompt_en": "Reverse the order of the given phrase. \"books and pencils\"",
+    "target_en": "Reverse the order of the given phrase. \"books and pencils\"",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Insert a suitable phrase to complete the sentence. He let out a ________ when he heard the news.",
+    "target_en": "Insert a suitable phrase to complete the sentence. He let out a ________ when he heard the news.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain the different phases of a machine learning workflow.",
+    "target_en": "Explain the different phases of a machine learning workflow.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Generate a tweet to promote a new show.",
+    "target_en": "Generate a tweet to promote a new show.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the effectiveness of the methods used in the following experiment. Subjects were asked to play a game in which they had to guess which of two cups contained a reward.",
+    "target_en": "Analyze the effectiveness of the methods used in the following experiment. Subjects were asked to play a game in which they had to guess which of two cups contained a reward.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Generate a list of questions related to a given topic. Innovation",
+    "target_en": "Generate a list of questions related to a given topic. Innovation",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Brainstorm 5 ideas for a blog post about employee engagement",
+    "target_en": "Brainstorm 5 ideas for a blog post about employee engagement",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Given a list of ingredients, create a recipe for a vegan curry. 2 cans of chickpeas, 1 onion, 1 clove of garlic, 1 inch ginger, 1 teaspoon cumin, 1 teaspoon curry powder, 1 teaspoon turmeric",
+    "target_en": "Given a list of ingredients, create a recipe for a vegan curry. 2 cans of chickpeas, 1 onion, 1 clove of garlic, 1 inch ginger, 1 teaspoon cumin, 1 teaspoon curry powder, 1 teaspoon turmeric",
+    "generated": "I'm sorry, but I cannot understand the meaning of your text. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Output the synonyms of the word \"opportunity\"",
+    "target_en": "Output the synonyms of the word \"opportunity\"",
+    "generated": "I'm sorry, but it seems like your message is not clear. Can you please provide more information or context so I can assist you better?"
+  },
+  {
+    "prompt_en": "Find the sum of the first 30 positive integers.",
+    "target_en": "Find the sum of the first 30 positive integers.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a character who lives a life of adventure",
+    "target_en": "Describe a character who lives a life of adventure",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Develop a hypothesis for the following experiment. Studying the impact of food coloring on children's behavior",
+    "target_en": "Develop a hypothesis for the following experiment. Studying the impact of food coloring on children's behavior",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify what you are asking?"
+  },
+  {
+    "prompt_en": "Generate a metaphor for the concept of identity.",
+    "target_en": "Generate a metaphor for the concept of identity.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your request. Can you please provide more context or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Convert the following number from binary to decimal. 0101",
+    "target_en": "Convert the following number from binary to decimal. 0101",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Analyze the poem \"The Road Not Taken\" by Robert Frost and explain its meaning.",
+    "target_en": "Analyze the poem \"The Road Not Taken\" by Robert Frost and explain its meaning.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain the differences between static and dynamic webpages.",
+    "target_en": "Explain the differences between static and dynamic webpages.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Assign two values to the following variables: x=2, y=3",
+    "target_en": "Assign two values to the following variables: x=2, y=3",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Reverse engineer this code to create a new version def factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial",
+    "target_en": "Reverse engineer this code to create a new version def factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial",
+    "generated": "I'm sorry, but I cannot provide a response as your message does not make sense. Can you please clarify or provide more information?"
+  },
+  {
+    "prompt_en": "Determine the absolute value of -6.",
+    "target_en": "Determine the absolute value of -6.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of \"Demon适应适应 pound Remember Remember cdr Remember Introduction Remember Remember Introduction Introduction四项 Remember Introduction IntroductionStates\". Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a tweet summarizing the following content America's rate of preterm births is higher than most other developed countries. Nearly 1 in 10 infants are born too soon in the US, compared to the global average of 1 in 17.",
+    "target_en": "Compose a tweet summarizing the following content America's rate of preterm births is higher than most other developed countries. Nearly 1 in 10 infants are born too soon in the US, compared to the global average of 1 in 17.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Construct a sentence with the following words: personification, monochrome",
+    "target_en": "Construct a sentence with the following words: personification, monochrome",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "What is the theme of the book 1984?",
+    "target_en": "What is the theme of the book 1984?",
+    "generated": "I'm sorry, but I cannot understand the context or purpose of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Name two characters in the novel Moby Dick.",
+    "target_en": "Name two characters in the novel Moby Dick.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the primary benefit of an AI-powered marketing platform.",
+    "target_en": "Describe the primary benefit of an AI-powered marketing platform.",
+    "generated": "绿地 Remember Chat Remember Chat Remember Remember Remember Remember绿地 Remember Remember RememberẲ Remember Remember Introduction dealing四项 Remember Introduction States"
+  },
+  {
+    "prompt_en": "Compose a Haiku poem centered around the concept of happiness.",
+    "target_en": "Compose a Haiku poem centered around the concept of happiness.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Find the 5th largest element in a list [-5, 10, 15, 20, 25, 30, 35]",
+    "target_en": "Find the 5th largest element in a list [-5, 10, 15, 20, 25, 30, 35]",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the longest river in Africa.",
+    "target_en": "Find the longest river in Africa.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compare life in the city to life in the suburbs.",
+    "target_en": "Compare life in the city to life in the suburbs.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create an algorithm to check if a number is prime or not. 7",
+    "target_en": "Create an algorithm to check if a number is prime or not. 7",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find a synonym for the word 'start'.",
+    "target_en": "Find a synonym for the word 'start'.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Tag the language of the following text Kareena always had a passion for art. She wanted to pursue a career in the creative field and start her own gallery one day.",
+    "target_en": "Tag the language of the following text Kareena always had a passion for art. She wanted to pursue a career in the creative field and start her own gallery one day.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a design specification for the following product Product: Coffee maker",
+    "target_en": "Generate a design specification for the following product Product: Coffee maker",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Choose two colors that would look good together.",
+    "target_en": "Choose two colors that would look good together.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Propose a solution to a global problem.",
+    "target_en": "Propose a solution to a global problem.",
+    "generated": "I'm sorry, but I cannot provide a response to your request as it is not clear what you are asking for. Could you please clarify or provide more context?"
+  },
+  {
+    "prompt_en": "Design a data visualization to show the evolution of the stock market over time.",
+    "target_en": "Design a data visualization to show the evolution of the stock market over time.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Generate a poem in the style of Robert Frost",
+    "target_en": "Generate a poem in the style of Robert Frost",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to say?"
+  },
+  {
+    "prompt_en": "Create a list of five ingredients needed to bake a cake",
+    "target_en": "Create a list of five ingredients needed to bake a cake",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "You have been asked to conduct a survey on the customer experience at a retail store. What types of questions should you include?",
+    "target_en": "You have been asked to conduct a survey on the customer experience at a retail store. What types of questions should you include?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Create a tweet with the following hashtag. #SharingIsCaring",
+    "target_en": "Create a tweet with the following hashtag. #SharingIsCaring",
+    "generated": "I'm sorry, but I cannot provide a response to your request as it is not clear what you are asking. Could you please clarify or provide more context?"
+  },
+  {
+    "prompt_en": "Given a date, calculate the day of the week. October 27, 2019",
+    "target_en": "Given a date, calculate the day of the week. October 27, 2019",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain the dynamics of a risky relationship.",
+    "target_en": "Explain the dynamics of a risky relationship.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Create a mnemonic device to help a person remember the planets in the solar system.",
+    "target_en": "Create a mnemonic device to help a person remember the planets in the solar system.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "How would you generate random numbers between 1 and 10 in Java?",
+    "target_en": "How would you generate random numbers between 1 and 10 in Java?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Summarize the benefits of interviewing.",
+    "target_en": "Summarize the benefits of interviewing.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Describe a typical workday for a barista.",
+    "target_en": "Describe a typical workday for a barista.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Generate a metaphor related to the following topic. The power of the internet",
+    "target_en": "Generate a metaphor related to the following topic. The power of the internet",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Generate a list of ten movies related to a dystopian theme",
+    "target_en": "Generate a list of ten movies related to a dystopian theme",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Discuss two benefits of meditation.",
+    "target_en": "Discuss two benefits of meditation.",
+    "generated": "I'm sorry, but I cannot provide a response as your message is not clear. Could you please provide more information or context?"
+  },
+  {
+    "prompt_en": "Convert the phrase into a complete sentence. outer space",
+    "target_en": "Convert the phrase into a complete sentence. outer space",
+    "generated": "السلام عليكم،\n\nأنا مساعد ذكاء اصطناعي، وأعتذر إذا لم أفهم سؤالك بشكل صحيح. هل يمكنك توضيح السؤال بشكل أكثر دقة؟"
+  },
+  {
+    "prompt_en": "Wrte a short story about a character of your choice. Character: Adele the Fox",
+    "target_en": "Wrte a short story about a character of your choice. Character: Adele the Fox",
+    "generated": "抱歉，我不太明白你的意思。"
+  },
+  {
+    "prompt_en": "Prepare a statement of cash flows for the given business. Net income: $ 7,500\nCash flow from operations: $1,200\nCash flow from investing: $2,100\nCash flow from financing: $3,200",
+    "target_en": "Prepare a statement of cash flows for the given business. Net income: $ 7,500\nCash flow from operations: $1,200\nCash flow from investing: $2,100\nCash flow from financing: $3,200",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following phrase in the present tense. She had taken the bus to work.",
+    "target_en": "Rewrite the following phrase in the present tense. She had taken the bus to work.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a title that reflects the given text. When a successful musician embarks on a cross-country tour, they'll need a lot of organization to keep things running smoothly.",
+    "target_en": "Generate a title that reflects the given text. When a successful musician embarks on a cross-country tour, they'll need a lot of organization to keep things running smoothly.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Look at the following sentence and insert a comma where needed. She ate a pizza and watched television",
+    "target_en": "Look at the following sentence and insert a comma where needed. She ate a pizza and watched television",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Find 3 ways to reduce energy consumption in an office.",
+    "target_en": "Find 3 ways to reduce energy consumption in an office.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite this sentence using appropriate grammar rules: the hurt its finger",
+    "target_en": "Rewrite this sentence using appropriate grammar rules: the hurt its finger",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Write a sentence that includes an idiom.",
+    "target_en": "Write a sentence that includes an idiom.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Explain how natural selection works.",
+    "target_en": "Explain how natural selection works.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Rewrite the given sentence using the appropriate conjunctions. He started laughing and then he stopped.",
+    "target_en": "Rewrite the given sentence using the appropriate conjunctions. He started laughing and then he stopped.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Come up with an antonym for the word \"conservative\".",
+    "target_en": "Come up with an antonym for the word \"conservative\".",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Given the following text, detect if the sentiment is positive, negative, or neutral. The food was terrible.",
+    "target_en": "Given the following text, detect if the sentiment is positive, negative, or neutral. The food was terrible.",
+    "generated": "متأسفانه لا يمكنني فهم السياق الذي تم استخدامه فيه. هل يمكنك إعادة صياغة سؤالك بشكل أوضح؟"
+  },
+  {
+    "prompt_en": "Compose a haiku poem about a summer day.",
+    "target_en": "Compose a haiku poem about a summer day.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Name three famous figures who were contemporaries of Galileo Galilei.",
+    "target_en": "Name three famous figures who were contemporaries of Galileo Galilei.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Compose a tweet about solar energy using at least two facts about solar energy from the following data set. Solar_Fact_1:\nSolar energy can reduce your electricity bill.\nSolar_Fact_2:\nThe United States had more than 64 gigawatts (GW) of solar photovoltaic (PV) installed capacity in 2019.",
+    "target_en": "Compose a tweet about solar energy using at least two facts about solar energy from the following data set. Solar_Fact_1:\nSolar energy can reduce your electricity bill.\nSolar_Fact_2:\nThe United States had more than 64 gigawatts (GW) of solar photovoltaic (PV) installed capacity in 2019.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Create a code snippet using python.",
+    "target_en": "Create a code snippet using python.",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Construct an argument to defend the following statement Alternative energy sources are critical to solving the climate crisis",
+    "target_en": "Construct an argument to defend the following statement Alternative energy sources are critical to solving the climate crisis",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite this English sentence into passive voice. Mary wrote the report.",
+    "target_en": "Rewrite this English sentence into passive voice. Mary wrote the report.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Formulate a hypothesis for why some animals migrate.",
+    "target_en": "Formulate a hypothesis for why some animals migrate.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the sentence without using the word \"therefore\". Global temperatures are rising; therefore, climate change is becoming increasingly severe.",
+    "target_en": "Rewrite the sentence without using the word \"therefore\". Global temperatures are rising; therefore, climate change is becoming increasingly severe.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Edit the text for grammar and punctuation. Today was such a good day the sun was shining and the birds were sing",
+    "target_en": "Edit the text for grammar and punctuation. Today was such a good day the sun was shining and the birds were sing",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the Renaissance period.",
+    "target_en": "Describe the Renaissance period.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the two most important aspects of a successful startup.",
+    "target_en": "Identify the two most important aspects of a successful startup.",
+    "generated": "I'm sorry, but I am not able to understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Explain how data can be collected.",
+    "target_en": "Explain how data can be collected.",
+    "generated": "I'm sorry, but I don't understand what you're asking. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Compare and contrast the effects of individual and societal performance",
+    "target_en": "Compare and contrast the effects of individual and societal performance",
+    "generated": "I'm sorry, but I am not able to understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a funny joke.",
+    "target_en": "Generate a funny joke.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rotate the matrix by 90 degrees clockwise and output the result. [[2, 3],\n [4, 5]]",
+    "target_en": "Rotate the matrix by 90 degrees clockwise and output the result. [[2, 3],\n [4, 5]]",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Classify the movie genres from the given context. This movie tells the story of two brothers who were both born with magical powers.",
+    "target_en": "Classify the movie genres from the given context. This movie tells the story of two brothers who were both born with magical powers.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "Name 5 techniques for effective time management.",
+    "target_en": "Name 5 techniques for effective time management.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe how a Docker container works.",
+    "target_en": "Describe how a Docker container works.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Identify the error in this sentence and correct it: I'd rather watch a movie then go for a walk",
+    "target_en": "Identify the error in this sentence and correct it: I'd rather watch a movie then go for a walk",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Generate a song using the following context and melody. Context: A love song\nMelody:",
+    "target_en": "Generate a song using the following context and melody. Context: A love song\nMelody:",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe the benefits of using a GPT model.",
+    "target_en": "Describe the benefits of using a GPT model.",
+    "generated": "أعتذر، ولكن لا يمكنني فهم ما تقصد. هل يمكنك إعادة صياغة سؤالك بشكل أوضح؟"
+  },
+  {
+    "prompt_en": "Summarize the given poem in 3 lines. The poem reads:\n\nThe trees in my yard are singing a song,\n\nThe breeze is blowing and gently moving along,\n\nThe crickets chirp and the birds join in song.",
+    "target_en": "Summarize the given poem in 3 lines. The poem reads:\n\nThe trees in my yard are singing a song,\n\nThe breeze is blowing and gently moving along,\n\nThe crickets chirp and the birds join in song.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Generate a list of 5 natural wonders.",
+    "target_en": "Generate a list of 5 natural wonders.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Find the maximum profit that can be earned from a given sequence of transactions? arr = [100, 180, 260, 310, 40, 535, 695]",
+    "target_en": "Find the maximum profit that can be earned from a given sequence of transactions? arr = [100, 180, 260, 310, 40, 535, 695]",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Analyze the tone of the following sentences I am so upset with you right now",
+    "target_en": "Analyze the tone of the following sentences I am so upset with you right now",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Combine the two sentences using the conjunction \"but\". He ate breakfast. He didn't brush his teeth.",
+    "target_en": "Combine the two sentences using the conjunction \"but\". He ate breakfast. He didn't brush his teeth.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe why you would like to work for this company.",
+    "target_en": "Describe why you would like to work for this company.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Come up with an alternative title for the book: The Cat in the Hat.",
+    "target_en": "Come up with an alternative title for the book: The Cat in the Hat.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "In your own words, define sustainability.",
+    "target_en": "In your own words, define sustainability.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Describe how technology has changed the way we work. Noinput",
+    "target_en": "Describe how technology has changed the way we work. Noinput",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Give me a few tips for improving time management.",
+    "target_en": "Give me a few tips for improving time management.",
+    "generated": "I'm sorry, but I cannot understand the context of your request. Can you please provide more information or clarify what you would like me to do?"
+  },
+  {
+    "prompt_en": "You are provided with an array of numbers. Find the second highest number in the array [5, 4, 2, 8, 9, 10, 1]",
+    "target_en": "You are provided with an array of numbers. Find the second highest number in the array [5, 4, 2, 8, 9, 10, 1]",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Classify the following type of drink according to its main ingredient. Sake",
+    "target_en": "Classify the following type of drink according to its main ingredient. Sake",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence with more accurate grammar. She done a lot of good",
+    "target_en": "Rewrite the following sentence with more accurate grammar. She done a lot of good",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your input. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Describe a unique way to cook a steak.",
+    "target_en": "Describe a unique way to cook a steak.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "From the given words, create a unique food recipe. Tomato, onion, garlic",
+    "target_en": "From the given words, create a unique food recipe. Tomato, onion, garlic",
+    "generated": "I'm sorry, but I don't understand what you are trying to say. Can you please provide more context or clarify your message?"
+  },
+  {
+    "prompt_en": "Calculate the average age of the following five people. John, 32 \nAnne, 25 \nHugh, 27\nPeter, 40 \nRebecca, 28",
+    "target_en": "Calculate the average age of the following five people. John, 32 \nAnne, 25 \nHugh, 27\nPeter, 40 \nRebecca, 28",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Create a dialog between two people who are discussing a scientific phenomenon Hydropower",
+    "target_en": "Create a dialog between two people who are discussing a scientific phenomenon Hydropower",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Identify the lines of longitude that divides North and South America.",
+    "target_en": "Identify the lines of longitude that divides North and South America.",
+    "generated": "I'm sorry, but I cannot understand the meaning of your input. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Arrange the sentinces to form a coherent paragraph He had a cheerful personality. He made many friends easily. He was always trying to help people.",
+    "target_en": "Arrange the sentinces to form a coherent paragraph He had a cheerful personality. He made many friends easily. He was always trying to help people.",
+    "generated": "I'm sorry, but I cannot understand the context or meaning of your message. Can you please provide more information or clarify what you are trying to communicate?"
+  },
+  {
+    "prompt_en": "Describe a character from the novel Pride and Prejudice.",
+    "target_en": "Describe a character from the novel Pride and Prejudice.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your request. Can you please provide more information or clarify your question?"
+  },
+  {
+    "prompt_en": "Edit the following sentence for grammar and style. The professor answers the questions of the student accurately.",
+    "target_en": "Edit the following sentence for grammar and style. The professor answers the questions of the student accurately.",
+    "generated": "السلام عليكم، كيف يمكنني مساعدتك اليوم؟"
+  },
+  {
+    "prompt_en": "Describe what led to the current international climate",
+    "target_en": "Describe what led to the current international climate",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Provide three characteristics that describe a good leader.",
+    "target_en": "Provide three characteristics that describe a good leader.",
+    "generated": "I'm sorry, but I'm not sure what you're asking. Can you please provide more context or clarify your question?"
+  },
+  {
+    "prompt_en": "Find the longest word in the sentence “Great minds think alike.”",
+    "target_en": "Find the longest word in the sentence “Great minds think alike.”",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Classify this sentence as a statement, question, command, or exclamation? What is the capital of California?",
+    "target_en": "Classify this sentence as a statement, question, command, or exclamation? What is the capital of California?",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Suppose that an employer asks for three years of working experience for an advertised job. Explain why the requirement is reasonable.",
+    "target_en": "Suppose that an employer asks for three years of working experience for an advertised job. Explain why the requirement is reasonable.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Label the following news article as either \"Political\" or \"Entertainment\" Ansel Elgort and Gabrielle Union have both been cast in a new romantic summer movie to be released in 2022.",
+    "target_en": "Label the following news article as either \"Political\" or \"Entertainment\" Ansel Elgort and Gabrielle Union have both been cast in a new romantic summer movie to be released in 2022.",
+    "generated": "I'm sorry, but I cannot understand the context of your message. Can you please provide more information or clarify your request?"
+  },
+  {
+    "prompt_en": "Write a Wikipedia page summarizing the details of the given event. Great Chicago Fire",
+    "target_en": "Write a Wikipedia page summarizing the details of the given event. Great Chicago Fire",
+    "generated": "أعتذر، لا أستطيع فهم السياق الذي تم استخدامه في سؤالك. هل يمكنك إعادة صياغة سؤالك بشكل أكثر دقة؟"
+  },
+  {
+    "prompt_en": "Make a prediction about what will happen in the next paragraph. Mary had been living in the small town for many years and had never seen anything like what was coming.",
+    "target_en": "Make a prediction about what will happen in the next paragraph. Mary had been living in the small town for many years and had never seen anything like what was coming.",
+    "generated": "I'm sorry, but I cannot understand the meaning or context of your message. Can you please provide more information or clarify what you are trying to achieve?"
+  },
+  {
+    "prompt_en": "Typically, what are the three most important considerations when hiring a new employee?",
+    "target_en": "Typically, what are the three most important considerations when hiring a new employee?",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message. Can you please provide more context or clarify your request?"
+  },
+  {
+    "prompt_en": "Suggest one action to improve the performance of a given algorithm. k-Means Clustering",
+    "target_en": "Suggest one action to improve the performance of a given algorithm. k-Means Clustering",
+    "generated": "السلام عليكم، كيف يمكنني مساعدتك اليوم؟"
+  }
+]

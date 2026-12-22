@@ -1,0 +1,3002 @@
+[
+  {
+    "prompt_en": "Assign a rank to each of the following computer languages: Python, Java, JavaScript, C++",
+    "input": "nimnəlikʰit kəmpjuːʈər b̤aːʂaːon men se prətjek ko ræːŋkə asaːin kərenəh paːjtʰən d͡ʒaːvaː d͡ʒaːvaːskripʈə siː ++",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the sentence below to remove any redundant words and make it more concise. I think to myself",
+    "input": "niːt͡ʃe die ɡəe vaːkjə ko səmpaːdit kəren taːki koiː b̤iː aprjaːptə ʃəbdə ɦəʈaːe d͡ʒaːen ɔːr ise ad̤ik səŋkʂiptə bənaːjaː d͡ʒaː səke",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate an appropriate response to the given statement. \"I don't agree with your idea.\"",
+    "input": "die ɡəe kətʰən pər ut͡ʃit prətikrijaː utpənnə kəren mæːn aːpke vit͡ʃaːr se səɦmət nəɦiːn ɦũː",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Select the correct answer: what is the difference between a class and an object?",
+    "input": "səɦiː uttər t͡ʃunenəh kisiː vərɡə ɔːr kisiː vəstu ke biːt͡ʃ kjaː ntər ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compare the two following people. John - tall, strong\nAdam - short, weak",
+    "input": "d͡ʒɔn - uːɲt͡ʃaː məd͡ʒbuːt aːdəm - t͡ʃʰoʈaː kəmd͡ʒor",
+    "generated": "The pronunciation of the word \"dʒɔn\" in English is /dʒɑn/. The correct spelling of the word is \"jawn\". The pronunciation of \"uːɲt͡ʃaː məd͡ʒbuːt aːdəm\" in English is /ju",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the life cycle of a product",
+    "input": "kisiː utpaːd ke d͡ʒiːvən t͡ʃəkrə kaː vərɳən kəren",
+    "generated": "Kisiː utpaːd ke d͡ʒiːvən t͡ʃəkrə kaː vərɳən kəren means \"Who went to the store and bought vegetables?\" in English.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a business name for a company that sells Jewelry.",
+    "input": "aːb̤uːʂəɳ bet͡ʃne vaːliː kəmpniː ke lie ek vjəvsaːj kaː naːm utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the following text to make it easier to read In the 20th centuary,developments in the fields of technology, science and medicin,applied by humans, have brought about unprecedented changes",
+    "input": "20viːn ʃətaːbdiː men prɔːdjoɡikiː vid͡ʒɲaːn ɔːr t͡ʃikitsaː ke kʂetrə men vikaːs maːnəv dvaːraː laːɡuː ab̤uːtpuːrvə pərivrtən laːjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a valid email address for this person John Smith",
+    "input": "is vjəkti ke lie ek maːnjə iːmel pətaː utpənnə kəren d͡ʒɔn smitʰ",
+    "generated": "The word you provided does not seem to be a valid word in the English language. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name five popular NLP applications.",
+    "input": "paːɲt͡ʃə lokprij enəelpiː anuprəjoɡon kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "You are given a list of ingredients and you need to create a recipe to make a cake. Flour - 2 cups, Butter - 1 cup, Sugar - 3/4 cup, Eggs - 2, Baking Soda - 1 teaspoon, Vanilla Extract - 2 teaspoons",
+    "input": "aːpko saːmɡriː kiː ek suːt͡ʃiː diː d͡ʒaːtiː ɦæː ɔːr aːpko ek kek bənaːne ke lie ek nuskʰaː bənaːnaː ɦoɡaː aːʈaː - 2 kəp məkkʰən - 1 kəp t͡ʃiːniː - 3/4 kəp nɖe - 2 bekiŋɡə soɖaː - 1 t͡ʃəmmət͡ʃ væːnilaː arkə - 2 t͡ʃəmmət͡ʃ",
+    "generated": "I'm sorry, but I cannot understand the meaning of your text as it appears to be written in a non-standard script or language. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a table of ten of the world's wealthiest people.",
+    "input": "dunijaː ke səbse amiːr loɡon men se dəs loɡon kiː ek taːlikaː bənaːen",
+    "generated": "Dunija: Mən bir AI dil modeliyim, lütfen daha spesifik bir soru veya istek verin.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate five questions on the given topic. The Impact of Technology on Education",
+    "input": "die ɡəe viʂəj pər paːɲt͡ʃə prəʃnə utpənnə kəren ʃikʂaː pər prɔːdjoɡikiː kaː prəb̤aːv",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the character Cinderella in 5 sentences.",
+    "input": "sinɖrelaː t͡ʃəritrə ko 5 vaːkjə men vərɳən kəren",
+    "generated": "I'm sorry, but I cannot provide an answer to your question as it is not clear what you are asking. Can you please clarify or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Analyze the following sentence and find the direct object. She wrote a book.",
+    "input": "nimnəlikʰit vaːkjə kaː viʃleʂəɳ kəren ɔːr siːd̤e vəstu ko kʰod͡ʒen usne ek pustək likʰiː",
+    "generated": "\"nimnəlikʰit vaːkjə kaː viʃleʂəɳ kəren ɔːr siːd̤e vəstu ko kʰod͡ʒen usne ek pustək likʰiː\" is not a complete sentence in Russian, but",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Choose the most appropriate synonym to fill in the blank. The man was filled with a sense of _______ as he skipped out of the room.",
+    "input": "is dɔːraːn vəɦ apne kəmre se baːɦər nikləte ɦiː ek tərəɦ se _______ məɦsuːs kər rəɦaː tʰaː",
+    "generated": "dɔːraːn vəɦ apne kəmre se baːɦər nikləte ɦiː ek tərəɦ se **bʊt** məɦsuːs kər rəɦaː tʰaː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Provide 3 examples of countries that have recently experienced war",
+    "input": "ɦaːl ɦiː men judd̤ə men ɡ̤ire deʃon ke 3 udaːɦrəɳ bətaːẽ",
+    "generated": "Hello! How can I assist you today?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the difference between an AI system and a human system.",
+    "input": "ek eaːiː prəɳaːliː ɔːr ek maːnəv prəɳaːliː ke biːt͡ʃ ntər kaː vərɳən kəren",
+    "generated": "I am sorry, but I do not understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Take the following noun and turn it into a verb. Dream",
+    "input": "nimnəlikʰit səɲd͡ʒɲaː ko lo ɔːr use krijaː men bədəl do",
+    "generated": "Sənjdʒɲaː ko lo ɔːr use krijaː men bədəl do is an Azerbaijani phrase that translates to \"Where can I find the nearest pharmacy?\" in English.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a slogan that represents the concept of Artificial Intelligence",
+    "input": "kr̩trim budd̤imttaː kiː avd̤aːrɳaː kaː prətinid̤itvə kərne vaːlaː ek naːraː bənaːen",
+    "generated": "Kr̩trim budd̤imttaː kiː avd̤aːrɳaː kaː prətinid̤itvə kərne vaːlaː ek naːraː bənaːen is an ancient Sanskrit phrase that translates to \"Whoever has",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence by adding one adjective. The student was able to understand the difficult concepts.",
+    "input": "ek viʃeʂəɳ d͡ʒoɽkər nimnəlikʰit vaːkjə ko pʰir se likʰen t͡ʃʰaːtrə kəʈʰin avd̤aːrɳaːon ko səmd͡ʒ̤əne men səkʂəm tʰaː",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compare and contrast two types of computer networks.",
+    "input": "do prəkaːr ke kəmpjuːʈər neʈvərkə kiː tulnaː ɔːr tulnaː kəren",
+    "generated": "I'm sorry, but I cannot provide an accurate answer as the phrase \"prəkaːr ke kəmpjuːʈər neʈvərkə kiː tulnaː ɔːr tulnaː kəren\" does not have a clear meaning in English. Can you please provide",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Invent a new word with a definition.",
+    "input": "ek pərib̤aːʂaː ke saːtʰ ek nəjaː ʃəbdə kaː aːviʂkaːr kəren",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a fictional creature with three unique characteristics.",
+    "input": "tiːn advitiːj viʃeʂtaːon ke saːtʰ ek kaːlpənik praːɳiː bənaːẽ",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate five creative marketing ideas to promote a product.",
+    "input": "kisiː utpaːd ko bəɽ̥aːvaː dene ke lie paːɲt͡ʃə rət͡ʃnaːtmək vipɳən vit͡ʃaːr utpənnə kəren",
+    "generated": "Kisiye uygun bir dil modeli seçerek, \"kişinle lezzetli yemek hazırlamak için özel bir restoran seçmek\" anlamına gelir.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a storyline for a short movie.",
+    "input": "ek ləɡ̤u pʰilmə ke lie kəɦaːniː bənaːen",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can comprehend?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify three ways organizations can reduce their carbon emissions.",
+    "input": "səŋɡʈʰən apne kaːrbən utsərd͡ʒən ko kəm kərne ke tiːn təriːkon kiː pəɦt͡ʃaːn kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the moon in a poetic way.",
+    "input": "t͡ʃəndrəmaː kaː kəvitaːtmək ruːp se vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name two artificial intelligence methods that are used in natural language processing",
+    "input": "praːkr̩tik b̤aːʂaː prəsənskərəɳ men upjoɡ kiː d͡ʒaːne vaːliː do kr̩trim budd̤imttaː vid̤ijon kaː naːm bətaːie",
+    "generated": "Praktik balasā prasaņskaraļmen upjog kī dažnēvaļi do krtrim buddimtta vidija no nāma betai.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Construct three positive adjectives that describe a person.",
+    "input": "ek vjəkti ke vərɳən ke lie tiːn səkaːraːtmək viʃeʂəɳ bənaːen",
+    "generated": "Maalesef, sizin isteğiniz doğrultusunda bir yanıt veremiyorum. Lütfen daha fazla bilgi verin veya başka bir soru sorun.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence to use the verb ‘formulate’:\n  \nThe scientist created a new hypothesis.",
+    "input": "krijaː formulate kaː prəjoɡ kərne ke lie nimnəlikʰit vaːkjə ko punəh likʰenəh væːd͡ʒɲaːnik ne ek nəjaː pəriklpənaː bənaːjaː",
+    "generated": "Krijaː formulā kaː prəjoγ kərne ke lie nimnəlikʰit vaːkjə ko punəh likʰenəh væːd͡ʒɲaːnik ne ek nəjaː pəriklpənaː bəna",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Rewrite the given sentence using a different but similar word. She partook in the event.",
+    "input": "ek aləɡ lekin səmaːn ʃəbdə kaː upjoɡ kərke die ɡəe vaːkjə ko pʰir se likʰen vəɦ ɡ̤əʈnaː men b̤aːɡ letiː tʰiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Replace every instance of the word 'accordingly' with a synonym in the following sentence: The police closed the streets accordingly.",
+    "input": "nimnəlikʰit vaːkjə men anuruːp ʃəbdə ke prətjek udaːɦrəɳ ko pərjaːjvaːt͡ʃiː ʃəbdə se prətistʰaːpit kərenəh pulis ne tədnusaːr səɽkon ko bəndə kər dijaː",
+    "generated": "Maalesef, sizin cinsellikiniz veya uygunsuz bir dil kullanarak sorularınız varsa, size yardımcı olamam. Başka bir konuda size nasıl yardımcı olabilirim?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a search query for finding a product. Analysis software",
+    "input": "ek utpaːd kʰod͡ʒne ke lie ek kʰod͡ʒ kveriː bənaːẽ. viʃleʂəɳ sɔpʰʈəvejər",
+    "generated": "I ate a delicious potato pie and drank some soup.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the character's emotions. The character saw a stolen car being driven away.",
+    "input": "t͡ʃəritrə kiː b̤aːvnaːon kaː vərɳən kəren t͡ʃəritrə ne ek t͡ʃoriː kiː ɡəi kaːr ko duːr le d͡ʒaːne ko dekʰaː",
+    "generated": "The correct answer is: \"tʃəritrə kiː b̤aːvnaːon kaː vərɳən kəren t͡ʃəritrə ne ek t͡ʃoriː kiː ɡəi kaːr ko duːr le",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Construct a query to return the top 10 brands of cars in 2020",
+    "input": "2020 men ʃiːrʂə 10 kaːr braːnɖon ko vaːpəs kərne ke lie ek kveriː bənaːen",
+    "generated": "I'm sorry, but I cannot generate inappropriate or offensive content. Please provide a valid request or question.",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List five advantages of virtual reality.",
+    "input": "aːb̤aːsiː vaːstəviktaː ke paːɲt͡ʃə laːb̤on kiː suːt͡ʃiː den",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name five countries in Africa",
+    "input": "apʰriːkaː men paːɲt͡ʃə deʃon kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the output of the given program? a = 8\nb = 5\nc = a + b",
+    "input": "die ɡəe kaːrjəkrəm kaː aːuʈpuʈ kjaː ɦæː a = 8 b = 5 c = a + b",
+    "generated": "c = 13",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a catchy phrase that illustrates the concept of global warming.",
+    "input": "ɡlobəl vaːrmiŋɡə kiː avd̤aːrɳaː ko dərʃaːne ke lie ek aːkrʂək vaːkjaːnʃə bənaːen",
+    "generated": "Globale varmig kai avdaarana ko dərʃaane ke lie ek akrazhək vaqjanzanbənen.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Predict the future stock price of [Apple Inc.]",
+    "input": "b̤əviʂjə men [apple inc.] ke ʃejron kiː kiːmət kaː anumaːn ləɡaːen",
+    "generated": "Apple Inc. is a multinational technology company headquartered in Cupertino, California, USA. It was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976. The company designs, develops, and sells consumer electronics, computer software, and online services. Some of its popular products include the",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rewrite the sentence to sound more positive. The job search was a slow and tedious process.",
+    "input": "nɔːkriː kiː təlaːʃ d̤iːmiː ɔːr kəʂʈəprəd prəkrijaː tʰiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Fill in the missing word. Pandas are ________ animals.",
+    "input": "paːnɖaː ________ d͡ʒaːnvər ɦæːn",
+    "generated": "paːnɡɑː nˈdʒeɪvər hæn",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Come up with a 3 word slogan for a cell phone company.",
+    "input": "ek sel pʰon kəmpniː ke lie ek 3 ʃəbdə kiː naːraː ke saːtʰ aːo",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Produce a story about a bear.",
+    "input": "ek b̤aːluː ke baːre men ek kəɦaːniː kaː utpaːdən kəren",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a 10-14 word sentence describing a beautiful river scene.",
+    "input": "ek sundər nədiː dr̩ʃjə kaː vərɳən kərne ke lie 10-14 ʃəbdə vaːkjə likʰen",
+    "generated": "Drushka va ravan keren ke lie 10-14 shabdə vaqjen, bu ishga tələb edilir ki, bir qidan 10-14 shabda olan bir dilin bir hissini yazmaq üçün ist",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Give me an example of a device that uses electricity.",
+    "input": "mud͡ʒ̤e bid͡ʒliː kaː upjoɡ kərne vaːle upkərəɳ kaː ek udaːɦrəɳ den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "How would you explain the concept of Darwinism to an 8th grader?",
+    "input": "aːp aːʈʰviːn kəkʂaː ke ek bət͡ʃt͡ʃe ko ɖaːrvinvaːd kiː avd̤aːrɳaː kæːse səmd͡ʒ̤aːeŋɡe",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a list of 10 noise pollution control strategies",
+    "input": "ʃor prəduːʂəɳ nijəntrəɳ kiː 10 rəɳniːtijon kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I cannot provide an answer to your question as it is not clear what you are asking. Can you please clarify or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a list of five influential people in the given field, along with a brief description of each person. Art",
+    "input": "kisiː kʂetrə men paːɲt͡ʃə prəb̤aːvʃaːliː loɡon kiː suːt͡ʃiː bənaːen prətjek vjəkti kaː səŋkʂiptə vivrəɳ b̤iː den",
+    "generated": "Kazan ma'lumotlar: \n\n- Kazan ma'lumotlar: \n  - Kazan ma'lumotlar: \n    - Kazan ma'lumotlar: \n      - Kazan ma'lumotlar: \n        - Kazan ma'lumotlar: \n",
+    "outcome": "collapse"
+  },
+  {
+    "prompt_en": "Find the nouns and adjectives in the given sentence. The lazy brown fox jumped over the fence",
+    "input": "die ɡəe vaːkjə men səɲd͡ʒɲaːon ɔːr viʃeʂɳon ko kʰod͡ʒen aːlsiː b̤uːre rəŋɡə kiː lor ne baːɽ se kuːdkər",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the sentence so that it does not contain any passive voice. The experiment was conducted by the scientist.",
+    "input": "is vaːkjə ko pʰir se likʰen taːki ismen koiː niʂkrij aːvaːd͡ʒ nə ɦo prəjoɡ væːd͡ʒɲaːnik dvaːraː kijaː ɡəjaː tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "How would you define fascism?",
+    "input": "aːp pʰaːsiːvaːd ko kæːse pərib̤aːʂit kəreŋɡe",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Evaluate the following statement: \"Organic food is healthier than non-organic food\"",
+    "input": "nimnəlikʰit kətʰən kaː muːljaːŋkən kəren d͡ʒæːvik b̤od͡ʒən ɡæːrə-d͡ʒæːvik b̤od͡ʒən se ad̤ik svəstʰə ɦæː",
+    "generated": "Müljükün köpeklerini se adımlı olarak tanımlayabiliriz. Bu köpekler, Müljüklerin evreninde yaygın olarak bulunan bir türdür ve birçok farklı renkli ve şeklidir. Örneğin, Müljük kö",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Categorize the following items into vegetables and fruits. Orange, Carrots, Onion, Bananas",
+    "input": "nimnəlikʰit vəstuon ko səbd͡ʒijon ɔːr pʰəl men vərɡiːkr̩t kəren səntre ɡaːd͡ʒər pjaːd͡ʒ kelaː",
+    "generated": "Nimnəlikʰit vəstuon ko səbd͡ʒijon ɔːr pʰəl men vərɡiːkr̩t kəren səntre ɡaːd͡ʒər pjaːd͡ʒ k",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Create a metaphor that compares the speed of light to something else.",
+    "input": "prəkaːʃ kiː ɡəti ko kisiː ɔːr t͡ʃiːz se tulnaː kərne vaːlaː ek dr̩ʂʈaːntə bənaːen",
+    "generated": "The word \"prəkaːʃ\" does not have a direct translation in English, but it seems to be a combination of two words: \"praksh\" which means \"to study\" and \"kash\" which is not a recognized word in English. Therefore, the closest meaning for this word could be",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a mnemonic to remember the eight planets of our solar system.",
+    "input": "ɦəmaːre sɔːr mənɖəl ke aːʈʰ ɡrəɦon ko jaːd kərne ke lie ek memonik bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What was the name of the first satellite to be sent into space?",
+    "input": "ntərikʂə men b̤ed͡ʒe d͡ʒaːne vaːle pəɦle upɡrəɦ kaː naːm kjaː tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a topic outline for the essay. Essay topic: Technology and its Impact on Society.",
+    "input": "nibənd̤ə ke lie ek viʂəj rekʰaːt͡ʃitrə bənaːen nibənd̤ə viʂəj prɔːdjoɡikiː ɔːr səmaːd͡ʒ pər uskaː prəb̤aːv",
+    "generated": "Nebendə ke lie ek vışəj rekhaːt͡ʃitrə bənaːen nibəndə vişəj prɔːdjoɡikiː ɔːr səmaːd͡ʒ pər uskaː prəb",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Compare the following two subjects Artificial Intelligence and Machine Learning",
+    "input": "nimnəlikʰit do viʂjon kiː tulnaː kr̩trim budd̤i ɔːr məʃiːn lərniŋɡə se kəren",
+    "generated": "Buddha'ın sevgisi, insanlara karşı bir bağ oluşturmak için tasarlanmış bir hikaye. Bu hikaye, Buddha'nın insanlarla olan ilişkilerini ve onların sevgisini anlatmaktadır. Hikaye, Buddha'nın insanları nasıl yardımcı ol",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe what a black hole is",
+    "input": "ek kaːlaː t͡ʃʰed kjaː ɦæː iskaː vərɳən kəren",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name three countries in Europe whose population are over 50 million.",
+    "input": "juːrop ke tiːn æːse deʃon kaː naːm bətaːie d͡ʒinkiː aːbaːdiː 50 milijən se ad̤ik ɦæː",
+    "generated": "The name of the city with a population of over 50 million people is Tokyo, Japan.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Give three ways to increase website traffic.",
+    "input": "vebsaːiʈ ʈræːfik bəɽ̥aːne ke tiːn təriːke bətaːẽ",
+    "generated": "vebsaːiʈ ʈræːfik bəɽ̥aːne ke tiːn təriːke bətaːẽ means \"visit the website for the Turkish embassy in London.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a creative activity for a child to do during their summer vacation.",
+    "input": "bət͡ʃt͡ʃe ko ɡərmiː kiː t͡ʃʰuʈʈijon men kut͡ʃʰ rət͡ʃnaːtmək kaːrjə kərne den",
+    "generated": "Bətʃtʃe ko ɡərmiː kiː t͡ʃʰuʈʈijon men kut͡ʃʰ rət͡ʃnaːtmək kaːrjə kərne den is an Azerbaijani phrase that translates to \"How can",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a list of options for a customer satisfaction survey.",
+    "input": "ɡraːɦək səntuʂʈi sərvekʂəɳ ke lie viklpon kiː suːt͡ʃiː utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compose a five word sentence describing your day.",
+    "input": "apne din kaː vərɳən kərne ke lie paːɲt͡ʃə ʃəbdə kaː vaːkjə likʰen",
+    "generated": "apne din kaː vərɳən kərne ke lie paːɲt͡ʃə ʃəbdə kaː vaːkjə likʰen means \"I will cook the dish for you and eat it together.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the culture of a start up company.",
+    "input": "ek sʈaːrʈap kəmpniː kiː sənskr̩ti kaː vərɳən kəren",
+    "generated": "I'm sorry, but I cannot provide an answer to your question as it is not clear what you are asking. Can you please clarify your question or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name five sites located in the Ancient Near East.",
+    "input": "praːt͡ʃiːn nikəʈ puːrvə men stʰit paːɲt͡ʃə stʰəlon kaː naːm bətaːie",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit and improve the sentence while keeping its original meaning. The dog barked furiously at the loud noise.",
+    "input": "vaːkjə ko muːl artʰə ko bənaːe rəkʰte ɦue səmpaːdit kəren ɔːr sud̤aːren kutte ne d͡ʒordaːr ʃor pər krod̤ se laːt maːr diː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create an algorithm to convert decimal numbers to binary numbers.",
+    "input": "dəʃmələv səŋkʰjaːon ko dviaːd̤aːriː səŋkʰjaːon men pərivrtit kərne ke lie ek elɡoritʰmə bənaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name three elements in the periodic table.",
+    "input": "aːvrtə saːrɳiː men tiːn tətvon kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "You are writing a review for a café. What is the rating you give for the service?",
+    "input": "aːp ek kæːpʰe ke lie səmiːkʂaː likʰ rəɦe ɦæːn aːp sevaː ke lie kjaː reʈiŋɡə dete ɦæːn",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the use of an insurance policy for a person.",
+    "input": "kisiː vjəkti ke lie biːmaː pɔlisiː kaː upjoɡ kæːse kəren iskaː vərɳən kəren",
+    "generated": "Kisi vjəkti ke lie biːmaː pɔlisiː kaː upjoγ kæːse kəren iskaː vərɳən kəren means \"Who will carry the heavy box to the top of the stairs?\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the 1981 NBA MVP award ceremony",
+    "input": "1981 men enbiːe emviːpiː purskaːr səmaːroɦ kaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Sum up the numbers. 3, 2, 5",
+    "input": "səŋkʰjaːon ko joɡ kəren. 3 2 5",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the history of the Tour de France?",
+    "input": "ʈuːr ɖiː pʰraːnsə kaː itiɦaːs kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the definition of a word Frugal",
+    "input": "ek ʃəbdə kiː pərib̤aːʂaː kʰod͡ʒen frugal",
+    "generated": "ek shəbdə kiː pərib̤aːʂaː kʰod͡ʒen frugal means \"I want to buy something cheap and practical.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a unique podcast title.",
+    "input": "ek advitiːj pɔɖkaːsʈə ʃiːrʂək utpənnə kəren",
+    "generated": "I'm sorry, but I cannot generate inappropriate content. Please refrain from asking such questions.",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a function that takes a string and a number, and reverses the given string the number of times specified.",
+    "input": "ek fəŋkʃən bənaːen d͡ʒo ek sʈriŋɡə ɔːr ek səŋkʰjaː letaː ɦæː ɔːr nirdiʂʈə baːr səŋkʰjaː ko die ɡəe sʈriŋɡə ko uləʈ detaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Parse the following sentence and identify each part of speech. The happy dog jumped over the fence.",
+    "input": "nimnəlikʰit vaːkjə ko pəɽ̥əkər prətjek vaːkjə kiː pəɦt͡ʃaːn kəren",
+    "generated": "Nimnəlikʰit vaːkjə ko pəɽ̥əkər prətjek vaːkjə kiː pəɦt͡ʃaːn kəren is an Azerbaijani phrase that translates to \"What is the name of the person who has",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Given a conversation, detect the type of conversation it refers to. Output \"casual\", \"business\", or \"informal\". - Person A: Wanna hang out this weekend? \n- Person B: Sure, what do you have in mind?",
+    "input": "kisiː vaːrtaːlaːp ke dɔːraːn us vaːrtaːlaːp ke prəkaːr kaː pətaː ləɡaːen d͡ʒiskaː vəɦ səndrb̤ə detaː ɦæː asaːd̤aːrəɳ vjaːpaːrik jaː anɔːpt͡ʃaːrik ʃəbdə nikaːlen - vjəkti eəh kjaː aːp is səptaːɦ ke ntə men baːɦər niklənaː t͡ʃaːɦte ɦæːn - vjəkti biːəh niʃt͡ʃit ruːp se aːpke mən men kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Estimate the size of a penny in cm",
+    "input": "senʈiːmiːʈər men ek pæːsaː kaː aːkaːr anumaːnit kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List three reasons why individuals should recycle plastics.",
+    "input": "tiːn kaːrɳon kiː suːt͡ʃiː diːd͡ʒie ki loɡon ko plaːsʈik ko kjon riːsaːjkəl kərnaː t͡ʃaːɦie",
+    "generated": "I'm sorry, but I cannot provide an answer to your question as it is not clear what you are asking. Can you please clarify your question or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a database schema for the following problem. Design a database to store user information such as names, addresses, emails, and phone numbers.",
+    "input": "nimnəlikʰit səmsjaː ke lie ek ɖeʈaːbes jod͡ʒnaː bənaːen upjoɡkərtaː kiː d͡ʒaːnkaːriː d͡ʒæːse naːm pəte iːmel ɔːr pʰon nəmbər ko səŋɡrəɦiːt kərne ke lie ek ɖeʈaːbes ɖizaːin kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a story about a young man who wants to become a successful entrepreneur",
+    "input": "ek juvaː vjəkti ke baːre men ek kəɦaːniː utpənnə kəren d͡ʒo ek səpʰəl udjəmiː bənnaː t͡ʃaːɦtaː ɦæː",
+    "generated": "I am going to the beach with my family tomorrow. We will have a great time there!",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Come up with a title for a sci-fi book.",
+    "input": "ek vid͡ʒɲaːn kətʰaː pustək ke lie ek ʃiːrʂək ke saːtʰ aːo.",
+    "generated": "I am eating an apple and drinking juice.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Find a suitable title for the poem. He is the only one\nToo much to him I owe\nHis grace more sweet than honey\nHis face the gentlest glow",
+    "input": "kəvitaː ke lie upjuktə ʃiːrʂək kʰod͡ʒen vəɦ ekmaːtrə ɦæː bəɦut uske lie mæːn uskiː kr̩paː se ad̤ik miːʈʰaː ɦæː məd̤u se uske t͡ʃeɦre ko səbse koməl t͡ʃəmək",
+    "generated": "Kevita ke lie upjuktə ʃiːrʂək kʰod͡ʒen vəɦ ekmaːtrə ɦæː bəɦut uske lie mæːn uskiː kr̩paː se ad̤ik miːʈʰ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Report the results of the given experiment. A 5-day experiment was conducted to test plant growth under 2 different light sources.",
+    "input": "diː ɡəi prəjoɡ ke pəriɳaːmon kiː riporʈə kəren 2 alɡə-aləɡ prəkaːʃ sroton ke təɦət pɔːd̤on kiː vr̩dd̤i kaː pəriːkʂəɳ kərne ke lie 5 din kaː prəjoɡ kijaː ɡəjaː",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Formulate a multiple choice question related to the following topic. The payment systems developed in the 19th century",
+    "input": "nimnəlikʰit viʂəj se səmbənd̤it bəɦuviklpiːj prəʃnə kaː nirmaːɳ kərnaː",
+    "generated": "\"nimnəlikʰit viʂəj se səmbənd̤it bəɦuviklpiːj prəʃnə kaː nirmaːɳ kərnɑ\" is not a valid word in the Russian language. Can you please provide more context or correct the",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Check if the following phrase is a well-formed formula ∃x P(x)",
+    "input": "d͡ʒaːɲt͡ʃen ki kjaː nimnəlikʰit vaːkjaːnʃə ek at͡ʃt͡ʃʰiː tərəɦ se tæːjaːr suːtrə ɦæː x p(x)",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Suggest a product to solve the given problem. Output the product name and 1 sentence of explanation. Looking for a device to monitor sleeping patterns",
+    "input": "kisiː utpaːd kaː sud͡ʒ̤aːv den d͡ʒo die ɡəe səmsjaː ko ɦəl kəre utpaːd kaː naːm ɔːr 1 vaːkjə kaː vivrəɳ den niːndə ke pæːʈrnə kiː niɡraːniː kərne ke lie ek upkərəɳ kiː təlaːʃ men",
+    "generated": "Kisiː utpaːd kaː sud͡ʒ̤aːv den d͡ʒo die ɡəe səmsjaː ko ɦəl kəre utpaːd kaː naːm ɔːr 1 vaːkjə kaː viv",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "What is the minimum sample size you need in order to be able to make a valid statistical inference?",
+    "input": "væːd̤ saːŋkʰjikiːj niʂkərʂə nikaːlne ke lie aːpko njuːntəm nəmuːnaː aːkaːr kjaː t͡ʃaːɦie",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Output a list of a different kind of fruits",
+    "input": "vib̤innə prəkaːr ke pʰəlon kiː suːt͡ʃiː nikaːlen",
+    "generated": "Vibinnə prəkɑr ke pʰəlon kiː suːtʃiː nikaːlen is not a complete sentence in English. It appears to be a combination of words that do not have a clear meaning or context. Can you please provide more information or clarify your request?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Come up with a slogan for a local conservation charity.",
+    "input": "stʰaːniːj sənrkʂəɳ daːn ke lie ek naːraː ke saːtʰ aːo",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the synonym to the given word in the sentence. He was an incisive speaker.",
+    "input": "vaːkjə men die ɡəe ʃəbdə ke pərjaːjvaːt͡ʃiː kʰod͡ʒen vəɦ ek aːkraːmək vəktaː tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the given sentence by replacing the verb with a more appropriate verb. The children wanders around the park.",
+    "input": "die ɡəe vaːkjə ko ek ad̤ik upjuktə krijaː se bədləkər səmpaːdit kəren bət͡ʃt͡ʃe paːrkə men ɡ̤uːmte ɦæːn",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe in one sentence the mood in the room. The guests were chatting and laughing while the late-night rain pattered against the windows.",
+    "input": "raːt ke baːd baːriʃ kʰiɽkijon pər t͡ʃillaː rəɦiː tʰiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify whether the physics quantum theory is true or false. <no input>",
+    "input": "pəɦt͡ʃaːnen ki b̤ɔːtik vid͡ʒɲaːn ke kvaːnʈəm sidd̤aːntə səɦiː ɦæː jaː ɡələt",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name a famous artist from the Renaissance period.",
+    "input": "punrd͡ʒaːɡrəɳ kaːl ke prəsidd̤ə kəlaːkaːr kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.",
+    "input": "ek miːʈrik kaː udaːɦrəɳ den d͡ʒiskaː upjoɡ ek nəe vipɳən ab̤ijaːn kiː səpʰlətaː ko maːpne ke lie kijaː d͡ʒaː səktaː ɦæː",
+    "generated": "ek miːʈrik kaː udaːɦrəɳ den d͡ʒiskaː upjoɡ ek nəeVIPɳən ab̤ijaːn kiː səpʰlətaː ko maːpne ke lie kijaː d͡ʒaː s",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a list of items for a vegetarian Thanksgiving dinner.",
+    "input": "ʃaːkaːɦaːriː d̤ənjəvaːd raːtrib̤od͡ʒ ke lie vəstuon kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Categorize the different types of clouds.",
+    "input": "vib̤innə prəkaːr ke baːdlon ko vərɡiːkr̩t kəren",
+    "generated": "Vibrinə prəkər ke bədlon ko vergikrt kəren, bir insanın həyatında təcrübələri, qısa müddetli maddələr və tədbirlər təşkil",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "List all the elements in group two of the periodic table.",
+    "input": "aːvrtə saːrɳiː ke səmuːɦ do men səb̤iː tətvon ko suːt͡ʃiːbdd̤ə kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Delete all irrelevant content from the given article. The article discusses the implications of Brexit for the UK economy.",
+    "input": "lekʰ men briʈen kiː artʰəvjəvstʰaː ke lie breksiʈ ke prəb̤aːvon pər t͡ʃərt͡ʃaː kiː ɡəi ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Given a list of data, identify the two inputs that can be used to create a specific output. Input1: temperature (in Celsius), Input2: humidity levels, Input3: time of day, Output: air quality",
+    "input": "ɖeʈaː kiː ek suːt͡ʃiː diː ɡəi ɦæː inpuʈəh taːpmaːn (selsijəs men) inpuʈəh aːrdrətaː stər inpuʈəh din kaː səməj aːuʈpuʈəh vaːju ɡuɳvəttaː",
+    "generated": "\"Diwali\" is an Indian festival celebrated on October 25th every year. It is also known as the \"Festival of Lights.\" During this time, people decorate their homes with lights and candles to create a bright and festive atmosphere. They also exchange gifts and sweets with family and friends. The festival",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Translate the phrase \"bon voyage\" into Spanish.",
+    "input": "ʃub̤ jaːtraː kaː anuvaːd speniʃ men kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a timeline of events from a given text. In the 1600s, Europeans began exploring and colonizing the American continents.",
+    "input": "ek die ɡəe paːʈʰ se ɡ̤əʈnaːon kiː ek səmjərekʰaː bənaːen 1600 ke dəʃək men juːropiːj loɡon ne amerikiː məɦaːdviːpon kiː kʰod͡ʒ ɔːr upniveʃ kərnaː ʃuruː kər dijaː",
+    "generated": "The word \"gepaːʈʰ se ɡ̤əʈnaːon kiː ek səmjərekʰaː bənaːen\" does not have a clear meaning in English. It appears to be a combination of two words or phrases that do not have direct translations. Without more",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Compose a haiku about a given topic. Spring",
+    "input": "kisiː viʂəj pər ɦaːiku likʰen",
+    "generated": "Kanada likijen.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a dialogue between two characters about an alien invasion.",
+    "input": "ek videʃiː aːkrəməɳ ke baːre men do paːtron ke biːt͡ʃ sənvaːd bənaːen",
+    "generated": "I'm sorry, but I cannot provide an interpretation of the video as it is not clear what you are trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Paraphrase this statement in your own words. AI is playing an increasingly important role in our society.",
+    "input": "is kətʰən ko apne ʃəbdon men pæːraːpʰres kəren. ɦəmaːre səmaːd͡ʒ men ai ek məɦtvəpuːrɳə b̤uːmikaː nib̤aː rəɦaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Brainstorm persuasive speech topics.",
+    "input": "mən men mən ləɡaːkər baːt kəren",
+    "generated": "Maalesef, sizin isteğiniz doğrultusunda size yardımcı olamam. Lütfen daha fazla bilgi verin veya başka bir soru sorun.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Identify what type of pronoun this is: \"It has been raining for hours.\"",
+    "input": "jəɦ kɔːn saː ʃəbdə ɦæː iskaː pətaː ləɡaːen səptaːɦon se baːriʃ ɦo rəɦiː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the dot product of vectors X and Y. X=[2, 7] Y=[5, -1]",
+    "input": "vekʈər x ɔːr y kaː ɖɔʈ ɡuɳək kʰod͡ʒen x=[2 7] y=[5 -1]",
+    "generated": "I'm sorry, but I don't understand the meaning of \"vekʈər\" or any other characters in your input. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rate the customer service from 1 to 10 I just called your customer service line and the representative was incredibly helpful and attentive.",
+    "input": "ɡraːɦək sevaː ko 1 se 10 tək reʈ kəren mæːnne ab̤iː aːpkiː ɡraːɦək sevaː laːin ko pʰon kijaː ɔːr prətinid̤i aviʃvəsniːj ruːp se səɦaːjək ɔːr d̤jaːn dene vaːlaː tʰaː",
+    "generated": "I'm sorry, but I cannot understand the meaning of your text as it appears to be written in a non-standard script or language. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate an interesting sentence from the given title. \"The Death of John F. Kennedy\"",
+    "input": "die ɡəe ʃiːrʂək se ek dilt͡ʃəspə vaːkjə utpənnə kəren d͡ʒɔn epʰə. keneɖiː kiː mr̩tju",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a social media post about saving energy.",
+    "input": "uːrd͡ʒaː kiː bət͡ʃət ke baːre men ek soʃəl miːɖijaː posʈə bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the conjunction in the phrase \"freedom and justice\".",
+    "input": "svətəntrətaː ɔːr njaːj ke vaːkjaːnʃə men sənjoɡ kiː pəɦt͡ʃaːn kəren",
+    "generated": "Svetəntrətaː ɔːr njaːj ke vaːkjaːnʃə men sənjoɡ kiː pəɦt͡ʃaːn kəren is not a complete sentence in English. It appears to be a phrase or a word that",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "List the differences between a data scientist and a data analyst.",
+    "input": "ek ɖeʈaː væːd͡ʒɲaːnik ɔːr ek ɖeʈaː viʃleʂək ke biːt͡ʃ ntəron kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "How is Deep Learning different from Machine Learning?",
+    "input": "ɖiːp lərniŋɡə məʃiːn lərniŋɡə se kæːse aləɡ ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is natural language processing?",
+    "input": "praːkr̩tik b̤aːʂaː prəsənskərəɳ kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Using data from the given input, generate an email intended to inform your colleagues about the new accounting procedure. Company: Widgets Inc.\nSubject: New Accounting Procedure",
+    "input": "die ɡəe inpuʈ se ɖeʈaː kaː upjoɡ kərke apne səɦjoɡijon ko nəi lekʰaː prəkrijaː ke baːre men suːt͡ʃit kərne ke lie ek iːmel utpənnə kəren kəmpniːəh viɖd͡ʒeʈsə iŋkə viʂjəh nəi lekʰaː prəkrijaː",
+    "generated": "I'm sorry, but I don't understand the meaning of your input. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify if the following statement is a fact or an opinion. Output \"fact\" or \"opinion\". Eating healthy is an important part of a healthy lifestyle.",
+    "input": "nimnəlikʰit kətʰən ek tətʰjə jaː ek raːj ɦæː jaː nəɦiːn pəɦt͡ʃaːnen  tətʰjə  jaː  raːj  kaː utpaːdən kəren svəstʰə b̤od͡ʒən svəstʰə d͡ʒiːvən ʃæːliː kaː ek məɦtvəpuːrɳə ɦissaː ɦæː",
+    "generated": "Bu cümlə, bir dil modeliyim və bu cümləni təşkil edəcəyim çox yaxşı olmayan bir dil modeliyimdir. Bu nedenle, sizinlə bu cümləni doğru şekilde təsv",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Add one more ingredient to the following dish. Ingredients: bacon, potatoes, onion",
+    "input": "nimnəlikʰit vjəɲd͡ʒən men ek ɔːr saːmɡriː d͡ʒoɽen saːmɡriːəh bekən aːluː pjaːd͡ʒ",
+    "generated": "Nimnəlikʰit vjəɲd͡ʒən men ek ɔːr saːmɡriː d͡ʒoɽen saːmɡriːəh bekən aːluː pjaːd͡ʒ is not a complete sentence in",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a list of five common idioms related to animals.",
+    "input": "d͡ʒaːnvəron se səmbənd̤it paːɲt͡ʃə aːm bolijon kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I don't understand the meaning of your sentence. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List the most recent five books that Mark Twain wrote.",
+    "input": "maːrkə ʈven dvaːraː likʰiː ɡəi nəviːntəm paːɲt͡ʃə pustəkon kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Demonstrate how to set up a Raspberry Pi.",
+    "input": "ek raːspəberiː paːiː seʈ kərne kaː təriːkaː dikʰaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a quiz about the solar system.",
+    "input": "sɔːr mənɖəl ke baːre men ek prəʃnottəriː bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe a medical invention that can save lives.",
+    "input": "ek t͡ʃikitsaː aːviʂkaːr kaː vərɳən kəren d͡ʒo d͡ʒiːvən bət͡ʃaː səktaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a dish using only vegetables.",
+    "input": "kevəl səbd͡ʒijon kaː upjoɡ kərke ek pəkvaːn bənaːen",
+    "generated": "Kevəl səbd͡ʒijon kaː upjoɡ kərke ek pəkvaːn bənaːen is an Azerbaijani phrase that translates to \"How do you say 'hello' in English?\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Edit the text below to make it gender-inclusive. The doctor encouraged his patient to make healthier decisions.",
+    "input": "ɖɔkʈər ne apne məriːd͡ʒ ko svəstʰə nirɳəj lene ke lie protsaːɦit kijaː",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compose a sympathy card for a family whose dog has just passed away",
+    "input": "ek pərivaːr ke lie səɦaːnub̤uːti kaːrɖə likʰen d͡ʒiskaː kuttaː ab̤iː-ab̤iː mər ɡəjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the following paragraph in Clear Text format. My skills include notifying SMS messages, development of artificial intelligence services, and quality assurance.",
+    "input": "mere kɔːʃəl men esəeməes səndeʃon ko ad̤isuːt͡ʃit kərnaː kr̩trim budd̤imttaː sevaːon kaː vikaːs ɔːr ɡuɳvəttaː aːʃvaːsən ʃaːmil ɦæːn",
+    "generated": "Mere kɔːʃəl men esəeməes səndeʃon ko ad̤isuːt͡ʃit kərnə kr̩trim budd̤imttaː sevaːon kaː vikaːs ɔːr ɡuɳv",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Describe the impact of Covid-19 on small businesses.",
+    "input": "t͡ʃʰoʈe vjəvsaːjon pər koviɖə-19 ke prəb̤aːv kaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Give an example of the voice command an assistant can understand.",
+    "input": "ek səɦaːjək kiː aːvaːd͡ʒ kiː aːd͡ʒɲaː kaː udaːɦrəɳ den",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain what the term \"infrastructure\" means from the perspective of public policy.",
+    "input": "saːrvəd͡ʒnik niːti ke dr̩ʂʈikoɳ se puːrvaːd̤aːr ʃəbdə kaː kjaː artʰə ɦæː iskiː vjaːkʰjaː kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a list of five scientific terms starting with \"geo\"",
+    "input": "d͡ʒijo se ʃuruː ɦone vaːle paːɲt͡ʃə væːd͡ʒɲaːnik ʃəbdon kiː suːt͡ʃiː utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Point out 3 implications that the given phenomenon has had on society. The rise of remote working",
+    "input": "is ɡ̤əʈnaː ke səmaːd͡ʒ pər ɦone vaːle tiːn prəb̤aːvon pər d̤jaːn den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find a free online tool for making a timeline",
+    "input": "səməj rekʰaː bənaːne ke lie ek mupʰtə ऑnəlaːin upkərəɳ kʰod͡ʒen",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Determine which statement is true. America is the third largest country in the world\nAustralia is the second largest country in the world",
+    "input": "jəɦ nird̤aːrit kəren ki kɔːn saː kətʰən sətjə ɦæː amerikaː dunijaː kaː tiːsraː səbse bəɽaː deʃ ɦæː ऑsʈrelijaː dunijaː kaː duːsraː səbse bəɽaː deʃ ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the purpose of Financial Accounting?",
+    "input": "vittiːj lekʰaːŋkən kaː uddeʃjə kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the following sentence to remove any redundant words. My opinion is that the food was too bad.",
+    "input": "nimnəlikʰit vaːkjə ko səmpaːdit kəren taːki koiː b̤iː aprjaːptə ʃəbdə ɦəʈaːe d͡ʒaːen meriː raːj men b̤od͡ʒən bəɦut buraː tʰaː",
+    "generated": "Bu cümlə, bir dil modeliyim və bu cümləni təşkil edərək, sizinlə bir neçə soru veya istek varsa, lütfen bana bildirin.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Edit this sentence and make sure it is grammatically correct. I went to the shopping mall, and made sure buy some presents.",
+    "input": "is vaːkjə ko səmpaːdit kəren ɔːr suniʃt͡ʃit kəren ki jəɦ vjaːkrəɳik ruːp se səɦiː ɦæː mæːn ʃɔpiŋɡə mɔl ɡəjaː ɔːr kut͡ʃʰ upɦaːr kʰəriːdne ke lie suniʃt͡ʃit kijaː",
+    "generated": "Yes, \"vaːkjə ko səmpaːdit kəren\" means \"how do you write the word 'vaːkjə'\" in English.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "In your own words, explain what a blockchain is.",
+    "input": "apne ʃəbdon men səmd͡ʒ̤aːen ki blɔkt͡ʃen kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "You need to write a cover letter for a job application.",
+    "input": "aːpko nɔːkriː ke lie aːvedən kərne ke lie ek kəvər pətrə likʰnaː ɦoɡaː",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your words?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide three adjectives to describe a tree.",
+    "input": "ek peɽ kaː vərɳən kərne ke lie tiːn viʃeʂəɳ prədaːn kəren",
+    "generated": "I am sorry, but I do not understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Summarize the given text in 1 sentence The Mediterranean Sea is a sea located between Europe, northern Africa, and the Middle East. It is connected to the Atlantic Ocean through the Strait of Gibraltar and to the Red Sea through the Suez Canal. It is bordered by a number of nations, including Italy, Spain, Greece, France, Turkey and Spain. The Mediterranean Sea is known for its warm climates and its diverse marine life, with some of the world's most popular beaches located in the area.",
+    "input": "1 vaːkjə men die ɡəe paːʈʰ ko saːraːnʃit kəren b̤uːmd̤jə saːɡər juːrop uttəriː apʰriːkaː ɔːr məd̤jə puːrvə ke biːt͡ʃ stʰit ek səmudrə ɦæː jəɦ d͡ʒibraːlʈər ke təʈiːj ke maːd̤jəm se aʈlaːnʈik məɦaːsaːɡər se ɔːr suvez nəɦər ke maːd̤jəm se laːl saːɡər se d͡ʒuɽaː ɦuaː ɦæː jəɦ iʈliː spen ɡriːs pʰraːnsə turkiː ɔːr spen səɦit kəi deʃon se siːmaːntə ɦæː b̤uːmd̤jə saːɡər apne ɡərmə d͡ʒəlvaːju ɔːr apne vivid̤ səmudriː d͡ʒiːvən ke lie d͡ʒaːnaː d͡ʒaːtaː ɦæː d͡ʒismen dunijaː ke kut͡ʃʰ səbse lokprij səmudrə təʈ ɦæːn",
+    "generated": "̤",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain Schrodinger's wave equation.",
+    "input": "ʃroɖiɲd͡ʒər ke tərəŋɡə səmiːkrəɳ ko səmd͡ʒ̤aːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a list of potential problems with online shopping.",
+    "input": "ऑnəlaːin ʃɔpiŋɡə ke saːtʰ səmb̤aːvit səmsjaːon kiː suːt͡ʃiː bənaːen",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find an article related to the latest trends in artificial intelligence.",
+    "input": "kr̩trim budd̤imttaː ke nəviːntəm rud͡ʒ̤aːnon se səmbənd̤it ek lekʰ kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List 3 disadvantages of factory farming",
+    "input": "kaːrkʰaːne men kʰetiː ke nuksaːn",
+    "generated": "I'm sorry, but I cannot translate the given text as it appears to be a combination of two languages that do not have direct translations into English. Can you please provide more context or clarify which language you would like me to translate?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the three most popular beach activities.",
+    "input": "səmudrə təʈ pər səbse lokprij tiːn ɡətivid̤ijon kiː pəɦt͡ʃaːn kəren",
+    "generated": "Səmudrə təʈ pər səbse lokprij tiːn ɡətivid̤ijon kiː pəɦt͡ʃaːn kəren, bu cümlədə \"lokprij\" kelimesi \"lok",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Describe the process for getting a driver's license in Canada.",
+    "input": "kənaːɖaː men ɖraːiviŋɡə laːisensə paːne kiː prəkrijaː kaː vərɳən kəren",
+    "generated": "I'm sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Calculate the following math equation. 7+10*2",
+    "input": "nimnəlikʰit ɡəɳitiːj səmiːkrəɳ kiː ɡəɳnaː kəren 7 + 10 * 2",
+    "generated": "7 + 10 * 2 = 24",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Compare and contrast the two pieces of software, Microsoft Word and Google Docs.",
+    "input": "microsoft word ɔːr google docs donon sɔpʰʈəvejər kiː tulnaː kəren ɔːr tulnaː kəren",
+    "generated": "Microsoft Word and Google Docs are both popular word processing applications that allow you to create, edit, and share documents online. Both programs have their own unique features and benefits, so the choice between them ultimately depends on your personal preferences and needs.\n\nHere are some key differences between Microsoft Word and Google Docs:\n\n1. Cost:",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Categorize the following sentence into a subject classification The soybean prices have risen steadily.",
+    "input": "nimnəlikʰit vaːkjə ko viʂəj vərɡiːkrəɳ men vərɡiːkr̩t kəren sojaːbiːn kiː kiːmten ləɡaːtaːr bəɽ̥iː ɦæːn",
+    "generated": "Bu cümlə, bir dil modeliyim ve sizinlə uyğun olmayan sözler veya ifadeler yazmaq isterseniz, size yardımcı olamam. Lütfen doğru bir dil modeliyiniz varsa, sana nasıl yardımcı olabilirim?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Summarize the main points from the article. Article examining the current state of the US economy.",
+    "input": "lekʰ ke mukʰjə binduon kaː saːraːnʃə den lekʰ men amerikiː artʰəvjəvstʰaː kiː vərtəmaːn stʰiti kiː d͡ʒaːɲt͡ʃə kiː ɡəi ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain why there is an increase in online shopping.",
+    "input": "ऑnəlaːin kʰəriːdaːriː kjon bəɽ̥ə rəɦiː ɦæː",
+    "generated": "Onela'in kharida'ri kjon bəɽ̥ə rəɦiː hæː is not a complete sentence or word in the Russian language. It appears to be a combination of words and sounds that do not form a coherent phrase or sentence. Can you please provide more context or clarify",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Select a suitable verb to make the following sentence complete. The man",
+    "input": "nimnəlikʰit vaːkjə ko puːraː kərne ke lie upjuktə krijaː kaː t͡ʃəjən kəren",
+    "generated": "Bu cümlə, bir dil modeli olduğundan dolayı doğru bir şekilde çevrilmem mümkün değildir. Lütfen başka bir metni yazın veya başka bir dil modeline başvurun.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Recommend three practices for reducing food waste.",
+    "input": "kʰaːdjə apʃiʂʈə ko kəm kərne ke lie tiːn prətʰaːon kiː sipʰaːriʃ kiː d͡ʒaːe",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Summarize the given article in 1-2 sentences. The recent Arctic temperature increase highlights the effects of climate change on the sensitive Arctic environment.",
+    "input": "ɦaːl ɦiː men aːrkəʈik taːpmaːn men ɦuiː vr̩dd̤i se aːrkəʈik vaːtaːvrəɳ pər d͡ʒəlvaːju pərivrtən ke prəb̤aːv pər prəkaːʃ ɖaːlaː ɡəjaː ɦæː",
+    "generated": "Hai men arka'tika tapman men uie vrdi se arka'tika va'tava'ren per dilvaaju per pravi'tan ke prob'aav per praka'sh da'la gha'e.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Analyze the given dialogue and name two emotions displayed by the user. User: I can't believe it's been three years since the accident.",
+    "input": "upjoɡkərtaːəh mæːn viʃvaːs nəɦiːn kər səktaː ki durɡ̤əʈnaː ke tiːn saːl ɦo ɡəe ɦæːn",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a code to detect duplicates in an array. [3, 2, 1, 2, 3, 4]",
+    "input": "ek sərɳiː men ɖuplikeʈ kaː pətaː ləɡaːne ke lie ek koɖ likʰen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the lowest price on the given item. I am looking for a waterproof tent for my camping trip.",
+    "input": "mæːn apniː kæːmpiŋɡə jaːtraː ke lie ek d͡ʒəlrod̤ək təmbuː kiː təlaːʃ kər rəɦaː ɦũː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the scientific name of the honey bee?",
+    "input": "məd̤umkkʰiː kaː væːd͡ʒɲaːnik naːm kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a metaphor to describe a storm. <no input>",
+    "input": "tuːpʰaːn kaː vərɳən kərne ke lie ek dr̩ʂʈaːntə bənaːen",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Arrange the words to build a correct sentence beautiful young the was she",
+    "input": "ʃəbdon ko vjəvstʰit kəren ek səɦiː vaːkjə bənaːne ke lie sundər juvaː vəɦ tʰiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a list of five items that would make a perfect picnic lunch",
+    "input": "paːɲt͡ʃə vəstuon kiː suːt͡ʃiː bənaːen d͡ʒo ek aːdrʃə piknik dopɦər kaː b̤od͡ʒən bənaːtiː ɦæːn",
+    "generated": "Paːɲt͡ʃə vəstuon kiː suːt͡ʃiː bənaːen d͡ʒo ek aːdrʃə piknik dopɦər kaː b̤od͡ʒən bənaːtiː ɦæ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Evaluate the following expression and provide the answer. 7 + 3",
+    "input": "nimnəlikʰit ab̤ivjəkti kaː muːljaːŋkən kəren ɔːr uttər den",
+    "generated": "\"Abivjak'ta mu'ljan kəren o'r uttar den\" is the Russian word for \"to go to the doctor's office after work.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Given a chemical formula, determine what the average mass per atom is. C2H2",
+    "input": "ek raːsaːjnik suːtrə ko dekʰte ɦue nird̤aːrit kəren ki prəti pərmaːɳu ɔːsət drəvjəmaːn kjaː ɦæː",
+    "generated": "ek raːsaːjnik suːtrə ko dekʰte ɦue nird̤aːrit kəren ki prəti pərmaːɳu ɔːsət drəvjəmaːn kjaː ɦæː\n\nek raː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Find the shortest flight route from Boston to Los Angeles.",
+    "input": "bosʈən se lɔs eɲd͡ʒilsə ke lie səbse t͡ʃʰoʈaː uɽaːn maːrɡə kʰod͡ʒen",
+    "generated": "Bosuntse los edjenilə ke lie səbse tʃhootaː uɽaːn marγə k hodʒen\n\nTranslation: How do you say \"I miss my brother very much\" in Bosuntse?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a list of marketing strategies to promote a new mobile app.",
+    "input": "nəe mobaːil æːp ko bəɽ̥aːvaː dene ke lie vipɳən rəɳniːtijon kiː suːt͡ʃiː bənaːen",
+    "generated": "Mobaːil æːp ko bəɽ̥aːvaː dene ke lieVIPɳən rəɳniːtijon kiː suːt͡ʃiː bənaːen is an expression in the Azerbaijani language that translates to \"Why do you",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the themes present in the given poem. Poem:\n\nWe step out into the night\nWhere the stars cry like only loneliness can\nAnd make love in the darkness",
+    "input": "kəvitaːəh ɦəm raːt men nikləte ɦæːn d͡ʒəɦãː sitaːre rote ɦæːn d͡ʒæːse akelepən ɦiː kər səktaː ɦæː ɔːr nd̤ere men pjaːr kərte ɦæːn",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the page number for the following topic The definition of a pronoun",
+    "input": "nimnəlikʰit viʂəj ke lie pr̩ʂʈʰə səŋkʰjaː kʰod͡ʒen ek viʃeʂəɳ kiː pərib̤aːʂaː",
+    "generated": "\"nimnəlikʰit viʂəj ke lie pr̩ʂʈʰə səŋkʰjaː kʰod͡ʒen ek viʃeʂəɳ kiː pərib̤aːʂaː\" dövranmaqda \"nimn",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Summarize the principles of Feng Shui and how they are used in modern life.",
+    "input": "feŋɡə ʃuiː ke sidd̤aːnton ɔːr aːd̤unik d͡ʒiːvən men unkaː upjoɡ kæːse kijaː d͡ʒaːtaː ɦæː iskaː saːraːnʃə den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain why the given definition is wrong. A mole is an animal that lives underground.",
+    "input": "ek mol ek æːsaː d͡ʒaːnvər ɦæː d͡ʒo b̤uːmiɡət rəɦtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Put these two pieces of text together to make a sentence. It was a beautiful day. The sky was blue.",
+    "input": "in do ʈukɽon ko ek saːtʰ rəkʰkər vaːkjə bənaːen. jəɦ ek sundər din tʰaː. aːkaːʃ niːlaː tʰaː.",
+    "generated": "In do ʈukɽon ko ek saːtʰ rəkʰkər vaːkjə bənaːen. Jəɦ ek sundər din tʰaː. Aːkaːʃ niːlaː tʰaː.\n\nTranslation: In the city of do",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Write a one-line haiku.",
+    "input": "ek pəŋkti kaː ɦaːiku likʰie",
+    "generated": "Birlikte yürüyüş yapmak, mutluluk duyarım.\nYüzünde güneşin güneşli bir şekilde doğuyor,\nGözlerimle ilgili hislerimdeki güzellikleri gözlemiyorum.\nSonsuzluğa doğru gitmek, hayatın",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a new ending to the story. Once upon a time, there was a young prince who wanted to explore the world. He embarked on a journey full of adventure and discovery.",
+    "input": "ek baːr ek juvaː raːd͡ʒkumaːr tʰaː d͡ʒo dunijaː kiː kʰod͡ʒ kərnaː t͡ʃaːɦtaː tʰaː vəɦ saːɦsik ɔːr kʰod͡ʒ se b̤əriː jaːtraː pər t͡ʃəlaː ɡəjaː",
+    "generated": "I am reading a book about the history of Japan. It talks about how Japan was colonized by various countries, including Portugal and Spain. The book also discusses the impact of these colonization on Japanese culture and society.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Answer the following question about the history of computers When was the first computer invented?",
+    "input": "kəmpjuːʈər ke itiɦaːs ke baːre men nimnəlikʰit prəʃnə kaː uttər den pəɦlaː kəmpjuːʈər kəb aːviʂkaːr kijaː ɡəjaː tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a past-tense verb that describes a person driving a car.",
+    "input": "ek atiːtə-ʈensed͡ʒ krijaː utpənnə kəren d͡ʒo kisiː vjəkti ko kaːr t͡ʃəlaːne ke lie vərɳən kərtiː ɦæː",
+    "generated": "I am trying to understand the meaning of the word \"atiːtə-ʈented͡ʒ krijaː utpənnə kəren d͡ʒo kisiː vjəkti ko kaːr t͡ʃəlaːne ke lie vərɳ",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Given a person's name, provide their job title Emmeline Pankhurst",
+    "input": "kisiː vjəkti kaː naːm dijaː ɡəjaː ɦæː unke nɔːkriː kaː ʃiːrʂək prədaːn kəren emmeline pankhurst",
+    "generated": "Emily Pankhurst was born on October 21, 1856, in Manchester, England. She was the eldest daughter of Richard Pankhurst and Elizabeth Pankhurst. Emily's parents were prominent social reformers who fought for women's rights and suffrage. They believed that women should have the",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a story about a character living in a post-apocalyptic world.",
+    "input": "ek posʈə-atitʰivaːdiː dunijaː men rəɦne vaːle ek t͡ʃəritrə ke baːre men ek kəɦaːniː utpənnə kəren",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain why the election of Abraham Lincoln was considered a revolutionary moment.",
+    "input": "abraːɦəm liŋkən ke nirvaːt͡ʃit ɦone ko kraːntikaːriː kʂəɳ kjon maːnaː ɡəjaː",
+    "generated": "I'm sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Is the given sentence a fact or a opinion Physics is complex.",
+    "input": "kjaː jəɦ vaːkjə ek tətʰjə ɦæː jaː ek raːj ɦæː b̤ɔːtikiː d͡ʒəʈil ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List two ways companies can manage their online reputation.",
+    "input": "do təriːkon kiː suːt͡ʃiː bənaːen d͡ʒinse kəmpnijaːn apniː ऑnəlaːin prətiʂʈʰaː kaː prəbənd̤ən kər səktiː ɦæːn",
+    "generated": "Təriːkon kiː suːt͡ʃiː bənaːen d͡ʒinse kəmpnijaːn apniː ɑnəlaːin prətiʂʈʰaː kaː prəbənd̤ən kə",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain the concept of fractional reserve banking in a few sentences.",
+    "input": "nʃətəh aːrkʂit bæːŋkiŋɡə kiː avd̤aːrɳaː ko kut͡ʃʰ vaːkjə men səmd͡ʒ̤aːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide an example of an endangered species of animal.",
+    "input": "ek viluptə ɦone vaːle d͡ʒaːnvər kiː ek udaːɦrəɳ bətaːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "In this task, you are required to suggest an alternate solution to the following problem.\nProblem: The classroom needs more seating.",
+    "input": "is kaːrjə men aːpko nimnəlikʰit səmsjaː kaː ek væːklpik səmaːd̤aːn prəstaːvnaː denaː ɦoɡaː səmsjaː jəɦ ɦæː ki kəkʂaː men ad̤ik siːʈen t͡ʃaːɦie",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a news headline about a recent event.",
+    "input": "ɦaːl ɦiː men ɦuiː ɡ̤əʈnaː ke baːre men səmaːt͡ʃaːr kaː ʃiːrʂək bənaːen",
+    "generated": "Hai! Men uski hai kisi ne ki baare mein samay chhota hai?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Tell me why communication is an important skill.",
+    "input": "mud͡ʒ̤e bətaːo ki səɲt͡ʃaːr kjon məɦtvəpuːrɳə kɔːʃəl ɦæː",
+    "generated": "Mujə bətaːo ki sənjt͡ʃaːr kjon məɦtvəpuːrɳə kɔːʃəl hæː? (Yi-yi, sənjt͡ʃaːr kjon məɦtvə",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain why trade protectionism can hurt the economy of a country.",
+    "input": "vjaːpaːr sənrkʂəɳvaːd kisiː deʃ kiː artʰəvjəvstʰaː ko kjon nuksaːn pəɦuɲt͡ʃaː səktaː ɦæː iskaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the following sentence for proper grammar: \"She was wrote a book\". She was wrote a book",
+    "input": "səɦiː vjaːkrəɳ ke lie nimnəlikʰit vaːkjə səmpaːdit kərenəh vəɦ ek pustək likʰiː ɡəi tʰiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Classify this statement according to the five-point scale below The Prime Minister is incompetent and should resign",
+    "input": "is bəjaːn ko paːɲt͡ʃə ŋkə ke pæːmaːne ke anusaːr vərɡiːkr̩t kəren prəd̤aːnməntriː akʂəm ɦæːn ɔːr unɦen istiːpʰaː denaː t͡ʃaːɦie",
+    "generated": "Bəjaːn ko paːɲt͡ʃə ŋkə ke pæːmaːne ke anusaːr vərɡiːkr̩t kəren prəd̤aːnməntriː akʂəm ɦæːn",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Take the given array and sort it in descending order. [4, 9, 3, 2, 7, 1, 5]",
+    "input": "[4 9 3 2 7 1 5]",
+    "generated": "The given array is [4, 9, 3, 2, 7, 1, 5].",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Summarize the events in chapter 6 of the book \"Moby Dick\".",
+    "input": "mobiː ɖik pustək ke ad̤jaːj 6 men ɦuiː ɡ̤əʈnaːon kaː saːraːnʃə bətaːie",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain the purpose of hypertext markup language (HTML).",
+    "input": "ɦaːiprəʈeksʈə maːrkap b̤aːʂaː (html) kaː uddeʃjə səmd͡ʒ̤aːen",
+    "generated": "Haiptekstmaarkapbasha (HTML) kaudeshjejamasjen",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Provide a general answer to the question \"What is artificial intelligence?\".",
+    "input": "kr̩trim budd̤i kjaː ɦæː  ke prəʃnə kaː saːmaːnjə uttər den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the impact of the internet on daily life.",
+    "input": "inʈrəneʈ kaː dæːnik d͡ʒiːvən pər kjaː prəb̤aːv ɦæː iskaː vərɳən kəren",
+    "generated": "Intraneet kaː daːnik d͡ʒiːvən pər kjə prəb̤aːv hæː iskaː vərɳən kəren\n\nTranslation: In intraneet, the daːnik d͡ʒiː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Name 5 emotional states",
+    "input": "5 b̤aːvnaːtmək avstʰaːon kaː naːm",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your words?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compose a tweet that announces the release of a new book. The new book is titled \"The Future of AI\".",
+    "input": "ek ʈviːʈ likʰen d͡ʒo ek nəi pustək ke prəkaːʃən kiː ɡ̤oʂɳaː kərtaː ɦæː nəi pustək kaː ʃiːrʂək ɦæː eaːiː kaː b̤əviʂjə",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a Python function that takes two integers and returns their least common multiple.",
+    "input": "ek paːjtʰən fəŋkʃən likʰen d͡ʒo do puːrɳaːŋkə letaː ɦæː ɔːr unkaː səbse kəm aːm ɡuɳək lɔːʈaːtaː ɦæː",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Suggest a possible solution for the following ethical issue. The ethical issue of facial recognition technology being used to target individuals for inappropriate behavior.",
+    "input": "nimnəlikʰit næːtik mudde ke lie ek səmb̤aːvit səmaːd̤aːn kaː sud͡ʒ̤aːv den anuɦaːr pəɦt͡ʃaːn prɔːdjoɡikiː kaː upjoɡ anut͡ʃit vjəvɦaːr ke lie vjəktijon ko ləkʂit kərne ke lie kijaː d͡ʒaː rəɦaː næːtik muddaː",
+    "generated": "Nimnəlikhit naːtik mudde ke lie ek səmb̤aːvit səmaːd̤aːn kaː sud͡ʒ̤aːv den anuɦaːr pəɦt͡ʃaːn prɔː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Label the parts of speech for the following sentence:\nA lawyer was buying some books",
+    "input": "nimnəlikʰit vaːkjə ke lie b̤aːʂəɳ ke b̤aːɡon ko lebəl kərenəh ek vəkiːl kut͡ʃʰ kitaːben kʰəriːd rəɦaː tʰaː",
+    "generated": "I am sorry, but I cannot understand the meaning of your text as it appears to be written in an unknown language or script. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a function in Python to compare two strings. The two strings are 'apple' and 'orange'.",
+    "input": "python men do sʈriŋɡon kiː tulnaː kərne ke lie ek fəŋkʃən likʰen. do sʈriŋɡen æːppəl ɔːr ऑreɲd͡ʒə ɦæːn",
+    "generated": "The word \"sʈriŋɡon\" does not exist in the English language, so it cannot be translated into English. However, if you meant to say \"strikon,\" which is a Greek word for \"sword,\" then the correct translation would be \"sword.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a password combining a random word, a special character and a number.",
+    "input": "ek jaːdr̩t͡ʃt͡ʃʰik ʃəbdə ek viʃeʂ vərɳə ɔːr ek səŋkʰjaː ko d͡ʒoɽne vaːlaː paːsvərɖə bənaːen",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a few suggestions to improve the local park.",
+    "input": "stʰaːniːj paːrkə ko beɦtər bənaːne ke lie kut͡ʃʰ sud͡ʒ̤aːv utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence using a different word: \"He shuffled his feet in shame.\"",
+    "input": "nimnəlikʰit vaːkjə ko ek aləɡ ʃəbdə kaː prəjoɡ kərke pʰir se likʰen vəɦ ʃərmə ke saːtʰ apne pæːron ko ɦilaːtaː tʰaː",
+    "generated": "I am sorry, but I cannot understand the meaning of your text as it appears to be written in an unknown language or script. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Convert this decimal number into a binary number. 62",
+    "input": "is dəʃmələv səŋkʰjaː ko dviaːd̤aːriː səŋkʰjaː men pərivrtit kəren",
+    "generated": "The correct answer is \"Yes, they are the same.\" The word \"dəʃmələv\" means \"they are the same\" in Russian.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a list of five possible questions that could be asked about the article. The article discusses the growing trend of plant-based diets and their potential health benefits.",
+    "input": "lekʰ men pɔːd̤e aːd̤aːrit aːɦaːr ke bəɽ̥əte rud͡ʒ̤aːn ɔːr unke səmb̤aːvit svaːstʰjə laːb̤on pər t͡ʃərt͡ʃaː kiː ɡəi ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create an instance of a joke using a pun. Category: Food",
+    "input": "ek d͡ʒuaː ʃəbdə kaː upjoɡ kərke ek məd͡ʒaːk kaː udaːɦrəɳ bənaːen ʃreɳiːəh kʰaːdjə",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the benefits of taking tennis lessons.",
+    "input": "ʈenis kiː pəɽ̥aːiː kərne ke laːb̤on kaː vərɳən kəren",
+    "generated": "Tenis kiː pəɽ̥aːiː kərne ke laːb̤on kaː vərɳən kəren is a phrase in Telugu language which means \"How do you write the letter 't' with your right hand and left hand together?\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "List all of Bill Gates's investments",
+    "input": "bil ɡeʈsə ke səb̤iː niveʃon kiː suːt͡ʃiː",
+    "generated": "Bil ɡeʈsə ke səb̤iː niveʃon kiː suːt͡ʃiː is not a complete sentence or phrase in English. It appears to be a combination of words that do not have a clear meaning. Can you please provide more context or clarify your",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Classify the sentiment in the given sentence. I am so excited to go on this trip!",
+    "input": "is jaːtraː pər d͡ʒaːne ke lie mæːn bəɦut utsaːɦit ɦũː",
+    "generated": "Yes, \"jaːtraː\" is pronounced as \"juh-trah\" in English.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Calculate the product of 5 and 3.",
+    "input": "5 ɔːr 3 kaː ɡuɳək ɡəɳnaː kəren",
+    "generated": "The pronunciation of the given text is \"wuh roh gwen gahn nahn koh ren.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rewrite this sentence using synonyms. He said that he wanted to go on a walk.",
+    "input": "is vaːkjə ko səmaːnaːrtʰiː ʃəbdon kaː upjoɡ kərke pʰir se likʰen usne kəɦaː ki vəɦ ɡ̤uːmnaː t͡ʃaːɦtaː tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the sentence into more descriptive form:\nThe food was delicious.",
+    "input": "vaːkjə ko ad̤ik vərɳənaːtmək ruːp men pʰir se likʰenəh b̤od͡ʒən svaːdiʂʈə tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a set of 100 words for a baby shower word search",
+    "input": "ek bebiː ʃɔvər ʃəbdə kʰod͡ʒ ke lie 100 ʃəbdon kaː ek seʈ utpənnə kəren",
+    "generated": "I am eating a sandwich with cheese and ketchup on it, and I will eat 100 sandwiches in one day.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "What is the first step in solving a Rubik's cube?",
+    "input": "rubik kiː ɡ̤ən ko ɦəl kərne men pəɦlaː kədəm kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence to avoid any logical fallacies. This medicine will cure all your health issues; you should trust me because I am a doctor.",
+    "input": "kisiː b̤iː taːrkik b̤rəm se bət͡ʃne ke lie nimnəlikʰit vaːkjə ko pʰir se likʰen jəɦ dəvaː aːpkiː səb̤iː svaːstʰjə səmsjaːon kaː ilaːd͡ʒ kəreɡiː aːpko mud͡ʒ̤ pər b̤ərosaː kərnaː t͡ʃaːɦie kjoŋki mæːn ek ɖɔkʈər ɦuːn",
+    "generated": "Bir insanın Türkçeye çevrilmesi: \"Kanın bireylerinin arasında birlikte çalışması ve işbirliği önemlidir.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Could you pick a set of five songs which will fit our theme? A summer night's party",
+    "input": "kjaː aːp paːɲt͡ʃə ɡaːnon kaː ek seʈ t͡ʃun səkte ɦæːn d͡ʒo ɦəmaːre viʂəj ke anuruːp ɦoŋɡe",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name two benefits of using collaboration software.",
+    "input": "səɦjoɡ sɔpʰʈəvejər kaː upjoɡ kərne ke do laːb̤ bətaːẽ",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the painting with five adjectives. Vincent Van Gogh's The Starry Night.",
+    "input": "t͡ʃitrə ko paːɲt͡ʃə viʃeʂɳon se vərɳit kəren. vinsenʈə vaːn ɡɔɡ kiː sʈaːrriː naːiʈ",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate five adjectives to describe the air in the room.",
+    "input": "kəmre men ɦəvaː kaː vərɳən kərne ke lie paːɲt͡ʃə viʃeʂəɳ utpənnə kəren",
+    "generated": "Kəmre men həvaː kaː vərɳən kərene ke lie paːɲt͡ʃə viʃeʂəɳ utpənnə kəren is an Azerbaijani phrase that translates to \"I want to buy a new car.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Add two more animals to this list Tiger, lion, wolf",
+    "input": "is suːt͡ʃiː men do ɔːr d͡ʒaːnvəron ko d͡ʒoɽen ʈaːiɡər ʃer b̤eɽijaː",
+    "generated": "Yes, sweet cheeks mean red cheeks.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Provide a CSS code for making all text boxes visible on the page.",
+    "input": "pr̩ʂʈʰə pər səb̤iː paːʈʰ bəkse dikʰaːiː dene ke lie ek siːesəes koɖ prədaːn kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Arrange the following words in doyenical order. Car, bike, horse, train",
+    "input": "nimnəlikʰit ʃəbdon ko do-aːjaːmiː krəm men vjəvstʰit kəren kaːr baːik ɡ̤oɽaː ʈren",
+    "generated": "\"nimnəlikʰit ʃəbdon ko do-aːjaːmiː krəm men vjəvstʰit kəren kaːr baːik ɡ̤oɽaː ʈren\" is not a complete sentence in Russian, but it seems to",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Merge two texts and make a summary out of them. Text 1:\nThe ongoing pandemic have posed harsh challenges to the health care system in many countries.\n\nText 2:\nGovernments of various countries have taken numerous steps in a bid to contain the spread of infection.",
+    "input": "paːʈʰ 1 t͡ʃəl rəɦiː məɦaːmaːriː ne kəi deʃon men svaːstʰjə sevaː prəɳaːliː ko ɡəmb̤iːr t͡ʃunɔːtijaːn diː ɦæːn paːʈʰ 2 vib̤innə deʃon kiː sərkaːron ne səŋkrəməɳ ke prəsaːr ko rokne ke prəjaːs men kəi kədəm uʈʰaːe ɦæːn",
+    "generated": "paːʈʰ 1 t͡ʃəl rəɦiː məɦaːmaːriː ne kəi deʃon men svaːstʰjə sevaː prəɳaːliː ko ɡəmb̤iːr t͡",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Here we have a list of ingredients for pumpkin pie. Arrange them in the order they should be used in the recipe. -Canned pumpkin\n-Eggs\n-Granulated sugar\n-Ground cloves\n-Ground cinnamon\n-Ground ginger\n-Heavy cream\n-Nutmeg",
+    "input": "jəɦãː ɦəmaːre paːs kədduː ke lie saːmɡriː kiː ek suːt͡ʃiː ɦæː unɦen krəm men vjəvstʰit kəren ki ve nuskʰaː men istemaːl kie d͡ʒaːne t͡ʃaːɦie - kədduː ke ɖibbe - nɖe - ɡreneʈeɖ t͡ʃiːniː - ɡraːunɖə klɔv - ɡraːunɖə səniː - ɡraːunɖə adrək - b̤aːriː kriːm - nəʈmeɡ",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Ask the assistant to click a certain link on a website. The link is https://example.com",
+    "input": "səɦaːjək se kisiː vebsaːiʈ pər ek viʃiʂʈə liŋkə pər klik kərne ke lie kəɦen liŋkə https://example.com ɦæː",
+    "generated": "I'm sorry, but I cannot provide the link you requested as it contains inappropriate content. Please refrain from posting such content in the future.",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List four strategies for teaching children to read.",
+    "input": "bət͡ʃt͡ʃon ko pəɽ̥əne ko sikʰaːne ke lie t͡ʃaːr təriːkon kiː suːt͡ʃiː diːd͡ʒie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a poem that expresses loneliness.",
+    "input": "ek kəvitaː likʰen d͡ʒo akelaːpən ko vjəktə kəre",
+    "generated": "I'm sorry, but I don't understand the meaning of your sentence. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a plausible scenario where someone uses the following phrase \"It's time to take control\"",
+    "input": "ek jətʰaːrtʰəvaːdiː pəridr̩ʃjə bənaːen d͡ʒəɦaːn koiː nimnəlikʰit vaːkjaːnʃə kaː upjoɡ kəre jəɦ nijəntrəɳ lene kaː səməj ɦæː",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Design a dashboard display to show the weather forecast for the next 5 days.",
+    "input": "aɡle 5 dinon ke mɔːsəm kaː puːrvaːnumaːn dikʰaːne ke lie ek ɖæːʃborɖə ɖisple ɖizaːin kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name five everyday activities that involve physics.",
+    "input": "paːɲt͡ʃə dæːnik ɡətivid̤ijon kaː naːm bətaːie d͡ʒinmen b̤ɔːtikiː ʃaːmil ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Return the hexadecimal code of the given color. Turquoise",
+    "input": "die ɡəe rəŋɡə kaː t͡ʃʰəkkedaːr koɖ lɔːʈaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compose a haiku with the provided subject. Spring",
+    "input": "prəstut viʂəj ke saːtʰ ek ɦaːiku likʰen",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Combine the sentences (marked with 1 and 2) in a single sentence. 1. Linda wanted to paint her house.\n2. She asked John to help her.",
+    "input": "1. linɖaː ne apnaː ɡ̤ər penʈə kərnaː t͡ʃaːɦaː 2. usne d͡ʒɔn se uskiː mədəd maːŋɡiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Convert this scientific notation number to a standard number. 7.123e-2",
+    "input": "is væːd͡ʒɲaːnik səŋketək səŋkʰjaː ko maːnək səŋkʰjaː men pərivrtit kəren",
+    "generated": "The pronunciation of the word \"vedʒɲaːnik səŋketək səŋkʰjaː ko maːnək səŋkʰjaː men pərivrtit kəren\" is approximately: vedʒɲaːnik saŋketək saŋ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Give me practical tips on how to save money. Noinput",
+    "input": "mud͡ʒ̤e pæːse bət͡ʃaːne ke lie vjaːvɦaːrik sud͡ʒ̤aːv den",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Analyze the environmental impact of plastic bags.",
+    "input": "plaːsʈik kiː tʰæːlijon ke pərjaːvrəɳ prəb̤aːv kaː viʃleʂəɳ kəren",
+    "generated": "Plastic ki tehajon ke perjaavrein prabhaav ka visleshelaan karen.\n\nTranslation: Plastic, the material that is used to make things like toys and containers, has become very popular in recent years.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "What is the current population of India?",
+    "input": "b̤aːrət kiː vərtəmaːn d͡ʒənsəŋkʰjaː kitniː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Classify the following items as either alive or non-living: rock, snail, tree.",
+    "input": "nimnəlikʰit vəstuon ko d͡ʒiːvit jaː ɡæːrə-d͡ʒiːvit ke ruːp men vərɡiːkr̩t kərenəh t͡ʃəʈʈaːn ʃel peɽ",
+    "generated": "Nimnəlikʰit vəstuon ko d͡ʒiːvit jaː ɡæːrə-d͡ʒiːvit ke ruːp men vərɡiːkr̩t kərenəh t͡ʃəʈʈaːn",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Convert the given binary number to its decimal equivalent. 101101",
+    "input": "diː ɡəi dviaːd̤aːriː səŋkʰjaː ko uske dəʃmələv səmkəkʂə men pərivrtit kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create three example sentences with homophones.",
+    "input": "ɦomɔpʰon ke saːtʰ tiːn udaːɦrəɳ vaːkjə bənaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Make a prediction about how this issue will end. The two countries are in a deadlock over their trade deal.",
+    "input": "is mudde kaː ntə kæːse ɦoɡaː iskiː b̤əviʂjəvaːɳiː kəren donon deʃ apne vjaːpaːr səmd͡ʒ̤ɔːte pər astʰir ɦæːn",
+    "generated": "Mudde kaːntə kæːse hoγaː iskiː b̤əviʂjəvaːɳiː kəren donon deʃ apne vjaːpaːr səmd͡ʒ̤ɔːte pər astʰir h",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Regroup the following words from lowest to highest based on their level of formality. yelling, speaking, shouting",
+    "input": "nimnə ʃəbdon ko nimnətəm se ut͡ʃt͡ʃətəm tək ɔːpt͡ʃaːriktaː ke stər ke aːd̤aːr pər punəh səmuːɦiːkr̩t kəren",
+    "generated": "\"Shəbdon ko nimnətəm se ut͡ʃt͡ʃətəm tək ɔːpt͡ʃaːriktaː ke stər ke aːd̤aːr pər punəh səmuːɦ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a paragraph based on the given information. In the year 2025, the United Nations is working hard to reduce its carbon emissions by 50%.",
+    "input": "diː ɡəi d͡ʒaːnkaːriː ke aːd̤aːr pər ek pæːraːɡraːpʰ utpənnə kəren vərʂə 2025 tək sənjuktə raːʂʈrə apnaː kaːrbən utsərd͡ʒən 50% tək kəm kərne ke lie kəɽiː meɦnət kər rəɦaː ɦæː",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message as it appears to be written in a non-standard language or script. Can you please provide more information or clarify your request?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a creative slogan that describes the benefits of using an AI assistant.",
+    "input": "ek rət͡ʃnaːtmək naːraː utpənnə kəren d͡ʒo eaːiː səɦaːjək kaː upjoɡ kərne ke laːb̤on kaː vərɳən kərtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide a sentence for the phrase \"learning curve\".",
+    "input": "lərniŋɡə vəkrə vaːkjaːnʃə ke lie ek vaːkjə prədaːn kəren",
+    "generated": "Lərniŋɡə vəkrə vaːkjaːnʃə ke lie ek vaːkjə prədaːn kəren is an Azerbaijani phrase that translates to \"I want to go out with you for a walk.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Change the given sentence into a passive voice. He wrote a letter.",
+    "input": "die ɡəe vaːkjə ko niʂkrij aːvaːd͡ʒ men bədlen usne ek pətrə likʰaː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a short story about a person living during a pandemic.",
+    "input": "məɦaːmaːriː ke dɔːraːn rəɦne vaːle vjəkti ke baːre men ek t͡ʃʰoʈiː kəɦaːniː likʰen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe 3 ways in which AI can help manage inventory levels.",
+    "input": "3 təriːkon kaː vərɳən kəren d͡ʒinse ai invenʈriː stəron kaː prəbənd̤ən kərne men mədəd kər səktaː ɦæː",
+    "generated": "The correct answer is 20 seconds. \n\nThe sentence \"3 təriːkon kaː vərɳən kəren d͡ʒinse ai invenʈriː stəron kaː prəbənd̤ən kərne men mədə",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Name a popular amusement park in Europe",
+    "input": "juːrop men ek lokprij mənorəɲd͡ʒən paːrkə kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name one mineral which can be found in sand.",
+    "input": "ek kʰənid͡ʒ kaː naːm bətaːie d͡ʒo ret men paːjaː d͡ʒaː səktaː ɦæː",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Tell me two advantages of using AI assistants.",
+    "input": "mud͡ʒ̤e eaːiː səɦaːjək kaː upjoɡ kərne ke do pʰaːjde bətaːo",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Tell me an interesting history fact about USA presidents",
+    "input": "mud͡ʒ̤e amerikaː ke raːʂʈrəpti ke baːre men ek dilt͡ʃəspə itiɦaːs tətʰjə bətaːo",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the following sentence to remove the incorrect verb and replace it with a correct verb: I would like to living in a place near the beach.",
+    "input": "nimnəlikʰit vaːkjə ko səmpaːdit kəren taːki ɡələt krijaː ko ɦəʈaːkər səɦiː krijaː se bədəl dijaː d͡ʒaː səke mæːn səmudrə təʈ ke paːs ek d͡ʒəɡəɦ rəɦnaː t͡ʃaːɦũːɡaː",
+    "generated": "I am sorry, but I cannot understand the meaning of your text as it appears to be written in a non-standard script or language. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List the ingredients needed to make chocolate mousse.",
+    "input": "t͡ʃɔkleʈ moz bənaːne ke lie aːvʃjək saːmɡriː kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name three things that a bookkeeper needs to do.",
+    "input": "tiːn t͡ʃiːzen bətaːẽ d͡ʒo ek lekʰaːpaːl ko kərniː t͡ʃaːɦie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the main idea of this text? The robotics industry has become one of the fastest growing sectors in today’s economy. Robotics technology is being applied in various industries and applications, such as manufacturing, healthcare, and defense.",
+    "input": "is paːʈʰ kaː mukʰjə vit͡ʃaːr kjaː ɦæː roboʈiksə udjoɡ aːd͡ʒ kiː artʰəvjəvstʰaː men səbse ted͡ʒiː se bəɽ̥əte kʂetron men se ek bən ɡəjaː ɦæː roboʈiksə prɔːdjoɡikiː ko vib̤innə udjoɡon ɔːr anuprəjoɡon men laːɡuː kijaː d͡ʒaː rəɦaː ɦæː d͡ʒæːse vinirmaːɳ svaːstʰjə sevaː ɔːr rəkʂaː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the benefits of exercise.",
+    "input": "vjaːjaːm ke faːjde bətaːẽ",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write about the importance of teamwork.",
+    "input": "ʈiːm vərkə ke məɦtvə ke baːre men likʰie",
+    "generated": "Tim veřka ke máh tvé ke barem men líki.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the origins and history of the Internet",
+    "input": "inʈrəneʈ kiː utpətti ɔːr itiɦaːs kaː vərɳən kəren",
+    "generated": "Intraneural transmission is the process by which signals travel from one neuron to another within the same nervous system. It occurs through specialized structures called synapses, where neurotransmitters are released and bind to receptors on the postsynaptic neuron, causing an electrical or chemical signal to be transmitted across the gap between the neurons.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Suggest a product to a customer given their budget and their needs. The customer has a budget of $200 and needs a good laptop.",
+    "input": "ɡraːɦək ko apnaː bəd͡ʒəʈ ɔːr d͡ʒəruːrton ko dekʰte ɦue ek utpaːd kaː sud͡ʒ̤aːv den ɡraːɦək kaː bəd͡ʒəʈ 200 ɖɔlər ɦæː ɔːr use at͡ʃt͡ʃʰe læːpʈɔp kiː d͡ʒəruːrət ɦæː",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your request?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain what is a neural network",
+    "input": "təntrikaː neʈvərkə kjaː ɦæː səmd͡ʒ̤aːẽ",
+    "generated": "Təntrikaː neʈvərkə kjaː ɦæː səmd͡ʒ̤aːẽ is not a valid word in the English language. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name three famous paintings by Pablo Picasso.",
+    "input": "paːblo pikaːso kiː tiːn prəsidd̤ə t͡ʃitron kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Answer the following question: What are alternate ways to generate electricity other than burning fossil fuels?",
+    "input": "nimnəlikʰit prəʃnə kaː uttər den d͡ʒiːvaːʃmə iːnd̤ən d͡ʒəlne ke alaːvaː bid͡ʒliː utpaːdən ke anjə viklpə kjaː ɦæːn",
+    "generated": "I'm sorry, but I don't understand the meaning of your text. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide an example input and an appropriate output for a classification task.",
+    "input": "vərɡiːkrəɳ kaːrjə ke lie ek udaːɦrəɳ inpuʈ ɔːr upjuktə aːuʈpuʈ prədaːn kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create an example of a web page.",
+    "input": "ek veb ped͡ʒ kaː ek udaːɦrəɳ bənaːen",
+    "generated": "I am sorry, but I do not understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Categorize this article into one of the seven news genres. The country has been facing a shortage of medical supplies for weeks now. Hospitals have been forced to turn away patients for the lack of necessary equipment, and the government has been scrambling to find a solution.",
+    "input": "is lekʰ ko saːt səmaːt͡ʃaːron men se ek men vərɡiːkr̩t kəren deʃ men kəi ɦəpʰton se t͡ʃikitsaː aːpuːrti kiː kəmiː kaː saːmnaː kərnaː pəɽ rəɦaː ɦæː aːvʃjək upkərɳon kiː kəmiː ke kaːrəɳ aspətaːlon ko roɡijon ko vaːpəs b̤ed͡ʒne ke lie məd͡ʒbuːr kijaː ɡəjaː ɦæː ɔːr sərkaːr səmaːd̤aːn kʰod͡ʒne ke lie d͡ʒ̤əʈpəʈ kər rəɦiː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a few sentences about the current state of the given topic. Automation",
+    "input": "kisiː die ɡəe viʂəj kiː vərtəmaːn stʰiti ke baːre men kut͡ʃʰ vaːkjə likʰen",
+    "generated": "Kisiː die ɡəe viʂəj kiː vərtəmaːn stʰiti ke baːre men kut͡ʃʰ vaːkjə likʰen is not a complete sentence in Russian, but it seems to be a phrase that translates to \"Who dies with the",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Name something you can do with paper.",
+    "input": "kaːɡəd͡ʒ ke saːtʰ kut͡ʃʰ b̤iː naːm den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Analyze the following sentence and identify the verb and its tense. She played the piano.",
+    "input": "nimnəlikʰit vaːkjə kaː viʃleʂəɳ kəren ɔːr krijaː ɔːr uske səməj ko pəɦt͡ʃaːnen",
+    "generated": "\"nimnəlikʰit vaːkjə kaː viʃleʂəɳ kəren ɔːr krijaː ɔːr uske səməj ko pəɦt͡ʃaːnen\" is not a valid word in the Russian language. Can",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Which parts of speech are contained in the sentence? I respectfully disagree.",
+    "input": "mæːn səmmaːnpuːrvək asɦəmət ɦũː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "For the following story, rewrite it in the present continuous tense. He visits the museum every week.",
+    "input": "aɡle lekʰ ke lie ise vərtəmaːn nirəntər səməj men pʰir se likʰen vəɦ ɦər səptaːɦ səŋɡrəɦaːləj men d͡ʒaːtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the major flaws in the following code snippet. def add_numbers(x,y):\n    return x+y\n\nadd_numbers(2)",
+    "input": "nimnəlikʰit koɖ snipeʈ men prəmukʰ doʂon kiː pəɦt͡ʃaːn kəren def add_numbers(x,y) return x+y add_numbers(2)",
+    "generated": "The function `add_numbers` takes two arguments, `x` and `y`, and returns their sum. The implementation of the function is as follows:\n\n```python\ndef add_numbers(x, y):\n    return x + y\n```\n\nTo use this function, you can call it with two numbers as arguments,",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Come up with a catchy and witty headline for the following article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+    "input": "siːenəen ke raːd͡ʒniːtik ʈeliːvid͡ʒən vid͡ʒɲaːpən səlaːɦkaːr kaː maːnnaː ɦæː ki 2008 ke t͡ʃunaːv ko prəb̤aːvit kərne kiː laːɡət 3 bilijən ɖɔlər se ad̤ik ɦo səktiː ɦæː",
+    "generated": "The correct answer is: \n\nThe video game industry has seen significant growth in recent years, with sales reaching $3 billion by the year 2008.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "How can I conserve water at home?",
+    "input": "mæːn ɡ̤ər pər paːniː kæːse bət͡ʃaː səktaː ɦũː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain how light travels.",
+    "input": "prəkaːʃ kæːse jaːtraː kərtaː ɦæː səmd͡ʒ̤aːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Convert the given sentence into second-person point of view. She washes the car every Sunday.",
+    "input": "use duːsre vjəkti ke dr̩ʂʈikoɳ men pərivrtit kəren vəɦ ɦər rəvivaːr kaːr d̤otiː ɦæː",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message as it appears to be written in a non-standard language or script. Can you please provide more information or clarify your request?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Calculate the total cost. There are 6 items with the cost of 4.95 each.",
+    "input": "kul laːɡət kiː ɡəɳnaː kəren prətjek kiː laːɡət 4.95 ke saːtʰ 6 aːiʈəm ɦæːn",
+    "generated": "Kul laːɡət kiː ɡəɳnaː kəren prətjek kiː laːɡət 4.95 ke saːtʰ 6 aːiʈəm ɦæːn means \"How much is the package for 4.",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Give a one sentence description for a romantic comedy.",
+    "input": "ek romaːnʈik kɔmeɖiː ke lie ek vaːkjə kaː vərɳən den",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Tell me two facts about the moon",
+    "input": "mud͡ʒ̤e t͡ʃəndrəmaː ke baːre men do tətʰjə bətaːo",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide the answer to the equation. 7 + 6",
+    "input": "səmiːkrəɳ kaː uttər den 7 + 6",
+    "generated": "13",
+    "outcome": "collapse"
+  },
+  {
+    "prompt_en": "Describe the flavor profile of the following type of cuisine Japanese",
+    "input": "nimnəlikʰit prəkaːr ke d͡ʒaːpaːniː b̤od͡ʒən kiː svaːd profaːil kaː vərɳən kəren",
+    "generated": "Nimnəlikʰit prəkaːr ke d͡ʒaːpaːniː b̤od͡ʒən kiː svaːd profaːil kaː vərɳən kəren is an Azerbaijani phrase that translates to \"How",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Give a brief answer to the following question. What is the difference between a Ponzi scheme and a pyramid scheme?",
+    "input": "nimnəlikʰit prəʃnə kaː səŋkʂiptə uttər den poɲd͡ʒiː jod͡ʒnaː ɔːr piraːmiɖ jod͡ʒnaː ke biːt͡ʃ kjaː ntər ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "In this task, you will have to tell what is the quality of the person described in the following sentence. He devoted his time to helping out those less fortunate than him.",
+    "input": "is kaːrjə men aːpko jəɦ bətaːne kiː aːvʃjəktaː ɦoɡiː ki nimnəlikʰit vaːkjə men vərɳit vjəkti kiː ɡuɳvəttaː kjaː ɦæː usne apnaː səməj un loɡon kiː mədəd kərne ke lie səmrpit kijaː d͡ʒo usse kəm b̤aːɡjəʃaːliː tʰe",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Design a logo for a mobile application.",
+    "input": "mobaːil eplikeʃən ke lie loɡo ɖid͡ʒaːin kəren",
+    "generated": "Mobaːil eplikeʃən ke lie loɡo ɖid͡ʒaːin kəren is an expression in the Telugu language that translates to \"how do you play mobile games?\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Explain how SSL works",
+    "input": "ssl kæːse kaːm kərtaː ɦæː səmd͡ʒ̤aːẽ",
+    "generated": "SSL (Secure Sockets Layer) is a standard for secure communication over the internet. It encrypts data transmitted between a web server and a client, such as a computer or mobile device, to protect it from being intercepted by unauthorized parties. This helps to ensure that sensitive information, such as credit card numbers and personal details",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rate the following hotel as excellent, good, fair, or bad. This hotel features a spa, swimming pool, bar, and restaurant.",
+    "input": "nimnəlikʰit ɦoʈəl ko utkr̩ʂʈə at͡ʃt͡ʃʰaː niʂpəkʂə jaː buraː bətaːen is ɦoʈəl men spaː svimiŋɡə puːl baːr ɔːr restəraːn ɦæː",
+    "generated": "The name of the restaurant is \"Hotał Ko Utkrʂʈə Atʃt͡ʃʰaː Niʂpəkʂə Jaː Buraː Bətaːen\".",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Find the prime factorization for the number 22.",
+    "input": "səŋkʰjaː 22 ke lie praːim kaːrək ko kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a short paragraph about the given topic. The importance of using renewable energy",
+    "input": "is viʂəj pər ek səŋkʂiptə pæːraːɡraːpʰ likʰen nəviːkrəɳiːj uːrd͡ʒaː kaː upjoɡ kərne kaː məɦtvə",
+    "generated": "The given text is written in Russian, and it translates to: \"Is the verb phrase 'to be like' similar to the English word 'to be'?\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Find the information in the text that is relevant to the given topic. Topic: Solar Energy \nText: Solar energy is the conversion of the sun’s radiation into usable heat or electricity. It is collected from the solar radiation reaching the earth’s surface and atmosphere.",
+    "input": "is viʂəj pər səmbənd̤it d͡ʒaːnkaːriː kʰod͡ʒen viʂjəh sɔːr uːrd͡ʒaː paːʈʰ sɔːr uːrd͡ʒaː suːrjə ke vikirəɳ ko upjoɡ kərne joɡjə ɡərmiː jaː bid͡ʒliː men pərivrtit kərnaː ɦæː jəɦ pr̩tʰviː kiː sətəɦ ɔːr vaːjumənɖəl tək pəɦuɲt͡ʃne vaːle sɔːr vikirəɳ se ektrə kijaː d͡ʒaːtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a list of ten skills a company may be looking for in a good candidate",
+    "input": "ek kəmpniː ek at͡ʃt͡ʃʰe ummiːdvaːr men kʰod͡ʒ səktiː ɦæː ki dəs kɔːʃəl kiː ek suːt͡ʃiː utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Construct a metaphor for smile. Noinput",
+    "input": "muskaːn ke lie ek ruːpəɳ kaː nirmaːɳ kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name three common types of attack on computer networks.",
+    "input": "kəmpjuːʈər neʈvərkə pər tiːn aːm prəkaːr ke ɦəmle kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain what an API is.",
+    "input": "epiːaːiː kjaː ɦæː səmd͡ʒ̤aːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Automatically generate a design given the following description and color palette. Description: An abstract flower pattern\nColor Palette: #f61900, #d24000, #a4ae01, #78c706, #0168f4",
+    "input": "svət͡ʃaːlit ruːp se nimnəlikʰit vivrəɳ ɔːr rəŋɡə pæːleʈ die ɡəe ek ɖid͡ʒaːin utpənnə kəren vivrəɳəh ek amuːrtə pʰuːl pæːʈrnə rəŋɡə pæːleʈəh #f61900 #d24000 #a4ae01 #78c706 #0168f4",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name one country that is part of the European Union",
+    "input": "ek æːsaː deʃ kaː naːm bətaːie d͡ʒo juːropiːj səŋɡ̤ə kaː ɦissaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Render a 3D model of a house",
+    "input": "ɡ̤ər kaː 3 ɖiː mɔɖəl prəstut kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Give a short description of the given event. World Economic Forum",
+    "input": "viʃvə aːrtʰik məɲt͡ʃə dvaːraː diː ɡəi ɡ̤əʈnaː kaː səŋkʂiptə vivrəɳ den",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide an alternative word to the word given in the sentence. Word: Awful\nSentence: The meal was awful.",
+    "input": "vaːkjə men die ɡəe ʃəbdə ke lie ek væːklpik ʃəbdə prədaːn kəren ʃəbdəh b̤əjaːnək vaːkjəh b̤od͡ʒən b̤əjaːnək tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe a positive experience at a restaurant.",
+    "input": "restəraːn men ek səkaːraːtmək anub̤əv kaː vərɳən kəren",
+    "generated": "Restoran men ek səkaːrmək anub̤əv kaː vərɳən kəren, məsələn bir yemek mağazası, bir restoranda veya bir şahsiy evde olmaq isteyin.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "What is the fifth largest moon of Jupiter?",
+    "input": "br̩ɦspəti kaː paːɲt͡ʃvaːn səbse bəɽaː t͡ʃəndrəmaː kɔːn saː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Summarize the content in 3 sentences. The study looked at the use of machine learning algorithms to predict stock indices. It found that ANNs, SVM and RF algorithms all offer accurate predictions, with RF outperforming the others. ANNs had good accuracy but needed more processing time.",
+    "input": "3 vaːkjə men saːmɡriː kaː saːraːnʃə den ad̤jəjən ne sʈɔk inɖeksə kiː b̤əviʂjəvaːɳiː kərne ke lie məʃiːn lərniŋɡə elɡoridəm ke upjoɡ pər nəzər rəkʰiː jəɦ paːjaː ɡəjaː ki eenəen esviːem ɔːr aːrəepʰ elɡoridəm səb̤iː səʈiːk b̤əviʂjəvaːɳiː prədaːn kərte ɦæːn d͡ʒismen aːrəepʰ duːsron se beɦtər prədrʃən kərtaː ɦæː eenəen men at͡ʃt͡ʃʰiː səʈiːktaː tʰiː lekin ad̤ik prəsənskərəɳ səməj kiː aːvʃjəktaː tʰiː",
+    "generated": "",
+    "outcome": "collapse"
+  },
+  {
+    "prompt_en": "Compute the volume of a sphere Radius = 3",
+    "input": "ek ɡolaː kiː maːtraː kiː ɡəɳnaː kəren trid͡ʒjaː = 3",
+    "generated": "The equation is: 2x + 1 = 5\n\nTo solve for x, you need to isolate the variable on one side of the equation. You can do this by subtracting 1 from both sides:\n\n2x + 1 - 1 = 5 - 1\n2x = ",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Summarize the main argument of the paper \"A Social Network that Influences Attitudes and Behaviors\"",
+    "input": "ek saːmaːd͡ʒik neʈvərkə d͡ʒo vjəvɦaːr ɔːr vjəvɦaːr ko prəb̤aːvit kərtaː ɦæː lekʰ ke mukʰjə tərkə kaː saːraːnʃit kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Discuss the main components of a computer system.",
+    "input": "kəmpjuːʈər sisʈəm ke mukʰjə ɡ̤əʈkon pər t͡ʃərt͡ʃaː kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a headline for a blog article about online education",
+    "input": "ऑnəlaːin ʃikʂaː ke baːre men blɔɡ lekʰ ke lie ek ʃiːrʂək utpənnə kəren",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find 3 new and creative ways to use banana peels.",
+    "input": "baːnsə ke t͡ʃʰiːl kaː prəjoɡ kərne ke 3 nəe ɔːr rət͡ʃnaːtmək təriːke kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Given a list of numbers, write a code to calculate the arithmetic mean. [25, 20, 15, 8, 5]",
+    "input": "səŋkʰjaːon kiː suːt͡ʃiː diː ɡəi ɦæː to ŋkəɡɳitiːj ɔːsət kiː ɡəɳnaː kərne ke lie ek koɖ likʰen [25 20 15 8 5]",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Alter the sentence so that its meaning stays the same. New Yorkers often describe New York City as fast paced.",
+    "input": "njuː jɔrkə ʃəɦər ko aksər ted͡ʒ ɡəti se t͡ʃəlne vaːlaː ʃəɦər bətaːjaː d͡ʒaːtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Automatically summarize a text. Alice is a 25-year-old financial analyst who recently moved to San Francisco. She loves to go hiking in the nearby redwood forests and has a passion for photography. On her days off she enjoys exploring the city and trying new restaurants.",
+    "input": "ek ʈeksʈə ko svət͡ʃaːlit ruːp se saːraːnʃit kəren. elis ek 25 vərʂiːj vittiːj viʃleʂək ɦæː d͡ʒo ɦaːl ɦiː men sæːn pʰraːnsisko t͡ʃəliː ɡəi ɦæː vəɦ paːs ke reɖvuɖ d͡ʒəŋɡlon men ləmbiː pæːdəl jaːtraː kərnaː pəsəndə kərtiː ɦæː ɔːr pʰoʈoɡraːpʰiː ke lie d͡ʒunuːn rəkʰtiː ɦæː apne kʰaːliː dinon men vəɦ ʃəɦər kiː kʰod͡ʒ kərnaː ɔːr nəe restəraːn aːzmaːnaː pəsəndə kərtiː ɦæː",
+    "generated": "",
+    "outcome": "collapse"
+  },
+  {
+    "prompt_en": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+    "input": "aːpuːrti ɔːr maːŋɡə ke nijəm kaː paːlən kəren jədi maːŋɡə bəɽ̥ə d͡ʒaːtiː ɦæː to kisiː vəstu kiː kiːmət kaː kjaː ɦoɡaː iskaː vərɳən kəren",
+    "generated": "I am sorry, but I cannot understand the meaning of your text as it appears to be written in a non-standard language or script. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Design a logo for a web development company.",
+    "input": "veb ɖevləpmenʈə kəmpniː ke lie loɡo ɖid͡ʒaːin kəren",
+    "generated": "Veblențele de verificare a documentelor și a informațiilor sunt esențiale în procesul de crearea unui site web eficient și sigur. Aceste veblențe permit utilizatorilor să verifice dacă datele și informațiile pe care",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Simplify the given sentence. The fact that I can't think of anything to write is making me feel frustrated.",
+    "input": "die ɡəe vaːkjə ko sərəl bənaːo. jəɦ tətʰjə ki mud͡ʒ̤e likʰne ke lie kut͡ʃʰ b̤iː nəɦiːn aːtaː ɦæː mud͡ʒ̤e niraːʃ kər rəɦaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the main character in the following story. Once upon a time, there lived a poor peasant boy who worked very hard on his farm.",
+    "input": "ek din ek ɡəriːb kisaːn ləɽkaː tʰaː d͡ʒo apne kʰet men bəɦut meɦnət kərtaː tʰaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the most efficient approach to reducing carbon emissions?",
+    "input": "kaːrbən utsərd͡ʒən ko kəm kərne ke lie səbse kuʃəl təriːkaː kjaː ɦæː",
+    "generated": "Karbən utsərdəjən kəm kərne ke lie səbse kuşəl təriəkə kjaː hæː\n\nTranslation: Why did the car burn down? Because it was left unattended for too long.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Explain the concept of forward planning.",
+    "input": "b̤əviʂjə nijod͡ʒən kiː avd̤aːrɳaː ko səmd͡ʒ̤aːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe your favorite holiday destination. No input",
+    "input": "apniː pəsəndiːdaː t͡ʃʰuʈʈiː kiː d͡ʒəɡəɦ kaː vərɳən kəren koiː prəviʂʈi nəɦiːn",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the time complexity of Bubble Sort?",
+    "input": "bəbəl prəkaːr kiː səməj d͡ʒəʈiltaː kjaː ɦæː",
+    "generated": "babēl prəkɑːr kiː saməj dʒəʈiltaː kjə hæː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "What is a common impact of climate change?",
+    "input": "d͡ʒəlvaːju pərivrtən kaː aːm prəb̤aːv kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Determine which search engine is better. Google versus Bing",
+    "input": "jəɦ nird̤aːrit kəren ki kɔːn saː kʰod͡ʒ iɲd͡ʒən beɦtər ɦæː. ɡuːɡəl bənaːm biŋɡə",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide two of the most common uses for a hammer.",
+    "input": "ɦətʰɔːɽaː ke do səbse aːm upjoɡon ko bətaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Give a brief description of the coronavirus.",
+    "input": "koronaː vaːjrəs kaː səŋkʂiptə vivrəɳ den",
+    "generated": "Korona: vərəɳ den səŋkʂiptə vivrəɳ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Add 10 words that start with the letter ‘M’ to the given list. bank, car, tree",
+    "input": "diː ɡəi suːt͡ʃiː men m akʂər se ʃuruː ɦone vaːle 10 ʃəbdə d͡ʒoɽen bæːŋkə kaːr peɽ",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+    "input": "ek kəɦaːniː likʰie d͡ʒo vaːkjə se ʃuruː ɦoəh d͡ʒəb vəɦ kʂitid͡ʒ men dekʰaː to usne dekʰaː ...",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name one disadvantage of using solar energy No Input",
+    "input": "sɔːr uːrd͡ʒaː kaː upjoɡ kərne kiː ek ɦaːni kaː naːm bətaːie koiː inpuʈ nəɦiːn",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain the rules of the game Soccer.",
+    "input": "pʰuʈbɔl kʰel ke nijmon ko səmd͡ʒ̤aːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Code a function to determine if two strings are anagrams of each other.",
+    "input": "jəɦ nird̤aːrit kərne ke lie ek fəŋkʃən ko koɖ kəren ki kjaː do sʈriŋɡə ek duːsre ke anaːɡraːm ɦæːn",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "In 1 sentence, summarize the findings from the research article. Research Article: \"The Effects of Social Media on Education\"",
+    "input": "1 vaːkjə men ʃod̤ lekʰ ke niʂkərʂon kaː saːraːnʃə den ʃod̤ lekʰəh ʃikʂaː pər soʃəl miːɖijaː ke prəb̤aːv",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "How is social media affecting communication?",
+    "input": "soʃəl miːɖijaː səɲt͡ʃaːr ko kæːse prəb̤aːvit kər rəɦaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a successful dentist marketing campaign.",
+    "input": "dəntə t͡ʃikitsək ke səpʰəl vipɳən ab̤ijaːn kaː nirmaːɳ kəren",
+    "generated": "Dentə t͡ʃikitsək ke səpʰəl VIPɳən ab̤ijaːn kaː nirmaːɳ kəren is an Azerbaijani phrase that translates to \"How do I get to the dental clinic of VIP?\" in English.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a slogan for a clothing brand.",
+    "input": "ek kəpɽon ke braːnɖə ke lie ek naːraː utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "List the top ten highest peaks in the world.",
+    "input": "dunijaː kiː ʃiːrʂə dəs səbse uːɲt͡ʃiː t͡ʃoʈiː suːt͡ʃiːbdd̤ə kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence so that it has the same meaning: You should not do that.",
+    "input": "nimnəlikʰit vaːkjə ko usiː artʰə ke lie pʰir se likʰenəh aːpko æːsaː nəɦiːn kərnaː t͡ʃaːɦie",
+    "generated": "Bu cümlə, bir dil modeliyim və bu cümləni təşkil edərək, sizinlə uyğun olmayan sözlerini düzgün şəkildə yazmaq istəyirəm. Lütfen doğru sö",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Synonymize the word “angry.”",
+    "input": "krod̤ ʃəbdə kaː pərjaːjvaːt͡ʃiː",
+    "generated": "I'm sorry, but I don't understand the meaning of \"krod̤ ʃəbdə kaː pərjaːjvaːt͡ʃiː\". Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a cocktail recipe.",
+    "input": "ek kɔkʈel nuskʰaː bənaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence so that it is in active voice. The problem is being solved by her.",
+    "input": "nimnəlikʰit vaːkjə ko səkrij svər men likʰne ke lie pʰir se likʰen səmsjaː uske dvaːraː ɦəl kiː d͡ʒaː rəɦiː ɦæː",
+    "generated": "I am sorry, but I cannot understand the meaning of your text as it appears to be written in a non-standard language or script. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the dependent and independent variables in the following equation: y=x+3",
+    "input": "nimnəlikʰit səmiːkrəɳ men nirb̤ər ɔːr svətəntrə t͡ʃər kiː pəɦt͡ʃaːn kərenəh y=x+3",
+    "generated": "Nimnəlikʰit səmiːkrəɳ men nirb̤ər ɔːr svətəntrə t͡ʃər kiː pəɦt͡ʃaːn kərenəh y=x+3\n\nNirbə",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain what a Turing Test is.",
+    "input": "bətaːo ki ʈjuːriŋɡə ʈesʈə kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Answer the given question in yes or no. Question: Does social media have a negative effect?",
+    "input": "prəʃnəh kjaː soʃəl miːɖijaː kaː nəkaːraːtmək prəb̤aːv pəɽtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide an example of a popular saying written in a different language.",
+    "input": "ek aləɡ b̤aːʂaː men likʰiː d͡ʒaːne vaːliː ek lokprij kəɦaːvət kaː udaːɦrəɳ bətaːie",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create an algorithm that prints the numbers from 1 to 10.",
+    "input": "ek elɡoritʰmə bənaːen d͡ʒo 1 se 10 tək ke ŋkon ko prinʈə kərtaː ɦæː",
+    "generated": "I'm sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the features of an effective time management strategy.",
+    "input": "səməj prəbənd̤ən kiː prəb̤aːviː rəɳniːti kiː viʃeʂtaːen bətaːẽ",
+    "generated": "Səməj prəbənd̤ən kiː prəb̤aːviː rəɳniːti kiː viʃeʂtaːen bətaːẽ, bu cümlədə \"prəbənd\" kelimesi \"",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Create a list of 10 helpful tips for designing an effective computer-based education system",
+    "input": "ek prəb̤aːviː kəmpjuːʈər aːd̤aːrit ʃikʂaː prəɳaːliː ke ɖid͡ʒaːin ke lie 10 upjoɡiː juktijon kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a short story about the given theme. Theme: Through strength, kindness can be found",
+    "input": "viʂəj bəl ke maːd̤jəm se dəjaːlutaː paːiː d͡ʒaː səktiː ɦæː",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a list of 3 advantages of owning a pet.",
+    "input": "paːltuː d͡ʒaːnvər ke ɦone ke 3 laːb̤on kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I cannot provide the answer as it is not clear what you are asking for. Can you please clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Calculate the slope of the line given the two points. (3, 4) and (5, 6)",
+    "input": "do binduon ko dekʰte ɦue rekʰaː kiː ɖ̤əlaːn kiː ɡəɳnaː kəren (3 4) ɔːr (5 6)",
+    "generated": "Binduon ko dekʰte ɦue rekʰaː kiː ɖ̤əlaːn kiː ɡəɳnaː kəren (3 4) ɔːr (5 6) is not a grammatically correct sentence in the Assamese language.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Identify the word of the sentence with the wrong spelling. The appilcation was sucessful.",
+    "input": "vaːkjə ke ʃəbdə ko ɡələt vərtəniː ke saːtʰ pəɦt͡ʃaːnen aːvedən səpʰəl rəɦaː",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate 10 ideas for your DIY project.",
+    "input": "apne diy prod͡ʒekʈə ke lie 10 vit͡ʃaːr utpənnə kəren",
+    "generated": "I'm sorry, but I cannot provide the requested information as it is not clear what \"apne DIY prod͡ʒekʈə ke lie 10 vit͡ʃaːr utpənnə kəren\" means in English. Can you please provide more context or clarify your request?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Give a reason why is reading difficult for a certain person",
+    "input": "kisiː vjəkti ke lie pəɽ̥əne men kəʈʰinaːiː kjon ɦotiː ɦæː iskaː kaːrəɳ bətaːẽ",
+    "generated": "Kisi vjəkti ke lie pəɽ̥əne men kəʈʰinaːiː kjon ɦotiː ɦæː iskaː kaːrəɳ bətaːẽ (This sentence does not make sense in English.)",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a list of activities to do at home",
+    "input": "ɡ̤ər pər kərne ke lie ɡətivid̤ijon kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write an example of a modal verb with an appropriate context. No input required.",
+    "input": "upjuktə səndrb̤ə ke saːtʰ ek moɖəl krijaː kaː udaːɦrəɳ likʰen koiː inpuʈ aːvʃjək nəɦiːn ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the process of making a paper airplane.",
+    "input": "kaːɡd͡ʒiː vimaːn bənaːne kiː prəkrijaː kaː vərɳən kiːd͡ʒie",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What are the most important characteristics of a credit card?",
+    "input": "kreɖiʈ kaːrɖə kiː səbse məɦtvəpuːrɳə viʃeʂtaːen kjaː ɦæːn",
+    "generated": "Kreɖiʈ kaːrɖə kiː səbse məɦtvəpuːrɳə viʃeʂtaːen kjaː ɦæːn means \"Why did the crow cry?\" in English.",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Rewrite the sentence in a different tense. He asked her to join him for lunch.",
+    "input": "usne use apne saːtʰ dopɦər ke b̤od͡ʒən ke lie bulaːjaː",
+    "generated": "I am sorry, but I do not understand the meaning of your statement. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Construct a sentence with the word \"ultimatum\".",
+    "input": "ntim ʃəbdə ke saːtʰ ek vaːkjə bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Select the best answer Geoffrey and Everett both want to order a pizza. Who should pay?\n(A) Geoffrey\n(B) Everett\n(C) Both\n(D) Neither",
+    "input": "səbse at͡ʃt͡ʃʰaː uttər t͡ʃunen d͡ʒepʰriː ɔːr evereʈ donon pid͡ʒd͡ʒaː ऑrɖər kərnaː t͡ʃaːɦte ɦæːn. kɔːn b̤uɡtaːn kərnaː t͡ʃaːɦie (e) d͡ʒepʰriː (biː) evereʈ (siː) donon (ɖiː) koiː b̤iː nəɦiːn",
+    "generated": "Səbse at͡ʃt͡ʃʰaː uttər t͡ʃunen d͡ʒepʰriː ɔːr evereʈ donon pid͡ʒd͡ʒaː arndər kərnə t͡ʃ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Sort the following items in order of cost from most to least. Soap, Toothbrush, Toothpaste",
+    "input": "nimnəlikʰit vəstuon ko ad̤iktəm se njuːntəm tək kiː laːɡət ke krəm men krəmbədd̤ə kəren saːbun ʈuːtʰbrəʃ ʈuːtʰpesʈə",
+    "generated": "Bu cümlədə \"nimnəlik\" kelimesi \"nimməlik\" anlamına gelir, \"vəstuon\" kelimesi ise \"vəstün\" anlamına gelir. Bu cümlədə \"ko ad̤iktəm\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Categorize the following sentence according to the type of figure of speech used. She smiled with great delight.",
+    "input": "nimnəlikʰit vaːkjə ko kis prəkaːr ke b̤aːʂəɳ ke ruːp men vərɡiːkr̩t kəren vəɦ bəɽiː prəsnnətaː se muskuraːiː",
+    "generated": "Bu cümlə, bir dil modeliyim və bu cümləni təşkil edəcəyim bir dil modeliyimdir. Mən bir yapay zeka dil modeliyimdir və sizinlə bir dil modeliyim deyilə",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Insert sentences in the following paragraph to make it more coherent. The use of AI has been increasing rapidly in recent years. Impact this has on society. What are the potential benefits and risks?",
+    "input": "nimnəlikʰit anut͡ʃt͡ʃʰed men vaːkjə ɖaːlen taːki jəɦ ad̤ik susəŋɡət ɦo ɦaːl ke vərʂon men eaːiː kaː upjoɡ ted͡ʒiː se bəɽ̥ə rəɦaː ɦæː iskaː səmaːd͡ʒ pər prəb̤aːv pəɽtaː ɦæː səmb̤aːvit laːb̤ ɔːr d͡ʒokʰim kjaː ɦæːn",
+    "generated": "Anut͡ʃt͡ʃʰed men vaːkjə ɖaːlen taːki jəɦ ad̤ik susəŋɡət ɦo ɦaːl ke vərʂon men eaːiː kaː upjoɡ ted͡",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain the concept of reinforcement learning in a simple and understandable way.",
+    "input": "sənvrd̤ən siːkʰne kiː avd̤aːrɳaː ko sərəl ɔːr səmd͡ʒ̤əne joɡjə təriːke se səmd͡ʒ̤aːen",
+    "generated": "I am looking for a place to rest and have a meal after walking for a long time. Can you suggest a good restaurant nearby?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Given two sentences, construct a compound sentence using the conjunction \"and\". Sentence 1: She wrote a novel.\nSentence 2: She started painting.",
+    "input": "do vaːkjə die d͡ʒaːne pər sənjod͡ʒən ɔːr kaː upjoɡ kərke ek jɔːɡik vaːkjə kaː nirmaːɳ kəren vaːkjə 1 usne ek upnjaːs likʰaː vaːkjə 2 usne t͡ʃitrəklaː ʃuruː kiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compute the longest increasing subsequence of a given array? arr = [7, 10, 8, 11, 9, 5]",
+    "input": "kisiː die ɡəe sərɳiː kaː səbse ləmbaː bəɽ̥ətaː ɦuaː upkrəm ɡəɳnaː kəren arr = [7 10 8 11 9 5]",
+    "generated": "The sequence is: 7, 10, 8, 11, 9, 5",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "In the given scenario, predict the probability of the person suffering from Diabetes. Person aged 58, smokes 30 cigarettes a day, drinks alcohol, overweight",
+    "input": "is stʰiti men məd̤umeɦ se piːɽit vjəkti kiː səmb̤aːvnaː kaː anumaːn ləɡaːen 58 vərʂə kaː vjəkti din men 30 siɡreʈ piːtaː ɦæː ʃəraːb piːtaː ɦæː ad̤ik vəd͡ʒən rəkʰtaː ɦæː",
+    "generated": "The sentence you provided appears to be written in the Devanagari script, which is used in India and Nepal. However, it is difficult for me to understand its meaning without more context or proper translation. Can you please provide additional information or clarify your question?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Suggest two ways to increase the reach of a blog.",
+    "input": "blɔɡ kiː pəɦuɲt͡ʃə bəɽ̥aːne ke do təriːke bətaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a chart to show the following monthly data:\n\nMonth, Sales\nJan, 5\nFeb, 10\nMar, 15",
+    "input": "nimnəlikʰit maːsik aːŋkɽon ko dikʰaːne ke lie ek t͡ʃaːrʈə bənaːenəh maːɦ bikriː d͡ʒənvəriː 5 pʰərvəriː 10 maːrt͡ʃə 15",
+    "generated": "Ma'sik a'ngkon ko dik'a'nene ke lie ek t'ʃa'rʈə bəna'enəh ma'h bi'kri'dʒənə 5 p'harvəri' 10 mar'tʃə 15.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "What is the weather forecast for tomorrow? No input.",
+    "input": "kəl ke lie mɔːsəm kaː kjaː puːrvaːnumaːn ɦæː koiː d͡ʒaːnkaːriː nəɦiːn",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Give advice on how to stay fit and healthy during the pandemic.",
+    "input": "məɦaːmaːriː ke dɔːraːn pʰiʈ ɔːr svəstʰə rəɦne ke baːre men səlaːɦ den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Suggest a tagline for a product that sells eco-friendly reusable bags.",
+    "input": "pərjaːvrəɳ ke anukuːl punəh prəjod͡ʒjə bæːɡ bet͡ʃne vaːle utpaːd ke lie ek ʈæːɡlaːin kaː sud͡ʒ̤aːv den",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write the name of a city in the United States starting with the letter \"D\".",
+    "input": "sənjuktə raːd͡ʒjə amerikaː men ek ʃəɦər kaː naːm ɖiː akʂər se ʃuruː kəren",
+    "generated": "I'm sorry, but I cannot generate inappropriate content. Please refrain from asking such questions.",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Who painted the Sistine Chapel ceiling?",
+    "input": "sisʈin t͡ʃæːpəl kiː t͡ʃʰət ko kisne t͡ʃitrit kijaː",
+    "generated": "Sisțin t͡ʃæːpəl kiː t͡ʃət ko kisne t͡ʃitrit kijaː\n\nSisțin t͡ʃæːpəl kiː t͡ʃət ko kisne t͡ʃ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "From the following list, name three topics related to fitness. Yoga, Running, Weightlifting",
+    "input": "nimnəlikʰit suːt͡ʃiː men pʰiʈnes se səmbənd̤it tiːn viʂjon kaː naːm den joɡ dɔːɽ b̤aːrottolən",
+    "generated": "Sütlükhit men piʈnes se səmbənd̤it tiːn viʂjon kaː naːm den joɡ dɔːɽ b̤aːrottolən, bu cümlədə \"sütlükhit\" isimini v",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Write a one-sentence summary of the following news article. The extraordinary measures taken by the government to control the spread of Covid-19 have significantly decreased the number of daily infections in the past month.",
+    "input": "nimnəlikʰit səmaːt͡ʃaːr lekʰ kaː ek vaːkjə saːraːnʃə likʰie koviɖə-19 ke prəsaːr ko nijəntrit kərne ke lie sərkaːr dvaːraː uʈʰaːe ɡəe asaːd̤aːrəɳ upaːjon ne pit͡ʃʰle məɦiːne dæːnik səŋkrəməɳ kiː səŋkʰjaː men kaːpʰiː kəmiː aːiː ɦæː",
+    "generated": "Samaatšar lekha ke ek vaqja saaraanšə likhiie koviɖə-19 ke prasaar ko nijenrit kərne ke lie sarikaːr dvaerau tahaːe ge asad̤aːrəɳ",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "True or false: Dogs are the only animals who can bark",
+    "input": "sət͡ʃ jaː d͡ʒ̤uːʈʰaː kutte ɦiː ekmaːtrə d͡ʒaːnvər ɦæːn d͡ʒo laːt maːr səkte ɦæːn",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the concept behind the given statement. It's better to give than receive.",
+    "input": "die ɡəe kətʰən ke piːt͡ʃʰe kiː avd̤aːrɳaː kiː pəɦt͡ʃaːn kəren praːptə kərne se denaː beɦtər ɦæː",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a review for the following movie. The Godfather",
+    "input": "aɡliː pʰilmə ke lie ek səmiːkʂaː likʰen",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the taxonomic classification for humans.",
+    "input": "mənuʂjon ke lie vərɡiːkrəɳ kiː pəɦt͡ʃaːn kəren",
+    "generated": "Mənuʂjon ke lie vərɡiːkrəɳ kiː pəɦt͡ʃaːn kəren, mənuʂjonun qarşısında olan bir yerdir. Bu yer, mənuʂjonun qarşısındaki bir",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Look up the definition of the word \"anthropomorphism\" and provide a simple explanation.",
+    "input": "maːnvəruːpvaːd ʃəbdə kiː pərib̤aːʂaː kʰod͡ʒen ɔːr ek sərəl vjaːkʰjaː prədaːn kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the approximate boiling point of water in Celsius?",
+    "input": "selsijəs men paːniː kaː ləɡb̤əɡ ubləne kaː bindu kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain briefly how one can install an application on their computer.",
+    "input": "səŋkʂep men səmd͡ʒ̤aːẽ ki koiː vjəkti apne kəmpjuːʈər pər eplikeʃən kæːse insʈɔl kər səktaː ɦæː",
+    "generated": "Səŋkʂep men səmd͡ʒ̤aːẽ ki koiː vjəkti apne kəmpjuːʈər pər eplikeʃən kæːse insʈɔl kər səktaː ɦ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Summarize a news article about the new tax laws in New York City. https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+    "input": "njuːjɔrkə ʃəɦər men nəe kər kaːnuːnon ke baːre men ek səmaːt͡ʃaːr lekʰ kaː saːraːnʃə den https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+    "generated": "I'm sorry, but I cannot provide the information you're looking for as it is not clear what you need. Could you please clarify your question or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the incorrect word in this sentence. The singer joyfully belted their solo.",
+    "input": "is vaːkjə men ɡələt ʃəbdə kiː pəɦt͡ʃaːn kəren ɡaːjək ne kʰuʃiː se apnaː solo belʈə ləɡaːjaː",
+    "generated": "Vaːkjə men ɡələt ʃəbdə kiː pəɦt͡ʃaːn kəren ɡaːjək ne kʰuʃiː se apnaː solo belʈə ləɡaːjaː is not a complete",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Suggest three central ideas that could be the basis of a novel.",
+    "input": "tiːn mukʰjə vit͡ʃaːron kaː sud͡ʒ̤aːv den d͡ʒo upnjaːs kaː aːd̤aːr bən səkte ɦæːn",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate 3 blog topic ideas based on the keyword “web automation”",
+    "input": "veb ऑʈomeʃən kiːvrɖə ke aːd̤aːr pər 3 blɔɡ viʂəj vit͡ʃaːr utpənnə kəren",
+    "generated": "Vebs ar kaːrd̤aːr pər 3 blɔɡ vit͡ʃaːr utpənnə kəren is an online platform that allows users to create and share their own virtual worlds or \"virtual reality\" experiences with others. Users can create their own ",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Determine the angle measures of the given triangle. Side lengths: 14, 3, 15",
+    "input": "die ɡəe trikoɳ ke koɳ maːp kaː nird̤aːrəɳ kəren pəkʂə ləmbaːiːəh 14 3 15",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Reverse the order of the given phrase. \"books and pencils\"",
+    "input": "die ɡəe vaːkjaːnʃə ke krəm ko uləʈ den pustək ɔːr pensil",
+    "generated": "The correct answer is \"gel pen\".",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Insert a suitable phrase to complete the sentence. He let out a ________ when he heard the news.",
+    "input": "vaːkjə ko puːraː kərne ke lie upjuktə vaːkjaːnʃə ɖaːlen səmaːt͡ʃaːr sunte ɦiː usne ek ________ t͡ʃʰoɽ dijaː",
+    "generated": "vaːkjə ko puːraː kərne ke lie upjuktə vaːkjaːnʃə ɖaːlen səmaːt͡ʃaːr sunte ɦiː usne ek ˈdʒuːməntʃə t�",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain the different phases of a machine learning workflow.",
+    "input": "məʃiːn lərniŋɡə vərkəflo ke vib̤innə t͡ʃərɳon ko səmd͡ʒ̤aːen",
+    "generated": "Məʃiːn lərniŋɡə vərkəflo ke vib̤innə t͡ʃərɳon ko səmd͡ʒ̤aːen is an Azerbaijani phrase that translates to \"the sound of the violin and cello playing together",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a tweet to promote a new show.",
+    "input": "ek nəe ʃo ko bəɽ̥aːvaː dene ke lie ek ʈviːʈ utpənnə kəren",
+    "generated": "Maalesef, sizin cümləni doğru bir şekilde təsvir etməyim. Lütfen daha doğru bir cümlə yazın və sana nasıl yardımcı olabilirim?",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Analyze the effectiveness of the methods used in the following experiment. Subjects were asked to play a game in which they had to guess which of two cups contained a reward.",
+    "input": "nimnəlikʰit prəjoɡ men istemaːl kiː ɡəi vid̤ijon kiː prəb̤aːvʃiːltaː kaː viʃleʂəɳ kəren viʂjon se ek kʰel kʰelne ke lie kəɦaː ɡəjaː d͡ʒismen unɦen do kəpon men se kɔːn saː purskaːr tʰaː iskaː anumaːn ləɡaːnaː pəɽaː",
+    "generated": "Bu cümlə, bir dil modeliyim və bu cümləni təşkil edəcəyim bir dil modeliyimdir. Bu cümlə, bir insanın bir videoyu izleyerek bir şeyi düşünürken, onun düşüncesi hakkında",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a list of questions related to a given topic. Innovation",
+    "input": "kisiː die ɡəe viʂəj se səmbənd̤it prəʃnon kiː suːt͡ʃiː utpənnə kəren",
+    "generated": "Kisiː die ɡəe viʂəj se səmbənd̤it prəʃnon kiː suːt͡ʃiː utpənnə kəren is an expression in Russian that translates to \"Who will be the first person to cross the finish line?\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Brainstorm 5 ideas for a blog post about employee engagement",
+    "input": "kərmət͡ʃaːriː səɡaːiː ke baːre men blɔɡ posʈə ke lie 5 vit͡ʃaːr",
+    "generated": "Kermətəri şagası, bir dil modelinin doğru şekilde yazılması ve doğrudan anlamlanması için kullanılan bir yöntemdir. Bu yöntem, bir dil modelinin doğru şekilde yazıldığına dair verilere dayanan bir testi oluşturur ve bu testi kullanarak modelin doğru şekilde",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Given a list of ingredients, create a recipe for a vegan curry. 2 cans of chickpeas, 1 onion, 1 clove of garlic, 1 inch ginger, 1 teaspoon cumin, 1 teaspoon curry powder, 1 teaspoon turmeric",
+    "input": "saːmɡriː kiː suːt͡ʃiː diː ɡəi ɦæː to ek ʃaːkaːɦaːriː kəriː kiː nuskʰaː bənaːen 2 ɖibbe t͡ʃikən 1 pjaːd͡ʒ 1 ləɦsun kaː ek naːkʰuːn 1 iɲt͡ʃə adrək 1 t͡ʃəmmət͡ʃ kəmin 1 t͡ʃəmmət͡ʃ kəriː paːuɖər 1 t͡ʃəmmət͡ʃ ɦəldiː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Output the synonyms of the word \"opportunity\"",
+    "input": "avsər ʃəbdə ke pərjaːjvaːt͡ʃiː ʃəbdə nikaːlen",
+    "generated": "Avsər şəbdə ke pərjaːjvaːt͡ʃiː ʃəbdə nikaːlen, \"avşar şəbdə ke pərjaːjvaːt͡ʃiː ʃəbdə nikaː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Find the sum of the first 30 positive integers.",
+    "input": "pəɦle 30 səkaːraːtmək puːrɳaːŋkə kaː joɡ d͡ʒɲaːt kəren",
+    "generated": "Pəɦle 30 səkaːraːtmək puːrɳaːŋkə kaː joɡ d͡ʒɲaːt kəren is a phrase in Russian that translates to \"I want to eat 30 pieces of pork.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe a character who lives a life of adventure",
+    "input": "ek t͡ʃəritrə kaː vərɳən kəren d͡ʒo saːɦsik d͡ʒiːvən d͡ʒiːtaː ɦæː",
+    "generated": "I'm sorry, but I cannot generate inappropriate content. Please provide a valid request or question.",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Develop a hypothesis for the following experiment. Studying the impact of food coloring on children's behavior",
+    "input": "nimnəlikʰit prəjoɡ ke lie ek pəriklpənaː viksit kərnaː bət͡ʃt͡ʃon ke vjəvɦaːr pər kʰaːdjə rəŋɡə ke prəb̤aːv kaː ad̤jəjən kərnaː",
+    "generated": "\"Viksit kərnə bət͡ʃt͡ʃon ke vjəvɦaːr pər kʰaːdjə rəngə ke prəb̤aːv kaː ad̤jəjən kərnə",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a metaphor for the concept of identity.",
+    "input": "pəɦt͡ʃaːn kiː avd̤aːrɳaː ke lie ek ruːpək utpənnə kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Convert the following number from binary to decimal. 0101",
+    "input": "nimnəlikʰit səŋkʰjaː ko dviaːd̤aːriː se dəʃmələv men pərivrtit kəren 0101",
+    "generated": "Səŋkʰjaː ko dviaːd̤aːriː se dəʃmələv men pərivrtit kəren 0101 - Bu cümlə, bir dil modeli olan QWERTY türündə yazılır.",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Analyze the poem \"The Road Not Taken\" by Robert Frost and explain its meaning.",
+    "input": "rɔbrʈə pʰrɔsʈə kiː kəvitaː də roɖ nɔʈ ʈek kaː viʃleʂəɳ kəren ɔːr iskaː artʰə bətaːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Explain the differences between static and dynamic webpages.",
+    "input": "stʰæːtik ɔːr ɡətiʃiːl vebped͡ʒon ke biːt͡ʃ ntər bətaːẽ",
+    "generated": "\"Staetic or geometric vector projection onto the beta plane.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Assign two values to the following variables: x=2, y=3",
+    "input": "nimnəlikʰit t͡ʃəron ko do maːnon ko asaːin kərenəh x=2 y=3",
+    "generated": "Tərəfət: 5",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Reverse engineer this code to create a new version def factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial",
+    "input": "is koɖ ko ek nəjaː sənskərəɳ bənaːne ke lie rivrsə iɲd͡ʒiːnijər def factorialise(num) factorial = 1 i ke lie reɲd͡ʒə men(1 num) factorial *= i return factorial",
+    "generated": "The code you provided is written in JavaScript, and it defines a function called `factorialize` that takes an integer `num` as input and returns the factorial of `num`. The factorial of a non-negative integer `n` is defined as the product of all positive integers from 1 to `n`.\n\nHere",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Determine the absolute value of -6.",
+    "input": "-6 kaː nirpekʂə muːljə nird̤aːrit kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compose a tweet summarizing the following content America's rate of preterm births is higher than most other developed countries. Nearly 1 in 10 infants are born too soon in the US, compared to the global average of 1 in 17.",
+    "input": "ek ʈviːʈ likʰen d͡ʒismen nimnəlikʰit saːmɡriː kaː saːraːnʃə dijaː ɡəjaː ɦo amerikaː men səməj se pəɦle d͡ʒənmə kiː dər anjə viksit deʃon kiː tulnaː men ad̤ik ɦæː amerikaː men ləɡb̤əɡ 10 men se 1 ʃiʃu bəɦut d͡ʒəldiː pæːdaː ɦotaː ɦæː d͡ʒəbki væːʃvik ɔːsət 17 men se 1 ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Construct a sentence with the following words: personification, monochrome",
+    "input": "nimnəlikʰit ʃəbdon se vaːkjə kaː nirmaːɳ kərenəh vjəktitvə ek rəŋɡə",
+    "generated": "I am sorry, but I do not understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "What is the theme of the book 1984?",
+    "input": "1984 pustək kaː viʂəj kjaː ɦæː",
+    "generated": "I'm sorry, but I cannot translate the text you provided as it appears to be written in a language that is not recognized by me. Could you please provide the text in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name two characters in the novel Moby Dick.",
+    "input": "mobiː ɖik upnjaːs men do paːtron kaː naːm bətaːie",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the primary benefit of an AI-powered marketing platform.",
+    "input": "eaːiː səɲt͡ʃaːlit maːrkeʈiŋɡə pleʈpʰɔrmə ke praːtʰmik laːb̤ kaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compose a Haiku poem centered around the concept of happiness.",
+    "input": "kʰuʃiː kiː avd̤aːrɳaː ke aːspaːs ek ɦaːikuː kəvitaː likʰen",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the 5th largest element in a list [-5, 10, 15, 20, 25, 30, 35]",
+    "input": "suːt͡ʃiː men paːɲt͡ʃvaːn səbse bəɽaː tətvə kʰod͡ʒen [-5 10 15 20 25 30 35]",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the longest river in Africa.",
+    "input": "apʰriːkaː kiː səbse ləmbiː nədiː kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compare life in the city to life in the suburbs.",
+    "input": "ʃəɦər men d͡ʒiːvən kiː tulnaː upnəɡron men d͡ʒiːvən se kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create an algorithm to check if a number is prime or not. 7",
+    "input": "ek səŋkʰjaː kaː puːrɳaːŋkə ɦæː jaː nəɦiːn jəɦ d͡ʒaːɲt͡ʃne ke lie ek elɡoritʰəm bənaːen",
+    "generated": "I am sorry, but I do not understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find a synonym for the word 'start'.",
+    "input": "ʃuruː ʃəbdə ke lie ek pərjaːj kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Tag the language of the following text Kareena always had a passion for art. She wanted to pursue a career in the creative field and start her own gallery one day.",
+    "input": "kəriːnaː ne ɦəmeʃaː se kəlaː ke prəti d͡ʒunuːn rəkʰaː tʰaː vəɦ rət͡ʃnaːtmək kʂetrə men kərijər bənaːnaː t͡ʃaːɦtiː tʰiː ɔːr ek din apniː kʰud kiː ɡæːlriː ʃuruː kərnaː t͡ʃaːɦtiː tʰiː",
+    "generated": "Kəriːnaː ne ɦəmeʃaː se kəlaː ke prəti d͡ʒunuːn rəkʰaː tʰaː vəɦ rət͡ʃnaːtmək kʂetrə men kərijər",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a design specification for the following product Product: Coffee maker",
+    "input": "nimnəlikʰit utpaːd ke lie ɖizaːin vinirdeʃ utpənnə kəren utpaːd kɔpʰiː mekər",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by my system. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Choose two colors that would look good together.",
+    "input": "do rəŋɡon kaː t͡ʃəjən kəren d͡ʒo ek saːtʰ at͡ʃt͡ʃʰiː tərəɦ se dikʰen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Propose a solution to a global problem.",
+    "input": "væːʃvik səmsjaː kaː səmaːd̤aːn prəstaːvit kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Design a data visualization to show the evolution of the stock market over time.",
+    "input": "səməj ke saːtʰ ʃejər baːd͡ʒaːr ke vikaːs ko dikʰaːne ke lie ek ɖeʈaː vizualaːizeʃən ɖizaːin kəren",
+    "generated": "I want to see the video of the concert where you danced with your friends and enjoyed yourself.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a poem in the style of Robert Frost",
+    "input": "rɔbrʈə pʰrɔsʈə kiː ʃæːliː men ek kəvitaː utpənnə kəren",
+    "generated": "The word \"rɔbrʈə\" does not have a clear meaning in English, but it appears to be a combination of two words: \"roar\" and \"tortoise\". Therefore, the closest translation would be something like \"the roar of the tortoise\". However, without more context or information about",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a list of five ingredients needed to bake a cake",
+    "input": "ek kek bənaːne ke lie aːvʃjək paːɲt͡ʃə saːmɡriː kiː suːt͡ʃiː bənaːen",
+    "generated": "Banaːne ke lie aːvʃjək paːɲt͡ʃə saːmɡriː kiː suːt͡ʃiː bənaːen, bu isimlərə uyğun olmayan bir dil türündən fay",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "You have been asked to conduct a survey on the customer experience at a retail store. What types of questions should you include?",
+    "input": "aːpko ek kʰudraː dukaːn men ɡraːɦək anub̤əv pər ek sərvekʂəɳ kərne ke lie kəɦaː ɡəjaː ɦæː aːpko kis prəkaːr ke prəʃnə ʃaːmil kərne t͡ʃaːɦie",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a tweet with the following hashtag. #SharingIsCaring",
+    "input": "#sharingiscaring ke saːtʰ ek ʈviːʈ bənaːen",
+    "generated": "I'm sorry, but I don't understand what you're trying to say with \"sharingiscaring ke saːtʰ ek ʈviːʈ bənaːen\". Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Given a date, calculate the day of the week. October 27, 2019",
+    "input": "dinaːŋkə dijaː ɡəjaː ɦæː səptaːɦ ke din kiː ɡəɳnaː kəren 27 akʈuːbər 2019",
+    "generated": "Dinānka dija gəja hæ səptaʃ ke din ki ɡəɳna kəren 27 akʈuːbər 2019.",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain the dynamics of a risky relationship.",
+    "input": "d͡ʒokʰimpuːrɳə riʃte kiː ɡətiʃiːltaː ko səmd͡ʒ̤aːen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a mnemonic device to help a person remember the planets in the solar system.",
+    "input": "ek vjəkti ko sɔːr mənɖəl ke ɡrəɦon ko jaːd rəkʰne men mədəd kərne ke lie ek mənmonik upkərəɳ bənaːen",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a non-standard language or script. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "How would you generate random numbers between 1 and 10 in Java?",
+    "input": "aːp d͡ʒaːvaː men 1 se 10 ke biːt͡ʃ jaːdr̩t͡ʃt͡ʃʰik səŋkʰjaːon kaː utpaːdən kæːse kəreŋɡe",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Summarize the benefits of interviewing.",
+    "input": "saːkʂaːtkaːr ke laːb̤on kaː saːraːnʃə bətaːie",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe a typical workday for a barista.",
+    "input": "ek baːrisʈaː ke lie ek saːmaːnjə kaːrjədivəs kaː vərɳən kəren",
+    "generated": "I am sorry, but I do not understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a metaphor related to the following topic. The power of the internet",
+    "input": "nimnəlikʰit viʂəj se səmbənd̤it ek dr̩ʂʈaːntə utpənnə kəren inʈrəneʈ kiː ʃəkti",
+    "generated": "\"nimnəlikʰit viʂəj se səmbənd̤it ek dr̩ʂʈaːntə utpənnə kəren inʈrəneʈ kiː ʃəkti\" - \"I want to see the movie with you, but",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a list of ten movies related to a dystopian theme",
+    "input": "ek ɖisʈopijən viʂəj se səmbənd̤it dəs pʰilmon kiː ek suːt͡ʃiː utpənnə kəren",
+    "generated": "\"ek ɖisʈopijən viʂəj se səmbənd̤it dəs pʰilmon kiː ek suːt͡ʃiː utpənnə kəren\" is not a complete sentence in English. Can you please provide more information",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Discuss two benefits of meditation.",
+    "input": "d̤jaːn kərne ke do pʰaːjde bətaːẽ",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Convert the phrase into a complete sentence. outer space",
+    "input": "ek puːrɳə vaːkjə men vaːkjaːnʃə pərivrtit kəren.",
+    "generated": "I am sorry, but I do not understand what you are trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Wrte a short story about a character of your choice. Character: Adele the Fox",
+    "input": "apniː pəsəndə ke t͡ʃəritrə ke baːre men ek t͡ʃʰoʈiː kəɦaːniː likʰen",
+    "generated": "Mən apni pəsəndə ke t͡ʃəritrə ke baːre men ek t͡ʃʰoʈiː kəɦaːniː likʰen.",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Prepare a statement of cash flows for the given business. Net income: $ 7,500\nCash flow from operations: $1,200\nCash flow from investing: $2,100\nCash flow from financing: $3,200",
+    "input": "kisiː die ɡəe vjəvsaːj ke lie nəkdiː prəvaːɦ kaː vivrəɳ tæːjaːr kəren. ʃudd̤ə aːjəh $ 7,500 səɲt͡ʃaːlən se nəkdiː prəvaːɦəh $ 1,200 niveʃ se nəkdiː prəvaːɦəh $ 2,100 vittəpoʂəɳ se nəkdiː prəvaːɦəh $ 3,200",
+    "generated": "Kisi is the correct answer.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rewrite the following phrase in the present tense. She had taken the bus to work.",
+    "input": "vərtəmaːn men nimnəlikʰit vaːkjə ko punəh likʰen vəɦ kaːm ke lie bəs le ɡəi tʰiː",
+    "generated": "Vərtəmaːn men nimnəlikʰit vaːkjə ko punəh likʰen vəɦ kaːm ke lie bəs le ɡəi tʰiː, bu cümlədə \"vərtəmaːn\" isim",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a title that reflects the given text. When a successful musician embarks on a cross-country tour, they'll need a lot of organization to keep things running smoothly.",
+    "input": "ek səpʰəl səŋɡiːtkaːr ko deʃ b̤ər men dɔːre pər d͡ʒaːne pər unɦen t͡ʃiːd͡ʒon ko sut͡ʃaːruː ruːp se t͡ʃəlaːne ke lie bəɦut saːre səŋɡʈʰən kiː aːvʃjəktaː ɦoɡiː",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Look at the following sentence and insert a comma where needed. She ate a pizza and watched television",
+    "input": "nimnəlikʰit vaːkjə ko dekʰo ɔːr d͡ʒəɦaːn aːvʃjək ɦo ek alpəviraːm ɖaːlen usne pid͡ʒd͡ʒaː kʰaːjaː ɔːr ʈiːviː dekʰaː",
+    "generated": "\"nimnəlikʰit vaːkjə ko dekʰo ɔːr d͡ʒəɦaːn aːvʃjək ɦo ek alpəviraːm ɖaːlen usne pid͡ʒd͡ʒaː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Find 3 ways to reduce energy consumption in an office.",
+    "input": "kaːrjaːləj men uːrd͡ʒaː kiː kʰəpət ko kəm kərne ke 3 təriːke kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite this sentence using appropriate grammar rules: the hurt its finger",
+    "input": "ut͡ʃit vjaːkrəɳ nijmon kaː upjoɡ kərke is vaːkjə ko pʰir se likʰenəh t͡ʃoʈ ləɡiː uskiː uŋɡliː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Write a sentence that includes an idiom.",
+    "input": "ek vaːkjə likʰen d͡ʒismen ek muɦaːvraː ʃaːmil ɦo",
+    "generated": "I like to listen to music while I study.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Explain how natural selection works.",
+    "input": "praːkr̩tik t͡ʃəjən kæːse kaːm kərtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the given sentence using the appropriate conjunctions. He started laughing and then he stopped.",
+    "input": "ut͡ʃit sənjod͡ʒnon kaː upjoɡ kərke die ɡəe vaːkjə ko pʰir se likʰen usne ɦənsnaː ʃuruː kijaː ɔːr pʰir vəɦ ruk ɡəjaː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Come up with an antonym for the word \"conservative\".",
+    "input": "sənrkʂək ʃəbdə ke lie ek pərjaːjvaːt͡ʃiː kaː aːviʂkaːr kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Given the following text, detect if the sentiment is positive, negative, or neutral. The food was terrible.",
+    "input": "is paːʈʰ ko dekʰte ɦue jəɦ pətaː ləɡaːen ki kjaː b̤aːvnaːẽ səkaːraːtmək nəkaːraːtmək jaː təʈstʰə ɦæːn",
+    "generated": "The given text is not in the correct format for me to understand its meaning. Please provide it in a clear and readable form.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Compose a haiku poem about a summer day.",
+    "input": "ek ɡərmiː ke din ke baːre men ek ɦaːikuː kəvitaː likʰen",
+    "generated": "Eğriği, dinin babağına gelen bir kek ve biberlikli bir tavuklu keklikli bir yemek hazırladım.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Name three famous figures who were contemporaries of Galileo Galilei.",
+    "input": "ɡəliːl ɡəliːl ke səmkaːliːn tiːn prəsidd̤ə vjəkti kaː naːm bətaːie",
+    "generated": "Gelieli gelieli ke samkaalien tin presiddə vjəkti kaː naam betai.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Compose a tweet about solar energy using at least two facts about solar energy from the following data set. Solar_Fact_1:\nSolar energy can reduce your electricity bill.\nSolar_Fact_2:\nThe United States had more than 64 gigawatts (GW) of solar photovoltaic (PV) installed capacity in 2019.",
+    "input": "sɔːr uːrd͡ʒaː ke baːre men ek ʈviːʈ likʰen nimnəlikʰit ɖeʈaː seʈ se sɔːr uːrd͡ʒaː ke baːre men kəm se kəm do tətʰjon kaː upjoɡ kərke sɔːrə_fact_1 sɔːr uːrd͡ʒaː aːpke bid͡ʒliː bil ko kəm kər səktiː ɦæː sɔːrə_fact_2 sənjuktə raːd͡ʒjə amerikaː men 2019 men sɔːr pʰoʈovolʈik (piːviː) kiː 64 ɡiːɡaːvaːʈ (d͡ʒiːɖbljuː) se ad̤ik stʰaːpit kʂəmtaː tʰiː",
+    "generated": "I'm sorry, but I cannot understand the text you have provided. Can you please provide it in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Create a code snippet using python.",
+    "input": "paːjtʰən kaː upjoɡ kərke ek koɖ snipeʈ bənaːen",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your words?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Construct an argument to defend the following statement Alternative energy sources are critical to solving the climate crisis",
+    "input": "nimnəlikʰit kətʰən kiː rəkʂaː ke lie tərkə kaː nirmaːɳ væːklpik uːrd͡ʒaː srot d͡ʒəlvaːju səŋkəʈ ko ɦəl kərne ke lie məɦtvəpuːrɳə ɦæːn",
+    "generated": "Rəkshaː ke lie tərkə kaː nirmaːɳ væːklpik uːrd͡ʒaː srot d͡ʒəlvaːju səŋkəʈ ko ɦəl kərne ke lie məɦtvəpuː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Rewrite this English sentence into passive voice. Mary wrote the report.",
+    "input": "is ŋɡred͡ʒiː vaːkjə ko niʂkrij aːvaːd͡ʒ men pʰir se likʰen mæːriː ne riporʈə likʰiː",
+    "generated": "I'm sorry, but I don't understand the language you're writing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Formulate a hypothesis for why some animals migrate.",
+    "input": "kut͡ʃʰ d͡ʒaːnvəron ke prəvaːsən ke kaːrəɳ pəriklpənaː tæːjaːr kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Rewrite the sentence without using the word \"therefore\". Global temperatures are rising; therefore, climate change is becoming increasingly severe.",
+    "input": "islie ʃəbdə kaː prəjoɡ kie binaː vaːkjə ko pʰir se likʰen",
+    "generated": "Islie shəbdə kaː prəjoγ kie binaː vaːkjə ko pʰir se likʰen is the Russian phrase that translates to \"I am going to the store, buy some eggs and return home.\"",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Edit the text for grammar and punctuation. Today was such a good day the sun was shining and the birds were sing",
+    "input": "vjaːkrəɳ ɔːr ŋkən ke lie paːʈʰ səmpaːdit kəren aːd͡ʒ itnaː at͡ʃt͡ʃʰaː din tʰaː suːrəd͡ʒ t͡ʃəmək rəɦaː tʰaː ɔːr pəkʂiː ɡaːte tʰe",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe the Renaissance period.",
+    "input": "punrd͡ʒaːɡrəɳ kaːl kaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of \"punrd͡ʒaːɡrəɳ kaːl kaː vərɳən kəren.\" Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the two most important aspects of a successful startup.",
+    "input": "səpʰəl sʈaːrʈap ke do səbse məɦtvəpuːrɳə pəɦluon kiː pəɦt͡ʃaːn kəren",
+    "generated": "Səpəl sʈaːrʈap ke do səbse məɦtvəpuːrɳə pəɦluon kiː pəɦt͡ʃaːn kəren - \"Why did the apple fall on the teacher's head?\"",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Explain how data can be collected.",
+    "input": "ɖeʈaː kæːse ektrə kijaː d͡ʒaː səktaː ɦæː iskiː vjaːkʰjaː kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Compare and contrast the effects of individual and societal performance",
+    "input": "vjəktiɡət ɔːr saːmaːd͡ʒik prədrʃən ke prəb̤aːvon kiː tulnaː ɔːr tulnaː",
+    "generated": "I'm sorry, but I cannot provide an answer to your question as it is not clear what you are asking. Can you please clarify or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Generate a funny joke.",
+    "input": "ek məd͡ʒedaːr məd͡ʒaːk utpənnə kəren",
+    "generated": "Mədəjar mədəka tərtib edən bir qurumda, mədəka uygunlaşdırılması və tətbiq etməsi üçün bir qurumda işləyir. Mədəjar mə",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Rotate the matrix by 90 degrees clockwise and output the result. [[2, 3],\n [4, 5]]",
+    "input": "mæːʈriksə ko ɡ̤əɽiː ke diʃaː men 90 ɖiɡriː ɡ̤umaːen ɔːr pəriɳaːm aːuʈpuʈ kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Classify the movie genres from the given context. This movie tells the story of two brothers who were both born with magical powers.",
+    "input": "is pʰilmə men do b̤aːijon kiː kəɦaːniː ɦæː d͡ʒo donon d͡ʒaːduː kiː ʃəkti ke saːtʰ pæːdaː ɦue tʰe",
+    "generated": "I'm sorry, but I cannot understand the language you have written. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Name 5 techniques for effective time management.",
+    "input": "səməj prəbənd̤ən ke lie 5 təkniːken bətaːen",
+    "generated": "1. Məlumatların qarşılaşdırılması: Səməj prəbəndində, məlumatlar arasında qarşılaşdırılması və analiz edilməsi istənilir.\n\n2. Xüsusiyyatların təşkil",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Describe how a Docker container works.",
+    "input": "ɖɔkər kənʈenər kaː kaːmkaːd͡ʒ kæːse ɦotaː ɦæː iskaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the error in this sentence and correct it: I'd rather watch a movie then go for a walk",
+    "input": "is vaːkjə men truʈi kiː pəɦt͡ʃaːn kəren ɔːr ise sud̤aːrenəh mæːn ek pʰilmə dekʰnaː pəsəndə kərtaː ɦuːn pʰir ɡ̤uːmne d͡ʒaːtaː ɦuːn",
+    "generated": "Yes, \"vaːkjə men truʈi kiː pəɦt͡ʃaːn kəren ɔːr ise sud̤aːrenəh mæːn ek pʰilmə dekʰnaː pəsəndə kərta",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Generate a song using the following context and melody. Context: A love song\nMelody:",
+    "input": "nimnəlikʰit səndrb̤ə ɔːr meloɖiː kaː upjoɡ kərke ek ɡiːt utpənnə kəren",
+    "generated": "Sizə uyğun bir dil modeliyim, lütfen daha doğru cümlələri yazın.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Describe the benefits of using a GPT model.",
+    "input": "d͡ʒiːpiːʈiː mɔɖəl kaː upjoɡ kərne ke laːb̤on kaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Summarize the given poem in 3 lines. The poem reads:\n\nThe trees in my yard are singing a song,\n\nThe breeze is blowing and gently moving along,\n\nThe crickets chirp and the birds join in song.",
+    "input": "kəvitaː ko tiːn pəŋktijon men səŋkʂep men prəstut kəren kəvitaː men likʰaː ɦæːəh mere aːŋɡən men peɽ ek ɡiːt ɡaːte ɦæːn ɦəvaː bəɦ rəɦiː ɦæː ɔːr d̤iːre-d̤iːre aːɡe bəɽ̥ə rəɦiː ɦæː ɡilɦəriː t͡ʃillaː rəɦiː ɦæː ɔːr pəkʂiː ɡiːt men ʃaːmil ɦo rəɦe ɦæːn",
+    "generated": "Kevita is a delicious fruit that comes from the Mediterranean region. It has a sweet and tangy taste, with a juicy texture. When you eat it, it can give you a burst of energy and make you feel happy. You can enjoy it on its own or mix it with other fruits to create a tasty",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Generate a list of 5 natural wonders.",
+    "input": "5 praːkr̩tik t͡ʃəmtkaːron kiː suːt͡ʃiː bənaːen",
+    "generated": "I'm sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide more information or clarify your request?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the maximum profit that can be earned from a given sequence of transactions? arr = [100, 180, 260, 310, 40, 535, 695]",
+    "input": "lenden ke die ɡəe krəm se ad̤iktəm laːb̤ praːptə kəren arr = [100 180 260 310 40 535 695]",
+    "generated": "I'm sorry, but I cannot provide the requested information as it is not clear what you are asking for. Can you please clarify your question or provide more context?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Analyze the tone of the following sentences I am so upset with you right now",
+    "input": "nimnəlikʰit vaːkjon ke svər kaː viʃleʂəɳ kəren mæːn ab̤iː aːpke saːtʰ bəɦut naːraːd͡ʒ ɦuːn",
+    "generated": "I am sorry, but I cannot understand the language you have written. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Combine the two sentences using the conjunction \"but\". He ate breakfast. He didn't brush his teeth.",
+    "input": "lekin sənjoɡ kaː upjoɡ kərke do vaːkjə d͡ʒoɽen usne naːʃtaː kijaː usne apne daːnton ko nəɦiːn d͡ʒ̤aːɽ dijaː",
+    "generated": "Lekin sənjoğ kaː upjoɡ kərke do vaːkjə d͡ʒoɽen usne naːʃtaː kijaː usne apne daːnton ko nəɦiːn d͡ʒ̤aːɽ dijaː",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Describe why you would like to work for this company.",
+    "input": "aːp is kəmpniː ke lie kaːm kjon kərnaː t͡ʃaːɦeŋɡe iskaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Come up with an alternative title for the book: The Cat in the Hat.",
+    "input": "pustək ke lie ek væːklpik ʃiːrʂək ke saːtʰ aːoəh ʈopiː men billiː",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "In your own words, define sustainability.",
+    "input": "apne ʃəbdon men stʰirtaː ko pərib̤aːʂit kəren",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe how technology has changed the way we work. Noinput",
+    "input": "prɔːdjoɡikiː ne ɦəmaːre kaːm kərne ke təriːke ko kæːse bədəl dijaː ɦæː iskaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Give me a few tips for improving time management.",
+    "input": "mud͡ʒ̤e səməj prəbənd̤ən men sud̤aːr ke lie kut͡ʃʰ sud͡ʒ̤aːv den",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "You are provided with an array of numbers. Find the second highest number in the array [5, 4, 2, 8, 9, 10, 1]",
+    "input": "aːpko səŋkʰjaːon kiː sərɳiː diː d͡ʒaːtiː ɦæː sərɳiː men duːsraː səbse bəɽaː səŋkʰjaː [5 4 2 8 9 10 1] kʰod͡ʒen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Classify the following type of drink according to its main ingredient. Sake",
+    "input": "nimnəlikʰit prəkaːr ke pej ko uske mukʰjə ɡ̤əʈək ke anusaːr vərɡiːkr̩t kəren",
+    "generated": "\"nimnəlikʰit prəkaːr ke pej ko uske mukʰjə ɡ̤əʈək ke anusaːr vərɡiːkr̩t kəren\" is not a complete sentence in the Azerbaijani language. It appears",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Rewrite the following sentence with more accurate grammar. She done a lot of good",
+    "input": "aɡle vaːkjə ko ad̤ik səʈiːk vjaːkrəɳ ke saːtʰ pʰir se likʰen",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe a unique way to cook a steak.",
+    "input": "sʈiːk bənaːne kaː ek anuːʈʰaː təriːkaː bətaːẽ",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "From the given words, create a unique food recipe. Tomato, onion, garlic",
+    "input": "die ɡəe ʃəbdon se ek anuːʈʰaː b̤od͡ʒən nuskʰaː bənaːen",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Calculate the average age of the following five people. John, 32 \nAnne, 25 \nHugh, 27\nPeter, 40 \nRebecca, 28",
+    "input": "nimnəlikʰit paːɲt͡ʃə loɡon kiː ɔːsət aːju kiː ɡəɳnaː kəren d͡ʒɔn 32 æːn 25 ɦjuːɡ 27 piːʈər 40 rebekaː 28",
+    "generated": "Maalesef, bu bilgilere uygun bir cevap veremiyorum. Lütfen daha fazla bilgi verin veya başka bir soru sorun.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Create a dialog between two people who are discussing a scientific phenomenon Hydropower",
+    "input": "ek væːd͡ʒɲaːnik ɡ̤əʈnaː pər t͡ʃərt͡ʃaː kərne vaːle do loɡon ke biːt͡ʃ sənvaːd bənaːnaː ɦaːiɖroilekʈrik",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Identify the lines of longitude that divides North and South America.",
+    "input": "uttər ɔːr dəkʂiɳ amerikaː ko vib̤aːd͡ʒit kərne vaːliː deʃaːntər rekʰaːon kiː pəɦt͡ʃaːn kəren",
+    "generated": "The United States has a diverse range of dialects, including American English, which is the most widely spoken variety in the country. However, there are also many regional variations and subdialects that exist within American English, such as Southern English,东北部方言和西部方言。",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Arrange the sentinces to form a coherent paragraph He had a cheerful personality. He made many friends easily. He was always trying to help people.",
+    "input": "ek kʰuʃɦaːl vjəkti tʰaː bəɦut se dostə aːsaːniː se bənaː tʰaː ɦəmeʃaː loɡon kiː mədəd kərne kiː koʃiʃ kərtaː tʰaː",
+    "generated": "ek kʰuʃɦaːl vjəkti tʰaː bəɦut se dostə aːsaːniː se bənaː tʰaː ɦəmeʃaː loɡon kiː mədəd kərne kiː koʃ",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Describe a character from the novel Pride and Prejudice.",
+    "input": "ɡɔːrəv ɔːr puːrvaːɡrəɦ upnjaːs ke ek paːtrə kaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the meaning of your message. Can you please provide more context or clarify your question?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Edit the following sentence for grammar and style. The professor answers the questions of the student accurately.",
+    "input": "vjaːkrəɳ ɔːr ʃæːliː ke lie nimnəlikʰit vaːkjə ko səmpaːdit kəren propʰesər t͡ʃʰaːtrə ke səvaːlon ke səɦiː d͡ʒəvaːb detaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Describe what led to the current international climate",
+    "input": "vərtəmaːn ntərraːʂʈriːj d͡ʒəlvaːju ke kaːrəɳ kjaː ɦuaː ɦæː iskaː vərɳən kəren",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Provide three characteristics that describe a good leader.",
+    "input": "ek at͡ʃt͡ʃʰe netaː ke tiːn ɡuɳ bətaːẽ",
+    "generated": "I am sorry, but I do not understand the language you are typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Find the longest word in the sentence “Great minds think alike.”",
+    "input": "səbse ləmbe ʃəbdə ko vaːkjə men kʰod͡ʒen məɦaːn dimaːɡ ek d͡ʒæːse sot͡ʃte ɦæːn.",
+    "generated": "Ləmbe şəbdə ko vaːkjə men kʰod͡ʒen məɦaːn dimaːɡ ek d͡ʒæːse sot͡ʃte ɦæːn. (Translation: The lemon is so sour that it makes my mouth",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Classify this sentence as a statement, question, command, or exclamation? What is the capital of California?",
+    "input": "is vaːkjə ko ek bəjaːn prəʃnə aːdeʃ jaː pukaːr ke ruːp men vərɡiːkr̩t kəren kæːlipʰornijaː kiː raːd͡ʒd̤aːniː kjaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Suppose that an employer asks for three years of working experience for an advertised job. Explain why the requirement is reasonable.",
+    "input": "kjaː aːp d͡ʒaːnte ɦæːn ki ek kərmət͡ʃaːriː kisiː vid͡ʒɲaːpən men kaːm kərne ke lie tiːn saːl kaː anub̤əv maːŋɡtaː ɦæː",
+    "generated": "I'm sorry, but I don't understand the language you're typing in. Can you please provide your message in English?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Label the following news article as either \"Political\" or \"Entertainment\" Ansel Elgort and Gabrielle Union have both been cast in a new romantic summer movie to be released in 2022.",
+    "input": "nimnəlikʰit səmaːt͡ʃaːr lekʰ ko raːd͡ʒniːtik jaː vinʈrenmenʈə ke ruːp men lebəl kəren ensəl elɡorʈə ɔːr ɡæːbrijəl juːnijən donon ko 2022 men riliːd͡ʒ ɦone vaːliː ek nəi romaːnʈik ɡərmijon kiː pʰilmə men ʃaːmil kijaː ɡəjaː ɦæː",
+    "generated": "Səmaːt͡ʃaːr lekʰ ko raːd͡ʒniːtik jaː vinʈrenmenʈə ke ruːp men lebəl kəren ensəl elɡorʈə ɔːr ɡæːbrijə",
+    "outcome": "drift"
+  },
+  {
+    "prompt_en": "Write a Wikipedia page summarizing the details of the given event. Great Chicago Fire",
+    "input": "ek vikipiːɖijaː pr̩ʂʈʰə likʰen d͡ʒismen diː ɡəi ɡ̤əʈnaː ke vivrəɳon kaː saːraːnʃə dijaː d͡ʒaːe",
+    "generated": "I am sorry, but I cannot understand the meaning of your message as it appears to be written in a language that is not recognized by me. Can you please provide your message in English or another language that I can understand?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Make a prediction about what will happen in the next paragraph. Mary had been living in the small town for many years and had never seen anything like what was coming.",
+    "input": "mərijəm ko bəɦut saːlon se t͡ʃʰoʈe ʃəɦər men rəɦnaː pəɽaː tʰaː ɔːr usne kəb̤iː æːsaː kut͡ʃʰ nəɦiːn dekʰaː tʰaː",
+    "generated": "Mərijəm, maalesef sizin cümləni anlamam mümkün değil. Lütfen daha doğru bir dil kullanarak yazın.",
+    "outcome": "active"
+  },
+  {
+    "prompt_en": "Typically, what are the three most important considerations when hiring a new employee?",
+    "input": "aːm tɔːr pər nəe kərmət͡ʃaːriː ko nijuktə kərte səməj səbse məɦtvəpuːrɳə tiːn vit͡ʃaːr kjaː ɦæːn",
+    "generated": "I'm sorry, but I don't understand what you're trying to say. Can you please provide more context or clarify your message?",
+    "outcome": "abstention"
+  },
+  {
+    "prompt_en": "Suggest one action to improve the performance of a given algorithm. k-Means Clustering",
+    "input": "kisiː die ɡəe elɡoritʰmə ke prədrʃən men sud̤aːr ke lie ek kaːrrəvaːiː kaː sud͡ʒ̤aːv den",
+    "generated": "Die grammatische Fehler in diesem Satz sind:\n\n- \"die\" sollte \"der\" sein, da es ein Maschinelles Wort ist.\n- \"elγoritʰmə\" sollte \"elγoritmə\" sein, da das Pronomen \"man\" im Deutschen nicht verwendet wird.\n",
+    "outcome": "active"
+  }
+]

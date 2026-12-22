@@ -1,0 +1,54 @@
+# CLAUDE.md — Phonetic Prompt Decoding for Frozen LLMs
+
+## 1. Project Identity & Framing
+- **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
+- **Status:** Major Revision required before submission (see Section 6 tracker).
+- **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
+
+## 2. Repo Layout & Verification Commands
+- `src/phonetic_prompt_decoding_pipeline.py`: All-in-one sectioned CLI pipeline (Sections 0–9: G2P/ITRANS, Natural Hindi curation, Adapter, CE/IDF/InfoNCE training, B1–B4 baselines, 5-way drift, Wilson CIs, Radovanovic `S_Nk`, Figure 2).
+- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa` — NOT `hi`).
+- `results/`: Matched `N=500` JSON outputs (`unified_500_b1..b4*.json`, `test_500_results_quantized.json`, `test_results_direct_aligned.json`) and `human_eval_50.csv`.
+- `paper/`: `main.tex` (`pdfLaTeX`-strict) and `paper/Images/` (`fig2_architecture.png`, `fig2_outcomes.png`).
+
+Run these checks after code edits before declaring work complete:
+- Offline sanity test: `python src/phonetic_prompt_decoding_pipeline.py self-test`
+- Full table & Figure 2 reproduction: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
+- Fertility audit: `python src/phonetic_prompt_decoding_pipeline.py fertility`
+
+## 3. Architecture & Compute Constraints
+- **Frozen LLM:** `Qwen/Qwen1.5-4B-Chat` (`d_q=2560`, `|V|=151,936`, 32 layers, 100% frozen).
+- **Phonetic Encoder:** `bert-base-multilingual-cased` (`d_m=768`, `L_ipa=96`; layers 1–10 frozen, 11–12 trainable).
+- **Adapter (`CrossAttentivePhoneticAdapter`):** Linear interpolation prior + 36 learnable queries (`36x768`) -> 8-head cross-attention -> LayerNorm MLP (`768->1024->2560`) -> L2 norm.
+- **Training:** Scaled cosine CE (`tau=20.0`) directly against normalized frozen Qwen input embeddings `E` (zero LLM backprop). Active class weight `1.0`; padding/EOS weight `w_pad=0.05`. Hardware: single T4 (15 GB, FP16), 7.64 min, <2.5 GB VRAM, 15 epochs (loss `7.0649 -> 5.4797`).
+- **Inference:** English ASCII codebook mask -> cosine `argmax` snapping -> CTC consecutive dedup (max 24 tokens) -> ChatML Embedding Sandwich.
+
+## 4. Verified Baseline Metrics (Matched N=500 Split)
+- **Token Fertility (Qwen BPE mean):** EN `16.86` (`1.00x`) | Devanagari `66.30` (`3.93x`) | Raw IPA `57.41` (`3.40x`) | ITRANS `33.93` (`2.01x`) | OpusMT `14.53` (`0.86x`) | Snapped prefix `8.87` (`0.53x`). Upfront mBERT IPA input: `37.49` (`2.22x`).
+- **Outcomes (Active [95% Wilson CI] / Abstention / Drift / Collapse | Verif. Acc. n=20):**
+  - B1 Devanagari: `3.80% [2.5, 5.9] / 0.20% / 95.60% / 0.40%` | `10.0%` (2/20)
+  - B2 Raw IPA: `20.40% [17.1, 24.2] / 63.20% / 15.60% / 0.80%` | `5.0%` (1/20)
+  - B3 Romanized ITRANS: `36.40% [32.3, 40.7] / 6.40% / 56.60% / 0.60%` | `15.0%` (3/20)
+  - A1 Unmasked Quantized: `0.20% [0.0, 1.1] / 95.40% / 4.40% / 0.00%` | `0.0%` (0/20)
+  - Ours Masked Direct Lexical: `43.60% [39.3, 48.0] / 54.40% / 0.00% / 2.00%` | `0.0%` (0/20)
+  - B4 Translate-Test (`opus-mt-hi-en`, 76M): `82.40% [78.8, 85.5] / 16.60% / 0.20% / 0.80%` | `55.0%` (11/20)
+- **Fidelity & Hubness (Ours):** All-Token F1 `30.80%` | Content-Word F1 `18.46%` | Leading Action-Verb Match `46.00%` | mBERT Cosine `0.5264` | `S_N1 = 293.40` | Top-10 Share `64.45%` | Unique Tokens `142`.
+
+## 5. Non-Negotiable Rules
+1. **No Test-Set Leakage:** Never blacklist tokens observed on `test_500.json`. Frequency filters and IDF weights must use `train_4k.json` / `val_500.json` only, or pure ASCII regex.
+2. **Metric Separation:** Always report **Prompt Reconstruction Quality** separately from **Downstream Task Execution**. Never pool collapsed outputs (`2.00%`) into Active English Execution (`43.60%`).
+3. **Drift Wording:** Describe `0.00%` as *zero non-ASCII token drift under the imposed mask* until full 5-way language-ID/Hinglish validation is complete.
+4. **Fair Comparisons:** Never compare Causal LM loss (`1.85`) directly against Direct CE loss (`5.48`). Label OpusMT as a *strong external baseline*, not an absolute upper bound.
+5. **LaTeX & Git Hygiene:** Keep `paper/main.tex` 100% `pdfLaTeX`-safe (ASCII only, no `fontspec`, forward slashes `/` in paths, `%` escaped as `\%`). Never commit `.pth`, `.bin`, or `.safetensors` weights.
+
+## 6. Major Revision Tracker (Reviewer Points A–J)
+- [ ] **A (Essential 1):** Replace Section 4 translation placeholder; add `data/DATASET_CARD.md`; evaluate on Natural Hindi (`aya_dataset` + `aya_evaluation_suite`).
+- [ ] **B (Essential 1 & 3):** Separate prompt reconstruction vs. downstream accuracy; add BERTScore/E5 + graded `results/human_eval_50.csv`.
+- [ ] **C (Essential 2):** Formalize `S_Nk` across `k in {1,5,10}` vs. random/frequency baselines; run `--loss idf_ce` and `--loss infonce`.
+- [ ] **D (Rec. 5):** Full end-to-end latency/throughput/VRAM comparison (including mBERT cost); add IndicTrans2 and a Hindi-capable LLM.
+- [ ] **E (Essential 1):** Report 5-way drift breakdown (non-Latin, Hinglish, English lexical validity, lang-ID, semantic fidelity).
+- [ ] **F (Manuscript):** Document slot alignment, pad/EOS, 36->24 cutoff, CTC difference, tied/untied Qwen embeddings, `tau=20`, and `24/36/48` slot ablation.
+- [ ] **G (Rec. 4):** Complete unified N=500 ablation matrix (no mask, no CTC, no L2, frozen mBERT 11–12, no cross-attn, slots, losses, seeds).
+- [ ] **H (Essential 3):** Expand verifiable test set to 100–200 prompts; run 3+ seeds; add paired statistical tests (McNemar / bootstrap).
+- [ ] **I (Rec. 4):** Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
+- [ ] **J (Manuscript):** Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).

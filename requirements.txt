@@ -1,0 +1,17 @@
+# Core deep learning & Hugging Face stack (pipeline supports transformers v4 & v5+)
+torch>=2.2.0
+transformers>=4.45.0
+accelerate>=0.34.0
+datasets>=2.20.0
+sentencepiece>=0.2.0
+sacremoses>=0.1.1
+
+# Numerics, plotting & CLI utilities
+numpy>=1.26.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+
+# Optional Major Revision evaluation metrics (5-way language ID & semantic fidelity)
+langid>=1.1.6
+bert-score>=0.3.13

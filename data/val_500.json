@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "alpaca_2922",
+    "prompts": {
+      "en": "Generate a list of 5 ways to motivate yourself",
+      "hi_native": "खुद को प्रेरित करने के 5 तरीकों की सूची बनाएं",
+      "hi_ipa": "kʰud ko prerit kərne ke 5 təriːkon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3496",
+    "prompts": {
+      "en": "Convert the following phrase in upper case. I love technology",
+      "hi_native": "निम्नलिखित वाक्यांश को बड़े अक्षर में परिवर्तित करें. मुझे प्रौद्योगिकी पसंद है",
+      "hi_ipa": "nimnəlikʰit vaːkjaːnʃə ko bəɽe akʂər men pərivrtit kəren. mud͡ʒ̤e prɔːdjoɡikiː pəsəndə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2753",
+    "prompts": {
+      "en": "Which of the following sentences is correct? He goed to the store.\nHe went to the store.",
+      "hi_native": "निम्नलिखित में से कौन सा वाक्य सही है? वह दुकान पर गया। वह दुकान पर गया।",
+      "hi_ipa": "nimnəlikʰit men se kɔːn saː vaːkjə səɦiː ɦæː vəɦ dukaːn pər ɡəjaː vəɦ dukaːn pər ɡəjaː"
+    }
+  },
+  {
+    "id": "alpaca_1503",
+    "prompts": {
+      "en": "Calculate the difference between two numbers. 12 and 5",
+      "hi_native": "दो संख्याओं के बीच अंतर की गणना करें। 12 और 5",
+      "hi_ipa": "do səŋkʰjaːon ke biːt͡ʃ ntər kiː ɡəɳnaː kəren 12 ɔːr 5"
+    }
+  },
+  {
+    "id": "alpaca_175",
+    "prompts": {
+      "en": "Write a story that begins with the following sentence. She opened the door to find a tall figure cloaked in shadows.",
+      "hi_native": "एक कहानी लिखिए जो निम्नलिखित वाक्य से शुरू हो। उसने दरवाजा खोला और छाया में ढकी एक ऊंची आकृति पाई।",
+      "hi_ipa": "ek kəɦaːniː likʰie d͡ʒo nimnəlikʰit vaːkjə se ʃuruː ɦo usne dərvaːd͡ʒaː kʰolaː ɔːr t͡ʃʰaːjaː men ɖ̤əkiː ek uːɲt͡ʃiː aːkr̩ti paːiː"
+    }
+  },
+  {
+    "id": "alpaca_1569",
+    "prompts": {
+      "en": "Name at least four reasons why communism could be a desirable country.",
+      "hi_native": "कम से कम चार कारण बताएँ कि कम्युनिज्म एक वांछनीय देश क्यों हो सकता है।",
+      "hi_ipa": "kəm se kəm t͡ʃaːr kaːrəɳ bətaːẽ ki kəmjunid͡ʒmə ek vaːɲt͡ʃʰniːj deʃ kjon ɦo səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4093",
+    "prompts": {
+      "en": "Identify the elements of a crime",
+      "hi_native": "अपराध के तत्वों की पहचान करें",
+      "hi_ipa": "apraːd̤ ke tətvon kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_2292",
+    "prompts": {
+      "en": "Suggest a creative way to advertise this book The Adventures of Tom Sawyer",
+      "hi_native": "इस पुस्तक को विज्ञापन देने के लिए एक रचनात्मक तरीका सुझाएं टॉम सॉयर की रोमांच",
+      "hi_ipa": "is pustək ko vid͡ʒɲaːpən dene ke lie ek rət͡ʃnaːtmək təriːkaː sud͡ʒ̤aːen ʈɔm sɔjər kiː romaːɲt͡ʃə"
+    }
+  },
+  {
+    "id": "alpaca_1499",
+    "prompts": {
+      "en": "Make a list of the products in the given category. Electric Toothbrushes",
+      "hi_native": "दी गई श्रेणी के उत्पादों की सूची बनाएं।",
+      "hi_ipa": "diː ɡəi ʃreɳiː ke utpaːdon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3439",
+    "prompts": {
+      "en": "Figure out the type of this sentence. The cat sat on the mat.",
+      "hi_native": "इस वाक्य का प्रकार पता लगाएं। बिल्ली गद्दे पर बैठी।",
+      "hi_ipa": "is vaːkjə kaː prəkaːr pətaː ləɡaːen billiː ɡədde pər bæːʈʰiː"
+    }
+  },
+  {
+    "id": "alpaca_2016",
+    "prompts": {
+      "en": "Describe the content of the novel \"The Great Gatsby\".",
+      "hi_native": "\"द ग्रेट गॅट्सबी\" उपन्यास की सामग्री का वर्णन करें।",
+      "hi_ipa": "də ɡreʈ ɡəॅʈsəbiː upnjaːs kiː saːmɡriː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2648",
+    "prompts": {
+      "en": "Briefly describe the culture of the Maasai tribe.",
+      "hi_native": "मसाई जनजाति की संस्कृति का संक्षिप्त वर्णन करें।",
+      "hi_ipa": "məsaːiː d͡ʒənd͡ʒaːti kiː sənskr̩ti kaː səŋkʂiptə vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_893",
+    "prompts": {
+      "en": "Find the minimum value of 132 - 5*3",
+      "hi_native": "न्यूनतम मूल्य 132 - 5*3 का पता लगाएं",
+      "hi_ipa": "njuːntəm muːljə 132 - 5*3 kaː pətaː ləɡaːen"
+    }
+  },
+  {
+    "id": "alpaca_3543",
+    "prompts": {
+      "en": "What is the main ingredient of french toast?",
+      "hi_native": "फ्रेंच टोस्ट का मुख्य घटक क्या है?",
+      "hi_ipa": "pʰreɲt͡ʃə ʈosʈə kaː mukʰjə ɡ̤əʈək kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_416",
+    "prompts": {
+      "en": "Create a funny one-liner.",
+      "hi_native": "एक मजेदार एक लाइनर बनाएं।",
+      "hi_ipa": "ek məd͡ʒedaːr ek laːinər bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4203",
+    "prompts": {
+      "en": "Name five famous paintings",
+      "hi_native": "पांच प्रसिद्ध चित्रों का नाम बताइए",
+      "hi_ipa": "paːɲt͡ʃə prəsidd̤ə t͡ʃitron kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_4582",
+    "prompts": {
+      "en": "Name 3 careers that involve using statistics",
+      "hi_native": "3 करियर का नाम बताइए जिनमें सांख्यिकी का उपयोग करना शामिल है",
+      "hi_ipa": "3 kərijər kaː naːm bətaːie d͡ʒinmen saːŋkʰjikiː kaː upjoɡ kərnaː ʃaːmil ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1741",
+    "prompts": {
+      "en": "Categorize the following three words. Happiness, Energy, Rainbow",
+      "hi_native": "निम्नलिखित तीन शब्दों को वर्गीकृत करें: खुशी, ऊर्जा, रेनबाउ",
+      "hi_ipa": "nimnəlikʰit tiːn ʃəbdon ko vərɡiːkr̩t kəren kʰuʃiː uːrd͡ʒaː renbaːu"
+    }
+  },
+  {
+    "id": "alpaca_3022",
+    "prompts": {
+      "en": "Give an example of an occupation which involves working with numbers.",
+      "hi_native": "एक ऐसे व्यवसाय का उदाहरण दें जिसमें संख्याओं के साथ काम करना शामिल है।",
+      "hi_ipa": "ek æːse vjəvsaːj kaː udaːɦrəɳ den d͡ʒismen səŋkʰjaːon ke saːtʰ kaːm kərnaː ʃaːmil ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1117",
+    "prompts": {
+      "en": "Name a way to reduce water pollution.",
+      "hi_native": "जल प्रदूषण को कम करने का एक तरीका बताइए।",
+      "hi_ipa": "d͡ʒəl prəduːʂəɳ ko kəm kərne kaː ek təriːkaː bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_3245",
+    "prompts": {
+      "en": "Find the total number of words in the given string. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "hi_native": "दिए गए स्ट्रिंग में शब्दों की कुल संख्या ज्ञात करें।",
+      "hi_ipa": "die ɡəe sʈriŋɡə men ʃəbdon kiː kul səŋkʰjaː d͡ʒɲaːt kəren"
+    }
+  },
+  {
+    "id": "alpaca_534",
+    "prompts": {
+      "en": "Compute the derivative of 2x^2 + 5x.",
+      "hi_native": "2x^2 + 5x के व्युत्पन्न की गणना करें।",
+      "hi_ipa": "2x^2 + 5x ke vjutpənnə kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_3433",
+    "prompts": {
+      "en": "Generate an acrostic poem. Spring",
+      "hi_native": "एक अक्रोस्टिक कविता उत्पन्न करें.",
+      "hi_ipa": "ek akrosʈik kəvitaː utpənnə kəren."
+    }
+  },
+  {
+    "id": "alpaca_4253",
+    "prompts": {
+      "en": "Compose an epitaph for a beloved grandmother.",
+      "hi_native": "एक प्यारी दादी के लिए एक उपनाम लिखें।",
+      "hi_ipa": "ek pjaːriː daːdiː ke lie ek upnaːm likʰen"
+    }
+  },
+  {
+    "id": "alpaca_4410",
+    "prompts": {
+      "en": "Describe the appearance of a beach.",
+      "hi_native": "समुद्र तट की उपस्थिति का वर्णन करें।",
+      "hi_ipa": "səmudrə təʈ kiː upstʰiti kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2298",
+    "prompts": {
+      "en": "Find the most popular concept in the statement. Artificial intelligence and machine learning are techniques used by data scientists.",
+      "hi_native": "इस कथन में सबसे लोकप्रिय अवधारणा खोजें। कृत्रिम बुद्धिमत्ता और मशीन लर्निंग डेटा वैज्ञानिकों द्वारा उपयोग की जाने वाली तकनीकें हैं।",
+      "hi_ipa": "is kətʰən men səbse lokprij avd̤aːrɳaː kʰod͡ʒen kr̩trim budd̤imttaː ɔːr məʃiːn lərniŋɡə ɖeʈaː væːd͡ʒɲaːnikon dvaːraː upjoɡ kiː d͡ʒaːne vaːliː təkniːken ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4898",
+    "prompts": {
+      "en": "Given an event description, generate an informative and interesting sentence about the event. A carnival is happening next weekend at the park to benefit the homeless.",
+      "hi_native": "इस घटना के बारे में एक जानकारीपूर्ण और दिलचस्प वाक्य उत्पन्न करें। अगले सप्ताह के अंत में पार्क में बेघरों के लाभ के लिए एक कार्निवल आयोजित किया जाएगा।",
+      "hi_ipa": "is ɡ̤əʈnaː ke baːre men ek d͡ʒaːnkaːriːpuːrɳə ɔːr dilt͡ʃəspə vaːkjə utpənnə kəren aɡle səptaːɦ ke ntə men paːrkə men beɡ̤ron ke laːb̤ ke lie ek kaːrnivəl aːjod͡ʒit kijaː d͡ʒaːeɡaː"
+    }
+  },
+  {
+    "id": "alpaca_4328",
+    "prompts": {
+      "en": "Rewrite this sentence so that it reads in the passive voice. He installed the software.",
+      "hi_native": "इस वाक्य को फिर से लिखें ताकि यह निष्क्रिय आवाज में पढ़ा जाए। उन्होंने सॉफ्टवेयर स्थापित किया।",
+      "hi_ipa": "is vaːkjə ko pʰir se likʰen taːki jəɦ niʂkrij aːvaːd͡ʒ men pəɽ̥aː d͡ʒaːe unɦonne sɔpʰʈəvejər stʰaːpit kijaː"
+    }
+  },
+  {
+    "id": "alpaca_1340",
+    "prompts": {
+      "en": "Rewrite the following sentence to show contrast. John was eager to go to school.",
+      "hi_native": "इस वाक्य को दोबारा लिखिए ताकि आप इसका विपरीत समझ सकें।",
+      "hi_ipa": "is vaːkjə ko dobaːraː likʰie taːki aːp iskaː vipriːt səməd͡ʒ̤ səken"
+    }
+  },
+  {
+    "id": "alpaca_1295",
+    "prompts": {
+      "en": "Rewrite the sentence as a simile. The snow was blowing like a hurricane.",
+      "hi_native": "वाक्य को एक मिसाल के रूप में फिर से लिखिए। बर्फ तूफान की तरह बह रही थी।",
+      "hi_ipa": "vaːkjə ko ek misaːl ke ruːp men pʰir se likʰie bərpʰə tuːpʰaːn kiː tərəɦ bəɦ rəɦiː tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_4800",
+    "prompts": {
+      "en": "How would you describe the emotional atmosphere of the following scene? A brightly lit room with balloons on the walls, streamers from the ceiling and presents gathered around a fireplace.",
+      "hi_native": "एक चमकदार कमरे में दीवारों पर गुब्बारे, छत से धाराएं और उपहार एक दमकल के चारों ओर इकट्ठे हुए थे।",
+      "hi_ipa": "ek t͡ʃəmkədaːr kəmre men diːvaːron pər ɡubbaːre t͡ʃʰət se d̤aːraːen ɔːr upɦaːr ek dəmkəl ke t͡ʃaːron or ikʈʈʰe ɦue tʰe"
+    }
+  },
+  {
+    "id": "alpaca_3682",
+    "prompts": {
+      "en": "Generate 5 questions about planet Earth.",
+      "hi_native": "पृथ्वी ग्रह के बारे में 5 प्रश्न उत्पन्न करें।",
+      "hi_ipa": "pr̩tʰviː ɡrəɦ ke baːre men 5 prəʃnə utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_596",
+    "prompts": {
+      "en": "Generate an example of a travel destination in your favorite country.",
+      "hi_native": "अपने पसंदीदा देश में यात्रा गंतव्य का उदाहरण बनाएं।",
+      "hi_ipa": "apne pəsəndiːdaː deʃ men jaːtraː ɡəntvjə kaː udaːɦrəɳ bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_1634",
+    "prompts": {
+      "en": "Analyze the story and determine if it has a moral. Once upon a time, there was a magical kingdom. Everyone in the kingdom was happy and they all lived in harmony. But one day, the magical kingdom was attacked by a huge monster. The people of the kingdom were scared and ran away, but one brave knight stayed and fought the monster with his sword.",
+      "hi_native": "कहानी का विश्लेषण करें और यह निर्धारित करें कि क्या इसमें नैतिकता है। एक समय था, एक जादुई राज्य था। राज्य में सभी खुश थे और वे सभी सद्भाव में रहते थे। लेकिन एक दिन, जादुई राज्य पर एक विशाल राक्षस हमला किया गया। राज्य के लोग डर गए और भाग गए, लेकिन एक बहादुर नाइट रह गया और अपने तलवार से राक्षस से लड़ाई लड़ी।",
+      "hi_ipa": "kəɦaːniː kaː viʃleʂəɳ kəren ɔːr jəɦ nird̤aːrit kəren ki kjaː ismen næːtiktaː ɦæː ek səməj tʰaː ek d͡ʒaːduiː raːd͡ʒjə tʰaː raːd͡ʒjə men səb̤iː kʰuʃ tʰe ɔːr ve səb̤iː sədb̤aːv men rəɦte tʰe lekin ek din d͡ʒaːduiː raːd͡ʒjə pər ek viʃaːl raːkʂəs ɦəmlaː kijaː ɡəjaː raːd͡ʒjə ke loɡ ɖər ɡəe ɔːr b̤aːɡ ɡəe lekin ek bəɦaːdur naːiʈ rəɦ ɡəjaː ɔːr apne təlvaːr se raːkʂəs se ləɽaːiː ləɽiː"
+    }
+  },
+  {
+    "id": "alpaca_366",
+    "prompts": {
+      "en": "Suggest two marketing strategies for launching a new app.",
+      "hi_native": "एक नया ऐप लॉन्च करने के लिए दो विपणन रणनीतियों का सुझाव दें।",
+      "hi_ipa": "ek nəjaː æːp lɔnt͡ʃə kərne ke lie do vipɳən rəɳniːtijon kaː sud͡ʒ̤aːv den"
+    }
+  },
+  {
+    "id": "alpaca_2053",
+    "prompts": {
+      "en": "Edit the following sentence to correct any spelling/grammar/style mistakes: There are too much obstacles in the way.",
+      "hi_native": "वर्तनी/व्याकरण/शैली की कोई भी गलतियाँ सुधारने के लिए निम्नलिखित वाक्य को संपादित करेंः रास्ते में बहुत अधिक बाधाएं हैं।",
+      "hi_ipa": "vərtəniː/vjaːkrəɳə/ʃæːliː kiː koiː b̤iː ɡəltijãː sud̤aːrne ke lie nimnəlikʰit vaːkjə ko səmpaːdit kərenəh raːste men bəɦut ad̤ik baːd̤aːen ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4902",
+    "prompts": {
+      "en": "Automatically rewrite the following sentence in past tense. Jack writes a letter",
+      "hi_native": "अगले वाक्य को स्वचालित रूप से अतीत में फिर से लिखें।",
+      "hi_ipa": "aɡle vaːkjə ko svət͡ʃaːlit ruːp se atiːt men pʰir se likʰen"
+    }
+  },
+  {
+    "id": "alpaca_2138",
+    "prompts": {
+      "en": "Arrange the following countries in descending order of population size. Australia, China, Brazil",
+      "hi_native": "जनसंख्या के आकार के क्रम में निम्नलिखित देशों को क्रमबद्ध करें। ऑस्ट्रेलिया, चीन, ब्राजील",
+      "hi_ipa": "d͡ʒənsəŋkʰjaː ke aːkaːr ke krəm men nimnəlikʰit deʃon ko krəmbədd̤ə kəren ऑsʈrelijaː t͡ʃiːn braːd͡ʒiːl"
+    }
+  },
+  {
+    "id": "alpaca_4877",
+    "prompts": {
+      "en": "Identify the different types of taxes and explain briefly what each tax is used for.",
+      "hi_native": "करों के विभिन्न प्रकारों की पहचान करें और संक्षेप में बताएं कि प्रत्येक कर का क्या उपयोग किया जाता है।",
+      "hi_ipa": "kəron ke vib̤innə prəkaːron kiː pəɦt͡ʃaːn kəren ɔːr səŋkʂep men bətaːen ki prətjek kər kaː kjaː upjoɡ kijaː d͡ʒaːtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2328",
+    "prompts": {
+      "en": "Convert a text string to upper case. i love dogs",
+      "hi_native": "एक पाठ स्ट्रिंग को अपर लेटर में परिवर्तित करें. मुझे कुत्तों से प्यार है",
+      "hi_ipa": "ek paːʈʰ sʈriŋɡə ko apər leʈər men pərivrtit kəren. mud͡ʒ̤e kutton se pjaːr ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_530",
+    "prompts": {
+      "en": "Calculate the area of a triangle with the following sides: 10, 14, 8.",
+      "hi_native": "निम्नलिखित पक्षों के साथ त्रिकोण के क्षेत्रफल की गणना करेंः 10, 14, 8.",
+      "hi_ipa": "nimnəlikʰit pəkʂon ke saːtʰ trikoɳ ke kʂetrəpʰəl kiː ɡəɳnaː kərenəh 10 14 8."
+    }
+  },
+  {
+    "id": "alpaca_1261",
+    "prompts": {
+      "en": "Explain the main theme of the following text. The mountains were dotted with snow and the chill from the wind reminded her of the winter days she’d spent playing in the snow when she was a child.",
+      "hi_native": "निम्नलिखित पाठ का मुख्य विषय बताएँ। पहाड़ों में बर्फ थी और हवा से ठंड उसे उन सर्दियों के दिनों की याद दिलाती थी, जब वह एक बच्चा थी, जब वह बर्फ में खेलती थी।",
+      "hi_ipa": "nimnəlikʰit paːʈʰ kaː mukʰjə viʂəj bətaːẽ pəɦaːɽon men bərpʰə tʰiː ɔːr ɦəvaː se ʈʰənɖə use un sərdijon ke dinon kiː jaːd dilaːtiː tʰiː d͡ʒəb vəɦ ek bət͡ʃt͡ʃaː tʰiː d͡ʒəb vəɦ bərpʰə men kʰeltiː tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_3230",
+    "prompts": {
+      "en": "Give examples of items that can be recycled.",
+      "hi_native": "ऐसे आइटम बताएँ जिन्हें रीसाइक्लिंग किया जा सकता है।",
+      "hi_ipa": "æːse aːiʈəm bətaːẽ d͡ʒinɦen riːsaːikliŋɡə kijaː d͡ʒaː səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3001",
+    "prompts": {
+      "en": "Explain why recycling is important.",
+      "hi_native": "पुनर्चक्रण क्यों महत्वपूर्ण है, समझाएँ।",
+      "hi_ipa": "punrt͡ʃəkrəɳ kjon məɦtvəpuːrɳə ɦæː səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_2094",
+    "prompts": {
+      "en": "Given a set of data, classify clothing items into categories. Item\tDescription\n1\tblue jeans\n2\tblack sneakers\n3\tblack bag\n4\twhite shirt",
+      "hi_native": "डेटा सेट को देखते हुए, कपड़ों की वस्तुओं को श्रेणियों में वर्गीकृत करें। आइटम विवरण 1 ब्लू जींस 2 ब्लैक स्नीकर्स 3 ब्लैक बैग 4 सफेद शर्ट",
+      "hi_ipa": "ɖeʈaː seʈ ko dekʰte ɦue kəpɽon kiː vəstuon ko ʃreɳijon men vərɡiːkr̩t kəren aːiʈəm vivrəɳ 1 bluː d͡ʒiːnsə 2 blæːk sniːkrsə 3 blæːk bæːɡ 4 səpʰed ʃərʈə"
+    }
+  },
+  {
+    "id": "alpaca_1606",
+    "prompts": {
+      "en": "Generate a list of 5 items we are most likely to find in a garage.",
+      "hi_native": "एक गैरेज में मिलने वाली 5 वस्तुओं की सूची बनाएं।",
+      "hi_ipa": "ek ɡæːred͡ʒ men milne vaːliː 5 vəstuon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_1972",
+    "prompts": {
+      "en": "Translates the sentence from German to English. Er mag Musik hören.",
+      "hi_native": "जर्मन से अंग्रेजी में वाक्य का अनुवाद करता है।",
+      "hi_ipa": "d͡ʒərmən se ŋɡred͡ʒiː men vaːkjə kaː anuvaːd kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1489",
+    "prompts": {
+      "en": "Write a description of a character in the form of a haiku.",
+      "hi_native": "एक चरित्र का वर्णन हाइकु के रूप में लिखें।",
+      "hi_ipa": "ek t͡ʃəritrə kaː vərɳən ɦaːiku ke ruːp men likʰen"
+    }
+  },
+  {
+    "id": "alpaca_1362",
+    "prompts": {
+      "en": "Identify a metaphor used in the given article. This is an article about the importance of self-discipline (https://www.psychologytoday.com/us/blog/chaos-and-control/201809/self-discipline).",
+      "hi_native": "इस लेख में आत्म-अनुशासन के महत्व के बारे में एक लेख है (https://www.psychologytoday.com/us/blog/chaos-and-control/201809/self-discipline) ।",
+      "hi_ipa": "is lekʰ men aːtmə-anuʃaːsən ke məɦtvə ke baːre men ek lekʰ ɦæː (https://www.psychologytoday.com/us/blog/chaos-and-control/201809/self-discipline) "
+    }
+  },
+  {
+    "id": "alpaca_2220",
+    "prompts": {
+      "en": "Calculate the area of a room with a ceiling height of 8 feet and dimensions of 14 by 11 feet.",
+      "hi_native": "8 फीट की ऊंचाई और 14 x 11 फीट के आयाम वाले कमरे के क्षेत्र की गणना करें।",
+      "hi_ipa": "8 pʰiːʈ kiː uːɲt͡ʃaːiː ɔːr 14 x 11 pʰiːʈ ke aːjaːm vaːle kəmre ke kʂetrə kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_2123",
+    "prompts": {
+      "en": "Identify the proper noun in the sentence \"Today is Thursday.\"",
+      "hi_native": "\"आज गुरुवार है\" वाक्य में सही संज्ञा का पता लगाएं।",
+      "hi_ipa": "aːd͡ʒ ɡuruvaːr ɦæː vaːkjə men səɦiː səɲd͡ʒɲaː kaː pətaː ləɡaːen"
+    }
+  },
+  {
+    "id": "alpaca_2778",
+    "prompts": {
+      "en": "Suggest a topic for a persuasive speech.",
+      "hi_native": "एक विषय का सुझाव दें जो आपको एक ठोस भाषण दे।",
+      "hi_ipa": "ek viʂəj kaː sud͡ʒ̤aːv den d͡ʒo aːpko ek ʈʰos b̤aːʂəɳ de"
+    }
+  },
+  {
+    "id": "alpaca_2460",
+    "prompts": {
+      "en": "Give one advantage of using a computer over a typewriter",
+      "hi_native": "टाइप मशीन से कंप्यूटर का उपयोग करने का एक फायदा दें",
+      "hi_ipa": "ʈaːip məʃiːn se kəmpjuːʈər kaː upjoɡ kərne kaː ek pʰaːjdaː den"
+    }
+  },
+  {
+    "id": "alpaca_168",
+    "prompts": {
+      "en": "Create a survey question to measure customer satisfaction",
+      "hi_native": "ग्राहक संतुष्टि को मापने के लिए एक सर्वेक्षण प्रश्न बनाएं",
+      "hi_ipa": "ɡraːɦək səntuʂʈi ko maːpne ke lie ek sərvekʂəɳ prəʃnə bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4650",
+    "prompts": {
+      "en": "Create a list of five fun activities for your family to do together on the weekend.",
+      "hi_native": "सप्ताह के अंत में अपने परिवार के साथ पांच मजेदार गतिविधियों की सूची बनाएं।",
+      "hi_ipa": "səptaːɦ ke ntə men apne pərivaːr ke saːtʰ paːɲt͡ʃə məd͡ʒedaːr ɡətivid̤ijon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2414",
+    "prompts": {
+      "en": "Group the items by category Apple, Car, Dog, House",
+      "hi_native": "वस्तुओं को श्रेणी Apple, Car, Dog, House के अनुसार समूहीकृत करें",
+      "hi_ipa": "vəstuon ko ʃreɳiː apple car dog house ke anusaːr səmuːɦiːkr̩t kəren"
+    }
+  },
+  {
+    "id": "alpaca_4463",
+    "prompts": {
+      "en": "Identify a metaphor in the following text. He was as strong as an ox.",
+      "hi_native": "निम्नलिखित पाठ में एक दृष्टान्त बताएँ। वह बैल की तरह बलवान था।",
+      "hi_ipa": "nimnəlikʰit paːʈʰ men ek dr̩ʂʈaːntə bətaːẽ vəɦ bæːl kiː tərəɦ bəlvaːn tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_2893",
+    "prompts": {
+      "en": "List the five biggest startups in India.",
+      "hi_native": "भारत की पांच सबसे बड़ी स्टार्टअप्स की सूची बनाएं।",
+      "hi_ipa": "b̤aːrət kiː paːɲt͡ʃə səbse bəɽiː sʈaːrʈapsə kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3773",
+    "prompts": {
+      "en": "Answer the question \"What is the main point of the text?\". Humans have long been aware of the impacts of climate change. However, recent research has suggested that the effects of climate change could be much more severe than previously thought.",
+      "hi_native": "इस सवाल का जवाब दें, \"इस ग्रंथ का मुख्य उद्देश्य क्या है?\" मानव लंबे समय से जलवायु परिवर्तन के प्रभावों के बारे में जानते हैं। हालाँकि, हाल के शोध से पता चलता है कि जलवायु परिवर्तन के प्रभाव पहले से कहीं अधिक गंभीर हो सकते हैं।",
+      "hi_ipa": "is səvaːl kaː d͡ʒəvaːb den is ɡrəntʰə kaː mukʰjə uddeʃjə kjaː ɦæː maːnəv ləmbe səməj se d͡ʒəlvaːju pərivrtən ke prəb̤aːvon ke baːre men d͡ʒaːnte ɦæːn ɦaːlãːki ɦaːl ke ʃod̤ se pətaː t͡ʃəltaː ɦæː ki d͡ʒəlvaːju pərivrtən ke prəb̤aːv pəɦle se kəɦiːn ad̤ik ɡəmb̤iːr ɦo səkte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_2187",
+    "prompts": {
+      "en": "Segment the input into individual words Todayisagoodday",
+      "hi_native": "इनपुट को व्यक्तिगत शब्दों में विभाजित करें आज अगले दिन",
+      "hi_ipa": "inpuʈ ko vjəktiɡət ʃəbdon men vib̤aːd͡ʒit kəren aːd͡ʒ aɡle din"
+    }
+  },
+  {
+    "id": "alpaca_1096",
+    "prompts": {
+      "en": "Write a 300 word report on the benefits of using AI in the criminal justice system.",
+      "hi_native": "आपराधिक न्याय प्रणाली में एआई का उपयोग करने के लाभों पर 300 शब्द की रिपोर्ट लिखें।",
+      "hi_ipa": "aːpraːd̤ik njaːj prəɳaːliː men eaːiː kaː upjoɡ kərne ke laːb̤on pər 300 ʃəbdə kiː riporʈə likʰen"
+    }
+  },
+  {
+    "id": "alpaca_1926",
+    "prompts": {
+      "en": "Remove all the vowels from this sentence. The quick brown fox jumps over the lazy dog.",
+      "hi_native": "इस वाक्य से सभी स्वर हटा दें। तेज भूरे लोर आलसी कुत्ते पर कूदता है।",
+      "hi_ipa": "is vaːkjə se səb̤iː svər ɦəʈaː den ted͡ʒ b̤uːre lor aːlsiː kutte pər kuːdtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3393",
+    "prompts": {
+      "en": "Rewrite the following sentence in another way, but keep the same meaning. He had very few friends.",
+      "hi_native": "निम्नलिखित वाक्य को दूसरे तरीके से फिर से लिखें, लेकिन उसी अर्थ को बनाए रखें। उसके बहुत कम दोस्त थे।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko duːsre təriːke se pʰir se likʰen lekin usiː artʰə ko bənaːe rəkʰen uske bəɦut kəm dostə tʰe"
+    }
+  },
+  {
+    "id": "alpaca_318",
+    "prompts": {
+      "en": "Write a scientific explanation for why the sky is blue.",
+      "hi_native": "आकाश नीला क्यों है, इसके वैज्ञानिक कारण लिखिए।",
+      "hi_ipa": "aːkaːʃ niːlaː kjon ɦæː iske væːd͡ʒɲaːnik kaːrəɳ likʰie"
+    }
+  },
+  {
+    "id": "alpaca_4483",
+    "prompts": {
+      "en": "When did the Second World War end?",
+      "hi_native": "द्वितीय विश्व युद्ध कब समाप्त हुआ?",
+      "hi_ipa": "dvitiːj viʃvə judd̤ə kəb səmaːptə ɦuaː"
+    }
+  },
+  {
+    "id": "alpaca_1723",
+    "prompts": {
+      "en": "Explain the theory of gravity.",
+      "hi_native": "गुरुत्वाकर्षण के सिद्धांत को समझाएँ।",
+      "hi_ipa": "ɡurutvaːkrʂəɳ ke sidd̤aːntə ko səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_3247",
+    "prompts": {
+      "en": "Write an English haiku about snow.",
+      "hi_native": "बर्फ के बारे में एक अंग्रेजी हाइकु लिखें।",
+      "hi_ipa": "bərpʰə ke baːre men ek ŋɡred͡ʒiː ɦaːiku likʰen"
+    }
+  },
+  {
+    "id": "alpaca_2876",
+    "prompts": {
+      "en": "Explain what temperature is in scientific terms.",
+      "hi_native": "वैज्ञानिक शब्दों में बताएँ कि तापमान क्या है।",
+      "hi_ipa": "væːd͡ʒɲaːnik ʃəbdon men bətaːẽ ki taːpmaːn kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4058",
+    "prompts": {
+      "en": "How do you recommend applying for a new job?",
+      "hi_native": "आप नई नौकरी के लिए आवेदन करने की क्या सलाह देते हैं?",
+      "hi_ipa": "aːp nəi nɔːkriː ke lie aːvedən kərne kiː kjaː səlaːɦ dete ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_150",
+    "prompts": {
+      "en": "Reverse a linked list.",
+      "hi_native": "लिंक की गई सूची को उलट दें।",
+      "hi_ipa": "liŋkə kiː ɡəi suːt͡ʃiː ko uləʈ den"
+    }
+  },
+  {
+    "id": "alpaca_2575",
+    "prompts": {
+      "en": "Suggest a healthy mid-morning snack.",
+      "hi_native": "सुबह के मध्य में स्वस्थ स्नैक का सुझाव दें।",
+      "hi_ipa": "subəɦ ke məd̤jə men svəstʰə snæːk kaː sud͡ʒ̤aːv den"
+    }
+  },
+  {
+    "id": "alpaca_2280",
+    "prompts": {
+      "en": "What is the main function of a refrigerator?",
+      "hi_native": "रेफ्रिजरेटर का मुख्य कार्य क्या है?",
+      "hi_ipa": "repʰrid͡ʒreʈər kaː mukʰjə kaːrjə kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3927",
+    "prompts": {
+      "en": "Write a headline summarizing the article in one sentence. The article discusses the growing trend of plant-based diets and their potential health benefits.",
+      "hi_native": "लेख में पौधे आधारित आहार के बढ़ते रुझान और उनके संभावित स्वास्थ्य लाभों पर चर्चा की जाती है।",
+      "hi_ipa": "lekʰ men pɔːd̤e aːd̤aːrit aːɦaːr ke bəɽ̥əte rud͡ʒ̤aːn ɔːr unke səmb̤aːvit svaːstʰjə laːb̤on pər t͡ʃərt͡ʃaː kiː d͡ʒaːtiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4615",
+    "prompts": {
+      "en": "Find the hypotenuse of the right triangle. Side A = 8 cm, Side B = 6 cm",
+      "hi_native": "एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के लिए एक सीएम के रूप में एक सीएम",
+      "hi_ipa": "ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke lie ek siːem ke ruːp men ek siːem"
+    }
+  },
+  {
+    "id": "alpaca_290",
+    "prompts": {
+      "en": "Analyze the given poem and explain the theme. Roses are red, \nViolets are blue, \nSugar is sweet \nAnd so are you.",
+      "hi_native": "कविता का विश्लेषण करें और विषय को समझाएं गुलाब लाल हैं, बैंगनी नीली हैं, चीनी मीठी है और आप भी।",
+      "hi_ipa": "kəvitaː kaː viʃleʂəɳ kəren ɔːr viʂəj ko səmd͡ʒ̤aːen ɡulaːb laːl ɦæːn bæːŋɡniː niːliː ɦæːn t͡ʃiːniː miːʈʰiː ɦæː ɔːr aːp b̤iː"
+    }
+  },
+  {
+    "id": "alpaca_4990",
+    "prompts": {
+      "en": "Describe the concept of artificial intelligence (AI) in two sentences.",
+      "hi_native": "कृत्रिम बुद्धिमत्ता (एआई) की अवधारणा का वर्णन दो वाक्य में करें।",
+      "hi_ipa": "kr̩trim budd̤imttaː (eaːiː) kiː avd̤aːrɳaː kaː vərɳən do vaːkjə men kəren"
+    }
+  },
+  {
+    "id": "alpaca_4878",
+    "prompts": {
+      "en": "Describe the concept of blockchain technology.",
+      "hi_native": "ब्लॉकचेन प्रौद्योगिकी की अवधारणा का वर्णन करें।",
+      "hi_ipa": "blɔkt͡ʃen prɔːdjoɡikiː kiː avd̤aːrɳaː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2964",
+    "prompts": {
+      "en": "Show how to make a cup of cappuccino coffee.",
+      "hi_native": "कैप्पुचिनो कॉफी बनाने का तरीका दिखाएं।",
+      "hi_ipa": "kæːpput͡ʃino kɔpʰiː bənaːne kaː təriːkaː dikʰaːen"
+    }
+  },
+  {
+    "id": "alpaca_3106",
+    "prompts": {
+      "en": "Can the following statement be considered a valid syllogism? All chickens are mammals, birds are not mammals, therefore all birds are chickens",
+      "hi_native": "क्या निम्नलिखित कथन को एक वैध सिल्लोजीज़्म माना जा सकता है? सभी चिकन स्तनधारियों हैं, पक्षी स्तनधारियों नहीं हैं, इसलिए सभी पक्षी चिकन हैं",
+      "hi_ipa": "kjaː nimnəlikʰit kətʰən ko ek væːd̤ sillod͡ʒiːzmə maːnaː d͡ʒaː səktaː ɦæː səb̤iː t͡ʃikən stənd̤aːrijon ɦæːn pəkʂiː stənd̤aːrijon nəɦiːn ɦæːn islie səb̤iː pəkʂiː t͡ʃikən ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4719",
+    "prompts": {
+      "en": "Describe the painting \"The Starry Night\" by Vincent Van Gogh in one sentence. No input required.",
+      "hi_native": "विंसेंट वान गॉग की \"द स्टाररी नाइट\" पेंटिंग का वर्णन एक वाक्य में करें। कोई जानकारी आवश्यक नहीं है।",
+      "hi_ipa": "vinsenʈə vaːn ɡɔɡ kiː də sʈaːrriː naːiʈ penʈiŋɡə kaː vərɳən ek vaːkjə men kəren koiː d͡ʒaːnkaːriː aːvʃjək nəɦiːn ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4831",
+    "prompts": {
+      "en": "Compose an ode poem based on the following topic. Generosity",
+      "hi_native": "निम्नलिखित विषय पर आधारित एक ओडे कविता लिखें।",
+      "hi_ipa": "nimnəlikʰit viʂəj pər aːd̤aːrit ek oɖe kəvitaː likʰen"
+    }
+  },
+  {
+    "id": "alpaca_1084",
+    "prompts": {
+      "en": "Write a sentence using the following adjective Indomitable",
+      "hi_native": "निम्नलिखित विशेषण का उपयोग करके एक वाक्य लिखें Indomitable",
+      "hi_ipa": "nimnəlikʰit viʃeʂəɳ kaː upjoɡ kərke ek vaːkjə likʰen indomitable"
+    }
+  },
+  {
+    "id": "alpaca_4918",
+    "prompts": {
+      "en": "Create a program in Python to calculate the volume of a cylinder. The radius = 5\nThe height = 8",
+      "hi_native": "एक सिलेंडर की मात्रा की गणना करने के लिए पायथन में एक कार्यक्रम बनाएं। त्रिज्या = 5 ऊंचाई = 8",
+      "hi_ipa": "ek silenɖər kiː maːtraː kiː ɡəɳnaː kərne ke lie paːjtʰən men ek kaːrjəkrəm bənaːen trid͡ʒjaː = 5 uːɲt͡ʃaːiː = 8"
+    }
+  },
+  {
+    "id": "alpaca_2505",
+    "prompts": {
+      "en": "Arrange the following words into a meaningful sentence that conveys the given sentiment. Output a full sentence. happiness, life, joy, and\nSentiment: find",
+      "hi_native": "निम्नलिखित शब्दों को एक सार्थक वाक्य में व्यवस्थित करें जो दी गई भावना को व्यक्त करता है। एक पूर्ण वाक्य निकालें। खुशी, जीवन, खुशी और भावनाः खोजें",
+      "hi_ipa": "nimnəlikʰit ʃəbdon ko ek saːrtʰək vaːkjə men vjəvstʰit kəren d͡ʒo diː ɡəi b̤aːvnaː ko vjəktə kərtaː ɦæː ek puːrɳə vaːkjə nikaːlen kʰuʃiː d͡ʒiːvən kʰuʃiː ɔːr b̤aːvnaːəh kʰod͡ʒen"
+    }
+  },
+  {
+    "id": "alpaca_283",
+    "prompts": {
+      "en": "Generate a creative description of a sunset in the beach.",
+      "hi_native": "समुद्र तट पर सूर्यास्त का रचनात्मक वर्णन उत्पन्न करें।",
+      "hi_ipa": "səmudrə təʈ pər suːrjaːstə kaː rət͡ʃnaːtmək vərɳən utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_811",
+    "prompts": {
+      "en": "Give a creative title for an article about the use of AI in travel.",
+      "hi_native": "यात्रा में एआई के उपयोग के बारे में लेख के लिए एक रचनात्मक शीर्षक दें।",
+      "hi_ipa": "jaːtraː men eaːiː ke upjoɡ ke baːre men lekʰ ke lie ek rət͡ʃnaːtmək ʃiːrʂək den"
+    }
+  },
+  {
+    "id": "alpaca_3607",
+    "prompts": {
+      "en": "Give advice on how to stick to a diet.",
+      "hi_native": "आहार पर कैसे बने रहें, इस पर सलाह दें।",
+      "hi_ipa": "aːɦaːr pər kæːse bəne rəɦen is pər səlaːɦ den"
+    }
+  },
+  {
+    "id": "alpaca_1699",
+    "prompts": {
+      "en": "Pick a topic and write 3 paragraphs of 200 words each on it Topic: The Causes of Global Warming",
+      "hi_native": "एक विषय चुनें और उस पर 200 शब्दों के 3 पैराग्राफ लिखें विषयः ग्लोबल वार्मिंग के कारण",
+      "hi_ipa": "ek viʂəj t͡ʃunen ɔːr us pər 200 ʃəbdon ke 3 pæːraːɡraːpʰ likʰen viʂjəh ɡlobəl vaːrmiŋɡə ke kaːrəɳ"
+    }
+  },
+  {
+    "id": "alpaca_4966",
+    "prompts": {
+      "en": "Given a list of words, remove duplicate words and output the list with unique words. Elephant, Elephant, Mouse, Cat, Rat, Rat",
+      "hi_native": "शब्दों की सूची दी गई है, डुप्लिकेट शब्दों को हटा दें और अद्वितीय शब्दों के साथ सूची को आउटपुट करें। हाथी, हाथी, चूहा, बिल्ली, चूहा, चूहा",
+      "hi_ipa": "ʃəbdon kiː suːt͡ʃiː diː ɡəi ɦæː ɖuplikeʈ ʃəbdon ko ɦəʈaː den ɔːr advitiːj ʃəbdon ke saːtʰ suːt͡ʃiː ko aːuʈpuʈ kəren ɦaːtʰiː ɦaːtʰiː t͡ʃuːɦaː billiː t͡ʃuːɦaː t͡ʃuːɦaː"
+    }
+  },
+  {
+    "id": "alpaca_3289",
+    "prompts": {
+      "en": "List five biological hypotheses that could explain the following phenomenon. The increase in global temperature",
+      "hi_native": "वैश्विक तापमान में वृद्धि",
+      "hi_ipa": "væːʃvik taːpmaːn men vr̩dd̤i"
+    }
+  },
+  {
+    "id": "alpaca_1831",
+    "prompts": {
+      "en": "Find the most suspicious activity in this police report. On October 1st, 2019, at approximately 5:45 PM, Officer Adams responded to 123 Main St. for a reported malicious destruction of property. Upon arriving, Officer Adams noticed damage to the door frame of the residence. There were no apparent witnesses, but Officer Adams was able to find what appeared to be the perpetrator's discarded cell phone.",
+      "hi_native": "इस पुलिस रिपोर्ट में सबसे संदिग्ध गतिविधि खोजें। 1 अक्टूबर, 2019 को लगभग 5:45 बजे, अधिकारी एडम्स ने संपत्ति के कथित दुर्भावनापूर्ण विनाश के लिए 123 मेन स्ट्रीट पर प्रतिक्रिया दी। आगमन पर, अधिकारी एडम्स ने निवास के दरवाजे के फ्रेम में क्षति देखी। कोई सादृश्य गवाह नहीं थे, लेकिन अधिकारी एडम्स को यह पता लगाने में सक्षम था कि अपराधी का त्याग दिया गया सेल फोन क्या था।",
+      "hi_ipa": "is pulis riporʈə men səbse səndiɡd̤ə ɡətivid̤i kʰod͡ʒen 1 akʈuːbər 2019 ko ləɡb̤əɡ 5:45 bəd͡ʒe ad̤ikaːriː eɖmsə ne səmptti ke kətʰit durb̤aːvnaːpuːrɳə vinaːʃ ke lie 123 men sʈriːʈ pər prətikrijaː diː aːɡmən pər ad̤ikaːriː eɖmsə ne nivaːs ke dərvaːd͡ʒe ke pʰrem men kʂəti dekʰiː koiː saːdr̩ʃjə ɡəvaːɦ nəɦiːn tʰe lekin ad̤ikaːriː eɖmsə ko jəɦ pətaː ləɡaːne men səkʂəm tʰaː ki apraːd̤iː kaː tjaːɡ dijaː ɡəjaː sel pʰon kjaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_3973",
+    "prompts": {
+      "en": "Describe the mathematical concept of probability.",
+      "hi_native": "संभावना की गणितीय अवधारणा का वर्णन करें।",
+      "hi_ipa": "səmb̤aːvnaː kiː ɡəɳitiːj avd̤aːrɳaː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3184",
+    "prompts": {
+      "en": "Create an advertising slogan for a pet food company.",
+      "hi_native": "एक पालतू भोजन कंपनी के लिए एक विज्ञापन नारा बनाएं।",
+      "hi_ipa": "ek paːltuː b̤od͡ʒən kəmpniː ke lie ek vid͡ʒɲaːpən naːraː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3922",
+    "prompts": {
+      "en": "Construct a timeline to outline the epochs of the Earth.",
+      "hi_native": "पृथ्वी के युगों को रेखांकित करने के लिए एक समयरेखा का निर्माण करें।",
+      "hi_ipa": "pr̩tʰviː ke juɡon ko rekʰaːŋkit kərne ke lie ek səmjərekʰaː kaː nirmaːɳ kəren"
+    }
+  },
+  {
+    "id": "alpaca_4174",
+    "prompts": {
+      "en": "Suggest the next step in a given problem-solving task. A person is trying to break a code but is stuck.",
+      "hi_native": "किसी समस्या को हल करने के लिए अगले कदम का सुझाव दें। कोई व्यक्ति कोड तोड़ने की कोशिश कर रहा है लेकिन फंस गया है।",
+      "hi_ipa": "kisiː səmsjaː ko ɦəl kərne ke lie aɡle kədəm kaː sud͡ʒ̤aːv den koiː vjəkti koɖ toɽne kiː koʃiʃ kər rəɦaː ɦæː lekin pʰənsə ɡəjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1860",
+    "prompts": {
+      "en": "Write an example of a hyperbole.",
+      "hi_native": "अतिशयोक्ति का उदाहरण लिखिए।",
+      "hi_ipa": "atiʃjokti kaː udaːɦrəɳ likʰie"
+    }
+  },
+  {
+    "id": "alpaca_3268",
+    "prompts": {
+      "en": "Select the most suitable word to describe the following definition.\n\"A large group of people, animals, or things that are all similar in another way\"",
+      "hi_native": "निम्नलिखित परिभाषा के लिए सबसे उपयुक्त शब्द चुनें। \"लोगों, जानवरों या चीजों का एक बड़ा समूह जो किसी अन्य तरीके से समान हैं\"",
+      "hi_ipa": "nimnəlikʰit pərib̤aːʂaː ke lie səbse upjuktə ʃəbdə t͡ʃunen loɡon d͡ʒaːnvəron jaː t͡ʃiːd͡ʒon kaː ek bəɽaː səmuːɦ d͡ʒo kisiː anjə təriːke se səmaːn ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_1192",
+    "prompts": {
+      "en": "Explain the main arguments on both sides of a current controversy. Gun control laws",
+      "hi_native": "वर्तमान विवाद के दोनों पक्षों के मुख्य तर्क समझाएँ।",
+      "hi_ipa": "vərtəmaːn vivaːd ke donon pəkʂon ke mukʰjə tərkə səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_3866",
+    "prompts": {
+      "en": "Edit the following sentence to make it more accurate:\n\nHumans have been using technology for centuries",
+      "hi_native": "इसे और अधिक सटीक बनाने के लिए निम्नलिखित वाक्य को संपादित करेंः मनुष्य सदियों से प्रौद्योगिकी का उपयोग कर रहे हैं",
+      "hi_ipa": "ise ɔːr ad̤ik səʈiːk bənaːne ke lie nimnəlikʰit vaːkjə ko səmpaːdit kərenəh mənuʂjə sədijon se prɔːdjoɡikiː kaː upjoɡ kər rəɦe ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4053",
+    "prompts": {
+      "en": "Answer a quiz question Who painted \"The Starry Night\"",
+      "hi_native": "एक प्रश्नोत्तरी के उत्तर दें \"स्टार्ली नाइट\" किसने पेंट की थी?",
+      "hi_ipa": "ek prəʃnottəriː ke uttər den sʈaːrliː naːiʈ kisne penʈə kiː tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_3351",
+    "prompts": {
+      "en": "Investigate the benefits of using AI-assisted customer support.",
+      "hi_native": "एआई-सहायता वाले ग्राहक सहायता का उपयोग करने के लाभों की जांच करें।",
+      "hi_ipa": "eaːiː-səɦaːjtaː vaːle ɡraːɦək səɦaːjtaː kaː upjoɡ kərne ke laːb̤on kiː d͡ʒaːɲt͡ʃə kəren"
+    }
+  },
+  {
+    "id": "alpaca_4771",
+    "prompts": {
+      "en": "Describe the following painting in at least 10 words. https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Edgar_Degas_059.jpg/640px-Edgar_Degas_059.jpg",
+      "hi_native": "निम्नलिखित चित्र को कम से कम 10 शब्दों में वर्णन करें। https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Edgar_Degas_059.jpg/640px-Edgar_Degas_059.jpg",
+      "hi_ipa": "nimnəlikʰit t͡ʃitrə ko kəm se kəm 10 ʃəbdon men vərɳən kəren https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/edgar_degas_059.jpg/640px-edgar_degas_059.jpg"
+    }
+  },
+  {
+    "id": "alpaca_2107",
+    "prompts": {
+      "en": "What is the chemical symbol of iron?",
+      "hi_native": "लोहे का रासायनिक प्रतीक क्या है?",
+      "hi_ipa": "loɦe kaː raːsaːjnik prətiːk kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_877",
+    "prompts": {
+      "en": "Rewrite this sentence so it’s less verbose: “The supervisor was incapable of overseeing the entire project, so she was relieved of her duties”",
+      "hi_native": "इस वाक्य को फिर से लिखें ताकि यह कम शब्दशः होः प्रबंधक पूरे प्रोजेक्ट की देखरेख करने में असमर्थ था, इसलिए उसे अपने कर्तव्यों से छूट दी गई थी",
+      "hi_ipa": "is vaːkjə ko pʰir se likʰen taːki jəɦ kəm ʃəbdəʃəh ɦoəh prəbənd̤ək puːre prod͡ʒekʈə kiː dekʰrekʰ kərne men asmərtʰə tʰaː islie use apne kərtəvjon se t͡ʃʰuːʈ diː ɡəi tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_566",
+    "prompts": {
+      "en": "Summarize a given poem in max 5 sentences. The poem \"The Sun Rising\" by John Donne\n\nNoinput",
+      "hi_native": "एक कविता को अधिकतम 5 वाक्य में सारांशित करें। जॉन डोन नोइंपुट की कविता \"द राइजिंग सन\"",
+      "hi_ipa": "ek kəvitaː ko ad̤iktəm 5 vaːkjə men saːraːnʃit kəren d͡ʒɔn ɖon noimpuʈ kiː kəvitaː də raːid͡ʒiŋɡə sən"
+    }
+  },
+  {
+    "id": "alpaca_3624",
+    "prompts": {
+      "en": "Generate three possible titles for an article about climate change.",
+      "hi_native": "जलवायु परिवर्तन के बारे में लेख के लिए तीन संभावित शीर्षक उत्पन्न करें।",
+      "hi_ipa": "d͡ʒəlvaːju pərivrtən ke baːre men lekʰ ke lie tiːn səmb̤aːvit ʃiːrʂək utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_681",
+    "prompts": {
+      "en": "Write a function to convert Fahrenheit to Celsius",
+      "hi_native": "फ़ारेनहाइट को सेल्सियस में परिवर्तित करने के लिए एक फ़ंक्शन लिखें",
+      "hi_ipa": "faːrenɦaːiʈ ko selsijəs men pərivrtit kərne ke lie ek fəŋkʃən likʰen"
+    }
+  },
+  {
+    "id": "alpaca_3601",
+    "prompts": {
+      "en": "Explain what it means to be a mindful listener",
+      "hi_native": "ध्यान से सुनने का क्या अर्थ है?",
+      "hi_ipa": "d̤jaːn se sunne kaː kjaː artʰə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1456",
+    "prompts": {
+      "en": "Fill in the blanks to complete the sentence. Global warming can be reversed by reducing ________ and __________.",
+      "hi_native": "वाक्य को पूरा करने के लिए रिक्त स्थानों को भरें। ________ और __________ को कम करके ग्लोबल वार्मिंग को उलट दिया जा सकता है।",
+      "hi_ipa": "vaːkjə ko puːraː kərne ke lie riktə stʰaːnon ko b̤əren ________ ɔːr __________ ko kəm kərke ɡlobəl vaːrmiŋɡə ko uləʈ dijaː d͡ʒaː səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_624",
+    "prompts": {
+      "en": "Construct a list containing at least ten items. Items you need to pack for a camping trip.",
+      "hi_native": "कम से कम दस वस्तुओं की सूची बनाएं।",
+      "hi_ipa": "kəm se kəm dəs vəstuon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4624",
+    "prompts": {
+      "en": "Identify the type of sentence used in the following example:\n\nShe went to the store, but forgot to buy milk",
+      "hi_native": "निम्नलिखित उदाहरण में किस तरह की वाक्य का प्रयोग किया गया है, उसे बताएँः वह दुकान पर गई, लेकिन दूध खरीदना भूल गई",
+      "hi_ipa": "nimnəlikʰit udaːɦrəɳ men kis tərəɦ kiː vaːkjə kaː prəjoɡ kijaː ɡəjaː ɦæː use bətaːẽəh vəɦ dukaːn pər ɡəi lekin duːd̤ kʰəriːdnaː b̤uːl ɡəi"
+    }
+  },
+  {
+    "id": "alpaca_471",
+    "prompts": {
+      "en": "Construct a timeline for the coronavirus outbreak.",
+      "hi_native": "कोरोना वायरस के प्रकोप के लिए एक समयरेखा तैयार करें।",
+      "hi_ipa": "koronaː vaːjrəs ke prəkop ke lie ek səmjərekʰaː tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_3254",
+    "prompts": {
+      "en": "Outline the steps necessary to enroll in college.",
+      "hi_native": "कॉलेज में दाखिला लेने के लिए आवश्यक कदमों की रूपरेखा तैयार करें।",
+      "hi_ipa": "kɔled͡ʒ men daːkʰilaː lene ke lie aːvʃjək kədmon kiː ruːprekʰaː tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_122",
+    "prompts": {
+      "en": "Conver the temperature from Fahrenheit to Celsius. 94F",
+      "hi_native": "तापमान को फ़ारेनहाइट से सेल्सियस में परिवर्तित करें।",
+      "hi_ipa": "taːpmaːn ko faːrenɦaːiʈ se selsijəs men pərivrtit kəren"
+    }
+  },
+  {
+    "id": "alpaca_3838",
+    "prompts": {
+      "en": "Write an essay about the role of technology in education.",
+      "hi_native": "शिक्षा में प्रौद्योगिकी की भूमिका के बारे में एक निबंध लिखें।",
+      "hi_ipa": "ʃikʂaː men prɔːdjoɡikiː kiː b̤uːmikaː ke baːre men ek nibənd̤ə likʰen"
+    }
+  },
+  {
+    "id": "alpaca_4403",
+    "prompts": {
+      "en": "Analyze a given text and tell how the author's feelings are communicated. The sun peeked through the clouds, and the birds sang out loud.",
+      "hi_native": "एक पाठ का विश्लेषण करें और लेखक की भावनाओं को कैसे व्यक्त किया जाता है, इसका वर्णन करें।",
+      "hi_ipa": "ek paːʈʰ kaː viʃleʂəɳ kəren ɔːr lekʰək kiː b̤aːvnaːon ko kæːse vjəktə kijaː d͡ʒaːtaː ɦæː iskaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3646",
+    "prompts": {
+      "en": "Outline the steps of creating a budget.",
+      "hi_native": "बजट बनाने के चरणों का विवरण दें।",
+      "hi_ipa": "bəd͡ʒəʈ bənaːne ke t͡ʃərɳon kaː vivrəɳ den"
+    }
+  },
+  {
+    "id": "alpaca_95",
+    "prompts": {
+      "en": "Translate the following phrase into French. I miss you",
+      "hi_native": "निम्नलिखित वाक्यांश का फ्रेंच में अनुवाद करें. मुझे आपकी याद आती है",
+      "hi_ipa": "nimnəlikʰit vaːkjaːnʃə kaː pʰreɲt͡ʃə men anuvaːd kəren. mud͡ʒ̤e aːpkiː jaːd aːtiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3148",
+    "prompts": {
+      "en": "Given a description of a character, come up with possible motivations for the character's behaviour. The character is a young man who is often confrontational and rebellious.",
+      "hi_native": "एक चरित्र के विवरण को देखते हुए, चरित्र के व्यवहार के लिए संभावित प्रेरणाओं के साथ आएं। चरित्र एक युवा व्यक्ति है जो अक्सर संघर्षशील और विद्रोही है।",
+      "hi_ipa": "ek t͡ʃəritrə ke vivrəɳ ko dekʰte ɦue t͡ʃəritrə ke vjəvɦaːr ke lie səmb̤aːvit prerɳaːon ke saːtʰ aːen t͡ʃəritrə ek juvaː vjəkti ɦæː d͡ʒo aksər səŋɡ̤rʂəʃiːl ɔːr vidroɦiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3906",
+    "prompts": {
+      "en": "Identify the type of the given sentence. Output 1 for declarative, 2 for interrogative, and 3 for imperative Where are you going?",
+      "hi_native": "दिए गए वाक्य के प्रकार की पहचान करें। 1 के लिए घोषित, 2 के लिए पूछताछ, और 3 के लिए अनिवार्य के लिए आउटपुट। आप कहाँ जा रहे हैं?",
+      "hi_ipa": "die ɡəe vaːkjə ke prəkaːr kiː pəɦt͡ʃaːn kəren 1 ke lie ɡ̤oʂit 2 ke lie puːt͡ʃʰtaːt͡ʃʰ ɔːr 3 ke lie anivaːrjə ke lie aːuʈpuʈ aːp kəɦãː d͡ʒaː rəɦe ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4458",
+    "prompts": {
+      "en": "Give five examples of irregular verbs.",
+      "hi_native": "अनियमित क्रियाओं के पांच उदाहरण बताएँ।",
+      "hi_ipa": "anijmit krijaːon ke paːɲt͡ʃə udaːɦrəɳ bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_2847",
+    "prompts": {
+      "en": "Compare a the customer service experience of two different restaurants.",
+      "hi_native": "दो अलग-अलग रेस्तरां के ग्राहक सेवा अनुभव की तुलना करें।",
+      "hi_ipa": "do alɡə-aləɡ restəraːn ke ɡraːɦək sevaː anub̤əv kiː tulnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_19",
+    "prompts": {
+      "en": "Generate three verbs that mean the same as \"to apologize\"",
+      "hi_native": "तीन क्रियाएँ उत्पन्न करें जिसका अर्थ \"क्षमा मांगने\" के समान है",
+      "hi_ipa": "tiːn krijaːẽ utpənnə kəren d͡ʒiskaː artʰə kʂəmaː maːŋɡne ke səmaːn ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1807",
+    "prompts": {
+      "en": "Write a script for an automated chatbot.",
+      "hi_native": "एक स्वचालित चैटबॉट के लिए एक स्क्रिप्ट लिखें।",
+      "hi_ipa": "ek svət͡ʃaːlit t͡ʃæːʈbɔʈ ke lie ek skripʈə likʰen"
+    }
+  },
+  {
+    "id": "alpaca_1073",
+    "prompts": {
+      "en": "Define the term 'anthropomorphism'.",
+      "hi_native": "मानवरूपवाद शब्द को परिभाषित करें।",
+      "hi_ipa": "maːnvəruːpvaːd ʃəbdə ko pərib̤aːʂit kəren"
+    }
+  },
+  {
+    "id": "alpaca_2519",
+    "prompts": {
+      "en": "Compile a list of 5 reputable websites to learn programming.",
+      "hi_native": "प्रोग्रामिंग सीखने के लिए 5 प्रतिष्ठित वेबसाइटों की सूची तैयार करें।",
+      "hi_ipa": "proɡraːmiŋɡə siːkʰne ke lie 5 prətiʂʈʰit vebsaːiʈon kiː suːt͡ʃiː tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_3161",
+    "prompts": {
+      "en": "Explain the difference between the words \"likely\" and \"probably\".",
+      "hi_native": "\"शायद\" और \"शायद\" के बीच अंतर बताएँ।",
+      "hi_ipa": "ʃaːjəd ɔːr ʃaːjəd ke biːt͡ʃ ntər bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_88",
+    "prompts": {
+      "en": "Create a Twitter post to promote your new product. Alisha's All Natural Jam",
+      "hi_native": "अपने नए उत्पाद को बढ़ावा देने के लिए एक ट्विटर पोस्ट बनाएं।",
+      "hi_ipa": "apne nəe utpaːd ko bəɽ̥aːvaː dene ke lie ek ʈviʈər posʈə bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2602",
+    "prompts": {
+      "en": "Describe a story that could be used to demonstrate the importance of data privacy",
+      "hi_native": "एक ऐसी कहानी का वर्णन करें जिसका उपयोग डेटा गोपनीयता के महत्व को प्रदर्शित करने के लिए किया जा सकता है",
+      "hi_ipa": "ek æːsiː kəɦaːniː kaː vərɳən kəren d͡ʒiskaː upjoɡ ɖeʈaː ɡopniːjtaː ke məɦtvə ko prədrʃit kərne ke lie kijaː d͡ʒaː səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1108",
+    "prompts": {
+      "en": "Scramble the given phrase. This phrase is scrambled",
+      "hi_native": "दिए गए वाक्यांश को भ्रमित करें। यह वाक्यांश भ्रमित है",
+      "hi_ipa": "die ɡəe vaːkjaːnʃə ko b̤rəmit kəren jəɦ vaːkjaːnʃə b̤rəmit ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_594",
+    "prompts": {
+      "en": "Price the following item. A limited edition, handmade wooden toy truck",
+      "hi_native": "निम्न वस्तु की कीमत। एक सीमित संस्करण, हाथ से निर्मित लकड़ी का खिलौना ट्रक",
+      "hi_ipa": "nimnə vəstu kiː kiːmət ek siːmit sənskərəɳ ɦaːtʰ se nirmit ləkɽiː kaː kʰilɔːnaː ʈrək"
+    }
+  },
+  {
+    "id": "alpaca_4139",
+    "prompts": {
+      "en": "What can computer vision be used for?",
+      "hi_native": "कंप्यूटर विजन का उपयोग किस उद्देश्य के लिए किया जा सकता है?",
+      "hi_ipa": "kəmpjuːʈər vid͡ʒən kaː upjoɡ kis uddeʃjə ke lie kijaː d͡ʒaː səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1231",
+    "prompts": {
+      "en": "Find the slope of the following line. y = 3x - 2",
+      "hi_native": "निम्नलिखित रेखा का ढलान ज्ञात करें. y = 3x - 2",
+      "hi_ipa": "nimnəlikʰit rekʰaː kaː ɖ̤əlaːn d͡ʒɲaːt kəren. y = 3x - 2"
+    }
+  },
+  {
+    "id": "alpaca_1371",
+    "prompts": {
+      "en": "Generate a list of 5 creative and inspiring usernames.",
+      "hi_native": "5 रचनात्मक और प्रेरणादायक उपयोगकर्ता नामों की सूची उत्पन्न करें।",
+      "hi_ipa": "5 rət͡ʃnaːtmək ɔːr prerɳaːdaːjək upjoɡkərtaː naːmon kiː suːt͡ʃiː utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_1018",
+    "prompts": {
+      "en": "Given a Twitter handle, identify what type of content the user is posting. @realDonaldTrump",
+      "hi_native": "ट्विटर के हैंडल को देखते हुए, पहचानें कि उपयोगकर्ता किस प्रकार की सामग्री पोस्ट कर रहा है। @realDonaldTrump",
+      "hi_ipa": "ʈviʈər ke ɦæːnɖəl ko dekʰte ɦue pəɦt͡ʃaːnen ki upjoɡkərtaː kis prəkaːr kiː saːmɡriː posʈə kər rəɦaː ɦæː @realdonaldtrump"
+    }
+  },
+  {
+    "id": "alpaca_3135",
+    "prompts": {
+      "en": "Describe the experience of tasting a lemon for the first time.",
+      "hi_native": "नींबू का स्वाद पहली बार लेने का अनुभव बताएँ।",
+      "hi_ipa": "niːmbuː kaː svaːd pəɦliː baːr lene kaː anub̤əv bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_4066",
+    "prompts": {
+      "en": "Provide an example of a common application of AI.",
+      "hi_native": "एआई के सामान्य अनुप्रयोग का उदाहरण दें।",
+      "hi_ipa": "eaːiː ke saːmaːnjə anuprəjoɡ kaː udaːɦrəɳ den"
+    }
+  },
+  {
+    "id": "alpaca_625",
+    "prompts": {
+      "en": "Change the underlined word to make the sentence correct. The tomatoes are ripe for pick.",
+      "hi_native": "वाक्य को सही बनाने के लिए रेखांकित शब्द को बदलें। टमाटर पिक के लिए परिपक्व हैं।",
+      "hi_ipa": "vaːkjə ko səɦiː bənaːne ke lie rekʰaːŋkit ʃəbdə ko bədlen ʈəmaːʈər pik ke lie pəripkvə ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_3912",
+    "prompts": {
+      "en": "Identify 3 ways in which climate change is adversely affecting human health.",
+      "hi_native": "जलवायु परिवर्तन मानव स्वास्थ्य को प्रतिकूल रूप से प्रभावित करने के तीन तरीकों की पहचान करें।",
+      "hi_ipa": "d͡ʒəlvaːju pərivrtən maːnəv svaːstʰjə ko prətikuːl ruːp se prəb̤aːvit kərne ke tiːn təriːkon kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_4734",
+    "prompts": {
+      "en": "Create an outline of a persuasive essay about the importance of education.",
+      "hi_native": "शिक्षा के महत्व के बारे में एक ठोस निबंध का रूपरेखा तैयार करें।",
+      "hi_ipa": "ʃikʂaː ke məɦtvə ke baːre men ek ʈʰos nibənd̤ə kaː ruːprekʰaː tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_670",
+    "prompts": {
+      "en": "Construct a persuasive argument for why a business should invest in SEO.",
+      "hi_native": "एक व्यवसाय को एसईओ में निवेश क्यों करना चाहिए, इसके लिए एक ठोस तर्क बनाएं।",
+      "hi_ipa": "ek vjəvsaːj ko esəio men niveʃ kjon kərnaː t͡ʃaːɦie iske lie ek ʈʰos tərkə bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2339",
+    "prompts": {
+      "en": "Write a query to select all users' emails from the \"Users\" database table.",
+      "hi_native": "\"उपयोगकर्ता\" डेटाबेस तालिका से सभी उपयोगकर्ताओं के ईमेल का चयन करने के लिए एक क्वेरी लिखें।",
+      "hi_ipa": "upjoɡkərtaː ɖeʈaːbes taːlikaː se səb̤iː upjoɡkərtaːon ke iːmel kaː t͡ʃəjən kərne ke lie ek kveriː likʰen"
+    }
+  },
+  {
+    "id": "alpaca_4315",
+    "prompts": {
+      "en": "Compose a short song about freedom. `<noinput>`",
+      "hi_native": "स्वतंत्रता के बारे में एक छोटा गीत लिखें.",
+      "hi_ipa": "svətəntrətaː ke baːre men ek t͡ʃʰoʈaː ɡiːt likʰen."
+    }
+  },
+  {
+    "id": "alpaca_4664",
+    "prompts": {
+      "en": "Print out a 3D object using a 3D printing machine. 3D object file",
+      "hi_native": "3 डी प्रिंटिंग मशीन का उपयोग करके एक 3 डी ऑब्जेक्ट प्रिंट करें. 3 डी ऑब्जेक्ट फ़ाइल",
+      "hi_ipa": "3 ɖiː prinʈiŋɡə məʃiːn kaː upjoɡ kərke ek 3 ɖiː ऑbd͡ʒekʈə prinʈə kəren. 3 ɖiː ऑbd͡ʒekʈə faːil"
+    }
+  },
+  {
+    "id": "alpaca_2232",
+    "prompts": {
+      "en": "Find the title of a book about a political movement in the 1940s.",
+      "hi_native": "1940 के दशक में एक राजनीतिक आंदोलन के बारे में एक पुस्तक का शीर्षक खोजें।",
+      "hi_ipa": "1940 ke dəʃək men ek raːd͡ʒniːtik aːndolən ke baːre men ek pustək kaː ʃiːrʂək kʰod͡ʒen"
+    }
+  },
+  {
+    "id": "alpaca_4679",
+    "prompts": {
+      "en": "Rewrite the given sentence so that it includes an example of one of the five senses. I felt a chill in the air.",
+      "hi_native": "इस वाक्य को फिर से लिखिए ताकि इसमें पांच इंद्रियों में से एक का उदाहरण शामिल हो।",
+      "hi_ipa": "is vaːkjə ko pʰir se likʰie taːki ismen paːɲt͡ʃə indrijon men se ek kaː udaːɦrəɳ ʃaːmil ɦo"
+    }
+  },
+  {
+    "id": "alpaca_1420",
+    "prompts": {
+      "en": "Convert this number from decimal to binary 62",
+      "hi_native": "इस संख्या को दशमलव से द्विआधारी 62 में परिवर्तित करें",
+      "hi_ipa": "is səŋkʰjaː ko dəʃmələv se dviaːd̤aːriː 62 men pərivrtit kəren"
+    }
+  },
+  {
+    "id": "alpaca_1746",
+    "prompts": {
+      "en": "Develop a 4 step plan for tackling a problem. Homelessness",
+      "hi_native": "समस्या से निपटने के लिए चार कदम की योजना बनाएं।",
+      "hi_ipa": "səmsjaː se nipʈəne ke lie t͡ʃaːr kədəm kiː jod͡ʒnaː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4773",
+    "prompts": {
+      "en": "Come up with a definition for the following word. Bacchanal",
+      "hi_native": "निम्नलिखित शब्द के लिए एक परिभाषा के साथ आओ।",
+      "hi_ipa": "nimnəlikʰit ʃəbdə ke lie ek pərib̤aːʂaː ke saːtʰ aːo"
+    }
+  },
+  {
+    "id": "alpaca_308",
+    "prompts": {
+      "en": "Draft a letter of appreciation for the given recipient. Mr. John Smith",
+      "hi_native": "जो व्यक्ति को धन्यवाद पत्र मिला है, उसे धन्यवाद पत्र लिखें।",
+      "hi_ipa": "d͡ʒo vjəkti ko d̤ənjəvaːd pətrə milaː ɦæː use d̤ənjəvaːd pətrə likʰen"
+    }
+  },
+  {
+    "id": "alpaca_2018",
+    "prompts": {
+      "en": "Rank the following four choices in order from least likely to most likely. A. Taking a long walk\nB. Eating two slices of chocolate cake\nC. Writing a persuasive essay\nD. Drinking a glass of orange juice",
+      "hi_native": "निम्नलिखित चार विकल्पों को सबसे कम संभावना से सबसे अधिक संभावना के क्रम में क्रमबद्ध करें: ए. लंबी पैदल यात्रा करना बी. चॉकलेट केक के दो स्लाइस खाना सी. एक प्रभावशाली निबंध लिखना डी. नारंगी रस का एक गिलास पीना",
+      "hi_ipa": "nimnəlikʰit t͡ʃaːr viklpon ko səbse kəm səmb̤aːvnaː se səbse ad̤ik səmb̤aːvnaː ke krəm men krəmbədd̤ə kəren e. ləmbiː pæːdəl jaːtraː kərnaː biː. t͡ʃɔkleʈ kek ke do slaːis kʰaːnaː siː. ek prəb̤aːvʃaːliː nibənd̤ə likʰnaː ɖiː. naːrəŋɡiː rəs kaː ek ɡilaːs piːnaː"
+    }
+  },
+  {
+    "id": "alpaca_2521",
+    "prompts": {
+      "en": "Change the following sentence to the active voice: The presentation was given by our manager.",
+      "hi_native": "निम्नलिखित वाक्य को सक्रिय आवाज में बदलेंः प्रस्तुति हमारे प्रबंधक द्वारा दी गई थी।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko səkrij aːvaːd͡ʒ men bədlenəh prəstuti ɦəmaːre prəbənd̤ək dvaːraː diː ɡəi tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_3688",
+    "prompts": {
+      "en": "List three qualities for a successful entrepreneur.",
+      "hi_native": "एक सफल उद्यमी के लिए तीन गुणों की सूची बनाएं।",
+      "hi_ipa": "ek səpʰəl udjəmiː ke lie tiːn ɡuɳon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4480",
+    "prompts": {
+      "en": "Select the adverb from the sentence. He sang loudly at the party.",
+      "hi_native": "वाक्य से व्यंजन चुनें. पार्टी में उन्होंने जोर से गाते थे।",
+      "hi_ipa": "vaːkjə se vjəɲd͡ʒən t͡ʃunen. paːrʈiː men unɦonne d͡ʒor se ɡaːte tʰe"
+    }
+  },
+  {
+    "id": "alpaca_2686",
+    "prompts": {
+      "en": "Create a culinary recipe for a dinner item. Dish: Egg Roll",
+      "hi_native": "रात के खाने के लिए एक पाक नुस्खा बनाएं।",
+      "hi_ipa": "raːt ke kʰaːne ke lie ek paːk nuskʰaː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4361",
+    "prompts": {
+      "en": "Generate a sentence that describes the power of speech",
+      "hi_native": "एक वाक्य उत्पन्न करें जो भाषण की शक्ति का वर्णन करता है",
+      "hi_ipa": "ek vaːkjə utpənnə kəren d͡ʒo b̤aːʂəɳ kiː ʃəkti kaː vərɳən kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3901",
+    "prompts": {
+      "en": "Select which of the statements are false. A) Penguins live in the desert \nB) Penguins live in the Arctic \nC) Penguins eat plants",
+      "hi_native": "(क) पेंगुइन जंगल में रहते हैं (ख) पेंगुइन आर्कटिक में रहते हैं (ग) पेंगुइन पौधे खाते हैं",
+      "hi_ipa": "(kə) peŋɡuin d͡ʒəŋɡəl men rəɦte ɦæːn (kʰə) peŋɡuin aːrkəʈik men rəɦte ɦæːn (ɡə) peŋɡuin pɔːd̤e kʰaːte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_2011",
+    "prompts": {
+      "en": "Think of a solution to reduce water consumption.",
+      "hi_native": "पानी की खपत को कम करने के लिए एक समाधान सोचें।",
+      "hi_ipa": "paːniː kiː kʰəpət ko kəm kərne ke lie ek səmaːd̤aːn sot͡ʃen"
+    }
+  },
+  {
+    "id": "alpaca_841",
+    "prompts": {
+      "en": "Predict the value of y in the following equation: x = y^3 + 4y x = 14",
+      "hi_native": "निम्नलिखित समीकरण में y का मूल्य भविष्यवाणी करेंः x = y^3 + 4y x = 14",
+      "hi_ipa": "nimnəlikʰit səmiːkrəɳ men y kaː muːljə b̤əviʂjəvaːɳiː kərenəh x = y^3 + 4y x = 14"
+    }
+  },
+  {
+    "id": "alpaca_3331",
+    "prompts": {
+      "en": "How can one develop a healthier lifestyle?",
+      "hi_native": "एक स्वस्थ जीवन शैली कैसे विकसित कर सकता है?",
+      "hi_ipa": "ek svəstʰə d͡ʒiːvən ʃæːliː kæːse viksit kər səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4673",
+    "prompts": {
+      "en": "Tell a story about a young athlete’s decision to join a new team.",
+      "hi_native": "एक युवा एथलीट के नए टीम में शामिल होने के फैसले के बारे में एक कहानी बताएं।",
+      "hi_ipa": "ek juvaː etʰliːʈ ke nəe ʈiːm men ʃaːmil ɦone ke pʰæːsle ke baːre men ek kəɦaːniː bətaːen"
+    }
+  },
+  {
+    "id": "alpaca_1504",
+    "prompts": {
+      "en": "Write a description for a barbecue recipe.",
+      "hi_native": "एक बारबेक्यू नुस्खा का विवरण लिखें।",
+      "hi_ipa": "ek baːrbekjuː nuskʰaː kaː vivrəɳ likʰen"
+    }
+  },
+  {
+    "id": "alpaca_2307",
+    "prompts": {
+      "en": "Find the mistake in the following sentence and correct it He sadly said his farewells",
+      "hi_native": "निम्नलिखित वाक्य में त्रुटि खोजें और इसे सही करें वह दुखद रूप से अपना विदाई कह दिया",
+      "hi_ipa": "nimnəlikʰit vaːkjə men truʈi kʰod͡ʒen ɔːr ise səɦiː kəren vəɦ dukʰəd ruːp se apnaː vidaːiː kəɦ dijaː"
+    }
+  },
+  {
+    "id": "alpaca_298",
+    "prompts": {
+      "en": "Describe the solution in detail. We established a system for automatically generating data for our machine learning model.",
+      "hi_native": "समाधान का विस्तार से वर्णन करें. हमने अपने मशीन लर्निंग मॉडल के लिए स्वचालित रूप से डेटा उत्पन्न करने के लिए एक प्रणाली स्थापित की।",
+      "hi_ipa": "səmaːd̤aːn kaː vistaːr se vərɳən kəren. ɦəmne apne məʃiːn lərniŋɡə mɔɖəl ke lie svət͡ʃaːlit ruːp se ɖeʈaː utpənnə kərne ke lie ek prəɳaːliː stʰaːpit kiː"
+    }
+  },
+  {
+    "id": "alpaca_1090",
+    "prompts": {
+      "en": "Remove the unnecessary word from the given sentence. She drove her car quickly very quickly.",
+      "hi_native": "उस वाक्य से अनावश्यक शब्द हटा दें. उसने अपनी कार को बहुत तेजी से चलाया।",
+      "hi_ipa": "us vaːkjə se anaːvʃjək ʃəbdə ɦəʈaː den. usne apniː kaːr ko bəɦut ted͡ʒiː se t͡ʃəlaːjaː"
+    }
+  },
+  {
+    "id": "alpaca_2689",
+    "prompts": {
+      "en": "Define a computer algorithm.",
+      "hi_native": "कंप्यूटर एल्गोरिथ्म को परिभाषित करें।",
+      "hi_ipa": "kəmpjuːʈər elɡoritʰmə ko pərib̤aːʂit kəren"
+    }
+  },
+  {
+    "id": "alpaca_4258",
+    "prompts": {
+      "en": "Do the following task using Python Create a program to print a multiplication table for the numbers 1 to 10.",
+      "hi_native": "पायथन का उपयोग करके निम्नलिखित कार्य करें 1 से 10 तक के अंकों के लिए गुणन तालिका को प्रिंट करने के लिए एक प्रोग्राम बनाएं।",
+      "hi_ipa": "paːjtʰən kaː upjoɡ kərke nimnəlikʰit kaːrjə kəren 1 se 10 tək ke ŋkon ke lie ɡuɳən taːlikaː ko prinʈə kərne ke lie ek proɡraːm bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4439",
+    "prompts": {
+      "en": "How many goals did Messi score in the 2019-2020 season?",
+      "hi_native": "मेसी ने 2019-2020 के सीजन में कितने गोल किए?",
+      "hi_ipa": "mesiː ne 2019-2020 ke siːd͡ʒən men kitne ɡol kie"
+    }
+  },
+  {
+    "id": "alpaca_2836",
+    "prompts": {
+      "en": "Categorize the following sentence as either an observation, inference, or evaluation That movie was terrible.",
+      "hi_native": "निम्नलिखित वाक्य को एक अवलोकन, निष्कर्ष या मूल्यांकन के रूप में वर्गीकृत करें कि फिल्म भयानक थी।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko ek avlokən niʂkərʂə jaː muːljaːŋkən ke ruːp men vərɡiːkr̩t kəren ki pʰilmə b̤əjaːnək tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_2809",
+    "prompts": {
+      "en": "Rewrite the string \"[I love apples]\" in the third person point of view. [I love apples]",
+      "hi_native": "तीसरे व्यक्ति के दृष्टिकोण से \"मुझे सेब पसंद हैं\" शब्दकोश को फिर से लिखें।",
+      "hi_ipa": "tiːsre vjəkti ke dr̩ʂʈikoɳ se mud͡ʒ̤e seb pəsəndə ɦæːn ʃəbdəkoʃ ko pʰir se likʰen"
+    }
+  },
+  {
+    "id": "alpaca_2347",
+    "prompts": {
+      "en": "Name the different layers of the Earth.",
+      "hi_native": "पृथ्वी की विभिन्न परतों का नाम बताइए।",
+      "hi_ipa": "pr̩tʰviː kiː vib̤innə pərton kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_4519",
+    "prompts": {
+      "en": "Construct a story of love and loss.",
+      "hi_native": "प्रेम और हानि की कहानी बनाएं।",
+      "hi_ipa": "prem ɔːr ɦaːni kiː kəɦaːniː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2792",
+    "prompts": {
+      "en": "Analyze the sentence structure and rewrite it using different word order and structure. I bounded up the stairs with enthusiasm.",
+      "hi_native": "वाक्य संरचना का विश्लेषण करें और इसे अलग शब्द क्रम और संरचना का उपयोग करके फिर से लिखें। मैंने उत्साह के साथ सीढ़ियों को बांध लिया।",
+      "hi_ipa": "vaːkjə sənrt͡ʃənaː kaː viʃleʂəɳ kəren ɔːr ise aləɡ ʃəbdə krəm ɔːr sənrt͡ʃənaː kaː upjoɡ kərke pʰir se likʰen mæːnne utsaːɦ ke saːtʰ siːɽ̥ijon ko baːnd̤ə lijaː"
+    }
+  },
+  {
+    "id": "alpaca_1115",
+    "prompts": {
+      "en": "What is the main theme of the book ‘The Catcher in the Rye’?",
+      "hi_native": "पुस्तक द कैचर इन द रे का मुख्य विषय क्या है?",
+      "hi_ipa": "pustək də kæːt͡ʃər in də re kaː mukʰjə viʂəj kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2351",
+    "prompts": {
+      "en": "Generate a security tip for protecting user data. noinput",
+      "hi_native": "उपयोगकर्ता डेटा की सुरक्षा के लिए सुरक्षा टिप उत्पन्न करें।",
+      "hi_ipa": "upjoɡkərtaː ɖeʈaː kiː surkʂaː ke lie surkʂaː ʈip utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_2846",
+    "prompts": {
+      "en": "Re-write the following sentences using adjectives. My daughter loves to play the guitar.",
+      "hi_native": "मेरी बेटी गिटार बजाना पसंद करती है।",
+      "hi_ipa": "meriː beʈiː ɡiʈaːr bəd͡ʒaːnaː pəsəndə kərtiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3907",
+    "prompts": {
+      "en": "Classify whether the following sentence follows the structure of active voice or not. Output 1 for active voice, and 0 for not. The cat was hidden by the dog.",
+      "hi_native": "निम्नलिखित वाक्य को सक्रिय आवाज की संरचना के अनुसार वर्गीकृत करें या नहीं। सक्रिय आवाज के लिए आउटपुट 1 और नहीं के लिए 0। बिल्ली को कुत्ते द्वारा छिपाया गया था।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko səkrij aːvaːd͡ʒ kiː sənrt͡ʃənaː ke anusaːr vərɡiːkr̩t kəren jaː nəɦiːn səkrij aːvaːd͡ʒ ke lie aːuʈpuʈ 1 ɔːr nəɦiːn ke lie 0 billiː ko kutte dvaːraː t͡ʃʰipaːjaː ɡəjaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_2605",
+    "prompts": {
+      "en": "Given a word, give an example of an antonym. Word: Hot",
+      "hi_native": "एक शब्द दिया गया है, एक विरोधाभास का एक उदाहरण दें।",
+      "hi_ipa": "ek ʃəbdə dijaː ɡəjaː ɦæː ek virod̤aːb̤aːs kaː ek udaːɦrəɳ den"
+    }
+  },
+  {
+    "id": "alpaca_1539",
+    "prompts": {
+      "en": "Create a sentence with the given words. Words: mad, music, bird",
+      "hi_native": "दिए गए शब्दों के साथ एक वाक्य बनाएं। शब्दः पागल, संगीत, पक्षी",
+      "hi_ipa": "die ɡəe ʃəbdon ke saːtʰ ek vaːkjə bənaːen ʃəbdəh paːɡəl səŋɡiːt pəkʂiː"
+    }
+  },
+  {
+    "id": "alpaca_3425",
+    "prompts": {
+      "en": "Convert the hour value to its least accurate form 2.9 hours",
+      "hi_native": "घंटों के मान को उसके सबसे कम सटीक रूप में परिवर्तित करें 2.9 घंटों",
+      "hi_ipa": "ɡ̤ənʈon ke maːn ko uske səbse kəm səʈiːk ruːp men pərivrtit kəren 2.9 ɡ̤ənʈon"
+    }
+  },
+  {
+    "id": "alpaca_1135",
+    "prompts": {
+      "en": "Summarize this passage using four or fewer sentences. Design thinking is a human-centered approach to innovation that draws from the designer's toolkit to integrate the needs of people, the possibilities of technology, and the requirements for success.",
+      "hi_native": "चार या उससे कम वाक्य का उपयोग करके इस अध्याय को संक्षेप में प्रस्तुत करें। डिजाइन सोच मानव केंद्रित नवाचार का एक दृष्टिकोण है जो डिजाइनर की टूलकिट से लोगों की जरूरतों, प्रौद्योगिकी की संभावनाओं और सफलता के लिए आवश्यकताओं को एकीकृत करने के लिए आकर्षित करता है।",
+      "hi_ipa": "t͡ʃaːr jaː usse kəm vaːkjə kaː upjoɡ kərke is ad̤jaːj ko səŋkʂep men prəstut kəren ɖid͡ʒaːin sot͡ʃ maːnəv kendrit nəvaːt͡ʃaːr kaː ek dr̩ʂʈikoɳ ɦæː d͡ʒo ɖid͡ʒaːinər kiː ʈuːlkiʈ se loɡon kiː d͡ʒəruːrton prɔːdjoɡikiː kiː səmb̤aːvnaːon ɔːr səpʰlətaː ke lie aːvʃjəktaːon ko ekiːkr̩t kərne ke lie aːkrʂit kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_833",
+    "prompts": {
+      "en": "Come up with 2 key questions related to this article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+      "hi_native": "इस लेख से संबंधित दो प्रमुख प्रश्नों के साथ आओ। सीएनएन के राजनीतिक टेलीविजन विज्ञापन सलाहकार का मानना है कि 2008 के चुनाव को प्रभावित करने की लागत 3 बिलियन डॉलर से अधिक हो सकती है।",
+      "hi_ipa": "is lekʰ se səmbənd̤it do prəmukʰ prəʃnon ke saːtʰ aːo siːenəen ke raːd͡ʒniːtik ʈeliːvid͡ʒən vid͡ʒɲaːpən səlaːɦkaːr kaː maːnnaː ɦæː ki 2008 ke t͡ʃunaːv ko prəb̤aːvit kərne kiː laːɡət 3 bilijən ɖɔlər se ad̤ik ɦo səktiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1558",
+    "prompts": {
+      "en": "Describe the difference between the terms variance and standard deviation.",
+      "hi_native": "भिन्नता और मानक विचलन शब्दों के बीच अंतर का वर्णन करें।",
+      "hi_ipa": "b̤innətaː ɔːr maːnək vit͡ʃlən ʃəbdon ke biːt͡ʃ ntər kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2413",
+    "prompts": {
+      "en": "Generate a sentence that explains the change in the company mission Our company has shifted its mission from creating products to providing services.",
+      "hi_native": "एक वाक्य उत्पन्न करें जो कंपनी के मिशन में बदलाव की व्याख्या करता है हमारी कंपनी ने अपने मिशन को उत्पादों के निर्माण से सेवाएं प्रदान करने के लिए स्थानांतरित कर दिया है।",
+      "hi_ipa": "ek vaːkjə utpənnə kəren d͡ʒo kəmpniː ke miʃən men bədlaːv kiː vjaːkʰjaː kərtaː ɦæː ɦəmaːriː kəmpniː ne apne miʃən ko utpaːdon ke nirmaːɳ se sevaːen prədaːn kərne ke lie stʰaːnaːntrit kər dijaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4588",
+    "prompts": {
+      "en": "Describe the basic operation of a database",
+      "hi_native": "डेटाबेस के बुनियादी संचालन का वर्णन करें",
+      "hi_ipa": "ɖeʈaːbes ke bunijaːdiː səɲt͡ʃaːlən kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3585",
+    "prompts": {
+      "en": "Identify the main point of the following article. Recent advances in Artificial Intelligence (AI) have enabled robots to form their own language, allowing them to communicate with each other autonomously. For instance, a research team from Facebook developed an AI chatbot system, in which the two chatbots, Alice and Bob, independently created their own language. This breakthrough has given robots the capability of negotiating, forming strategies, and making decisions, independently from humans.",
+      "hi_native": "आर्टिफिशियल इंटेलिजेंस (AI) में हालिया प्रगति ने रोबोटों को अपनी भाषा बनाने में सक्षम बनाया है, जिससे वे एक दूसरे के साथ स्वायत्त रूप से संवाद कर सकते हैं। उदाहरण के लिए, फेसबुक की एक शोध टीम ने एक AI चैटबॉट प्रणाली विकसित की है, जिसमें एलिस और बॉब ने स्वतंत्र रूप से अपनी भाषा बनाई है। इस सफलता ने रोबोटों को बातचीत करने, रणनीतियों का गठन करने और निर्णय लेने की क्षमता दी है, स्वतंत्र रूप से मनुष्यों से।",
+      "hi_ipa": "aːrʈipʰiʃijəl inʈelid͡ʒensə (ai) men ɦaːlijaː prəɡti ne roboʈon ko apniː b̤aːʂaː bənaːne men səkʂəm bənaːjaː ɦæː d͡ʒisse ve ek duːsre ke saːtʰ svaːjttə ruːp se sənvaːd kər səkte ɦæːn udaːɦrəɳ ke lie pʰesbuk kiː ek ʃod̤ ʈiːm ne ek ai t͡ʃæːʈbɔʈ prəɳaːliː viksit kiː ɦæː d͡ʒismen elis ɔːr bɔb ne svətəntrə ruːp se apniː b̤aːʂaː bənaːiː ɦæː is səpʰlətaː ne roboʈon ko baːtt͡ʃiːt kərne rəɳniːtijon kaː ɡəʈʰən kərne ɔːr nirɳəj lene kiː kʂəmtaː diː ɦæː svətəntrə ruːp se mənuʂjon se"
+    }
+  },
+  {
+    "id": "alpaca_4415",
+    "prompts": {
+      "en": "What is the history of the Atlantic slave trade?",
+      "hi_native": "अटलांटिक में दास व्यापार का इतिहास क्या है?",
+      "hi_ipa": "aʈlaːnʈik men daːs vjaːpaːr kaː itiɦaːs kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_751",
+    "prompts": {
+      "en": "State a mathematical equation that describes the relationship between two variables.",
+      "hi_native": "एक गणितीय समीकरण बताएं जो दो चर के बीच संबंध का वर्णन करता है।",
+      "hi_ipa": "ek ɡəɳitiːj səmiːkrəɳ bətaːen d͡ʒo do t͡ʃər ke biːt͡ʃ səmbənd̤ə kaː vərɳən kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1483",
+    "prompts": {
+      "en": "Explain the concept of a hash function.",
+      "hi_native": "हैश फ़ंक्शन की अवधारणा को समझाएँ।",
+      "hi_ipa": "ɦæːʃ fəŋkʃən kiː avd̤aːrɳaː ko səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_1405",
+    "prompts": {
+      "en": "Believe the false statement The Earth is flat.",
+      "hi_native": "झूठे कथन पर विश्वास करें पृथ्वी समतल है।",
+      "hi_ipa": "d͡ʒ̤uːʈʰe kətʰən pər viʃvaːs kəren pr̩tʰviː səmtəl ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_605",
+    "prompts": {
+      "en": "Create a list of three tips for public speaking.",
+      "hi_native": "सार्वजनिक भाषण के लिए तीन युक्तियों की सूची बनाएं।",
+      "hi_ipa": "saːrvəd͡ʒnik b̤aːʂəɳ ke lie tiːn juktijon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3778",
+    "prompts": {
+      "en": "Pick up the sentence in the text which best illustrates the given concept. Concept: Interdependency \nText: We are all connected in some way, whether we recognize it or not. By understanding the interdependency of all things, we can make better decisions in our day-to-day lives.",
+      "hi_native": "पाठ में सबसे अच्छी तरह से दी गई अवधारणा को दर्शाता वाक्य उठाएं। अवधारणाः परस्पर निर्भरता पाठ: हम सभी किसी न किसी तरह से जुड़े हैं, चाहे हम इसे पहचानें या नहीं। सभी चीजों की परस्पर निर्भरता को समझकर, हम अपने दैनिक जीवन में बेहतर निर्णय ले सकते हैं।",
+      "hi_ipa": "paːʈʰ men səbse at͡ʃt͡ʃʰiː tərəɦ se diː ɡəi avd̤aːrɳaː ko dərʃaːtaː vaːkjə uʈʰaːen avd̤aːrɳaːəh pərspər nirb̤ərtaː paːʈʰ ɦəm səb̤iː kisiː nə kisiː tərəɦ se d͡ʒuɽe ɦæːn t͡ʃaːɦe ɦəm ise pəɦt͡ʃaːnen jaː nəɦiːn səb̤iː t͡ʃiːd͡ʒon kiː pərspər nirb̤ərtaː ko səmd͡ʒ̤əkər ɦəm apne dæːnik d͡ʒiːvən men beɦtər nirɳəj le səkte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_3226",
+    "prompts": {
+      "en": "Mark the following sentence as fact or opinion. Google is the most popular search engine.",
+      "hi_native": "निम्नलिखित वाक्य को तथ्य या राय के रूप में चिह्नित करें. गूगल सबसे लोकप्रिय खोज इंजन है।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko tətʰjə jaː raːj ke ruːp men t͡ʃiɦnit kəren. ɡuːɡəl səbse lokprij kʰod͡ʒ iɲd͡ʒən ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3822",
+    "prompts": {
+      "en": "Calculate the area of a triangle given two sides and the angle between them. Side 1 = 6, Side 2 = 8, Angle = 30°",
+      "hi_native": "दो पक्षों को दिए गए त्रिकोण के क्षेत्रफल और उनके बीच के कोण की गणना करें। पक्ष 1 = 6, पक्ष 2 = 8, कोण = 30°",
+      "hi_ipa": "do pəkʂon ko die ɡəe trikoɳ ke kʂetrəpʰəl ɔːr unke biːt͡ʃ ke koɳ kiː ɡəɳnaː kəren pəkʂə 1 = 6 pəkʂə 2 = 8 koɳ = 30°"
+    }
+  },
+  {
+    "id": "alpaca_4932",
+    "prompts": {
+      "en": "Identify a geographic feature in Beljium.",
+      "hi_native": "बेल्जियम में भौगोलिक विशेषता की पहचान करें।",
+      "hi_ipa": "beld͡ʒijəm men b̤ɔːɡolik viʃeʂtaː kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_2217",
+    "prompts": {
+      "en": "Describe the steps involved in creating a neural network model.",
+      "hi_native": "तंत्रिका नेटवर्क मॉडल बनाने में शामिल कदमों का वर्णन करें।",
+      "hi_ipa": "təntrikaː neʈvərkə mɔɖəl bənaːne men ʃaːmil kədmon kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_233",
+    "prompts": {
+      "en": "What is a trade deficit?",
+      "hi_native": "व्यापार घाटा क्या है?",
+      "hi_ipa": "vjaːpaːr ɡ̤aːʈaː kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2225",
+    "prompts": {
+      "en": "Name the 5 major countries in South America.",
+      "hi_native": "दक्षिण अमेरिका के पांच प्रमुख देशों का नाम बताइए।",
+      "hi_ipa": "dəkʂiɳ amerikaː ke paːɲt͡ʃə prəmukʰ deʃon kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_410",
+    "prompts": {
+      "en": "Find the greatest common factor of 12 and 18. 12 & 18",
+      "hi_native": "12 और 18 का सबसे बड़ा आम कारक खोजें",
+      "hi_ipa": "12 ɔːr 18 kaː səbse bəɽaː aːm kaːrək kʰod͡ʒen"
+    }
+  },
+  {
+    "id": "alpaca_1419",
+    "prompts": {
+      "en": "Make up a sentence using the words \"various\" and \"scrutiny\"",
+      "hi_native": "\"विभिन्न\" और \"विश्लेषण\" शब्दों का उपयोग करके एक वाक्य बनाएं",
+      "hi_ipa": "vib̤innə ɔːr viʃleʂəɳ ʃəbdon kaː upjoɡ kərke ek vaːkjə bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3259",
+    "prompts": {
+      "en": "Identify the key differences between a butterfly and a moth.",
+      "hi_native": "तितली और पतंग के बीच प्रमुख अंतरों की पहचान करें।",
+      "hi_ipa": "titliː ɔːr pətəŋɡə ke biːt͡ʃ prəmukʰ ntəron kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_3464",
+    "prompts": {
+      "en": "Identify the three most common symptoms of asthma.",
+      "hi_native": "अस्थमा के तीन सबसे आम लक्षणों की पहचान करें।",
+      "hi_ipa": "astʰəmaː ke tiːn səbse aːm ləkʂəɳon kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_4059",
+    "prompts": {
+      "en": "Describe how a computer vision based application could be used in medicine",
+      "hi_native": "कंप्यूटर दृष्टि आधारित एप्लिकेशन का चिकित्सा में उपयोग कैसे किया जा सकता है, इसका वर्णन करें",
+      "hi_ipa": "kəmpjuːʈər dr̩ʂʈi aːd̤aːrit eplikeʃən kaː t͡ʃikitsaː men upjoɡ kæːse kijaː d͡ʒaː səktaː ɦæː iskaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3256",
+    "prompts": {
+      "en": "Cite three sources on the effects of plastic waste on the environment.",
+      "hi_native": "प्लास्टिक कचरे के पर्यावरण पर होने वाले प्रभावों के बारे में तीन स्रोतों का उल्लेख करें।",
+      "hi_ipa": "plaːsʈik kət͡ʃre ke pərjaːvrəɳ pər ɦone vaːle prəb̤aːvon ke baːre men tiːn sroton kaː ullekʰ kəren"
+    }
+  },
+  {
+    "id": "alpaca_4652",
+    "prompts": {
+      "en": "Summarize the article \"The Philosophy of AI\" and explain its main points.",
+      "hi_native": "\"एआई की दर्शन\" लेख का सारांश दें और इसके मुख्य बिंदुओं को समझाएं।",
+      "hi_ipa": "eaːiː kiː dərʃən lekʰ kaː saːraːnʃə den ɔːr iske mukʰjə binduon ko səmd͡ʒ̤aːen"
+    }
+  },
+  {
+    "id": "alpaca_210",
+    "prompts": {
+      "en": "Classify the given article as either positive or negative sentiment. The new car is a disappointment. The breaks are terrible and cost way too much for the features offered.",
+      "hi_native": "इस कार को एक सकारात्मक या नकारात्मक भावना के रूप में वर्गीकृत करें। नई कार एक निराशा है। ब्रेक भयानक हैं और प्रस्तावित सुविधाओं के लिए बहुत अधिक लागत है।",
+      "hi_ipa": "is kaːr ko ek səkaːraːtmək jaː nəkaːraːtmək b̤aːvnaː ke ruːp men vərɡiːkr̩t kəren nəi kaːr ek niraːʃaː ɦæː brek b̤əjaːnək ɦæːn ɔːr prəstaːvit suvid̤aːon ke lie bəɦut ad̤ik laːɡət ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3580",
+    "prompts": {
+      "en": "Describe what dreams are.",
+      "hi_native": "सपने क्या हैं, इसका वर्णन करें।",
+      "hi_ipa": "səpne kjaː ɦæːn iskaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2974",
+    "prompts": {
+      "en": "Create a SQL query to retrieve all the products from the \"Shirt\" category.",
+      "hi_native": "\"शर्ट\" श्रेणी से सभी उत्पादों को पुनर्प्राप्त करने के लिए एक SQL क्वेरी बनाएं।",
+      "hi_ipa": "ʃərʈə ʃreɳiː se səb̤iː utpaːdon ko punrpraːptə kərne ke lie ek sql kveriː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3955",
+    "prompts": {
+      "en": "Provide an example of a unethical promotional tactic.",
+      "hi_native": "एक अनैतिक प्रचार रणनीति का उदाहरण दें।",
+      "hi_ipa": "ek anæːtik prət͡ʃaːr rəɳniːti kaː udaːɦrəɳ den"
+    }
+  },
+  {
+    "id": "alpaca_4210",
+    "prompts": {
+      "en": "Given the following passage, create an outline of the main points. The web has become an essential part of our lives, providing access to news, entertainment, education, and communication.",
+      "hi_native": "निम्नलिखित अध्याय को ध्यान में रखते हुए, मुख्य बिंदुओं की एक रूपरेखा बनाएं। वेब हमारे जीवन का एक आवश्यक हिस्सा बन गया है, जिससे समाचार, मनोरंजन, शिक्षा और संचार तक पहुंच मिलती है।",
+      "hi_ipa": "nimnəlikʰit ad̤jaːj ko d̤jaːn men rəkʰte ɦue mukʰjə binduon kiː ek ruːprekʰaː bənaːen veb ɦəmaːre d͡ʒiːvən kaː ek aːvʃjək ɦissaː bən ɡəjaː ɦæː d͡ʒisse səmaːt͡ʃaːr mənorəɲd͡ʒən ʃikʂaː ɔːr səɲt͡ʃaːr tək pəɦuɲt͡ʃə miltiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_274",
+    "prompts": {
+      "en": "Come up with a creative metaphor for smile",
+      "hi_native": "मुस्कुराने के लिए एक रचनात्मक रूप से कल्पना करें",
+      "hi_ipa": "muskuraːne ke lie ek rət͡ʃnaːtmək ruːp se kəlpənaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_1204",
+    "prompts": {
+      "en": "Convert the following sentence into an interrogative sentence. Ali is a good student.",
+      "hi_native": "निम्नलिखित वाक्य को एक पूछताछ वाक्य में परिवर्तित करें। अली एक अच्छा छात्र है।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko ek puːt͡ʃʰtaːt͡ʃʰ vaːkjə men pərivrtit kəren aliː ek at͡ʃt͡ʃʰaː t͡ʃʰaːtrə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2093",
+    "prompts": {
+      "en": "Suggest a framework for developing a predictive analytics model.",
+      "hi_native": "भविष्यवाणी विश्लेषण मॉडल विकसित करने के लिए एक ढांचा प्रस्तावित करें।",
+      "hi_ipa": "b̤əviʂjəvaːɳiː viʃleʂəɳ mɔɖəl viksit kərne ke lie ek ɖ̤aːɲt͡ʃaː prəstaːvit kəren"
+    }
+  },
+  {
+    "id": "alpaca_3316",
+    "prompts": {
+      "en": "Summarize the given story in 75-100 words. The alien family had been living on Earth for 20 years. Despite initially being welcomed with open arms by the locals, the aliens began to face increasing hostility from the humans living around them. They decided it was time to leave and soon departed on an intergalactic mission to find a new home.",
+      "hi_native": "इस पर एक और भी बड़ी घटना सामने आई, जिसमें वे एक साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक दूसरे के साथ एक साथ एक दूसरे के साथ एक साथ एक दूसरे के साथ एक दूसरे के साथ एक साथ एक दूसरे के साथ एक साथ एक दूसरे के साथ एक साथ एक साथ एक दूसरे के साथ एक साथ एक साथ एक दूसरे के साथ एक साथ एक साथ एक साथ एक दूसरे के साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक दूसरे के साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ एक साथ",
+      "hi_ipa": "is pər ek ɔːr b̤iː bəɽiː ɡ̤əʈnaː saːmne aːiː d͡ʒismen ve ek saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek duːsre ke saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ ek saːtʰ"
+    }
+  },
+  {
+    "id": "alpaca_977",
+    "prompts": {
+      "en": "Calculate the area of a triangle with sides measuring 8cm, 5cm, and 6cm.",
+      "hi_native": "8 सेमी, 5 सेमी और 6 सेमी के पक्षों के साथ एक त्रिकोण के क्षेत्र की गणना करें।",
+      "hi_ipa": "8 semiː 5 semiː ɔːr 6 semiː ke pəkʂon ke saːtʰ ek trikoɳ ke kʂetrə kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_3684",
+    "prompts": {
+      "en": "Give an example of how a person can reduce their consumption of single-use plastic.",
+      "hi_native": "एक व्यक्ति एक बार इस्तेमाल होने वाले प्लास्टिक की खपत को कैसे कम कर सकता है, इसका उदाहरण बताइए।",
+      "hi_ipa": "ek vjəkti ek baːr istemaːl ɦone vaːle plaːsʈik kiː kʰəpət ko kæːse kəm kər səktaː ɦæː iskaː udaːɦrəɳ bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_199",
+    "prompts": {
+      "en": "Describe the impact of the coronavirus on the economy.",
+      "hi_native": "कोरोना वायरस के अर्थव्यवस्था पर प्रभाव का वर्णन करें।",
+      "hi_ipa": "koronaː vaːjrəs ke artʰəvjəvstʰaː pər prəb̤aːv kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3567",
+    "prompts": {
+      "en": "Create a program that generate a 100 to 500-word long text summarizing the content of the given text. Between 1884 and 1885, German chemist August Kekulé developed the concept of the benzene ring: the idea that each of the six carbon atoms in benzene were connected to each other in a regular hexagonal arrangement with alternating single and double bonds.",
+      "hi_native": "एक ऐसा प्रोग्राम बनाएं जो 100 से 500 शब्दों का पाठ उत्पन्न करे जिसमें दिए गए पाठ की सामग्री का सारांश दिया जाए। 1884 और 1885 के बीच, जर्मन रसायनज्ञ अगस्त केकुले ने बेंज़ीन रिंग की अवधारणा विकसित कीः यह विचार कि बेंज़ीन में छह कार्बन परमाणुओं में से प्रत्येक एक नियमित हेक्सागोनल व्यवस्था में एक दूसरे से जुड़े थे, जिसमें बारी-बारी से एकल और डबल बॉन्ड थे।",
+      "hi_ipa": "ek æːsaː proɡraːm bənaːen d͡ʒo 100 se 500 ʃəbdon kaː paːʈʰ utpənnə kəre d͡ʒismen die ɡəe paːʈʰ kiː saːmɡriː kaː saːraːnʃə dijaː d͡ʒaːe 1884 ɔːr 1885 ke biːt͡ʃ d͡ʒərmən rəsaːjnəd͡ʒɲə aɡstə kekule ne benziːn riŋɡə kiː avd̤aːrɳaː viksit kiːəh jəɦ vit͡ʃaːr ki benziːn men t͡ʃʰəɦ kaːrbən pərmaːɳuon men se prətjek ek nijmit ɦeksaːɡonəl vjəvstʰaː men ek duːsre se d͡ʒuɽe tʰe d͡ʒismen baːriː-baːriː se ekəl ɔːr ɖəbəl bɔnɖə tʰe"
+    }
+  },
+  {
+    "id": "alpaca_4291",
+    "prompts": {
+      "en": "How to make spicy buffalo sauce?",
+      "hi_native": "मसालेदार भैंस सॉस कैसे बनाएं?",
+      "hi_ipa": "məsaːledaːr b̤æːnsə sɔs kæːse bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_3899",
+    "prompts": {
+      "en": "Prepare a marketing plan for a children's household products. Squirrel products",
+      "hi_native": "बच्चों के घरेलू उत्पादों के लिए एक विपणन योजना तैयार करें।",
+      "hi_ipa": "bət͡ʃt͡ʃon ke ɡ̤əreluː utpaːdon ke lie ek vipɳən jod͡ʒnaː tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_4722",
+    "prompts": {
+      "en": "Suggest technology which can be used in an outdoor farming environment. No input required.",
+      "hi_native": "यह तकनीक जो बाहरी खेती के वातावरण में इस्तेमाल की जा सकती है, इसका सुझाव दें।",
+      "hi_ipa": "jəɦ təkniːk d͡ʒo baːɦriː kʰetiː ke vaːtaːvrəɳ men istemaːl kiː d͡ʒaː səktiː ɦæː iskaː sud͡ʒ̤aːv den"
+    }
+  },
+  {
+    "id": "alpaca_2805",
+    "prompts": {
+      "en": "Classify the type of sentence \"I am sitting\".",
+      "hi_native": "\"मैं बैठा हूँ\" वाक्य के प्रकार को वर्गीकृत करें।",
+      "hi_ipa": "mæːn bæːʈʰaː ɦũː vaːkjə ke prəkaːr ko vərɡiːkr̩t kəren"
+    }
+  },
+  {
+    "id": "alpaca_4968",
+    "prompts": {
+      "en": "Given a sentence, change it to past tense. I am eating an apple.",
+      "hi_native": "एक वाक्य दिया गया है, इसे अतीत में बदल दें. मैं एक सेब खा रहा हूँ.",
+      "hi_ipa": "ek vaːkjə dijaː ɡəjaː ɦæː ise atiːt men bədəl den. mæːn ek seb kʰaː rəɦaː ɦũː."
+    }
+  },
+  {
+    "id": "alpaca_1424",
+    "prompts": {
+      "en": "Come up with a creative think to recycle an old shoe",
+      "hi_native": "एक पुराने जूते को रीसायकल करने के लिए एक रचनात्मक सोच के साथ आओ",
+      "hi_ipa": "ek puraːne d͡ʒuːte ko riːsaːjkəl kərne ke lie ek rət͡ʃnaːtmək sot͡ʃ ke saːtʰ aːo"
+    }
+  },
+  {
+    "id": "alpaca_2195",
+    "prompts": {
+      "en": "What is the chemical formula of Ascorbic Acid?",
+      "hi_native": "एस्कॉर्बिक एसिड का रासायनिक सूत्र क्या है?",
+      "hi_ipa": "eskɔrbik esiɖ kaː raːsaːjnik suːtrə kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1074",
+    "prompts": {
+      "en": "Write a python script to convert a temperature from Celsius to Fahrenheit.",
+      "hi_native": "तापमान को सेल्सियस से फ़ारेनहाइट में बदलने के लिए एक पायथन स्क्रिप्ट लिखें।",
+      "hi_ipa": "taːpmaːn ko selsijəs se faːrenɦaːiʈ men bədləne ke lie ek paːjtʰən skripʈə likʰen"
+    }
+  },
+  {
+    "id": "alpaca_4816",
+    "prompts": {
+      "en": "Tell me about the health benefits of apples.",
+      "hi_native": "मुझे सेब के स्वास्थ्य लाभों के बारे में बताएं।",
+      "hi_ipa": "mud͡ʒ̤e seb ke svaːstʰjə laːb̤on ke baːre men bətaːen"
+    }
+  },
+  {
+    "id": "alpaca_100",
+    "prompts": {
+      "en": "Design a database to record employee salaries.",
+      "hi_native": "कर्मचारियों के वेतन को रिकॉर्ड करने के लिए एक डेटाबेस डिजाइन करें।",
+      "hi_ipa": "kərmət͡ʃaːrijon ke vetən ko rikɔrɖə kərne ke lie ek ɖeʈaːbes ɖid͡ʒaːin kəren"
+    }
+  },
+  {
+    "id": "alpaca_2767",
+    "prompts": {
+      "en": "Provide three suggestions for reducing air pollution.",
+      "hi_native": "वायु प्रदूषण को कम करने के लिए तीन सुझाव दें।",
+      "hi_ipa": "vaːju prəduːʂəɳ ko kəm kərne ke lie tiːn sud͡ʒ̤aːv den"
+    }
+  },
+  {
+    "id": "alpaca_177",
+    "prompts": {
+      "en": "Explain why a given topic is important. Environmental protection",
+      "hi_native": "किसी विषय पर क्यों महत्वपूर्ण है, समझाएँ।",
+      "hi_ipa": "kisiː viʂəj pər kjon məɦtvəpuːrɳə ɦæː səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_2178",
+    "prompts": {
+      "en": "Generate a list of 10 animals that live in the desert.",
+      "hi_native": "रेगिस्तान में रहने वाले 10 जानवरों की सूची बनाएं।",
+      "hi_ipa": "reɡistaːn men rəɦne vaːle 10 d͡ʒaːnvəron kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_4212",
+    "prompts": {
+      "en": "Write a headline for this article. This study shows that people who eat more fruit and vegetables are healthier.",
+      "hi_native": "इस लेख के लिए एक शीर्षक लिखिए। इस अध्ययन से पता चलता है कि जो लोग अधिक फल और सब्जियां खाते हैं, वे स्वस्थ होते हैं।",
+      "hi_ipa": "is lekʰ ke lie ek ʃiːrʂək likʰie is ad̤jəjən se pətaː t͡ʃəltaː ɦæː ki d͡ʒo loɡ ad̤ik pʰəl ɔːr səbd͡ʒijaːn kʰaːte ɦæːn ve svəstʰə ɦote ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_1815",
+    "prompts": {
+      "en": "Formulate a query in SQL to retrieve the names of all authors in the database.",
+      "hi_native": "डेटाबेस में सभी लेखकों के नाम प्राप्त करने के लिए SQL में एक क्वेरी तैयार करें।",
+      "hi_ipa": "ɖeʈaːbes men səb̤iː lekʰkon ke naːm praːptə kərne ke lie sql men ek kveriː tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_756",
+    "prompts": {
+      "en": "Create a rule for proper hand-washing technique.",
+      "hi_native": "हाथ धोने की विधि के लिए एक नियम बनाएं।",
+      "hi_ipa": "ɦaːtʰ d̤one kiː vid̤i ke lie ek nijəm bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2683",
+    "prompts": {
+      "en": "Build a conclusion for this opinion essay. In conclusion, the benefits of using renewable energies are numerous and far outweigh the drawbacks.",
+      "hi_native": "इस राय निबंध के लिए एक निष्कर्ष बनाएं। निष्कर्ष में, नवीकरणीय ऊर्जा का उपयोग करने के लाभ कई हैं और नुकसान से कहीं अधिक हैं।",
+      "hi_ipa": "is raːj nibənd̤ə ke lie ek niʂkərʂə bənaːen niʂkərʂə men nəviːkrəɳiːj uːrd͡ʒaː kaː upjoɡ kərne ke laːb̤ kəi ɦæːn ɔːr nuksaːn se kəɦiːn ad̤ik ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_2721",
+    "prompts": {
+      "en": "Classify the given animals into two categories. Lion, Cheetah, Elephant",
+      "hi_native": "दिए गए जानवरों को दो श्रेणियों में वर्गीकृत करें। शेर, चीता, हाथी",
+      "hi_ipa": "die ɡəe d͡ʒaːnvəron ko do ʃreɳijon men vərɡiːkr̩t kəren ʃer t͡ʃiːtaː ɦaːtʰiː"
+    }
+  },
+  {
+    "id": "alpaca_3732",
+    "prompts": {
+      "en": "Write a concise summary of the provided text. Leonard Nimoy is best known for playing the role of Spock in the Star Trek television series and films. Nimoy also starred in many other television series and films, as well as directing some feature films and producing two films. He was an avid photographer and also wrote and published several books of poetry.",
+      "hi_native": "प्रस्तुत पाठ का संक्षिप्त सारांश लिखें। लियोनार्ड निमोय स्टार ट्रेक टेलीविजन श्रृंखला और फिल्मों में स्पॉक की भूमिका निभाने के लिए सबसे अधिक जाना जाता है। निमोय ने कई अन्य टेलीविजन श्रृंखलाओं और फिल्मों में भी अभिनय किया, साथ ही कुछ फीचर फिल्मों का निर्देशन किया और दो फिल्मों का उत्पादन किया। वह एक उत्साही फोटोग्राफर थे और कविता की कई किताबें भी लिखी और प्रकाशित कीं।",
+      "hi_ipa": "prəstut paːʈʰ kaː səŋkʂiptə saːraːnʃə likʰen lijonaːrɖə nimoj sʈaːr ʈrek ʈeliːvid͡ʒən ʃrr̩ŋkʰlaː ɔːr pʰilmon men spɔk kiː b̤uːmikaː nib̤aːne ke lie səbse ad̤ik d͡ʒaːnaː d͡ʒaːtaː ɦæː nimoj ne kəi anjə ʈeliːvid͡ʒən ʃrr̩ŋkʰlaːon ɔːr pʰilmon men b̤iː ab̤inəj kijaː saːtʰ ɦiː kut͡ʃʰ pʰiːt͡ʃər pʰilmon kaː nirdeʃən kijaː ɔːr do pʰilmon kaː utpaːdən kijaː vəɦ ek utsaːɦiː pʰoʈoɡraːpʰər tʰe ɔːr kəvitaː kiː kəi kitaːben b̤iː likʰiː ɔːr prəkaːʃit kiːn"
+    }
+  },
+  {
+    "id": "alpaca_3150",
+    "prompts": {
+      "en": "Summarize the content of the following text in 5 sentences. Global warming is the long-term rise in the average temperature of the Earth's climate system. It is a major aspect of climate change, and has been demonstrated by direct temperature measurements and by measurements of various effects of the warming.",
+      "hi_native": "निम्नलिखित पाठ की सामग्री को 5 वाक्य में सारांशित करें। ग्लोबल वार्मिंग पृथ्वी की जलवायु प्रणाली के औसत तापमान में दीर्घकालिक वृद्धि है। यह जलवायु परिवर्तन का एक प्रमुख पहलू है, और तापमान के प्रत्यक्ष माप और वार्मिंग के विभिन्न प्रभावों के माप से प्रदर्शित किया गया है।",
+      "hi_ipa": "nimnəlikʰit paːʈʰ kiː saːmɡriː ko 5 vaːkjə men saːraːnʃit kəren ɡlobəl vaːrmiŋɡə pr̩tʰviː kiː d͡ʒəlvaːju prəɳaːliː ke ɔːsət taːpmaːn men diːrɡ̤əkaːlik vr̩dd̤i ɦæː jəɦ d͡ʒəlvaːju pərivrtən kaː ek prəmukʰ pəɦluː ɦæː ɔːr taːpmaːn ke prətjəkʂə maːp ɔːr vaːrmiŋɡə ke vib̤innə prəb̤aːvon ke maːp se prədrʃit kijaː ɡəjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4324",
+    "prompts": {
+      "en": "Brainstorm ideas for how to use a bottle of ink.",
+      "hi_native": "इंक की बोतल का उपयोग करने के लिए विचार की एक विचारधारा।",
+      "hi_ipa": "iŋkə kiː botəl kaː upjoɡ kərne ke lie vit͡ʃaːr kiː ek vit͡ʃaːrd̤aːraː"
+    }
+  },
+  {
+    "id": "alpaca_787",
+    "prompts": {
+      "en": "Explain the effect that virtual learning has on student performance.",
+      "hi_native": "छात्रों के प्रदर्शन पर वर्चुअल सीखने का प्रभाव क्या है, इसकी व्याख्या करें।",
+      "hi_ipa": "t͡ʃʰaːtron ke prədrʃən pər vərt͡ʃual siːkʰne kaː prəb̤aːv kjaː ɦæː iskiː vjaːkʰjaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_4012",
+    "prompts": {
+      "en": "Replace the word \"rendering\" in the following sentence with another word that means the same without changing the sentence structure. The rendering was done on a canvas before it finally made it to the museum.",
+      "hi_native": "निम्नलिखित वाक्य में \"रेंडरिंग\" शब्द को वाक्य संरचना को बदलते हुए एक ही अर्थ के साथ बदल दें। यह अनुवाद एक कैनवास पर किया गया था इससे पहले कि यह अंततः संग्रहालय में पहुंचा।",
+      "hi_ipa": "nimnəlikʰit vaːkjə men renɖriŋɡə ʃəbdə ko vaːkjə sənrt͡ʃənaː ko bədləte ɦue ek ɦiː artʰə ke saːtʰ bədəl den jəɦ anuvaːd ek kæːnvaːs pər kijaː ɡəjaː tʰaː isse pəɦle ki jəɦ ntətəh səŋɡrəɦaːləj men pəɦuɲt͡ʃaː"
+    }
+  },
+  {
+    "id": "alpaca_2229",
+    "prompts": {
+      "en": "Write a Python function to determine if a number is a prime.",
+      "hi_native": "यह निर्धारित करने के लिए पायथन फ़ंक्शन लिखें कि क्या कोई संख्या प्राइम है।",
+      "hi_ipa": "jəɦ nird̤aːrit kərne ke lie paːjtʰən fəŋkʃən likʰen ki kjaː koiː səŋkʰjaː praːim ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4841",
+    "prompts": {
+      "en": "Suggest a tool that can be used to test a website's usability.",
+      "hi_native": "एक वेबसाइट की उपयोगिता का परीक्षण करने के लिए एक उपकरण का सुझाव दें।",
+      "hi_ipa": "ek vebsaːiʈ kiː upjoɡitaː kaː pəriːkʂəɳ kərne ke lie ek upkərəɳ kaː sud͡ʒ̤aːv den"
+    }
+  },
+  {
+    "id": "alpaca_2118",
+    "prompts": {
+      "en": "Based on the following sentence, what is the emotion being expressed? He slammed the door in a fit of rage",
+      "hi_native": "इस वाक्य के आधार पर, भाव क्या है जो व्यक्त किया जा रहा है? वह क्रोध में दरवाजे को ताला लगा दिया",
+      "hi_ipa": "is vaːkjə ke aːd̤aːr pər b̤aːv kjaː ɦæː d͡ʒo vjəktə kijaː d͡ʒaː rəɦaː ɦæː vəɦ krod̤ men dərvaːd͡ʒe ko taːlaː ləɡaː dijaː"
+    }
+  },
+  {
+    "id": "alpaca_1020",
+    "prompts": {
+      "en": "Which of the following two scientific studies is more likely to produce viable results? Study 1: Use plants to study the effects of weather on productivity\nStudy 2: Use soil to study the effects of environmental changes",
+      "hi_native": "निम्नलिखित दो वैज्ञानिक अध्ययनों में से कौन सा अधिक व्यवहार्य परिणाम देने की संभावना रखता है? अध्ययन 1: पर्यावरण परिवर्तनों के प्रभावों का अध्ययन करने के लिए पौधों का उपयोग करना",
+      "hi_ipa": "nimnəlikʰit do væːd͡ʒɲaːnik ad̤jəjnon men se kɔːn saː ad̤ik vjəvɦaːrjə pəriɳaːm dene kiː səmb̤aːvnaː rəkʰtaː ɦæː ad̤jəjən 1 pərjaːvrəɳ pərivrtənon ke prəb̤aːvon kaː ad̤jəjən kərne ke lie pɔːd̤on kaː upjoɡ kərnaː"
+    }
+  },
+  {
+    "id": "alpaca_3103",
+    "prompts": {
+      "en": "Isate an example of a warm season animal.",
+      "hi_native": "गर्म मौसम के जानवर का उदाहरण बताइए।",
+      "hi_ipa": "ɡərmə mɔːsəm ke d͡ʒaːnvər kaː udaːɦrəɳ bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_2462",
+    "prompts": {
+      "en": "Rewrite the following sentence as a question: She went to the store",
+      "hi_native": "निम्नलिखित वाक्य को प्रश्न के रूप में पुनः लिखेंः वह दुकान पर गई",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko prəʃnə ke ruːp men punəh likʰenəh vəɦ dukaːn pər ɡəi"
+    }
+  },
+  {
+    "id": "alpaca_4998",
+    "prompts": {
+      "en": "Generate a valid HTML page given the following content. Header: Welcome to My Website\nContent: \nThis is my website where I feature my photography work. I hope you enjoy looking through my portfolio!",
+      "hi_native": "निम्नलिखित सामग्री के साथ एक वैध HTML पृष्ठ उत्पन्न करें. हेडरः मेरी वेबसाइट सामग्री में आपका स्वागत है: यह मेरी वेबसाइट है जहां मैं अपने फोटोग्राफी कार्य को प्रदर्शित करता हूं। मुझे आशा है कि आप मेरे पोर्टफोलियो को देखकर आनंद लेंगे!",
+      "hi_ipa": "nimnəlikʰit saːmɡriː ke saːtʰ ek væːd̤ html pr̩ʂʈʰə utpənnə kəren. ɦeɖrəh meriː vebsaːiʈ saːmɡriː men aːpkaː svaːɡət ɦæː jəɦ meriː vebsaːiʈ ɦæː d͡ʒəɦaːn mæːn apne pʰoʈoɡraːpʰiː kaːrjə ko prədrʃit kərtaː ɦuːn mud͡ʒ̤e aːʃaː ɦæː ki aːp mere porʈəpʰolijo ko dekʰkər aːnəndə leŋɡe"
+    }
+  },
+  {
+    "id": "alpaca_3098",
+    "prompts": {
+      "en": "Given the following sentence, fill in the blank with the most appropriate word. She is ___ ambitious.",
+      "hi_native": "निम्नलिखित वाक्य को देखते हुए, सबसे उपयुक्त शब्द के साथ रिक्त स्थान भरें। वह ___ महत्वाकांक्षी है।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko dekʰte ɦue səbse upjuktə ʃəbdə ke saːtʰ riktə stʰaːn b̤əren vəɦ ___ məɦtvaːkaːŋkʂiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_196",
+    "prompts": {
+      "en": "What's the output of this code? x = [1, 2, 3, 4]\ny = [i**2 for i in x]",
+      "hi_native": "इस कोड का आउटपुट क्या है? x = [1, 2, 3, 4] y = [i**2 के लिए i x]",
+      "hi_ipa": "is koɖ kaː aːuʈpuʈ kjaː ɦæː x = [1 2 3 4] y = [i**2 ke lie i x]"
+    }
+  },
+  {
+    "id": "alpaca_4405",
+    "prompts": {
+      "en": "Is the following sentence true or false? Humans can breathe underwater.",
+      "hi_native": "क्या निम्नलिखित वाक्य सच है या गलत?",
+      "hi_ipa": "kjaː nimnəlikʰit vaːkjə sət͡ʃ ɦæː jaː ɡələt"
+    }
+  },
+  {
+    "id": "alpaca_3478",
+    "prompts": {
+      "en": "Summarise the following paragraph Gene therapy is a technique used to treat genetic disorders by replacing defective or missing genes with functioning healthy copies. This therapy is also used to introduce beneficial or corrective genes into a patient’s body, helping to combat certain diseases or help the body resist them.",
+      "hi_native": "निम्नलिखित अनुच्छेद का सारांश दें जीन चिकित्सा दोषपूर्ण या अनुपलब्ध जीन को स्वस्थ प्रतियों के साथ बदलकर आनुवंशिक विकारों का इलाज करने के लिए उपयोग की जाने वाली एक तकनीक है। इस चिकित्सा का उपयोग रोगी के शरीर में लाभकारी या सुधारात्मक जीन को पेश करने के लिए भी किया जाता है, जिससे कुछ बीमारियों से लड़ने में मदद मिलती है या शरीर को उनके प्रतिरोध में मदद मिलती है।",
+      "hi_ipa": "nimnəlikʰit anut͡ʃt͡ʃʰed kaː saːraːnʃə den d͡ʒiːn t͡ʃikitsaː doʂpuːrɳə jaː anupləbd̤ə d͡ʒiːn ko svəstʰə prətijon ke saːtʰ bədləkər aːnuvənʃik vikaːron kaː ilaːd͡ʒ kərne ke lie upjoɡ kiː d͡ʒaːne vaːliː ek təkniːk ɦæː is t͡ʃikitsaː kaː upjoɡ roɡiː ke ʃəriːr men laːb̤kaːriː jaː sud̤aːraːtmək d͡ʒiːn ko peʃ kərne ke lie b̤iː kijaː d͡ʒaːtaː ɦæː d͡ʒisse kut͡ʃʰ biːmaːrijon se ləɽne men mədəd miltiː ɦæː jaː ʃəriːr ko unke prətirod̤ men mədəd miltiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3725",
+    "prompts": {
+      "en": "Write a news headline that summarizes the given information. The Environmental Protection Agency proposed a new policy that will reduce methane emissions from oil and gas sites by 45%.",
+      "hi_native": "पर्यावरण संरक्षण एजेंसी ने एक नई नीति का प्रस्ताव रखा है जो तेल और गैस साइटों से मीथेन उत्सर्जन को 45% तक कम करेगी।",
+      "hi_ipa": "pərjaːvrəɳ sənrkʂəɳ ed͡ʒensiː ne ek nəi niːti kaː prəstaːv rəkʰaː ɦæː d͡ʒo tel ɔːr ɡæːs saːiʈon se miːtʰen utsərd͡ʒən ko 45% tək kəm kəreɡiː"
+    }
+  },
+  {
+    "id": "alpaca_4647",
+    "prompts": {
+      "en": "Construct an appropriate response to the following What was the outcome of the battle?",
+      "hi_native": "निम्नलिखित प्रश्नों के उत्तर का निर्माण करें युद्ध का परिणाम क्या हुआ?",
+      "hi_ipa": "nimnəlikʰit prəʃnon ke uttər kaː nirmaːɳ kəren judd̤ə kaː pəriɳaːm kjaː ɦuaː"
+    }
+  },
+  {
+    "id": "alpaca_457",
+    "prompts": {
+      "en": "Calculate the area of a square with the sides of 10cm.",
+      "hi_native": "10 सेमी के पक्षों के साथ एक वर्ग के क्षेत्र की गणना करें।",
+      "hi_ipa": "10 semiː ke pəkʂon ke saːtʰ ek vərɡə ke kʂetrə kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_2004",
+    "prompts": {
+      "en": "Describe the immigration process to the US.",
+      "hi_native": "अमेरिका में आव्रजन प्रक्रिया का वर्णन करें।",
+      "hi_ipa": "amerikaː men aːvrəd͡ʒən prəkrijaː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2584",
+    "prompts": {
+      "en": "Find a four-letter word that begins with 'c'.",
+      "hi_native": "चार अक्षरों का एक शब्द खोजें जो 'सी' से शुरू हो।",
+      "hi_ipa": "t͡ʃaːr akʂəron kaː ek ʃəbdə kʰod͡ʒen d͡ʒo siː se ʃuruː ɦo"
+    }
+  },
+  {
+    "id": "alpaca_2305",
+    "prompts": {
+      "en": "Provide the past tense of the verb Sing",
+      "hi_native": "गान की क्रिया का अतीत काल प्रदान करें",
+      "hi_ipa": "ɡaːn kiː krijaː kaː atiːt kaːl prədaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_80",
+    "prompts": {
+      "en": "Explain the concept of a bubble sort algorithm to a non-technical audience.",
+      "hi_native": "गैर-तकनीकी दर्शकों को बुलबुला सॉर्ट एल्गोरिदम की अवधारणा की व्याख्या करें।",
+      "hi_ipa": "ɡæːrə-təkniːkiː dərʃəkon ko bulbulaː sɔrʈə elɡoridəm kiː avd̤aːrɳaː kiː vjaːkʰjaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_544",
+    "prompts": {
+      "en": "Write a definition for the word \"meander\".",
+      "hi_native": "\"मींडर\" शब्द की परिभाषा लिखिए।",
+      "hi_ipa": "miːnɖər ʃəbdə kiː pərib̤aːʂaː likʰie"
+    }
+  },
+  {
+    "id": "alpaca_4209",
+    "prompts": {
+      "en": "Name 5 different types of applications that can be developed with Python.",
+      "hi_native": "5 विभिन्न प्रकार के अनुप्रयोगों का नाम दें जो पायथन के साथ विकसित किए जा सकते हैं।",
+      "hi_ipa": "5 vib̤innə prəkaːr ke anuprəjoɡon kaː naːm den d͡ʒo paːjtʰən ke saːtʰ viksit kie d͡ʒaː səkte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4691",
+    "prompts": {
+      "en": "Create a hashtag related to this topic. Health and wellness",
+      "hi_native": "इस विषय से संबंधित एक हैशटैग बनाएं। स्वास्थ्य और कल्याण",
+      "hi_ipa": "is viʂəj se səmbənd̤it ek ɦæːʃʈæːɡ bənaːen svaːstʰjə ɔːr kəljaːɳ"
+    }
+  },
+  {
+    "id": "alpaca_1255",
+    "prompts": {
+      "en": "Remove the redundant verb from the sentence. He ran quickly ran to the store.",
+      "hi_native": "वाक्य से अपर्याप्त क्रिया को हटा दें. वह जल्दी से दुकान की ओर भाग गया।",
+      "hi_ipa": "vaːkjə se aprjaːptə krijaː ko ɦəʈaː den. vəɦ d͡ʒəldiː se dukaːn kiː or b̤aːɡ ɡəjaː"
+    }
+  },
+  {
+    "id": "alpaca_4785",
+    "prompts": {
+      "en": "Name a popular diet.",
+      "hi_native": "एक लोकप्रिय आहार का नाम बताइए।",
+      "hi_ipa": "ek lokprij aːɦaːr kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_2796",
+    "prompts": {
+      "en": "Summarize the following sentence in three words. She was determined to reach her goals despite the odds.",
+      "hi_native": "इस सवाल का जवाब क्या है?",
+      "hi_ipa": "is səvaːl kaː d͡ʒəvaːb kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_195",
+    "prompts": {
+      "en": "Rewrite the following sentence without changing the meaning. The sales report was not accurate.",
+      "hi_native": "अर्थ बदलकर निम्नलिखित वाक्य को पुनः लिखें। बिक्री रिपोर्ट सटीक नहीं थी।",
+      "hi_ipa": "artʰə bədləkər nimnəlikʰit vaːkjə ko punəh likʰen bikriː riporʈə səʈiːk nəɦiːn tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_2031",
+    "prompts": {
+      "en": "Write a synopsis of a movie about a talking dog who saves the world.",
+      "hi_native": "एक बोलते कुत्ते के बारे में एक फिल्म का सारांश लिखें जो दुनिया को बचाता है।",
+      "hi_ipa": "ek bolte kutte ke baːre men ek pʰilmə kaː saːraːnʃə likʰen d͡ʒo dunijaː ko bət͡ʃaːtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_239",
+    "prompts": {
+      "en": "Edit the following sentence so that it has correct grammar. I were just going to the store",
+      "hi_native": "निम्नलिखित वाक्य को संपादित करें ताकि इसमें सही व्याकरण हो। मैं अभी दुकान पर जा रहा था",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko səmpaːdit kəren taːki ismen səɦiː vjaːkrəɳ ɦo mæːn ab̤iː dukaːn pər d͡ʒaː rəɦaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_1675",
+    "prompts": {
+      "en": "Design an online marketing campaign to increase customer engagement.",
+      "hi_native": "ग्राहक जुड़ाव बढ़ाने के लिए ऑनलाइन मार्केटिंग अभियान डिजाइन करें।",
+      "hi_ipa": "ɡraːɦək d͡ʒuɽaːv bəɽ̥aːne ke lie ऑnəlaːin maːrkeʈiŋɡə ab̤ijaːn ɖid͡ʒaːin kəren"
+    }
+  },
+  {
+    "id": "alpaca_4520",
+    "prompts": {
+      "en": "Equate hope and resilience.",
+      "hi_native": "आशा और लचीलापन के बराबर।",
+      "hi_ipa": "aːʃaː ɔːr lət͡ʃiːlaːpən ke bəraːbər"
+    }
+  },
+  {
+    "id": "alpaca_2957",
+    "prompts": {
+      "en": "Determine the probability of rolling a 4 on a six-sided die.",
+      "hi_native": "छह पक्षीय डियर पर 4 को रोल करने की संभावना निर्धारित करें।",
+      "hi_ipa": "t͡ʃʰəɦ pəkʂiːj ɖijər pər 4 ko rol kərne kiː səmb̤aːvnaː nird̤aːrit kəren"
+    }
+  },
+  {
+    "id": "alpaca_3002",
+    "prompts": {
+      "en": "Create a pictogram to show the meaning of the following phrase: \"The wheels on the bus go round and round.\"",
+      "hi_native": "\"बस के पहिये घूमते-फिरते हैं\" के अर्थ को दिखाने के लिए एक चित्रचित्र बनाएं।",
+      "hi_ipa": "bəs ke pəɦije ɡ̤uːmte-pʰirte ɦæːn ke artʰə ko dikʰaːne ke lie ek t͡ʃitrət͡ʃitrə bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2642",
+    "prompts": {
+      "en": "Given the news headline, \"New Chinese Economy Boom,\" write the opening of the article.",
+      "hi_native": "समाचार के शीर्षक \"नई चीनी अर्थव्यवस्था उछाल\", के आधार पर लेख का उद्घाटन लिखें।",
+      "hi_ipa": "səmaːt͡ʃaːr ke ʃiːrʂək nəi t͡ʃiːniː artʰəvjəvstʰaː ut͡ʃʰaːl ke aːd̤aːr pər lekʰ kaː udɡ̤aːʈən likʰen"
+    }
+  },
+  {
+    "id": "alpaca_803",
+    "prompts": {
+      "en": "Synthesize an argument in support of renewable energy sources.",
+      "hi_native": "नवीकरणीय ऊर्जा स्रोतों के समर्थन में एक तर्क संश्लेषित करें।",
+      "hi_ipa": "nəviːkrəɳiːj uːrd͡ʒaː sroton ke səmrtʰən men ek tərkə sənʃleʂit kəren"
+    }
+  },
+  {
+    "id": "alpaca_1175",
+    "prompts": {
+      "en": "Describe the differences between a pig and a cow.",
+      "hi_native": "सुअर और गाय के बीच अंतर बताएँ।",
+      "hi_ipa": "suar ɔːr ɡaːj ke biːt͡ʃ ntər bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_3392",
+    "prompts": {
+      "en": "Categorize the following sentence into one of the following categories - declarative, interrogative, exclamatory, or imperative. Do put on your coat!",
+      "hi_native": "निम्नलिखित वाक्य को निम्नलिखित श्रेणियों में से किसी एक में वर्गीकृत करें - घोषणात्मक, प्रश्नात्मक, उद्घोषक या अनिवार्य।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko nimnəlikʰit ʃreɳijon men se kisiː ek men vərɡiːkr̩t kəren - ɡ̤oʂɳaːtmək prəʃnaːtmək udɡ̤oʂək jaː anivaːrjə"
+    }
+  },
+  {
+    "id": "alpaca_3559",
+    "prompts": {
+      "en": "Edit this sentence: The man wented to the store. The man wented to the store. ̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦̦",
+      "hi_native": "इस वाक्य को संपादित करेंः आदमी दुकान में गया। आदमी दुकान में गया। ",
+      "hi_ipa": "is vaːkjə ko səmpaːdit kərenəh aːdmiː dukaːn men ɡəjaː aːdmiː dukaːn men ɡəjaː"
+    }
+  },
+  {
+    "id": "alpaca_1187",
+    "prompts": {
+      "en": "Generate a response to the following tweet. I love watching the sunset",
+      "hi_native": "मुझे सूर्यास्त देखना बहुत पसंद है",
+      "hi_ipa": "mud͡ʒ̤e suːrjaːstə dekʰnaː bəɦut pəsəndə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_426",
+    "prompts": {
+      "en": "Pick out the correct noun from the following list. river, mountain, book",
+      "hi_native": "निम्नलिखित सूची से सही संज्ञा चुनें. नदी, पर्वत, पुस्तक",
+      "hi_ipa": "nimnəlikʰit suːt͡ʃiː se səɦiː səɲd͡ʒɲaː t͡ʃunen. nədiː pərvət pustək"
+    }
+  },
+  {
+    "id": "alpaca_4892",
+    "prompts": {
+      "en": "What is the most efficient way to remove a virus from a computer?",
+      "hi_native": "कंप्यूटर से वायरस को हटाने का सबसे कुशल तरीका क्या है?",
+      "hi_ipa": "kəmpjuːʈər se vaːjrəs ko ɦəʈaːne kaː səbse kuʃəl təriːkaː kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1412",
+    "prompts": {
+      "en": "Generate a metaphor to describe the given concept. Weakening of a friendship",
+      "hi_native": "किसी मित्रता को कमजोर करना",
+      "hi_ipa": "kisiː mitrətaː ko kəmd͡ʒor kərnaː"
+    }
+  },
+  {
+    "id": "alpaca_238",
+    "prompts": {
+      "en": "Provide a brief summary of the novel \"Never Let Me Go\".",
+      "hi_native": "\"मुझे कभी जाने न दें\" उपन्यास का संक्षिप्त सारांश प्रदान करें।",
+      "hi_ipa": "mud͡ʒ̤e kəb̤iː d͡ʒaːne nə den upnjaːs kaː səŋkʂiptə saːraːnʃə prədaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_731",
+    "prompts": {
+      "en": "Give me a synonym for the word 'love'.",
+      "hi_native": "मुझे 'प्यार' शब्द का पर्यायवाची बताओ।",
+      "hi_ipa": "mud͡ʒ̤e pjaːr ʃəbdə kaː pərjaːjvaːt͡ʃiː bətaːo"
+    }
+  },
+  {
+    "id": "alpaca_3235",
+    "prompts": {
+      "en": "Redact these three sentences. My name is John Smith and I live in Los Angeles.\nI am a software engineer and my phone number is 555-123-4567.",
+      "hi_native": "मेरा नाम जॉन स्मिथ है और मैं लॉस एंजिल्स में रहता हूँ। मैं सॉफ्टवेयर इंजीनियर हूँ और मेरा फ़ोन नंबर 555-123-4567 है।",
+      "hi_ipa": "meraː naːm d͡ʒɔn smitʰ ɦæː ɔːr mæːn lɔs eɲd͡ʒilsə men rəɦtaː ɦũː mæːn sɔpʰʈəvejər iɲd͡ʒiːnijər ɦũː ɔːr meraː fon nəmbər 555-123-4567 ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1323",
+    "prompts": {
+      "en": "Classify the following species as dogs or cats. Golden Retriever",
+      "hi_native": "निम्नलिखित प्रजातियों को कुत्तों या बिल्लियों के रूप में वर्गीकृत करें।",
+      "hi_ipa": "nimnəlikʰit prəd͡ʒaːtijon ko kutton jaː billijon ke ruːp men vərɡiːkr̩t kəren"
+    }
+  },
+  {
+    "id": "alpaca_1620",
+    "prompts": {
+      "en": "Find the closest airport to the given location. Seattle, Washington",
+      "hi_native": "दिए गए स्थान के निकटतम हवाई अड्डे का पता लगाएं।",
+      "hi_ipa": "die ɡəe stʰaːn ke nikʈətəm ɦəvaːiː aɖɖe kaː pətaː ləɡaːen"
+    }
+  },
+  {
+    "id": "alpaca_3814",
+    "prompts": {
+      "en": "Reverse engineer the following algorithm and explain its function in one sentence. def sort_numbers(arr):\n    for i in range(len(arr)): \n        for j in range(i): \n            if arr[i] < arr[j]: \n                arr[i], arr[j] = arr[j], arr[i]\n    return arr",
+      "hi_native": "निम्नलिखित एल्गोरिथ्म को उलटें और एक वाक्य में इसका कार्य समझाएं। def sort_numbers(arr): for i in range(len(arr)): for j in range(i): if arr[i] < arr[j]: arr[i], arr[j] = arr[j], arr[i] return arr",
+      "hi_ipa": "nimnəlikʰit elɡoritʰmə ko ulʈen ɔːr ek vaːkjə men iskaː kaːrjə səmd͡ʒ̤aːen def sort_numbers(arr) for i in range(len(arr)) for j in range(i) if arr[i] < arr[j] arr[i] arr[j] = arr[j] arr[i] return arr"
+    }
+  },
+  {
+    "id": "alpaca_3460",
+    "prompts": {
+      "en": "Calculate the amount of money in coins if 44 dollars is given in quarters, nickels, and dimes 44 dollars",
+      "hi_native": "सिक्कों में राशि की गणना करें यदि 44 डॉलर को क्वार्टर, निकेल और डिम में दिया जाए 44 डॉलर",
+      "hi_ipa": "sikkon men raːʃi kiː ɡəɳnaː kəren jədi 44 ɖɔlər ko kvaːrʈər nikel ɔːr ɖim men dijaː d͡ʒaːe 44 ɖɔlər"
+    }
+  },
+  {
+    "id": "alpaca_561",
+    "prompts": {
+      "en": "Write a paragraph describing a sporting event",
+      "hi_native": "किसी खेल आयोजन का वर्णन करने वाली एक पैराग्राफ लिखें",
+      "hi_ipa": "kisiː kʰel aːjod͡ʒən kaː vərɳən kərne vaːliː ek pæːraːɡraːpʰ likʰen"
+    }
+  },
+  {
+    "id": "alpaca_3006",
+    "prompts": {
+      "en": "Explain the concept of game design.",
+      "hi_native": "खेल डिजाइन की अवधारणा को समझाएं।",
+      "hi_ipa": "kʰel ɖid͡ʒaːin kiː avd̤aːrɳaː ko səmd͡ʒ̤aːen"
+    }
+  },
+  {
+    "id": "alpaca_47",
+    "prompts": {
+      "en": "Design an app for a delivery company.",
+      "hi_native": "एक डिलीवरी कंपनी के लिए एक ऐप डिज़ाइन करें।",
+      "hi_ipa": "ek ɖiliːvriː kəmpniː ke lie ek æːp ɖizaːin kəren"
+    }
+  },
+  {
+    "id": "alpaca_3676",
+    "prompts": {
+      "en": "Given a product description, classify it into suitable categories. Samsung 65-inch 4K Ultra HD Smart LED TV",
+      "hi_native": "उत्पाद विवरण के आधार पर, इसे उपयुक्त श्रेणियों में वर्गीकृत करें। सैमसंग 65 इंच 4K अल्ट्रा एचडी स्मार्ट एलईडी टीवी",
+      "hi_ipa": "utpaːd vivrəɳ ke aːd̤aːr pər ise upjuktə ʃreɳijon men vərɡiːkr̩t kəren sæːmsəŋɡə 65 iɲt͡ʃə 4k alʈraː et͡ʃɖiː smaːrʈə eləiɖiː ʈiːviː"
+    }
+  },
+  {
+    "id": "alpaca_192",
+    "prompts": {
+      "en": "Correct the grammatical errors in the sentence. She come to the store for supplies.",
+      "hi_native": "वाक्य में व्याकरणिक त्रुटियों को सुधारें। वह आपूर्ति के लिए दुकान में आती है।",
+      "hi_ipa": "vaːkjə men vjaːkrəɳik truʈijon ko sud̤aːren vəɦ aːpuːrti ke lie dukaːn men aːtiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_887",
+    "prompts": {
+      "en": "Prepare a meal plan for tomorrow for someone who wants to eat healthy and has a limited budget",
+      "hi_native": "किसी ऐसे व्यक्ति के लिए कल के लिए भोजन योजना बनाएं जो स्वस्थ खाना चाहता हो और उसके पास सीमित बजट हो",
+      "hi_ipa": "kisiː æːse vjəkti ke lie kəl ke lie b̤od͡ʒən jod͡ʒnaː bənaːen d͡ʒo svəstʰə kʰaːnaː t͡ʃaːɦtaː ɦo ɔːr uske paːs siːmit bəd͡ʒəʈ ɦo"
+    }
+  },
+  {
+    "id": "alpaca_907",
+    "prompts": {
+      "en": "In this task, you need to identify the source of the sentence from the choices below.\n\nOutput should be chosen from:\n- Newspaper\n- Textbook\n- Online article\n- Encyclopedia He was a Roman statesman and philosopher who is considered one of the greatest military commanders in history.",
+      "hi_native": "इस कार्य में, आपको निम्नलिखित विकल्पों से वाक्य के स्रोत की पहचान करने की आवश्यकता है। आउटपुट को निम्न से चुना जाना चाहिएः - अखबार - पाठ्यपुस्तक - ऑनलाइन लेख - विश्वकोश वह एक रोमन राजनेता और दार्शनिक थे जिन्हें इतिहास के सबसे महान सैन्य कमांडरों में से एक माना जाता है।",
+      "hi_ipa": "is kaːrjə men aːpko nimnəlikʰit viklpon se vaːkjə ke srot kiː pəɦt͡ʃaːn kərne kiː aːvʃjəktaː ɦæː aːuʈpuʈ ko nimnə se t͡ʃunaː d͡ʒaːnaː t͡ʃaːɦieəh - akʰbaːr - paːʈʰjəpustək - ऑnəlaːin lekʰ - viʃvəkoʃ vəɦ ek romən raːd͡ʒnetaː ɔːr daːrʃənik tʰe d͡ʒinɦen itiɦaːs ke səbse məɦaːn sæːnjə kəmaːnɖron men se ek maːnaː d͡ʒaːtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1200",
+    "prompts": {
+      "en": "Categorize the given list of animals. Elephant, Spider, Cow",
+      "hi_native": "जानवरों की सूची को वर्गीकृत करें।",
+      "hi_ipa": "d͡ʒaːnvəron kiː suːt͡ʃiː ko vərɡiːkr̩t kəren"
+    }
+  },
+  {
+    "id": "alpaca_218",
+    "prompts": {
+      "en": "Find the area of the given trapezoid. Bases: 13 cm and 16 cm; Height: 12 cm",
+      "hi_native": "दिए गए ट्रैपेज़ोइड का क्षेत्रफल ज्ञात करें। आधारः 13 सेमी और 16 सेमी; ऊंचाईः 12 सेमी",
+      "hi_ipa": "die ɡəe ʈræːpezoiɖ kaː kʂetrəpʰəl d͡ʒɲaːt kəren aːd̤aːrəh 13 semiː ɔːr 16 semiː uːɲt͡ʃaːiːəh 12 semiː"
+    }
+  },
+  {
+    "id": "alpaca_1436",
+    "prompts": {
+      "en": "List 3 reasons why the given choice is better than the alternative. Renting a house over buying one",
+      "hi_native": "3 कारणों की सूची दीजिए कि क्यों कोई विकल्प विकल्प से बेहतर है।",
+      "hi_ipa": "3 kaːrɳon kiː suːt͡ʃiː diːd͡ʒie ki kjon koiː viklpə viklpə se beɦtər ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3708",
+    "prompts": {
+      "en": "Convert the sentence “I should have done it” into a sentence expressing regret.",
+      "hi_native": "वाक्य को \"मुझे ऐसा करना चाहिए था\" को पछतावा व्यक्त करने वाले वाक्य में परिवर्तित करें।",
+      "hi_ipa": "vaːkjə ko mud͡ʒ̤e æːsaː kərnaː t͡ʃaːɦie tʰaː ko pət͡ʃʰtaːvaː vjəktə kərne vaːle vaːkjə men pərivrtit kəren"
+    }
+  },
+  {
+    "id": "alpaca_2078",
+    "prompts": {
+      "en": "Match the following data sets and output the correct corresponding result Humans: Mammals :: Insects:",
+      "hi_native": "निम्नलिखित डेटा सेटों को मिलाकर सही परिणाम निकालें मनुष्यः स्तनधारियोंः कीड़ेः",
+      "hi_ipa": "nimnəlikʰit ɖeʈaː seʈon ko milaːkər səɦiː pəriɳaːm nikaːlen mənuʂjəh stənd̤aːrijonəh kiːɽeəh"
+    }
+  },
+  {
+    "id": "alpaca_4525",
+    "prompts": {
+      "en": "List 5 elements that make up an effective mission statement",
+      "hi_native": "प्रभावी मिशन कथन बनाने वाले 5 तत्वों की सूची",
+      "hi_ipa": "prəb̤aːviː miʃən kətʰən bənaːne vaːle 5 tətvon kiː suːt͡ʃiː"
+    }
+  },
+  {
+    "id": "alpaca_2456",
+    "prompts": {
+      "en": "Name three popular tourist attractions in Canada",
+      "hi_native": "कनाडा में तीन लोकप्रिय पर्यटक आकर्षणों का नाम बताइए",
+      "hi_ipa": "kənaːɖaː men tiːn lokprij pərjəʈək aːkrʂəɳon kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_4024",
+    "prompts": {
+      "en": "Create a query to find the maximum price in a given table.",
+      "hi_native": "किसी दिए गए तालिका में अधिकतम मूल्य खोजने के लिए एक क्वेरी बनाएं।",
+      "hi_ipa": "kisiː die ɡəe taːlikaː men ad̤iktəm muːljə kʰod͡ʒne ke lie ek kveriː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_1909",
+    "prompts": {
+      "en": "Describe the atmosphere of a campfire.",
+      "hi_native": "एक शिविर की आग का वातावरण क्या है?",
+      "hi_ipa": "ek ʃivir kiː aːɡ kaː vaːtaːvrəɳ kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1413",
+    "prompts": {
+      "en": "Identify 5 online resources for improving public speaking.",
+      "hi_native": "सार्वजनिक भाषण में सुधार के लिए 5 ऑनलाइन संसाधनों की पहचान करें।",
+      "hi_ipa": "saːrvəd͡ʒnik b̤aːʂəɳ men sud̤aːr ke lie 5 ऑnəlaːin sənsaːd̤non kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_4092",
+    "prompts": {
+      "en": "Analyze the poem \"The Road Less Traveled\"",
+      "hi_native": "\"अधिक यात्रा की गई सड़क\" कविता का विश्लेषण करें",
+      "hi_ipa": "ad̤ik jaːtraː kiː ɡəi səɽək kəvitaː kaː viʃleʂəɳ kəren"
+    }
+  },
+  {
+    "id": "alpaca_2276",
+    "prompts": {
+      "en": "Rank the following fruits based on their sweetness, from 1 to 5 (1 being the sweetest). Oranges, apples, bananas, limes, lemons",
+      "hi_native": "निम्नलिखित फलों को उनकी मिठाई के आधार पर 1 से 5 तक क्रमबद्ध करें (एक सबसे मीठा है) । संतरे, सेब, केला, लिम्स, नींबू",
+      "hi_ipa": "nimnəlikʰit pʰəlon ko unkiː miʈʰaːiː ke aːd̤aːr pər 1 se 5 tək krəmbədd̤ə kəren (ek səbse miːʈʰaː ɦæː)  səntre seb kelaː limsə niːmbuː"
+    }
+  },
+  {
+    "id": "alpaca_144",
+    "prompts": {
+      "en": "Find the cutoff score for successful completion of the exam The exam had 100 multiple-choice questions with 4 options each",
+      "hi_native": "परीक्षा के सफल समापन के लिए कटऑफ स्कोर खोजें परीक्षा में 100 बहुविकल्पीय प्रश्न थे जिनमें से प्रत्येक में 4 विकल्प थे",
+      "hi_ipa": "pəriːkʂaː ke səpʰəl səmaːpən ke lie kəʈəऑpʰə skor kʰod͡ʒen pəriːkʂaː men 100 bəɦuviklpiːj prəʃnə tʰe d͡ʒinmen se prətjek men 4 viklpə tʰe"
+    }
+  },
+  {
+    "id": "alpaca_2170",
+    "prompts": {
+      "en": "Rewrite the following sentence by replacing the word \"improved\" with a synonmym. The manager improved the workflow process.",
+      "hi_native": "\"बढ़ गया\" शब्द को एक पर्यायवाची के साथ बदलकर निम्नलिखित वाक्य को फिर से लिखें। प्रबंधक ने वर्कफ़्लो प्रक्रिया में सुधार किया।",
+      "hi_ipa": "bəɽ̥ə ɡəjaː ʃəbdə ko ek pərjaːjvaːt͡ʃiː ke saːtʰ bədləkər nimnəlikʰit vaːkjə ko pʰir se likʰen prəbənd̤ək ne vərkəflo prəkrijaː men sud̤aːr kijaː"
+    }
+  },
+  {
+    "id": "alpaca_2515",
+    "prompts": {
+      "en": "Add a sentence about the importance of customer service to the paragraph below. Customer service is one of the most important aspects of any business.",
+      "hi_native": "ग्राहक सेवा किसी भी व्यवसाय के सबसे महत्वपूर्ण पहलुओं में से एक है।",
+      "hi_ipa": "ɡraːɦək sevaː kisiː b̤iː vjəvsaːj ke səbse məɦtvəpuːrɳə pəɦluon men se ek ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1983",
+    "prompts": {
+      "en": "Create a product description and list at least two features of the product. Product: Smart Speaker",
+      "hi_native": "उत्पाद विवरण बनाएं और उत्पाद की कम से कम दो विशेषताओं की सूची बनाएं। उत्पादः स्मार्ट स्पीकर",
+      "hi_ipa": "utpaːd vivrəɳ bənaːen ɔːr utpaːd kiː kəm se kəm do viʃeʂtaːon kiː suːt͡ʃiː bənaːen utpaːdəh smaːrʈə spiːkər"
+    }
+  },
+  {
+    "id": "alpaca_3418",
+    "prompts": {
+      "en": "Find the numerical solution to 4x + 3 = 9",
+      "hi_native": "4x + 3 = 9 के लिए संख्यात्मक समाधान खोजें",
+      "hi_ipa": "4x + 3 = 9 ke lie səŋkʰjaːtmək səmaːd̤aːn kʰod͡ʒen"
+    }
+  },
+  {
+    "id": "alpaca_621",
+    "prompts": {
+      "en": "Create a table that illustrates the results of a survey. The survey asked people to rate a new website on a scale of 1-5, with 1 being poor and 5 being excellent.",
+      "hi_native": "एक तालिका बनाएं जिसमें एक सर्वेक्षण के परिणामों को दर्शाया जाए। सर्वेक्षण में लोगों से एक-पांच के पैमाने पर एक नई वेबसाइट को रेट करने के लिए कहा गया था, जिसमें 1 खराब और 5 उत्कृष्ट है।",
+      "hi_ipa": "ek taːlikaː bənaːen d͡ʒismen ek sərvekʂəɳ ke pəriɳaːmon ko dərʃaːjaː d͡ʒaːe sərvekʂəɳ men loɡon se ekə-paːɲt͡ʃə ke pæːmaːne pər ek nəi vebsaːiʈ ko reʈ kərne ke lie kəɦaː ɡəjaː tʰaː d͡ʒismen 1 kʰəraːb ɔːr 5 utkr̩ʂʈə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3026",
+    "prompts": {
+      "en": "Rewrite this sentence in a positive way: \"I cannot do it\".",
+      "hi_native": "इस वाक्य को सकारात्मक तरीके से फिर से लिखें: \"मैं यह नहीं कर सकता।\"",
+      "hi_ipa": "is vaːkjə ko səkaːraːtmək təriːke se pʰir se likʰen mæːn jəɦ nəɦiːn kər səktaː"
+    }
+  },
+  {
+    "id": "alpaca_438",
+    "prompts": {
+      "en": "Classify the item as either animal or vegetable. Banana",
+      "hi_native": "वस्तु को पशु या वनस्पति के रूप में वर्गीकृत करें।",
+      "hi_ipa": "vəstu ko pəʃu jaː vənspəti ke ruːp men vərɡiːkr̩t kəren"
+    }
+  },
+  {
+    "id": "alpaca_4038",
+    "prompts": {
+      "en": "Generate a Mad Lib",
+      "hi_native": "एक पागल लाइब उत्पन्न करें",
+      "hi_ipa": "ek paːɡəl laːib utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_1629",
+    "prompts": {
+      "en": "Given a sentence and a keyword, edit the sentence such that the keyword sounds more emotionally charged. Sentence: The man has visited the temple.\nKeyword: visited",
+      "hi_native": "एक वाक्य और एक कीवर्ड दिए जाने पर, वाक्य को इस तरह संपादित करें कि कीवर्ड अधिक भावनात्मक रूप से चार्ज लगता है। वाक्यः आदमी मंदिर का दौरा किया है। कीवर्डः दौरा किया गया",
+      "hi_ipa": "ek vaːkjə ɔːr ek kiːvrɖə die d͡ʒaːne pər vaːkjə ko is tərəɦ səmpaːdit kəren ki kiːvrɖə ad̤ik b̤aːvnaːtmək ruːp se t͡ʃaːrd͡ʒə ləɡtaː ɦæː vaːkjəh aːdmiː məndir kaː dɔːraː kijaː ɦæː kiːvrɖəh dɔːraː kijaː ɡəjaː"
+    }
+  },
+  {
+    "id": "alpaca_1244",
+    "prompts": {
+      "en": "List six materials used to construct an umbrella. No input.",
+      "hi_native": "छाता बनाने के लिए इस्तेमाल किए गए छह सामग्रियों की सूची डालें।",
+      "hi_ipa": "t͡ʃʰaːtaː bənaːne ke lie istemaːl kie ɡəe t͡ʃʰəɦ saːmɡrijon kiː suːt͡ʃiː ɖaːlen"
+    }
+  },
+  {
+    "id": "alpaca_4740",
+    "prompts": {
+      "en": "Add a concluding paragraph to the given input. He was the bravest knight in the kingdom. He had fought in many battles and helped his kingdom to prevail.",
+      "hi_native": "इस लेख में एक अंतिम पैराग्राफ जोड़ें। वह राज्य का सबसे बहादुर नाइट था। उसने कई युद्धों में लड़ा था और अपने राज्य को जीतने में मदद की थी।",
+      "hi_ipa": "is lekʰ men ek ntim pæːraːɡraːpʰ d͡ʒoɽen vəɦ raːd͡ʒjə kaː səbse bəɦaːdur naːiʈ tʰaː usne kəi judd̤on men ləɽaː tʰaː ɔːr apne raːd͡ʒjə ko d͡ʒiːtne men mədəd kiː tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_2111",
+    "prompts": {
+      "en": "Construct a definition for the term \"AI.\"",
+      "hi_native": "\"एआई\" शब्द की परिभाषा का निर्माण करें।",
+      "hi_ipa": "eaːiː ʃəbdə kiː pərib̤aːʂaː kaː nirmaːɳ kəren"
+    }
+  },
+  {
+    "id": "alpaca_969",
+    "prompts": {
+      "en": "Explain the process of gaining creditworthiness for a loan",
+      "hi_native": "ऋण के लिए क्रेडिट पात्रता प्राप्त करने की प्रक्रिया की व्याख्या करें",
+      "hi_ipa": "r̩ɳ ke lie kreɖiʈ paːtrətaː praːptə kərne kiː prəkrijaː kiː vjaːkʰjaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_3641",
+    "prompts": {
+      "en": "Translate \"My name is John\" into French.",
+      "hi_native": "\"मेरा नाम जॉन है\" का फ्रेंच में अनुवाद करें।",
+      "hi_ipa": "meraː naːm d͡ʒɔn ɦæː kaː pʰreɲt͡ʃə men anuvaːd kəren"
+    }
+  },
+  {
+    "id": "alpaca_70",
+    "prompts": {
+      "en": "Convert the following sentence into the present continuous tense He reads books",
+      "hi_native": "निम्नलिखित वाक्य को वर्तमान निरंतर काल में परिवर्तित करें वह पुस्तकें पढ़ता है",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko vərtəmaːn nirəntər kaːl men pərivrtit kəren vəɦ pustəken pəɽ̥ətaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4334",
+    "prompts": {
+      "en": "Name some common elements found in horror movies.",
+      "hi_native": "डरावनी फिल्मों में मिलने वाले कुछ आम तत्वों का नाम बताइए।",
+      "hi_ipa": "ɖəraːvniː pʰilmon men milne vaːle kut͡ʃʰ aːm tətvon kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_1258",
+    "prompts": {
+      "en": "Compress the following passage into 10 words. We live in a fast-paced world and this influences how people interact with each other and consume information.",
+      "hi_native": "निम्नलिखित खंड को 10 शब्दों में संकुचित करें. हम एक तेजी से गतिशील दुनिया में रहते हैं और यह प्रभावित करता है कि लोग एक दूसरे के साथ कैसे बातचीत करते हैं और सूचना का उपभोग करते हैं।",
+      "hi_ipa": "nimnəlikʰit kʰənɖə ko 10 ʃəbdon men səŋkut͡ʃit kəren. ɦəm ek ted͡ʒiː se ɡətiʃiːl dunijaː men rəɦte ɦæːn ɔːr jəɦ prəb̤aːvit kərtaː ɦæː ki loɡ ek duːsre ke saːtʰ kæːse baːtt͡ʃiːt kərte ɦæːn ɔːr suːt͡ʃnaː kaː upb̤oɡ kərte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_584",
+    "prompts": {
+      "en": "Rewrite the following sentence by replacing all the words with synonyms to make the sentence clearer. Quite a few people alleged that the criminal had committed a serious offence",
+      "hi_native": "निम्नलिखित वाक्य को पुनः लिखें, सभी शब्दों को समानार्थी शब्द के साथ प्रतिस्थापित करें वाक्य को स्पष्ट करने के लिए। कुछ लोगों ने आरोप लगाया कि अपराधी ने एक गंभीर अपराध किया था",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko punəh likʰen səb̤iː ʃəbdon ko səmaːnaːrtʰiː ʃəbdə ke saːtʰ prətistʰaːpit kəren vaːkjə ko spəʂʈə kərne ke lie kut͡ʃʰ loɡon ne aːrop ləɡaːjaː ki apraːd̤iː ne ek ɡəmb̤iːr apraːd̤ kijaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_668",
+    "prompts": {
+      "en": "Come up with a use case for an AI-driven chatbot",
+      "hi_native": "एक AI-चालित चैटबॉट के लिए एक उपयोग मामले के साथ आएं",
+      "hi_ipa": "ek ai-t͡ʃaːlit t͡ʃæːʈbɔʈ ke lie ek upjoɡ maːmle ke saːtʰ aːen"
+    }
+  },
+  {
+    "id": "alpaca_2357",
+    "prompts": {
+      "en": "Write a short essay explaining why it is important to support gender equality",
+      "hi_native": "लिंग समानता का समर्थन करना क्यों महत्वपूर्ण है, इसकी व्याख्या करने वाली एक छोटी निबंध लिखें",
+      "hi_ipa": "liŋɡə səmaːntaː kaː səmrtʰən kərnaː kjon məɦtvəpuːrɳə ɦæː iskiː vjaːkʰjaː kərne vaːliː ek t͡ʃʰoʈiː nibənd̤ə likʰen"
+    }
+  },
+  {
+    "id": "alpaca_3116",
+    "prompts": {
+      "en": "Describe a full moon night.",
+      "hi_native": "पूर्ण चंद्रमा की रात का वर्णन करें।",
+      "hi_ipa": "puːrɳə t͡ʃəndrəmaː kiː raːt kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_4893",
+    "prompts": {
+      "en": "Explain why the internet has changed communication",
+      "hi_native": "इंटरनेट ने संचार को क्यों बदल दिया है, इसकी व्याख्या करें",
+      "hi_ipa": "inʈrəneʈ ne səɲt͡ʃaːr ko kjon bədəl dijaː ɦæː iskiː vjaːkʰjaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_1650",
+    "prompts": {
+      "en": "Explain how deep learning works.",
+      "hi_native": "गहन शिक्षा कैसे काम करती है?",
+      "hi_ipa": "ɡəɦən ʃikʂaː kæːse kaːm kərtiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1010",
+    "prompts": {
+      "en": "Given a text, find the most relevant keyword to describe it A wind turbine is a device that converts wind energy into electrical energy.",
+      "hi_native": "किसी पाठ को देखते हुए, इसका वर्णन करने के लिए सबसे प्रासंगिक कीवर्ड खोजें एक पवन टरबाइन एक ऐसा उपकरण है जो पवन ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है।",
+      "hi_ipa": "kisiː paːʈʰ ko dekʰte ɦue iskaː vərɳən kərne ke lie səbse praːsəŋɡik kiːvrɖə kʰod͡ʒen ek pəvən ʈərbaːin ek æːsaː upkərəɳ ɦæː d͡ʒo pəvən uːrd͡ʒaː ko vidjut uːrd͡ʒaː men pərivrtit kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4846",
+    "prompts": {
+      "en": "Identify the main differences between the two concepts. The concepts of artificial intelligence and machine learning",
+      "hi_native": "इन दोनों अवधारणाओं के बीच मुख्य अंतरों की पहचान करें।",
+      "hi_ipa": "in donon avd̤aːrɳaːon ke biːt͡ʃ mukʰjə ntəron kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_33",
+    "prompts": {
+      "en": "Outline the consequences of deforestation.",
+      "hi_native": "वनों की कटाई के परिणामों का वर्णन करें।",
+      "hi_ipa": "vənon kiː kəʈaːiː ke pəriɳaːmon kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_705",
+    "prompts": {
+      "en": "Describe a situation where a chatbot would be more useful than a human assistant.",
+      "hi_native": "ऐसी स्थिति का वर्णन करें जहां एक चैटबॉट मानव सहायक से अधिक उपयोगी हो।",
+      "hi_ipa": "æːsiː stʰiti kaː vərɳən kəren d͡ʒəɦaːn ek t͡ʃæːʈbɔʈ maːnəv səɦaːjək se ad̤ik upjoɡiː ɦo"
+    }
+  },
+  {
+    "id": "alpaca_2905",
+    "prompts": {
+      "en": "Reverse the following string. Hello World!",
+      "hi_native": "निम्नलिखित स्ट्रिंग को उलट दें. हैलो वर्ल्ड!",
+      "hi_ipa": "nimnəlikʰit sʈriŋɡə ko uləʈ den. ɦæːlo vərlɖə"
+    }
+  },
+  {
+    "id": "alpaca_2749",
+    "prompts": {
+      "en": "What is the relationship between clouds and air temperature?",
+      "hi_native": "बादलों और वायु तापमान के बीच क्या संबंध है?",
+      "hi_ipa": "baːdlon ɔːr vaːju taːpmaːn ke biːt͡ʃ kjaː səmbənd̤ə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1345",
+    "prompts": {
+      "en": "Find all the words that begin with the letter \"g\" The quick brown fox jumps over the lazy dog",
+      "hi_native": "\"जी\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्दों को खोजें \"ग\" अक्षर से शुरू होने वाले सभी शब्द \"ग\" अक्षरों को खोजें \"ग\" अक्षर से शुरू करें \"ग\" अक्षर से शुरू करें \"ग\" अक्षर से शुरू करें \"ग\" अक्षर से शुरू करें \"ग\" अक्षर से शुरू करें \"ग\" अक्षर से शुरू करें \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" के अर्थ में \"ग\" शब्द \"ग\" शब्द \"ग\" का अर्थ \"ग\" है \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" का अर्थ \"ग\" है \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" का अर्थ \"ग\" है \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" का अर्थ \"ग\" है \"ग\" \"ग\" \"ग\" \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" शब्द \"ग\" है \"ग\" शब्द \"ग\" \"ग\" का अर्थ \"ग\" \"ग\" \"ग\" \"ग\" \"ग\" है \"ग\" शब्द \"ग\" है \"ग\" \"ग\" शब्द \"ग\" \"ग\" शब्द \"ग\" \"ग\" \"ग\" \"ग\" \"ग\" शब्द \"ग\" \"ग\" \"ग\" \"ग\" \"ग\" \"ग\" अर्थ \"ग\" है \"ग\" अर्थ \"ग\" है \"ग\" शब्द \"ग\" \"ग\" \"ग\" \"ग\" अर्थ \"ग\" अर्थ \"ग\" अर्थ",
+      "hi_ipa": "d͡ʒiː akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdon ko kʰod͡ʒen ɡə akʂər se ʃuruː ɦone vaːle səb̤iː ʃəbdə ɡə akʂəron ko kʰod͡ʒen ɡə akʂər se ʃuruː kəren ɡə akʂər se ʃuruː kəren ɡə akʂər se ʃuruː kəren ɡə akʂər se ʃuruː kəren ɡə akʂər se ʃuruː kəren ɡə akʂər se ʃuruː kəren ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ke artʰə men ɡə ʃəbdə ɡə ʃəbdə ɡə kaː artʰə ɡə ɦæː ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə kaː artʰə ɡə ɦæː ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə kaː artʰə ɡə ɦæː ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə kaː artʰə ɡə ɦæː ɡə ɡə ɡə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ʃəbdə ɡə ɦæː ɡə ʃəbdə ɡə ɡə kaː artʰə ɡə ɡə ɡə ɡə ɡə ɦæː ɡə ʃəbdə ɡə ɦæː ɡə ɡə ʃəbdə ɡə ɡə ʃəbdə ɡə ɡə ɡə ɡə ɡə ʃəbdə ɡə ɡə ɡə ɡə ɡə ɡə artʰə ɡə ɦæː ɡə artʰə ɡə ɦæː ɡə ʃəbdə ɡə ɡə ɡə ɡə artʰə ɡə artʰə ɡə artʰə"
+    }
+  },
+  {
+    "id": "alpaca_1662",
+    "prompts": {
+      "en": "What are the benefits of using artificial intelligence in the transportation system?",
+      "hi_native": "परिवहन प्रणाली में कृत्रिम बुद्धिमत्ता का उपयोग करने के क्या लाभ हैं?",
+      "hi_ipa": "pərivɦən prəɳaːliː men kr̩trim budd̤imttaː kaː upjoɡ kərne ke kjaː laːb̤ ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_3263",
+    "prompts": {
+      "en": "Describe the given trend. Trend: Rapid growth in ecommerce sales in the UK",
+      "hi_native": "प्रवृत्तिः यूके में ईकॉमर्स बिक्री में तेजी से वृद्धि",
+      "hi_ipa": "prəvr̩ttiəh juːke men iːkɔmrsə bikriː men ted͡ʒiː se vr̩dd̤i"
+    }
+  },
+  {
+    "id": "alpaca_3665",
+    "prompts": {
+      "en": "In this task, you need to provide an example of how the given words can be used in a sentence. Words: Fantasy, Magical",
+      "hi_native": "इस कार्य में आपको एक उदाहरण देना होगा कि दिए गए शब्दों का उपयोग वाक्य में कैसे किया जा सकता है।",
+      "hi_ipa": "is kaːrjə men aːpko ek udaːɦrəɳ denaː ɦoɡaː ki die ɡəe ʃəbdon kaː upjoɡ vaːkjə men kæːse kijaː d͡ʒaː səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4769",
+    "prompts": {
+      "en": "Name three countries with tropical climates.",
+      "hi_native": "उष्णकटिबंधीय जलवायु वाले तीन देशों का नाम बताइए।",
+      "hi_ipa": "uʂɳəkʈibənd̤iːj d͡ʒəlvaːju vaːle tiːn deʃon kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_3745",
+    "prompts": {
+      "en": "Categorize the following statement according to the type of fallacy it displays. Vaccines cause autism.",
+      "hi_native": "निम्नलिखित कथन को उस प्रकार की भ्रामकता के अनुसार वर्गीकृत करें जो यह प्रदर्शित करता है। टीकाकरण ऑटिज्म का कारण बनता है।",
+      "hi_ipa": "nimnəlikʰit kətʰən ko us prəkaːr kiː b̤raːmkətaː ke anusaːr vərɡiːkr̩t kəren d͡ʒo jəɦ prədrʃit kərtaː ɦæː ʈiːkaːkrəɳ ऑʈid͡ʒmə kaː kaːrəɳ bəntaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_373",
+    "prompts": {
+      "en": "Generate an example that illustrates the concept of \"artificial intelligence\".",
+      "hi_native": "\"कृत्रिम बुद्धिमत्ता\" की अवधारणा को दर्शाने वाला एक उदाहरण प्रस्तुत करें।",
+      "hi_ipa": "kr̩trim budd̤imttaː kiː avd̤aːrɳaː ko dərʃaːne vaːlaː ek udaːɦrəɳ prəstut kəren"
+    }
+  },
+  {
+    "id": "alpaca_2418",
+    "prompts": {
+      "en": "Identify an example of alliteration in the text She shined in the summer sun.",
+      "hi_native": "वह गर्मियों के सूर्य में चमकती थी, इस पाठ में एक उदाहरण बताएँ।",
+      "hi_ipa": "vəɦ ɡərmijon ke suːrjə men t͡ʃəmkətiː tʰiː is paːʈʰ men ek udaːɦrəɳ bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_720",
+    "prompts": {
+      "en": "Suggest how to improve the execution of a program given the demo results. The program is supposed to generate images from sketch inputs, but the published results are low-resolution and have some blurred lines when compared to the original sketch.",
+      "hi_native": "डेमो परिणामों को देखते हुए किसी प्रोग्राम के निष्पादन में सुधार करने का सुझाव दें। कार्यक्रम को स्केच इनपुट से छवियां उत्पन्न करने की उम्मीद है, लेकिन प्रकाशित परिणाम कम रिज़ॉल्यूशन वाले हैं और मूल स्केच की तुलना में कुछ धुंधली रेखाएं हैं।",
+      "hi_ipa": "ɖemo pəriɳaːmon ko dekʰte ɦue kisiː proɡraːm ke niʂpaːdən men sud̤aːr kərne kaː sud͡ʒ̤aːv den kaːrjəkrəm ko sket͡ʃ inpuʈ se t͡ʃʰəvijaːn utpənnə kərne kiː ummiːd ɦæː lekin prəkaːʃit pəriɳaːm kəm rizɔljuːʃən vaːle ɦæːn ɔːr muːl sket͡ʃ kiː tulnaː men kut͡ʃʰ d̤und̤liː rekʰaːen ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_2416",
+    "prompts": {
+      "en": "Convert the given statement into a question It is important to listen to customer feedback",
+      "hi_native": "दिए गए कथन को प्रश्न में परिवर्तित करें ग्राहक की प्रतिक्रिया को सुनना महत्वपूर्ण है",
+      "hi_ipa": "die ɡəe kətʰən ko prəʃnə men pərivrtit kəren ɡraːɦək kiː prətikrijaː ko sunnaː məɦtvəpuːrɳə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1874",
+    "prompts": {
+      "en": "Describe the role of an app developer in a company.",
+      "hi_native": "किसी कंपनी में ऐप डेवलपर की भूमिका का वर्णन करें।",
+      "hi_ipa": "kisiː kəmpniː men æːp ɖevləpər kiː b̤uːmikaː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_135",
+    "prompts": {
+      "en": "Describe the following painting in one sentence. Attached Painting",
+      "hi_native": "निम्नलिखित चित्र को एक वाक्य में वर्णन करें।",
+      "hi_ipa": "nimnəlikʰit t͡ʃitrə ko ek vaːkjə men vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_4635",
+    "prompts": {
+      "en": "Suggest a unique way to spend the weekend in your city.",
+      "hi_native": "अपने शहर में सप्ताहांत बिताने का एक अनूठा तरीका सुझाएं।",
+      "hi_ipa": "apne ʃəɦər men səptaːɦaːntə bitaːne kaː ek anuːʈʰaː təriːkaː sud͡ʒ̤aːen"
+    }
+  },
+  {
+    "id": "alpaca_4842",
+    "prompts": {
+      "en": "Suggest the best type of encryption for this message. This is a sensitive message about a confidential purchase.",
+      "hi_native": "इस संदेश के लिए सबसे अच्छा प्रकार की एन्क्रिप्शन का सुझाव दें। यह एक गोपनीय खरीद के बारे में एक संवेदनशील संदेश है।",
+      "hi_ipa": "is səndeʃ ke lie səbse at͡ʃt͡ʃʰaː prəkaːr kiː enkripʃən kaː sud͡ʒ̤aːv den jəɦ ek ɡopniːj kʰəriːd ke baːre men ek sənvednəʃiːl səndeʃ ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3819",
+    "prompts": {
+      "en": "Produce a recipe for the following dish: spicy ginger pork stir-fry",
+      "hi_native": "निम्नलिखित व्यंजन के लिए एक नुस्खा बनाएंः मसालेदार अदरक सूअर के मांस को भुनाने के लिए",
+      "hi_ipa": "nimnəlikʰit vjəɲd͡ʒən ke lie ek nuskʰaː bənaːenəh məsaːledaːr adrək suːar ke maːnsə ko b̤unaːne ke lie"
+    }
+  },
+  {
+    "id": "alpaca_2722",
+    "prompts": {
+      "en": "Tell me the population of the United States.",
+      "hi_native": "मुझे संयुक्त राज्य अमेरिका की आबादी बताओ।",
+      "hi_ipa": "mud͡ʒ̤e sənjuktə raːd͡ʒjə amerikaː kiː aːbaːdiː bətaːo"
+    }
+  },
+  {
+    "id": "alpaca_3891",
+    "prompts": {
+      "en": "Given two words, identify the category it belongs. Dog, Elephant",
+      "hi_native": "दो शब्दों के साथ, यह श्रेणी का पता लगाएं कि यह किससे संबंधित है।",
+      "hi_ipa": "do ʃəbdon ke saːtʰ jəɦ ʃreɳiː kaː pətaː ləɡaːen ki jəɦ kisse səmbənd̤it ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3968",
+    "prompts": {
+      "en": "Given an array of integers, find the maximum possible difference of two elements in the array. Array: [1, 5, 4, 7, 9, 8]",
+      "hi_native": "पूर्णांक के सरणी को देखते हुए सरणी में दो तत्वों का अधिकतम अंतर ज्ञात करें। सरणीः [1, 5, 4, 7, 9, 8]",
+      "hi_ipa": "puːrɳaːŋkə ke sərɳiː ko dekʰte ɦue sərɳiː men do tətvon kaː ad̤iktəm ntər d͡ʒɲaːt kəren sərɳiːəh [1 5 4 7 9 8]"
+    }
+  },
+  {
+    "id": "alpaca_333",
+    "prompts": {
+      "en": "Generate a question that could follow the response below. I saw a movie last week.",
+      "hi_native": "एक प्रश्न उत्पन्न करें जो नीचे दिए गए उत्तर का अनुसरण कर सकता है। मैंने पिछले सप्ताह एक फिल्म देखी थी।",
+      "hi_ipa": "ek prəʃnə utpənnə kəren d͡ʒo niːt͡ʃe die ɡəe uttər kaː anusrəɳ kər səktaː ɦæː mæːnne pit͡ʃʰle səptaːɦ ek pʰilmə dekʰiː tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_1718",
+    "prompts": {
+      "en": "Summarize the core message of this passage. The internet has transformed many aspects of our lives, from our morning routine to the way we do business. We are now able to access information and services faster than ever before and the world has become interconnected at an unprecedented rate.",
+      "hi_native": "इस अध्याय के मुख्य संदेश को संक्षेप में प्रस्तुत करें। इंटरनेट ने हमारे जीवन के कई पहलुओं को बदल दिया है, हमारी सुबह की दिनचर्या से लेकर हमारे व्यवसाय करने के तरीके तक। अब हम पहले से कहीं अधिक तेजी से सूचना और सेवाओं तक पहुंच सकते हैं और दुनिया अभूतपूर्व दर से आपस में जुड़ी हुई है।",
+      "hi_ipa": "is ad̤jaːj ke mukʰjə səndeʃ ko səŋkʂep men prəstut kəren inʈrəneʈ ne ɦəmaːre d͡ʒiːvən ke kəi pəɦluon ko bədəl dijaː ɦæː ɦəmaːriː subəɦ kiː dint͡ʃərjaː se lekər ɦəmaːre vjəvsaːj kərne ke təriːke tək ab ɦəm pəɦle se kəɦiːn ad̤ik ted͡ʒiː se suːt͡ʃnaː ɔːr sevaːon tək pəɦuɲt͡ʃə səkte ɦæːn ɔːr dunijaː ab̤uːtpuːrvə dər se aːpəs men d͡ʒuɽiː ɦuiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_653",
+    "prompts": {
+      "en": "Generate a list of items related to the topic given. Scuba diving",
+      "hi_native": "दिए गए विषय से संबंधित वस्तुओं की सूची बनाएं।",
+      "hi_ipa": "die ɡəe viʂəj se səmbənd̤it vəstuon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_677",
+    "prompts": {
+      "en": "Generate a sentence that uses the word ‘zephyr’",
+      "hi_native": "एक वाक्य उत्पन्न करें जो शब्द zephyr का उपयोग करता है",
+      "hi_ipa": "ek vaːkjə utpənnə kəren d͡ʒo ʃəbdə zephyr kaː upjoɡ kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1832",
+    "prompts": {
+      "en": "Create a declarative statement about the importance of protecting the environment.",
+      "hi_native": "पर्यावरण की रक्षा के महत्व के बारे में एक घोषणात्मक बयान तैयार करें।",
+      "hi_ipa": "pərjaːvrəɳ kiː rəkʂaː ke məɦtvə ke baːre men ek ɡ̤oʂɳaːtmək bəjaːn tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_1029",
+    "prompts": {
+      "en": "List three advantages of using artificial neural networks for machine learning.",
+      "hi_native": "मशीन लर्निंग के लिए कृत्रिम तंत्रिका नेटवर्क का उपयोग करने के तीन लाभों की सूची दें।",
+      "hi_ipa": "məʃiːn lərniŋɡə ke lie kr̩trim təntrikaː neʈvərkə kaː upjoɡ kərne ke tiːn laːb̤on kiː suːt͡ʃiː den"
+    }
+  },
+  {
+    "id": "alpaca_1934",
+    "prompts": {
+      "en": "Design a poster to advertise a product.",
+      "hi_native": "किसी उत्पाद का विज्ञापन करने के लिए एक पोस्टर डिजाइन करें।",
+      "hi_ipa": "kisiː utpaːd kaː vid͡ʒɲaːpən kərne ke lie ek posʈər ɖid͡ʒaːin kəren"
+    }
+  },
+  {
+    "id": "alpaca_3429",
+    "prompts": {
+      "en": "Write a horror story.",
+      "hi_native": "एक डरावनी कहानी लिखें।",
+      "hi_ipa": "ek ɖəraːvniː kəɦaːniː likʰen"
+    }
+  },
+  {
+    "id": "alpaca_1945",
+    "prompts": {
+      "en": "Write an argumentative essay on the given topic. Topic: The Advantages of Homeschooling",
+      "hi_native": "विषय: होमस्कूलिंग के फायदे",
+      "hi_ipa": "viʂəj ɦomskuːliŋɡə ke pʰaːjde"
+    }
+  },
+  {
+    "id": "alpaca_4625",
+    "prompts": {
+      "en": "What is an Internet 'bot'?",
+      "hi_native": "इंटरनेट 'बोट' क्या है?",
+      "hi_ipa": "inʈrəneʈ boʈ kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2317",
+    "prompts": {
+      "en": "Insert the missing word from the sentence. She waited at the bus stop for what ___ seemed an eternity.",
+      "hi_native": "वह बस स्टॉप पर इंतजार कर रही थी जो एक अनंत काल की तरह लग रही थी।",
+      "hi_ipa": "vəɦ bəs sʈɔp pər intd͡ʒaːr kər rəɦiː tʰiː d͡ʒo ek anəntə kaːl kiː tərəɦ ləɡ rəɦiː tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_1612",
+    "prompts": {
+      "en": "Describe the difference between supervised and unsupervised learning.",
+      "hi_native": "पर्यवेक्षण और अवलोकन के बीच अंतर बताएँ।",
+      "hi_ipa": "pərjəvekʂəɳ ɔːr avlokən ke biːt͡ʃ ntər bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_964",
+    "prompts": {
+      "en": "generate an algorithm to find the first common ancestor of two nodes in a binary tree.",
+      "hi_native": "द्विआधारी पेड़ में दो नोड्स के पहले सामान्य पूर्वज को खोजने के लिए एक एल्गोरिथ्म उत्पन्न करें।",
+      "hi_ipa": "dviaːd̤aːriː peɽ men do noɖsə ke pəɦle saːmaːnjə puːrvəd͡ʒ ko kʰod͡ʒne ke lie ek elɡoritʰmə utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_4257",
+    "prompts": {
+      "en": "Provide an explanation of what a \"sustainability paradox\" is.",
+      "hi_native": "\"स्थायित्व विरोधाभास\" क्या है, इसका स्पष्टीकरण दें।",
+      "hi_ipa": "stʰaːjitvə virod̤aːb̤aːs kjaː ɦæː iskaː spəʂʈiːkrəɳ den"
+    }
+  },
+  {
+    "id": "alpaca_2672",
+    "prompts": {
+      "en": "Propose a solution to 'X'. X: Inadequate access to healthcare in rural areas",
+      "hi_native": "ग्रामीण क्षेत्रों में स्वास्थ्य सेवा तक पहुंच की कमी",
+      "hi_ipa": "ɡraːmiːɳ kʂetron men svaːstʰjə sevaː tək pəɦuɲt͡ʃə kiː kəmiː"
+    }
+  },
+  {
+    "id": "alpaca_4252",
+    "prompts": {
+      "en": "Change the meaning of the given sentence by replacing the bold words. I decided to give it a go and purchase the new _tablet_.",
+      "hi_native": "दिए गए वाक्य का अर्थ बोल्ड शब्दों के साथ बदल दें। मैंने इसे आज़माने का फैसला किया और नया _tablet_ खरीदा।",
+      "hi_ipa": "die ɡəe vaːkjə kaː artʰə bolɖə ʃəbdon ke saːtʰ bədəl den mæːnne ise aːzmaːne kaː pʰæːslaː kijaː ɔːr nəjaː _tablet_ kʰəriːdaː"
+    }
+  },
+  {
+    "id": "alpaca_2819",
+    "prompts": {
+      "en": "Calculate the sum of 3, 17, and 37",
+      "hi_native": "3, 17 और 37 का योग गणना करें",
+      "hi_ipa": "3 17 ɔːr 37 kaː joɡ ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_3227",
+    "prompts": {
+      "en": "Select the incorrect statement.",
+      "hi_native": "गलत कथन का चयन करें।",
+      "hi_ipa": "ɡələt kətʰən kaː t͡ʃəjən kəren"
+    }
+  },
+  {
+    "id": "alpaca_4112",
+    "prompts": {
+      "en": "Describe a time where you saw someone do something generous.",
+      "hi_native": "एक ऐसा समय बताएँ जब आपने देखा कि कोई उदारतापूर्वक कुछ करता है।",
+      "hi_ipa": "ek æːsaː səməj bətaːẽ d͡ʒəb aːpne dekʰaː ki koiː udaːrtaːpuːrvək kut͡ʃʰ kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2702",
+    "prompts": {
+      "en": "Generate a creative metaphor for describing a sunset.",
+      "hi_native": "सूर्यास्त का वर्णन करने के लिए एक रचनात्मक रूप से चित्रित करें।",
+      "hi_ipa": "suːrjaːstə kaː vərɳən kərne ke lie ek rət͡ʃnaːtmək ruːp se t͡ʃitrit kəren"
+    }
+  },
+  {
+    "id": "alpaca_3518",
+    "prompts": {
+      "en": "Generate an example of a realistic dataset for a classification problem.",
+      "hi_native": "वर्गीकरण समस्या के लिए यथार्थवादी डेटासेट का एक उदाहरण उत्पन्न करें।",
+      "hi_ipa": "vərɡiːkrəɳ səmsjaː ke lie jətʰaːrtʰəvaːdiː ɖeʈaːseʈ kaː ek udaːɦrəɳ utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_23",
+    "prompts": {
+      "en": "Transcribe the recording into text. Recording about the history of Waterloo",
+      "hi_native": "रिकॉर्डिंग को पाठ में ट्रांसक्रिप्ट करें। वाटरलू के इतिहास के बारे में रिकॉर्डिंग",
+      "hi_ipa": "rikɔrɖiŋɡə ko paːʈʰ men ʈraːnskripʈə kəren vaːʈrəluː ke itiɦaːs ke baːre men rikɔrɖiŋɡə"
+    }
+  },
+  {
+    "id": "alpaca_1168",
+    "prompts": {
+      "en": "Identify the type of triangle. sides 11, 5 and 13",
+      "hi_native": "त्रिकोण के प्रकार की पहचान करें। पक्ष 11, 5 और 13",
+      "hi_ipa": "trikoɳ ke prəkaːr kiː pəɦt͡ʃaːn kəren pəkʂə 11 5 ɔːr 13"
+    }
+  },
+  {
+    "id": "alpaca_3021",
+    "prompts": {
+      "en": "Combine these two sentences so that the sentence is grammatically correct. Cats can see in the dark. They have excellent night vision.",
+      "hi_native": "इन दो वाक्यों को मिलाकर वाक्य व्याकरणिक रूप से सही हो। बिल्लियों को अंधेरे में देखने की क्षमता है। उनके पास रात में उत्कृष्ट दृष्टि है।",
+      "hi_ipa": "in do vaːkjon ko milaːkər vaːkjə vjaːkrəɳik ruːp se səɦiː ɦo billijon ko nd̤ere men dekʰne kiː kʂəmtaː ɦæː unke paːs raːt men utkr̩ʂʈə dr̩ʂʈi ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2894",
+    "prompts": {
+      "en": "Given the following array: show all the possible subarrays [1, 2, 3, 4]",
+      "hi_native": "निम्नलिखित सरणी को देखते हुएः सभी संभावित उप-सरणी दिखाएं [1, 2, 3, 4]",
+      "hi_ipa": "nimnəlikʰit sərɳiː ko dekʰte ɦueəh səb̤iː səmb̤aːvit upə-sərɳiː dikʰaːen [1 2 3 4]"
+    }
+  },
+  {
+    "id": "alpaca_3599",
+    "prompts": {
+      "en": "Compose a shopping list.",
+      "hi_native": "खरीदारी की सूची बनाएं।",
+      "hi_ipa": "kʰəriːdaːriː kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_949",
+    "prompts": {
+      "en": "You need to suggest 3 strategies to optimize a website for Google search engine.",
+      "hi_native": "आपको Google खोज इंजन के लिए एक वेबसाइट को अनुकूलित करने के लिए 3 रणनीतियों का सुझाव देने की आवश्यकता है।",
+      "hi_ipa": "aːpko google kʰod͡ʒ iɲd͡ʒən ke lie ek vebsaːiʈ ko anukuːlit kərne ke lie 3 rəɳniːtijon kaː sud͡ʒ̤aːv dene kiː aːvʃjəktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4392",
+    "prompts": {
+      "en": "Given a general topic, write a paragraph about it. Friendship",
+      "hi_native": "एक सामान्य विषय के बारे में एक पैराग्राफ लिखिए।",
+      "hi_ipa": "ek saːmaːnjə viʂəj ke baːre men ek pæːraːɡraːpʰ likʰie"
+    }
+  },
+  {
+    "id": "alpaca_3661",
+    "prompts": {
+      "en": "Generate a new sentence using the words 'visit' and 'beach'.",
+      "hi_native": "'विज़िट' और 'ब्रीच' शब्दों का उपयोग करके एक नया वाक्य उत्पन्न करें।",
+      "hi_ipa": "viziʈ ɔːr briːt͡ʃ ʃəbdon kaː upjoɡ kərke ek nəjaː vaːkjə utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_3269",
+    "prompts": {
+      "en": "Separate the sentences with commas and output the corrected version. The sun was bright in the sky but it was no longer summer",
+      "hi_native": "वाक्य को आर्कशों से अलग करें और सही संस्करण निकालें। आकाश में सूरज चमकता था लेकिन अब गर्मी नहीं थी",
+      "hi_ipa": "vaːkjə ko aːrkəʃon se aləɡ kəren ɔːr səɦiː sənskərəɳ nikaːlen aːkaːʃ men suːrəd͡ʒ t͡ʃəmkətaː tʰaː lekin ab ɡərmiː nəɦiːn tʰiː"
+    }
+  },
+  {
+    "id": "alpaca_4838",
+    "prompts": {
+      "en": "Describe the economic policy of a socialist state.",
+      "hi_native": "एक समाजवादी राज्य की आर्थिक नीति का वर्णन करें।",
+      "hi_ipa": "ek səmaːd͡ʒvaːdiː raːd͡ʒjə kiː aːrtʰik niːti kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_1721",
+    "prompts": {
+      "en": "Describe the anatomy of a human.",
+      "hi_native": "मानव के शरीर का वर्णन करें।",
+      "hi_ipa": "maːnəv ke ʃəriːr kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2451",
+    "prompts": {
+      "en": "Calculate the area of a triangle with a base 6 inches and a height 4 inches",
+      "hi_native": "एक आधार 6 इंच और ऊंचाई 4 इंच के साथ एक त्रिकोण के क्षेत्र की गणना करें",
+      "hi_ipa": "ek aːd̤aːr 6 iɲt͡ʃə ɔːr uːɲt͡ʃaːiː 4 iɲt͡ʃə ke saːtʰ ek trikoɳ ke kʂetrə kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_1583",
+    "prompts": {
+      "en": "Write a story describing a life-changing decision",
+      "hi_native": "जीवन बदलने वाले निर्णय का वर्णन करने वाली कहानी लिखिए",
+      "hi_ipa": "d͡ʒiːvən bədləne vaːle nirɳəj kaː vərɳən kərne vaːliː kəɦaːniː likʰie"
+    }
+  },
+  {
+    "id": "alpaca_555",
+    "prompts": {
+      "en": "What is black box testing and why is it important?",
+      "hi_native": "ब्लैक बॉक्स टेस्ट क्या है और यह महत्वपूर्ण क्यों है?",
+      "hi_ipa": "blæːk bɔksə ʈesʈə kjaː ɦæː ɔːr jəɦ məɦtvəpuːrɳə kjon ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_527",
+    "prompts": {
+      "en": "Evaluate the following expression: (6+2)*(2-2).",
+      "hi_native": "निम्नलिखित अभिव्यक्ति का मूल्यांकन करेंः (6+2)*(2-2)",
+      "hi_ipa": "nimnəlikʰit ab̤ivjəkti kaː muːljaːŋkən kərenəh (6+2)*(2-2)"
+    }
+  },
+  {
+    "id": "alpaca_3185",
+    "prompts": {
+      "en": "Calculate the value of X in the equation 8X+6=14",
+      "hi_native": "समीकरण 8X+6=14 में X का मान गणना करें",
+      "hi_ipa": "səmiːkrəɳ 8x+6=14 men x kaː maːn ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_2860",
+    "prompts": {
+      "en": "Generate an alternate ending for the given story The little girl was so excited to have a friend that she had never had before. She shared her secrets and her fears with her new found friend who understood her like no one else.",
+      "hi_native": "एक छोटी सी लड़की एक दोस्त होने के लिए इतनी उत्साहित थी कि उसके पास पहले कभी नहीं था। उसने अपने नए पाए गए दोस्त के साथ अपने रहस्यों और डर को साझा किया जो उसे किसी और की तरह नहीं समझता था।",
+      "hi_ipa": "ek t͡ʃʰoʈiː siː ləɽkiː ek dostə ɦone ke lie itniː utsaːɦit tʰiː ki uske paːs pəɦle kəb̤iː nəɦiːn tʰaː usne apne nəe paːe ɡəe dostə ke saːtʰ apne rəɦsjon ɔːr ɖər ko saːd͡ʒ̤aː kijaː d͡ʒo use kisiː ɔːr kiː tərəɦ nəɦiːn səmd͡ʒ̤ətaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_657",
+    "prompts": {
+      "en": "Generate a narrative for describing the following event. A balloon ceremony",
+      "hi_native": "निम्नलिखित घटना का वर्णन करने के लिए एक कथा उत्पन्न करें। एक गुब्बारा समारोह",
+      "hi_ipa": "nimnəlikʰit ɡ̤əʈnaː kaː vərɳən kərne ke lie ek kətʰaː utpənnə kəren ek ɡubbaːraː səmaːroɦ"
+    }
+  },
+  {
+    "id": "alpaca_4054",
+    "prompts": {
+      "en": "Rank the given ingredients according to their nutrition per 100 gram in descending order. Mushroom, Cottage Cheese.",
+      "hi_native": "100 ग्राम प्रति पोषण के अनुसार दिए गए अवयवों को क्रमशः क्रमबद्ध करें।",
+      "hi_ipa": "100 ɡraːm prəti poʂəɳ ke anusaːr die ɡəe avjəvon ko krəmʃəh krəmbədd̤ə kəren"
+    }
+  },
+  {
+    "id": "alpaca_4118",
+    "prompts": {
+      "en": "Describe a recent experience you had that made you really happy.",
+      "hi_native": "हाल ही में आपके द्वारा जो अनुभव हुआ है, उसे बताएँ।",
+      "hi_ipa": "ɦaːl ɦiː men aːpke dvaːraː d͡ʒo anub̤əv ɦuaː ɦæː use bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_776",
+    "prompts": {
+      "en": "Translate the given sentence into English. \"Bonjour, comment allez-vous?\"",
+      "hi_native": "\"शुभकामना, टिप्पणी allez-vous? \"",
+      "hi_ipa": "ʃub̤kaːmnaː ʈippəɳiː allez-vous "
+    }
+  },
+  {
+    "id": "alpaca_889",
+    "prompts": {
+      "en": "Generate a research question related to the following topic: How technology is revolutionizing the shopping experience",
+      "hi_native": "निम्नलिखित विषय से संबंधित एक शोध प्रश्न उत्पन्न करेंः प्रौद्योगिकी खरीदारी अनुभव में क्रांति कैसे ला रही है",
+      "hi_ipa": "nimnəlikʰit viʂəj se səmbənd̤it ek ʃod̤ prəʃnə utpənnə kərenəh prɔːdjoɡikiː kʰəriːdaːriː anub̤əv men kraːnti kæːse laː rəɦiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1292",
+    "prompts": {
+      "en": "Suggest a simpler word to replace the word in braces. He traveled {inundated} with ideas.",
+      "hi_native": "एक सरल शब्द का सुझाव दें जो ब्रैकेट में शब्द को प्रतिस्थापित करे।",
+      "hi_ipa": "ek sərəl ʃəbdə kaː sud͡ʒ̤aːv den d͡ʒo bræːkeʈ men ʃəbdə ko prətistʰaːpit kəre"
+    }
+  },
+  {
+    "id": "alpaca_2313",
+    "prompts": {
+      "en": "Compare the two sentences and select the statement that is false. Sentence 1: tropical rainforests are located near the equator.\nSentence 2: tropical rainforests always have high humidity.",
+      "hi_native": "दो वाक्य की तुलना करें और गलत कथन का चयन करें। वाक्य 1: उष्णकटिबंधीय वर्षा वन भूमध्य रेखा के पास स्थित हैं। वाक्य 2: उष्णकटिबंधीय वर्षा वनों में हमेशा उच्च आर्द्रता होती है।",
+      "hi_ipa": "do vaːkjə kiː tulnaː kəren ɔːr ɡələt kətʰən kaː t͡ʃəjən kəren vaːkjə 1 uʂɳəkʈibənd̤iːj vərʂaː vən b̤uːmd̤jə rekʰaː ke paːs stʰit ɦæːn vaːkjə 2 uʂɳəkʈibənd̤iːj vərʂaː vənon men ɦəmeʃaː ut͡ʃt͡ʃə aːrdrətaː ɦotiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3165",
+    "prompts": {
+      "en": "Formulate a conclusion based on the following statement The majority of students passed the exam",
+      "hi_native": "निम्नलिखित कथन के आधार पर निष्कर्ष निकालें अधिकांश छात्र परीक्षा उत्तीर्ण हुए",
+      "hi_ipa": "nimnəlikʰit kətʰən ke aːd̤aːr pər niʂkərʂə nikaːlen ad̤ikaːnʃə t͡ʃʰaːtrə pəriːkʂaː uttiːrɳə ɦue"
+    }
+  },
+  {
+    "id": "alpaca_2525",
+    "prompts": {
+      "en": "Describe the advantages of living in a big city.",
+      "hi_native": "बड़े शहर में रहने के फायदे बताएँ।",
+      "hi_ipa": "bəɽe ʃəɦər men rəɦne ke pʰaːjde bətaːẽ"
+    }
+  },
+  {
+    "id": "alpaca_149",
+    "prompts": {
+      "en": "Calculate the square root of a given number.",
+      "hi_native": "किसी दिए गए संख्या की वर्गमूल की गणना करें।",
+      "hi_ipa": "kisiː die ɡəe səŋkʰjaː kiː vərɡəmuːl kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_764",
+    "prompts": {
+      "en": "Do data normalization on given data set. [1, -1, 0.5, -0.5, 0.8, -0.9, 0.4]",
+      "hi_native": "दिए गए डेटा सेट पर डेटा सामान्यीकरण करें. [1, -1, 0.5, -0.5, 0.8, -0.9, 0.4]",
+      "hi_ipa": "die ɡəe ɖeʈaː seʈ pər ɖeʈaː saːmaːnjiːkrəɳ kəren. [1 -1 0.5 -0.5 0.8 -0.9 0.4]"
+    }
+  },
+  {
+    "id": "alpaca_3143",
+    "prompts": {
+      "en": "Describe the experience of exploring a cave.",
+      "hi_native": "गुफा की खोज के अनुभव का वर्णन करें।",
+      "hi_ipa": "ɡupʰaː kiː kʰod͡ʒ ke anub̤əv kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_1391",
+    "prompts": {
+      "en": "Explain the terms 'biased' and 'unbiased'.",
+      "hi_native": "\"पक्षपाती\" और \"अपक्षपाती\" शब्दों को समझाएँ।",
+      "hi_ipa": "pəkʂəpaːtiː ɔːr apkʂəpaːtiː ʃəbdon ko səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_2654",
+    "prompts": {
+      "en": "Explain the concept of empathy to me.",
+      "hi_native": "सहानुभूति की अवधारणा मुझे समझाओ।",
+      "hi_ipa": "səɦaːnub̤uːti kiː avd̤aːrɳaː mud͡ʒ̤e səmd͡ʒ̤aːo"
+    }
+  },
+  {
+    "id": "alpaca_4001",
+    "prompts": {
+      "en": "List some famous works of art from the renaissance period.",
+      "hi_native": "पुनर्जागरण काल के कुछ प्रसिद्ध कलाकृतियों की सूची दें।",
+      "hi_ipa": "punrd͡ʒaːɡrəɳ kaːl ke kut͡ʃʰ prəsidd̤ə kəlaːkr̩tijon kiː suːt͡ʃiː den"
+    }
+  },
+  {
+    "id": "alpaca_3137",
+    "prompts": {
+      "en": "Reword the following sentence in a simpler form: \"We have reached a point where we can no longer live in darkness\".",
+      "hi_native": "\"हम एक ऐसे बिंदु पर पहुंच गए हैं जहां हम अब अंधेरे में नहीं रह सकते हैं।\"",
+      "hi_ipa": "ɦəm ek æːse bindu pər pəɦuɲt͡ʃə ɡəe ɦæːn d͡ʒəɦaːn ɦəm ab nd̤ere men nəɦiːn rəɦ səkte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_2758",
+    "prompts": {
+      "en": "How do you connect a printer to a laptop?",
+      "hi_native": "आप एक प्रिंटर को लैपटॉप से कैसे जोड़ते हैं?",
+      "hi_ipa": "aːp ek prinʈər ko læːpʈɔp se kæːse d͡ʒoɽte ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4942",
+    "prompts": {
+      "en": "Name a brilliant scientist.",
+      "hi_native": "एक प्रतिभाशाली वैज्ञानिक का नाम बताइए।",
+      "hi_ipa": "ek prətib̤aːʃaːliː væːd͡ʒɲaːnik kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_1173",
+    "prompts": {
+      "en": "Analyze the pros and cons of online shopping.",
+      "hi_native": "ऑनलाइन शॉपिंग के फायदे और नुकसान का विश्लेषण करें।",
+      "hi_ipa": "ऑnəlaːin ʃɔpiŋɡə ke pʰaːjde ɔːr nuksaːn kaː viʃleʂəɳ kəren"
+    }
+  },
+  {
+    "id": "alpaca_248",
+    "prompts": {
+      "en": "Name a natural process which occurs in food preservation.",
+      "hi_native": "खाद्य संरक्षण में होने वाली एक प्राकृतिक प्रक्रिया का नाम बताइए।",
+      "hi_ipa": "kʰaːdjə sənrkʂəɳ men ɦone vaːliː ek praːkr̩tik prəkrijaː kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_4862",
+    "prompts": {
+      "en": "Generate a story about a voyage of discovery in the future.",
+      "hi_native": "भविष्य में खोज की यात्रा के बारे में एक कहानी उत्पन्न करें।",
+      "hi_ipa": "b̤əviʂjə men kʰod͡ʒ kiː jaːtraː ke baːre men ek kəɦaːniː utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_2450",
+    "prompts": {
+      "en": "Generate a new headline from the input New Techniques To Combat Climate Change",
+      "hi_native": "इनपुट से एक नया शीर्षक उत्पन्न करें जलवायु परिवर्तन से लड़ने के लिए नई तकनीकें",
+      "hi_ipa": "inpuʈ se ek nəjaː ʃiːrʂək utpənnə kəren d͡ʒəlvaːju pərivrtən se ləɽne ke lie nəi təkniːken"
+    }
+  },
+  {
+    "id": "alpaca_2586",
+    "prompts": {
+      "en": "Generate a creative username for a social network.",
+      "hi_native": "एक सामाजिक नेटवर्क के लिए एक रचनात्मक उपयोगकर्ता नाम उत्पन्न करें।",
+      "hi_ipa": "ek saːmaːd͡ʒik neʈvərkə ke lie ek rət͡ʃnaːtmək upjoɡkərtaː naːm utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_3353",
+    "prompts": {
+      "en": "Supplying a sample input, rephrase it with alternative words and sentence structure. The old man was walking down the street.",
+      "hi_native": "एक नमूना प्रविष्टि प्रदान, इसे वैकल्पिक शब्दों और वाक्य संरचना के साथ फिर से लिखें। बुजुर्ग सड़क पर चल रहा था।",
+      "hi_ipa": "ek nəmuːnaː prəviʂʈi prədaːn ise væːklpik ʃəbdon ɔːr vaːkjə sənrt͡ʃənaː ke saːtʰ pʰir se likʰen bud͡ʒurɡə səɽək pər t͡ʃəl rəɦaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_4681",
+    "prompts": {
+      "en": "Find the antonyms for the words 'hard' and 'weak'.",
+      "hi_native": "'कठिन' और 'कमजोर' शब्दों के लिए समानांतर खोजें।",
+      "hi_ipa": "kəʈʰin ɔːr kəmd͡ʒor ʃəbdon ke lie səmaːnaːntər kʰod͡ʒen"
+    }
+  },
+  {
+    "id": "alpaca_3338",
+    "prompts": {
+      "en": "Estimate the given cost. Cost of buying 10 books",
+      "hi_native": "10 पुस्तकों की खरीद की लागत का अनुमान लगाएं",
+      "hi_ipa": "10 pustəkon kiː kʰəriːd kiː laːɡət kaː anumaːn ləɡaːen"
+    }
+  },
+  {
+    "id": "alpaca_3321",
+    "prompts": {
+      "en": "Describe a typical day for an accountant",
+      "hi_native": "एक लेखाकार के लिए एक विशिष्ट दिन का वर्णन करें",
+      "hi_ipa": "ek lekʰaːkaːr ke lie ek viʃiʂʈə din kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_2194",
+    "prompts": {
+      "en": "Replace the <mask> with an appropriate word I bought a <mask> for my car.",
+      "hi_native": "एक उपयुक्त शब्द के साथ बदल दें मैंने अपनी कार के लिए खरीदा है।",
+      "hi_ipa": "ek upjuktə ʃəbdə ke saːtʰ bədəl den mæːnne apniː kaːr ke lie kʰəriːdaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1755",
+    "prompts": {
+      "en": "Rewrite this sentence to eliminate the passive voice. The proposal was accepted by the committee.",
+      "hi_native": "इस वाक्य को निष्क्रिय आवाज को समाप्त करने के लिए फिर से लिखें।",
+      "hi_ipa": "is vaːkjə ko niʂkrij aːvaːd͡ʒ ko səmaːptə kərne ke lie pʰir se likʰen"
+    }
+  },
+  {
+    "id": "alpaca_3616",
+    "prompts": {
+      "en": "Calculate the area of an equilateral triangle with side length 15 cm.",
+      "hi_native": "15 सेमी की साइड लंबाई वाले एक समपक्षीय त्रिकोण के क्षेत्र की गणना करें।",
+      "hi_ipa": "15 semiː kiː saːiɖ ləmbaːiː vaːle ek səmpəkʂiːj trikoɳ ke kʂetrə kiː ɡəɳnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_1534",
+    "prompts": {
+      "en": "What is a unique way to decorate a living room?",
+      "hi_native": "कमरे में रहने वाले को सजाने का एक अनूठा तरीका क्या है?",
+      "hi_ipa": "kəmre men rəɦne vaːle ko səd͡ʒaːne kaː ek anuːʈʰaː təriːkaː kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1434",
+    "prompts": {
+      "en": "Calculate the percentage increase or decrease in the given dataset. Five years ago, the company had 10,000 employees and now the company has 15,000 employees.",
+      "hi_native": "दी गई डेटासेट में प्रतिशत वृद्धि या घटाव की गणना करें। पांच साल पहले कंपनी के 10,000 कर्मचारी थे और अब कंपनी के 15,000 कर्मचारी हैं।",
+      "hi_ipa": "diː ɡəi ɖeʈaːseʈ men prətiʃət vr̩dd̤i jaː ɡ̤əʈaːv kiː ɡəɳnaː kəren paːɲt͡ʃə saːl pəɦle kəmpniː ke 10,000 kərmət͡ʃaːriː tʰe ɔːr ab kəmpniː ke 15,000 kərmət͡ʃaːriː ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_4686",
+    "prompts": {
+      "en": "Generate a descriptive phrase for this object. A silver watch.",
+      "hi_native": "इस वस्तु के लिए एक वर्णनात्मक वाक्यांश उत्पन्न करें. एक चांदी की घड़ी.",
+      "hi_ipa": "is vəstu ke lie ek vərɳənaːtmək vaːkjaːnʃə utpənnə kəren. ek t͡ʃaːndiː kiː ɡ̤əɽiː."
+    }
+  },
+  {
+    "id": "alpaca_26",
+    "prompts": {
+      "en": "Look up the boiling point of water.",
+      "hi_native": "पानी के उबलने के बिंदु को देखें।",
+      "hi_ipa": "paːniː ke ubləne ke bindu ko dekʰen"
+    }
+  },
+  {
+    "id": "alpaca_468",
+    "prompts": {
+      "en": "Identify a potential security threat for a global online financial system.",
+      "hi_native": "वैश्विक ऑनलाइन वित्तीय प्रणाली के लिए संभावित सुरक्षा खतरे की पहचान करें।",
+      "hi_ipa": "væːʃvik ऑnəlaːin vittiːj prəɳaːliː ke lie səmb̤aːvit surkʂaː kʰətre kiː pəɦt͡ʃaːn kəren"
+    }
+  },
+  {
+    "id": "alpaca_1197",
+    "prompts": {
+      "en": "Generate a business plan for a start-up company.",
+      "hi_native": "एक स्टार्टअप कंपनी के लिए बिजनेस प्लान तैयार करें।",
+      "hi_ipa": "ek sʈaːrʈap kəmpniː ke lie bid͡ʒnes plaːn tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_3375",
+    "prompts": {
+      "en": "Analyze the impact of technology on media and entertainment.",
+      "hi_native": "मीडिया और मनोरंजन पर प्रौद्योगिकी के प्रभाव का विश्लेषण करें।",
+      "hi_ipa": "miːɖijaː ɔːr mənorəɲd͡ʒən pər prɔːdjoɡikiː ke prəb̤aːv kaː viʃleʂəɳ kəren"
+    }
+  },
+  {
+    "id": "alpaca_1174",
+    "prompts": {
+      "en": "Summarize the story of Little Red Riding Hood.",
+      "hi_native": "लिटिल रेड राइडिंग हूड की कहानी का सारांश दें।",
+      "hi_ipa": "liʈil reɖ raːiɖiŋɡə ɦuːɖ kiː kəɦaːniː kaː saːraːnʃə den"
+    }
+  },
+  {
+    "id": "alpaca_3654",
+    "prompts": {
+      "en": "Provide a scalar estimation on the following statement. Movies adapted from books are often better than the book itself.",
+      "hi_native": "पुस्तकों से अनुकूलित फिल्में अक्सर पुस्तक से बेहतर होती हैं।",
+      "hi_ipa": "pustəkon se anukuːlit pʰilmen aksər pustək se beɦtər ɦotiː ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_798",
+    "prompts": {
+      "en": "List the names of four social media platforms.",
+      "hi_native": "चार सोशल मीडिया प्लेटफार्मों के नाम सूचीबद्ध करें।",
+      "hi_ipa": "t͡ʃaːr soʃəl miːɖijaː pleʈpʰaːrmon ke naːm suːt͡ʃiːbdd̤ə kəren"
+    }
+  },
+  {
+    "id": "alpaca_633",
+    "prompts": {
+      "en": "Generate an analysis of the book To Kill a Mockingbird",
+      "hi_native": "एक मकबुक को मारने की पुस्तक का विश्लेषण उत्पन्न करें",
+      "hi_ipa": "ek məkbuk ko maːrne kiː pustək kaː viʃleʂəɳ utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_794",
+    "prompts": {
+      "en": "Generate a random password of length 10",
+      "hi_native": "लंबाई 10 के लिए एक यादृच्छिक पासवर्ड उत्पन्न करें",
+      "hi_ipa": "ləmbaːiː 10 ke lie ek jaːdr̩t͡ʃt͡ʃʰik paːsvərɖə utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_994",
+    "prompts": {
+      "en": "Classify the following healthy food item Sushi",
+      "hi_native": "निम्नलिखित स्वस्थ खाद्य पदार्थों को वर्गीकृत करें सुशी",
+      "hi_ipa": "nimnəlikʰit svəstʰə kʰaːdjə pədaːrtʰon ko vərɡiːkr̩t kəren suʃiː"
+    }
+  },
+  {
+    "id": "alpaca_881",
+    "prompts": {
+      "en": "Edit this passage to make it more concise:\n\nDuring the spring season, the temperature tends to be very pleasant, making it a great time of year to go outdoors.",
+      "hi_native": "इस अंश को संक्षेप में लिखने के लिए इस लेख में कुछ बदलाव करें: वसंत के मौसम में तापमान बहुत अच्छा होता है, जिससे यह वर्ष का एक शानदार समय होता है।",
+      "hi_ipa": "is nʃə ko səŋkʂep men likʰne ke lie is lekʰ men kut͡ʃʰ bədlaːv kəren vəsəntə ke mɔːsəm men taːpmaːn bəɦut at͡ʃt͡ʃʰaː ɦotaː ɦæː d͡ʒisse jəɦ vərʂə kaː ek ʃaːndaːr səməj ɦotaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_315",
+    "prompts": {
+      "en": "Explain the term \"AI explainability\".",
+      "hi_native": "\"एआई स्पष्टता\" शब्द की व्याख्या करें।",
+      "hi_ipa": "eaːiː spəʂʈətaː ʃəbdə kiː vjaːkʰjaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_12",
+    "prompts": {
+      "en": "Generate a list of ten items a person might need for a camping trip",
+      "hi_native": "एक व्यक्ति को कैंपिंग यात्रा के लिए आवश्यक हो सकती है, जिनकी दस वस्तुओं की सूची बनाएं",
+      "hi_ipa": "ek vjəkti ko kæːmpiŋɡə jaːtraː ke lie aːvʃjək ɦo səktiː ɦæː d͡ʒinkiː dəs vəstuon kiː suːt͡ʃiː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_1052",
+    "prompts": {
+      "en": "What does an algorithm do?",
+      "hi_native": "एल्गोरिथम क्या करता है?",
+      "hi_ipa": "elɡoritʰəm kjaː kərtaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4561",
+    "prompts": {
+      "en": "List the types of fruits typically found in the American diet.",
+      "hi_native": "अमेरिकी आहार में आम तौर पर मिलने वाले फल के प्रकारों की सूची दें।",
+      "hi_ipa": "amerikiː aːɦaːr men aːm tɔːr pər milne vaːle pʰəl ke prəkaːron kiː suːt͡ʃiː den"
+    }
+  },
+  {
+    "id": "alpaca_4231",
+    "prompts": {
+      "en": "Reword the following sentence so that the tone is more formal. Hi all, I have a question.",
+      "hi_native": "अगले वाक्य को फिर से लिखें ताकि स्वर अधिक औपचारिक हो। नमस्ते सभी, मेरे पास एक सवाल है।",
+      "hi_ipa": "aɡle vaːkjə ko pʰir se likʰen taːki svər ad̤ik ɔːpt͡ʃaːrik ɦo nəmste səb̤iː mere paːs ek səvaːl ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3018",
+    "prompts": {
+      "en": "Describe the role of a doctor in a hospital.",
+      "hi_native": "अस्पताल में डॉक्टर की भूमिका का वर्णन करें।",
+      "hi_ipa": "aspətaːl men ɖɔkʈər kiː b̤uːmikaː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_4870",
+    "prompts": {
+      "en": "Write about a person's day at the beach",
+      "hi_native": "समुद्र तट पर किसी व्यक्ति के दिन के बारे में लिखें",
+      "hi_ipa": "səmudrə təʈ pər kisiː vjəkti ke din ke baːre men likʰen"
+    }
+  },
+  {
+    "id": "alpaca_3970",
+    "prompts": {
+      "en": "List three strategies to reduce carbon emissions.",
+      "hi_native": "कार्बन उत्सर्जन को कम करने के लिए तीन रणनीतियों की सूची दें।",
+      "hi_ipa": "kaːrbən utsərd͡ʒən ko kəm kərne ke lie tiːn rəɳniːtijon kiː suːt͡ʃiː den"
+    }
+  },
+  {
+    "id": "alpaca_831",
+    "prompts": {
+      "en": "Generate a list of the important people involved in this article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+      "hi_native": "सीएनएन के राजनीतिक टेलीविजन विज्ञापन सलाहकार का मानना है कि 2008 के चुनाव को प्रभावित करने की लागत 3 बिलियन डॉलर से अधिक हो सकती है।",
+      "hi_ipa": "siːenəen ke raːd͡ʒniːtik ʈeliːvid͡ʒən vid͡ʒɲaːpən səlaːɦkaːr kaː maːnnaː ɦæː ki 2008 ke t͡ʃunaːv ko prəb̤aːvit kərne kiː laːɡət 3 bilijən ɖɔlər se ad̤ik ɦo səktiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1437",
+    "prompts": {
+      "en": "Explain the given phrase and its relevance to the given context. Context: Software development\nPhrase: Test-driven development",
+      "hi_native": "दिए गए वाक्यांश और दिए गए संदर्भ के लिए इसकी प्रासंगिकता को समझाएं।",
+      "hi_ipa": "die ɡəe vaːkjaːnʃə ɔːr die ɡəe səndrb̤ə ke lie iskiː praːsəŋɡiktaː ko səmd͡ʒ̤aːen"
+    }
+  },
+  {
+    "id": "alpaca_1921",
+    "prompts": {
+      "en": "Explain the benefits of using technology in the classroom",
+      "hi_native": "कक्षा में प्रौद्योगिकी का उपयोग करने के लाभों की व्याख्या करें",
+      "hi_ipa": "kəkʂaː men prɔːdjoɡikiː kaː upjoɡ kərne ke laːb̤on kiː vjaːkʰjaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_4077",
+    "prompts": {
+      "en": "Describe the concept of query optimization.",
+      "hi_native": "क्वेरी ऑप्टिमाइज़ेशन की अवधारणा का वर्णन करें।",
+      "hi_ipa": "kveriː ऑpʈimaːizeʃən kiː avd̤aːrɳaː kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3811",
+    "prompts": {
+      "en": "Compose a song that conveys the emotion of hope.",
+      "hi_native": "आशा की भावना को व्यक्त करने वाला गीत लिखें।",
+      "hi_ipa": "aːʃaː kiː b̤aːvnaː ko vjəktə kərne vaːlaː ɡiːt likʰen"
+    }
+  },
+  {
+    "id": "alpaca_2929",
+    "prompts": {
+      "en": "What colour is this? [Picture of a blue and white striped shirt]",
+      "hi_native": "यह किस रंग का है?",
+      "hi_ipa": "jəɦ kis rəŋɡə kaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_3220",
+    "prompts": {
+      "en": "Name a public speaking technique.",
+      "hi_native": "सार्वजनिक भाषण की तकनीक का नाम बताइए।",
+      "hi_ipa": "saːrvəd͡ʒnik b̤aːʂəɳ kiː təkniːk kaː naːm bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_120",
+    "prompts": {
+      "en": "Identify the language used in the given sentence. Il est incroyable.",
+      "hi_native": "दिए गए वाक्य में किस भाषा का प्रयोग किया गया है, उसे पहचानें। यह अविश्वसनीय है।",
+      "hi_ipa": "die ɡəe vaːkjə men kis b̤aːʂaː kaː prəjoɡ kijaː ɡəjaː ɦæː use pəɦt͡ʃaːnen jəɦ aviʃvəsniːj ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1886",
+    "prompts": {
+      "en": "Provide a brief description of the role of a data scientist.",
+      "hi_native": "डेटा वैज्ञानिक की भूमिका का संक्षिप्त विवरण दें।",
+      "hi_ipa": "ɖeʈaː væːd͡ʒɲaːnik kiː b̤uːmikaː kaː səŋkʂiptə vivrəɳ den"
+    }
+  },
+  {
+    "id": "alpaca_4035",
+    "prompts": {
+      "en": "How did Ancient Egyptians build the pyramids?",
+      "hi_native": "प्राचीन मिस्रियों ने पिरामिड कैसे बनाई?",
+      "hi_ipa": "praːt͡ʃiːn misrijon ne piraːmiɖ kæːse bənaːiː"
+    }
+  },
+  {
+    "id": "alpaca_511",
+    "prompts": {
+      "en": "Using the provided information, build a SQL query to extract the top 10 highest valued orders. Table Name: Orders\nColumns: ID (primary key), value, customer_id, date",
+      "hi_native": "प्रदान की गई जानकारी का उपयोग करके, शीर्ष 10 उच्चतम मूल्य वाले आदेशों को निकालने के लिए एक SQL क्वेरी बनाएं। तालिका नामः आदेश कॉलमः आईडी (प्राथमिक कुंजी), मूल्य, ग्राहक_आईडी, तिथि",
+      "hi_ipa": "prədaːn kiː ɡəi d͡ʒaːnkaːriː kaː upjoɡ kərke ʃiːrʂə 10 ut͡ʃt͡ʃətəm muːljə vaːle aːdeʃon ko nikaːlne ke lie ek sql kveriː bənaːen taːlikaː naːməh aːdeʃ kɔlməh aːiːɖiː (praːtʰmik kuɲd͡ʒiː) muːljə ɡraːɦkə_aːiːɖiː titʰi"
+    }
+  },
+  {
+    "id": "alpaca_2817",
+    "prompts": {
+      "en": "Find a way to make the following sentence shorter but still convey the same meaning: The reason why I have to do this task is because it is important.",
+      "hi_native": "निम्नलिखित वाक्य को छोटा करने का एक तरीका खोजें लेकिन फिर भी उसी अर्थ को व्यक्त करेंः मुझे यह कार्य करने का कारण यह है कि यह महत्वपूर्ण है।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko t͡ʃʰoʈaː kərne kaː ek təriːkaː kʰod͡ʒen lekin pʰir b̤iː usiː artʰə ko vjəktə kərenəh mud͡ʒ̤e jəɦ kaːrjə kərne kaː kaːrəɳ jəɦ ɦæː ki jəɦ məɦtvəpuːrɳə ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_644",
+    "prompts": {
+      "en": "Explain the purpose of a satellite in two sentences.",
+      "hi_native": "उपग्रह का उद्देश्य दो वाक्य में समझाएं।",
+      "hi_ipa": "upɡrəɦ kaː uddeʃjə do vaːkjə men səmd͡ʒ̤aːen"
+    }
+  },
+  {
+    "id": "alpaca_3795",
+    "prompts": {
+      "en": "Rewrite the following sentence to make it more concise: “People should be aware of the negative impact of single-use plastics on the environment.”",
+      "hi_native": "निम्नलिखित वाक्य को संक्षिप्त बनाने के लिए पुनः लिखेंः एक बार इस्तेमाल होने वाले प्लास्टिक के पर्यावरण पर नकारात्मक प्रभाव के बारे में लोगों को पता होना चाहिए।",
+      "hi_ipa": "nimnəlikʰit vaːkjə ko səŋkʂiptə bənaːne ke lie punəh likʰenəh ek baːr istemaːl ɦone vaːle plaːsʈik ke pərjaːvrəɳ pər nəkaːraːtmək prəb̤aːv ke baːre men loɡon ko pətaː ɦonaː t͡ʃaːɦie"
+    }
+  },
+  {
+    "id": "alpaca_1670",
+    "prompts": {
+      "en": "What is the most effective strategy for automating customer service?",
+      "hi_native": "ग्राहक सेवा को स्वचालित करने के लिए सबसे प्रभावी रणनीति क्या है?",
+      "hi_ipa": "ɡraːɦək sevaː ko svət͡ʃaːlit kərne ke lie səbse prəb̤aːviː rəɳniːti kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_2948",
+    "prompts": {
+      "en": "Generate a sentence using the words \"purchase\", \"online\", and \"store\".",
+      "hi_native": "\"खरीदें\", \"ऑनलाइन\", और \"स्टोर\" शब्दों का उपयोग करके एक वाक्य उत्पन्न करें।",
+      "hi_ipa": "kʰəriːden ऑnəlaːin ɔːr sʈor ʃəbdon kaː upjoɡ kərke ek vaːkjə utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_4281",
+    "prompts": {
+      "en": "Name three things that a first-time traveler should consider.",
+      "hi_native": "तीन बातों का नाम बताइए जिन पर पहली बार यात्रा करने वाले को विचार करना चाहिए।",
+      "hi_ipa": "tiːn baːton kaː naːm bətaːie d͡ʒin pər pəɦliː baːr jaːtraː kərne vaːle ko vit͡ʃaːr kərnaː t͡ʃaːɦie"
+    }
+  },
+  {
+    "id": "alpaca_1487",
+    "prompts": {
+      "en": "Generate a story starter given this scenario. The dark, silent forest had been filled with rumors lately.",
+      "hi_native": "इस परिदृश्य को देखते हुए एक कहानी शुरू करें. अंधेरे, शांत जंगल में हाल ही में अफवाहों से भरा हुआ था।",
+      "hi_ipa": "is pəridr̩ʃjə ko dekʰte ɦue ek kəɦaːniː ʃuruː kəren. nd̤ere ʃaːntə d͡ʒəŋɡəl men ɦaːl ɦiː men apʰvaːɦon se b̤əraː ɦuaː tʰaː"
+    }
+  },
+  {
+    "id": "alpaca_896",
+    "prompts": {
+      "en": "Rearrange the following list into descending order. 9, -7, 15, 12",
+      "hi_native": "निम्नलिखित सूची को निम्न क्रम में क्रमबद्ध करें। 9, -7, 15, 12",
+      "hi_ipa": "nimnəlikʰit suːt͡ʃiː ko nimnə krəm men krəmbədd̤ə kəren 9 -7 15 12"
+    }
+  },
+  {
+    "id": "alpaca_1652",
+    "prompts": {
+      "en": "Explain the classicist view of the world.",
+      "hi_native": "दुनिया के बारे में शास्त्रीयवादी दृष्टिकोण को समझाएँ।",
+      "hi_ipa": "dunijaː ke baːre men ʃaːstriːjvaːdiː dr̩ʂʈikoɳ ko səmd͡ʒ̤aːẽ"
+    }
+  },
+  {
+    "id": "alpaca_3049",
+    "prompts": {
+      "en": "Cite a 2016 Supreme Court case.",
+      "hi_native": "2016 के सर्वोच्च न्यायालय के मामले का उल्लेख करें।",
+      "hi_ipa": "2016 ke sərvot͡ʃt͡ʃə njaːjaːləj ke maːmle kaː ullekʰ kəren"
+    }
+  },
+  {
+    "id": "alpaca_4923",
+    "prompts": {
+      "en": "Name three ways to optimize a website for search engine rankings.",
+      "hi_native": "खोज इंजन रैंकिंग के लिए वेबसाइट को अनुकूलित करने के तीन तरीके बताएं।",
+      "hi_ipa": "kʰod͡ʒ iɲd͡ʒən ræːŋkiŋɡə ke lie vebsaːiʈ ko anukuːlit kərne ke tiːn təriːke bətaːen"
+    }
+  },
+  {
+    "id": "alpaca_812",
+    "prompts": {
+      "en": "Change the following sentence from the past tense to the present tense. She cooked the dinner last night.",
+      "hi_native": "पिछले काल से वर्तमान काल में निम्नलिखित वाक्य बदलें। उसने कल रात रात का खाना बनाया।",
+      "hi_ipa": "pit͡ʃʰle kaːl se vərtəmaːn kaːl men nimnəlikʰit vaːkjə bədlen usne kəl raːt raːt kaː kʰaːnaː bənaːjaː"
+    }
+  },
+  {
+    "id": "alpaca_2104",
+    "prompts": {
+      "en": "Classify the following statement as true or false. \"A scientific method cannot be used to study a social phenomenon.\"",
+      "hi_native": "निम्नलिखित कथन को सही या गलत बताएं। \"एक सामाजिक घटना का अध्ययन करने के लिए वैज्ञानिक विधि का उपयोग नहीं किया जा सकता है।\"",
+      "hi_ipa": "nimnəlikʰit kətʰən ko səɦiː jaː ɡələt bətaːen ek saːmaːd͡ʒik ɡ̤əʈnaː kaː ad̤jəjən kərne ke lie væːd͡ʒɲaːnik vid̤i kaː upjoɡ nəɦiːn kijaː d͡ʒaː səktaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1491",
+    "prompts": {
+      "en": "Rewrite the following proverb. A stitch in time saves nine.",
+      "hi_native": "एक समय में एक सिलाई नौ को बचाएगी।",
+      "hi_ipa": "ek səməj men ek silaːiː nɔː ko bət͡ʃaːeɡiː"
+    }
+  },
+  {
+    "id": "alpaca_450",
+    "prompts": {
+      "en": "Describe the functions of the Endoplasmic Reticulum.",
+      "hi_native": "एंडोप्लाज्मिक रेटिकुलम के कार्यों का वर्णन करें।",
+      "hi_ipa": "enɖoplaːd͡ʒmik reʈikuləm ke kaːrjon kaː vərɳən kəren"
+    }
+  },
+  {
+    "id": "alpaca_3794",
+    "prompts": {
+      "en": "Design a poster that encourages people to use public transportation more.",
+      "hi_native": "एक पोस्टर बनाएं जो लोगों को सार्वजनिक परिवहन का अधिक उपयोग करने के लिए प्रोत्साहित करे।",
+      "hi_ipa": "ek posʈər bənaːen d͡ʒo loɡon ko saːrvəd͡ʒnik pərivɦən kaː ad̤ik upjoɡ kərne ke lie protsaːɦit kəre"
+    }
+  },
+  {
+    "id": "alpaca_1550",
+    "prompts": {
+      "en": "What is the best way to solve this algebraic equation? 2x + 10 = 20",
+      "hi_native": "इस बीजगणितीय समीकरण को हल करने का सबसे अच्छा तरीका क्या है? 2x + 10 = 20",
+      "hi_ipa": "is biːd͡ʒɡəɳitiːj səmiːkrəɳ ko ɦəl kərne kaː səbse at͡ʃt͡ʃʰaː təriːkaː kjaː ɦæː 2x + 10 = 20"
+    }
+  },
+  {
+    "id": "alpaca_3986",
+    "prompts": {
+      "en": "Generate a poem about the joys of nature.",
+      "hi_native": "प्रकृति के सुखों के बारे में एक कविता लिखें।",
+      "hi_ipa": "prəkr̩ti ke sukʰon ke baːre men ek kəvitaː likʰen"
+    }
+  },
+  {
+    "id": "alpaca_1351",
+    "prompts": {
+      "en": "What is the third law of thermodynamics?",
+      "hi_native": "थर्मोडायनामिक्स का तीसरा नियम क्या है?",
+      "hi_ipa": "tʰərmoɖaːjnaːmiksə kaː tiːsraː nijəm kjaː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_1433",
+    "prompts": {
+      "en": "Replace the word \"violent\" with the word \"forceful\" in the given sentence. She reacted violently to the news.",
+      "hi_native": "\"हिंसा\" शब्द को \"कठोर\" शब्द से बदल दें।",
+      "hi_ipa": "ɦinsaː ʃəbdə ko kəʈʰor ʃəbdə se bədəl den"
+    }
+  },
+  {
+    "id": "alpaca_2221",
+    "prompts": {
+      "en": "Classify the following song as fast-paced or slow-paced. \"Someone Like You\" by Adele",
+      "hi_native": "\"Someone Like You\" के लिए एक गीत",
+      "hi_ipa": "someone like you ke lie ek ɡiːt"
+    }
+  },
+  {
+    "id": "alpaca_1870",
+    "prompts": {
+      "en": "Compare and contrast reading a book to watching a movie.",
+      "hi_native": "किताब पढ़ने और फिल्म देखने की तुलना करें।",
+      "hi_ipa": "kitaːb pəɽ̥əne ɔːr pʰilmə dekʰne kiː tulnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_287",
+    "prompts": {
+      "en": "Compute the following expression. 2^3 + 3^2",
+      "hi_native": "निम्नलिखित अभिव्यक्ति की गणना करें। 2^3 + 3^2",
+      "hi_ipa": "nimnəlikʰit ab̤ivjəkti kiː ɡəɳnaː kəren 2^3 + 3^2"
+    }
+  },
+  {
+    "id": "alpaca_51",
+    "prompts": {
+      "en": "Generate a poem with 10 lines.",
+      "hi_native": "10 पंक्तियों के साथ एक कविता उत्पन्न करें।",
+      "hi_ipa": "10 pəŋktijon ke saːtʰ ek kəvitaː utpənnə kəren"
+    }
+  },
+  {
+    "id": "alpaca_4256",
+    "prompts": {
+      "en": "Evaluate this piece of art along with providing two observations https://www.flickr.com/photos/18072567@N00/45507061704/",
+      "hi_native": "इस कलाकृति का मूल्यांकन करें और दो टिप्पणियों को प्रस्तुत करें https://www.flickr.com/photos/18072567@N00/45507061704/",
+      "hi_ipa": "is kəlaːkr̩ti kaː muːljaːŋkən kəren ɔːr do ʈippəɳijon ko prəstut kəren https://www.flickr.com/photos/18072567@n00/45507061704/"
+    }
+  },
+  {
+    "id": "alpaca_1044",
+    "prompts": {
+      "en": "Write a short script for a television advertisement Product: Electric shavers",
+      "hi_native": "टेलीविजन विज्ञापन के लिए एक छोटी सी स्क्रिप्ट लिखें उत्पाद: इलेक्ट्रिक शेवर",
+      "hi_ipa": "ʈeliːvid͡ʒən vid͡ʒɲaːpən ke lie ek t͡ʃʰoʈiː siː skripʈə likʰen utpaːd ilekʈrik ʃevər"
+    }
+  },
+  {
+    "id": "alpaca_582",
+    "prompts": {
+      "en": "Compare and contrast the following two items. Table and Chair",
+      "hi_native": "निम्नलिखित दो वस्तुओं की तुलना और तुलना करें।",
+      "hi_ipa": "nimnəlikʰit do vəstuon kiː tulnaː ɔːr tulnaː kəren"
+    }
+  },
+  {
+    "id": "alpaca_79",
+    "prompts": {
+      "en": "Imagine you are speaking with a customer who is unsatisfied with the product they bought from you. Construct a response that diffuses the situation.",
+      "hi_native": "कल्पना कीजिए कि आप किसी ग्राहक से बात कर रहे हैं जो आपके द्वारा खरीदे गए उत्पाद से असंतुष्ट है। ऐसी प्रतिक्रिया बनाएं जो स्थिति को फैलाए।",
+      "hi_ipa": "kəlpənaː kiːd͡ʒie ki aːp kisiː ɡraːɦək se baːt kər rəɦe ɦæːn d͡ʒo aːpke dvaːraː kʰəriːde ɡəe utpaːd se asəntuʂʈə ɦæː æːsiː prətikrijaː bənaːen d͡ʒo stʰiti ko pʰæːlaːe"
+    }
+  },
+  {
+    "id": "alpaca_1541",
+    "prompts": {
+      "en": "What features does the given software provide? Software: Adobe Photoshop",
+      "hi_native": "इस सॉफ्टवेयर में क्या विशेषताएं हैं?",
+      "hi_ipa": "is sɔpʰʈəvejər men kjaː viʃeʂtaːen ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_655",
+    "prompts": {
+      "en": "Explain why the following statement is true. A successful sales pitch should engage the potential buyer.",
+      "hi_native": "एक सफल बिक्री की पेशकश को संभावित खरीदार को आकर्षित करना चाहिए।",
+      "hi_ipa": "ek səpʰəl bikriː kiː peʃkəʃ ko səmb̤aːvit kʰəriːdaːr ko aːkrʂit kərnaː t͡ʃaːɦie"
+    }
+  },
+  {
+    "id": "alpaca_3668",
+    "prompts": {
+      "en": "Offer a solution for the following problem. Problem: A team is having communication issues.",
+      "hi_native": "समस्याः एक टीम में संचार संबंधी समस्याएं हैं।",
+      "hi_ipa": "səmsjaːəh ek ʈiːm men səɲt͡ʃaːr səmbənd̤iː səmsjaːen ɦæːn"
+    }
+  },
+  {
+    "id": "alpaca_3941",
+    "prompts": {
+      "en": "Predict the cost of living in the US five years from now.",
+      "hi_native": "अमेरिका में पांच साल में रहने की लागत का अनुमान लगाएं।",
+      "hi_ipa": "amerikaː men paːɲt͡ʃə saːl men rəɦne kiː laːɡət kaː anumaːn ləɡaːen"
+    }
+  },
+  {
+    "id": "alpaca_4076",
+    "prompts": {
+      "en": "Define the term 'machine learning'.",
+      "hi_native": "'मशीन लर्निंग' शब्द को परिभाषित करें।",
+      "hi_ipa": "məʃiːn lərniŋɡə ʃəbdə ko pərib̤aːʂit kəren"
+    }
+  },
+  {
+    "id": "alpaca_2680",
+    "prompts": {
+      "en": "Convert this temperature to Celsius. 85°F",
+      "hi_native": "इस तापमान को सेल्सियस में परिवर्तित करें.",
+      "hi_ipa": "is taːpmaːn ko selsijəs men pərivrtit kəren."
+    }
+  },
+  {
+    "id": "alpaca_1057",
+    "prompts": {
+      "en": "Compose a tweet about the topic \"The importance of greenery in urban areas\".",
+      "hi_native": "\"शहरी क्षेत्रों में हरित वातावरण का महत्व\" विषय पर एक ट्वीट लिखें।",
+      "hi_ipa": "ʃəɦriː kʂetron men ɦərit vaːtaːvrəɳ kaː məɦtvə viʂəj pər ek ʈviːʈ likʰen"
+    }
+  },
+  {
+    "id": "alpaca_4246",
+    "prompts": {
+      "en": "Rewrite the sentences using given synonyms. John felt sad after receiving the bad news.\nSynonyms - Dismayed, unfortunate",
+      "hi_native": "गलत खबर मिलने के बाद जॉन को दुख हुआ।",
+      "hi_ipa": "ɡələt kʰəbər milne ke baːd d͡ʒɔn ko dukʰ ɦuaː"
+    }
+  },
+  {
+    "id": "alpaca_926",
+    "prompts": {
+      "en": "Edit the following sentence to make it more concise: \"In the home, there are often difficulties in managing time for tasks such as cleaning and laundry\"",
+      "hi_native": "इस वाक्य को संक्षिप्त बनाने के लिए निम्नलिखित वाक्य को संपादित करें: \"घर में, सफाई और कपड़े धोने जैसे कार्यों के लिए समय का प्रबंधन करने में अक्सर कठिनाई होती है\"",
+      "hi_ipa": "is vaːkjə ko səŋkʂiptə bənaːne ke lie nimnəlikʰit vaːkjə ko səmpaːdit kəren ɡ̤ər men səpʰaːiː ɔːr kəpɽe d̤one d͡ʒæːse kaːrjon ke lie səməj kaː prəbənd̤ən kərne men aksər kəʈʰinaːiː ɦotiː ɦæː"
+    }
+  },
+  {
+    "id": "alpaca_4729",
+    "prompts": {
+      "en": "Generate a metaphor that compares two dissimilar concepts. Success and Love",
+      "hi_native": "एक ऐसी मिसाइल बनाएं जो दो अलग-अलग अवधारणाओं की तुलना करे।",
+      "hi_ipa": "ek æːsiː misaːil bənaːen d͡ʒo do alɡə-aləɡ avd̤aːrɳaːon kiː tulnaː kəre"
+    }
+  },
+  {
+    "id": "alpaca_84",
+    "prompts": {
+      "en": "Propose an idea for a self-driving car.",
+      "hi_native": "एक स्व-चालित कार के लिए एक विचार प्रस्तावित करें।",
+      "hi_ipa": "ek svə-t͡ʃaːlit kaːr ke lie ek vit͡ʃaːr prəstaːvit kəren"
+    }
+  },
+  {
+    "id": "alpaca_931",
+    "prompts": {
+      "en": "Design a birthday card for a 7 year old.",
+      "hi_native": "7 साल की बच्ची के लिए जन्मदिन का कार्ड तैयार करें।",
+      "hi_ipa": "7 saːl kiː bət͡ʃt͡ʃiː ke lie d͡ʒənmədin kaː kaːrɖə tæːjaːr kəren"
+    }
+  },
+  {
+    "id": "alpaca_676",
+    "prompts": {
+      "en": "Describe the differences between machine and deep learning",
+      "hi_native": "मशीन और गहरी शिक्षा के बीच अंतर बताइए",
+      "hi_ipa": "məʃiːn ɔːr ɡəɦriː ʃikʂaː ke biːt͡ʃ ntər bətaːie"
+    }
+  },
+  {
+    "id": "alpaca_3288",
+    "prompts": {
+      "en": "Describe the contents of the given Wikipedia article in one sentence. https://en.wikipedia.org/wiki/Data_visualization",
+      "hi_native": "दिए गए विकिपीडिया लेख की सामग्री का वर्णन एक वाक्य में करें। https://en.wikipedia.org/wiki/Data_visualization",
+      "hi_ipa": "die ɡəe vikipiːɖijaː lekʰ kiː saːmɡriː kaː vərɳən ek vaːkjə men kəren https://en.wikipedia.org/wiki/data_visualization"
+    }
+  },
+  {
+    "id": "alpaca_2907",
+    "prompts": {
+      "en": "Construct a timeline of the events leading up to the American Revolution. \"<noinput>\"",
+      "hi_native": "अमेरिकी क्रांति के पूर्व की घटनाओं की एक समयरेखा बनाएं।",
+      "hi_ipa": "amerikiː kraːnti ke puːrvə kiː ɡ̤əʈnaːon kiː ek səmjərekʰaː bənaːen"
+    }
+  },
+  {
+    "id": "alpaca_2131",
+    "prompts": {
+      "en": "Name 5 characters from the movie Titanic.",
+      "hi_native": "टाइटैनिक फिल्म के 5 पात्रों का नाम बताइए।",
+      "hi_ipa": "ʈaːiʈæːnik pʰilmə ke 5 paːtron kaː naːm bətaːie"
+    }
+  }
+]

@@ -1,33 +1,13 @@
 """Devanagari G2P (IPA) and ITRANS-style romanization."""
 from __future__ import annotations
 
+import unicodedata
+from functools import lru_cache
+from importlib.metadata import PackageNotFoundError, version
 from typing import Dict, List
 
-IPA_INDEP_VOWELS = {
-    "अ": "ə", "आ": "ɑː", "इ": "ɪ", "ई": "iː", "उ": "ʊ", "ऊ": "uː",
-    "ऋ": "rɪ", "ए": "eː", "ऐ": "ɛː", "ओ": "oː", "औ": "ɔː",
-    "ऑ": "ɒ", "ऍ": "ɛ",
-}
-IPA_MATRAS = {
-    "ा": "ɑː", "ि": "ɪ", "ी": "iː", "ु": "ʊ", "ू": "uː", "ृ": "rɪ",
-    "े": "eː", "ै": "ɛː", "ो": "oː", "ौ": "ɔː", "ॉ": "ɒ", "ॅ": "ɛ",
-}
-IPA_CONSONANTS = {
-    "क": "k", "ख": "kʰ", "ग": "ɡ", "घ": "ɡʱ", "ङ": "ŋ",
-    "च": "tʃ", "छ": "tʃʰ", "ज": "dʒ", "झ": "dʒʱ", "ञ": "ɲ",
-    "ट": "ʈ", "ठ": "ʈʰ", "ड": "ɖ", "ढ": "ɖʱ", "ण": "ɳ",
-    "त": "t̪", "थ": "t̪ʰ", "द": "d̪", "ध": "d̪ʱ", "न": "n",
-    "प": "p", "फ": "pʰ", "ब": "b", "भ": "bʱ", "म": "m",
-    "य": "j", "र": "r", "ल": "l", "व": "ʋ", "श": "ʃ", "ष": "ʂ",
-    "स": "s", "ह": "ɦ",
-    "क़": "q", "ख़": "x", "ग़": "ɣ", "ज़": "z", "ड़": "ɽ", "ढ़": "ɽʱ",
-    "फ़": "f", "ळ": "ɭ",
-}
-IPA_MISC = {
-    "ं": "n", "ँ": "̃", "ः": "h", "।": ".", "॥": ".",
-    "०": "0", "१": "1", "२": "2", "३": "3", "४": "4",
-    "५": "5", "६": "6", "७": "7", "८": "8", "९": "9",
-}
+EPITRAN_VERSION = "1.36.0"
+EPITRAN_CODE = "hin-Deva"
 
 ITRANS_INDEP_VOWELS = {
     "अ": "a", "आ": "aa", "इ": "i", "ई": "ee", "उ": "u", "ऊ": "oo", "ऋ": "ri",
@@ -97,11 +77,32 @@ def _convert_devanagari(
     return "".join(out)
 
 
+@lru_cache(maxsize=1)
+def _epitran():
+    try:
+        installed = version("epitran")
+    except PackageNotFoundError as exc:
+        raise RuntimeError(f"G2P needs epitran=={EPITRAN_VERSION}: pip install -r requirements.txt") from exc
+    if installed != EPITRAN_VERSION:
+        raise RuntimeError(
+            f"epitran {installed} is installed but the data was built with {EPITRAN_VERSION}; "
+            "releases transcribe Hindi differently, so mixing them would break split parity."
+        )
+    import epitran
+
+    return epitran.Epitran(EPITRAN_CODE)
+
+
 def devanagari_to_ipa(text: str) -> str:
-    """Rule-based deterministic Devanagari -> IPA G2P converter."""
-    return _convert_devanagari(
-        text, IPA_INDEP_VOWELS, IPA_MATRAS, IPA_CONSONANTS, IPA_MISC, schwa="ə"
-    )
+    """
+    The project's only G2P: Epitran `hin-Deva`, pinned to EPITRAN_VERSION.
+
+    Input is NFC-normalized. Epitran passes the danda through as Devanagari, so
+    it is mapped to "."; nothing else is post-processed. Epitran keeps most
+    word-final schwas and drops some initial ones; those are left as they are.
+    """
+    ipa = _epitran().transliterate(unicodedata.normalize("NFC", text))
+    return ipa.replace("\u0964", ".").replace("\u0965", ".")
 
 
 def devanagari_to_roman(text: str) -> str:

@@ -1,9 +1,12 @@
 """Fast offline checks: no GPU, network or model download."""
 from __future__ import annotations
 
+import os
+
 import numpy as np
 
-from .config import devanagari_ratio
+from .config import DEFAULT_DATA_DIR, REPO_ROOT, devanagari_ratio
+from .data import SPLIT_FILES, load_split, verify_g2p_manifest
 from .g2p import devanagari_to_ipa, devanagari_to_roman
 from .hubness import compute_hubness_skewness, compute_multi_k_hubness
 from .metrics import analyze_five_way_drift, classify_outcome, token_f1, wilson_ci
@@ -16,6 +19,16 @@ def run_self_test() -> None:
     ipa = devanagari_to_ipa(sample_hi)
     rom = devanagari_to_roman(sample_hi)
     assert len(ipa) > 0 and len(rom) > 0 and devanagari_ratio(sample_hi) > 0.9
+
+    # The pinned G2P must regenerate the committed splits, and leave no Devanagari letters.
+    assert ipa == "b\u0324a\u02d0rt\u0259 ki\u02d0 ra\u02d0d\u0361\u0292d\u0324a\u02d0ni\u02d0 kja\u02d0 \u0266\u00e6\u02d0?", ipa
+    data_dir = os.path.join(REPO_ROOT, DEFAULT_DATA_DIR)
+    verify_g2p_manifest(data_dir)
+    for fname in SPLIT_FILES:
+        for row in load_split(os.path.join(data_dir, fname)):
+            p = row["prompts"]
+            assert p["hi_ipa_legacy"] and p["hi_ipa"] == devanagari_to_ipa(p["hi_native"]), row["id"]
+            assert devanagari_ratio(p["hi_ipa"]) == 0.0, row["id"]
 
     # 2. Wilson 95% CI sanity check against verified paper value (218/500 = 43.60%)
     lo, hi = wilson_ci(218, 500)

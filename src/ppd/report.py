@@ -37,8 +37,12 @@ def run_fertility_audit(
     mbert_tok = AutoTokenizer.from_pretrained(MBERT_MODEL_NAME)
 
     en_lens, hi_lens, ipa_q_lens, ipa_m_lens, rom_lens = [], [], [], [], []
+    new_q_lens, new_m_lens = [], []
     for r in test_rows:
-        en, hi, ipa = get_prompt_fields(r)
+        en, hi, ipa = get_prompt_fields(r, "hi_ipa_legacy")
+        ipa_new = get_prompt_fields(r)[2]
+        new_q_lens.append(len(qwen_tok.encode(ipa_new, add_special_tokens=False)))
+        new_m_lens.append(len(mbert_tok.encode(ipa_new, add_special_tokens=False)))
         en_lens.append(len(qwen_tok.encode(en, add_special_tokens=False)))
         hi_lens.append(len(qwen_tok.encode(hi, add_special_tokens=False)))
         ipa_q_lens.append(len(qwen_tok.encode(ipa, add_special_tokens=False)))
@@ -48,9 +52,11 @@ def run_fertility_audit(
     rows = [
         ("English Reference (Qwen BPE)", en_lens),
         ("Native Devanagari (Qwen BPE)", hi_lens),
-        ("Raw IPA String (Qwen BPE)", ipa_q_lens),
+        ("Raw IPA, legacy (published row)", ipa_q_lens),
+        ("Raw IPA, pinned Epitran", new_q_lens),
         ("Romanized ITRANS (Qwen BPE)", rom_lens),
-        ("Raw IPA Front-End (mBERT Enc.)", ipa_m_lens),
+        ("mBERT on legacy IPA (published row)", ipa_m_lens),
+        ("mBERT on pinned Epitran", new_m_lens),
     ]
 
     ours_path = os.path.join(results_dir, "test_results_direct_aligned.json")

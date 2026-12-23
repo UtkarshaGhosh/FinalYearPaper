@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import os
 from typing import Any, Dict, List, Sequence, Tuple
@@ -9,7 +10,10 @@ from typing import Any, Dict, List, Sequence, Tuple
 import numpy as np
 
 from .config import DEFAULT_DATA_DIR, devanagari_ratio, normalize_ws
-from .g2p import devanagari_to_ipa
+from .g2p import EPITRAN_CODE, EPITRAN_VERSION, devanagari_to_ipa
+
+SPLIT_FILES = ("train_4k.json", "val_500.json", "test_500.json")
+MANIFEST_FILE = "g2p_manifest.json"
 
 def load_split(path: str) -> List[Dict[str, Any]]:
     """Load JSON split supporting standard list-of-dicts schema (`item['prompts']`)."""
@@ -22,13 +26,77 @@ def load_split(path: str) -> List[Dict[str, Any]]:
     return data
 
 
-def get_prompt_fields(item: Dict[str, Any]) -> Tuple[str, str, str]:
-    """Extract (en, hi_native, hi_ipa) gracefully across dataset schemas."""
+def get_prompt_fields(item: Dict[str, Any], ipa_field: str = "hi_ipa") -> Tuple[str, str, str]:
+    """
+    Extract (en, hi_native, ipa) across dataset schemas.
+
+    `ipa_field="hi_ipa_legacy"` selects the strings behind the published numbers
+    and pre-Phase-0 checkpoints; it never falls back to a different G2P.
+    """
     p = item.get("prompts", item)
     en = p.get("en", p.get("prompt_en", ""))
     hi_native = p.get("hi_native", p.get("hi", ""))
-    hi_ipa = p.get("hi_ipa", "") or (devanagari_to_ipa(hi_native) if hi_native else "")
-    return en, hi_native, hi_ipa
+    ipa = p.get(ipa_field, "")
+    if not ipa and hi_native:
+        if ipa_field != "hi_ipa":
+            raise KeyError(f"item {item.get('id')} has no {ipa_field}")
+        ipa = devanagari_to_ipa(hi_native)
+    return en, hi_native, ipa
+
+
+def _sha256(path: str) -> str:
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+def regenerate_ipa(data_dir: str = DEFAULT_DATA_DIR) -> None:
+    """
+    Rebuild `hi_ipa` in every split with the pinned G2P. The first run moves the
+    shipped strings to `hi_ipa_legacy`; later runs never touch that field.
+    """
+    splits: Dict[str, Any] = {}
+    for fname in SPLIT_FILES:
+        path = os.path.join(data_dir, fname)
+        rows = load_split(path)
+        for row in rows:
+            p = row["prompts"]
+            p.setdefault("hi_ipa_legacy", p["hi_ipa"])
+            p["hi_ipa"] = devanagari_to_ipa(p["hi_native"])
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(rows, f, ensure_ascii=False, indent=2)
+        changed = sum(r["prompts"]["hi_ipa"] != r["prompts"]["hi_ipa_legacy"] for r in rows)
+        splits[fname] = {"rows": len(rows), "rows_differing_from_legacy": changed, "sha256": _sha256(path)}
+        print(f"{fname}: {len(rows)} rows, {changed} differ from hi_ipa_legacy")
+    manifest = {
+        "hi_ipa": {
+            "tool": "epitran",
+            "version": EPITRAN_VERSION,
+            "code": EPITRAN_CODE,
+            "preprocessing": "NFC",
+            "postprocessing": "danda and double danda -> '.'",
+        },
+        "hi_ipa_legacy": (
+            "Strings shipped before Phase 0 and used for all published numbers. Generator unknown: "
+            "Epitran-like symbols, but no tested release (1.33.1-1.36.0) reproduces them, and "
+            "neither did the rule-based G2P formerly in the pipeline."
+        ),
+        "splits": splits,
+    }
+    with open(os.path.join(data_dir, MANIFEST_FILE), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def verify_g2p_manifest(data_dir: str = DEFAULT_DATA_DIR) -> Dict[str, Any]:
+    """Raise if any split is not the file the pinned G2P produced."""
+    with open(os.path.join(data_dir, MANIFEST_FILE), encoding="utf-8") as f:
+        manifest = json.load(f)
+    if manifest["hi_ipa"]["version"] != EPITRAN_VERSION:
+        raise ValueError("G2P manifest version differs from the pinned version; run regen-ipa")
+    for fname, info in manifest["splits"].items():
+        if _sha256(os.path.join(data_dir, fname)) != info["sha256"]:
+            raise ValueError(f"{fname} does not match the G2P manifest; run regen-ipa")
+    return manifest
 
 
 def audit_split_overlaps(data_dir: str = DEFAULT_DATA_DIR, extra_files: Sequence[str] = ()) -> None:
@@ -37,7 +105,7 @@ def audit_split_overlaps(data_dir: str = DEFAULT_DATA_DIR, extra_files: Sequence
     print("DEDUPLICATION & CROSS-SPLIT OVERLAP AUDIT")
     print("=" * 76)
     splits: Dict[str, Tuple[int, set, set]] = {}
-    for fname in ["train_4k.json", "val_500.json", "test_500.json", *extra_files]:
+    for fname in [*SPLIT_FILES, *extra_files]:
         path = fname if os.path.exists(fname) else os.path.join(data_dir, fname)
         if not os.path.exists(path):
             continue

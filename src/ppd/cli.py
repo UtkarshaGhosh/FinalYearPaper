@@ -12,7 +12,7 @@ from .config import (
     DEFAULT_RESULTS_DIR,
     DEFAULT_TAU,
 )
-from .data import curate_natural_hindi
+from .data import curate_natural_hindi, regenerate_ipa
 from .eval import evaluate_adapter_checkpoint, run_unified_baselines
 from .report import reproduce_all_tables_and_fig, run_fertility_audit
 from .selftest import run_self_test
@@ -34,6 +34,9 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_fert = sub.add_parser("fertility", help="Run Qwen BPE + mBERT token fertility audit.")
     p_fert.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
     p_fert.add_argument("--results-dir", default=DEFAULT_RESULTS_DIR)
+
+    p_ipa = sub.add_parser("regen-ipa", help="Rebuild hi_ipa in all splits with the pinned Epitran.")
+    p_ipa.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
 
     p_nat = sub.add_parser("curate-natural", help="Curate Natural Hindi Aya-200 & Dolly-200 + dedup audit.")
     p_nat.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
@@ -78,6 +81,8 @@ def main() -> None:
         reproduce_all_tables_and_fig(args.results_dir, args.fig_path, args.export_human_csv)
     elif args.command == "fertility":
         run_fertility_audit(args.data_dir, args.results_dir)
+    elif args.command == "regen-ipa":
+        regenerate_ipa(args.data_dir)
     elif args.command == "curate-natural":
         curate_natural_hindi(args.data_dir, args.n_aya, args.seed)
     elif args.command == "train":

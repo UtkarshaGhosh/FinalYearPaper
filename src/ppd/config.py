@@ -8,6 +8,7 @@ import re
 
 import numpy as np
 
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DEFAULT_DATA_DIR = "data"
 DEFAULT_RESULTS_DIR = "results"
 DEFAULT_FIG_PATH = os.path.join("paper", "Images", "fig2_outcomes.png")

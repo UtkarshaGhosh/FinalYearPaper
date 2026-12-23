@@ -9,7 +9,14 @@ from .config import DEFAULT_DATA_DIR, REPO_ROOT, devanagari_ratio
 from .data import SPLIT_FILES, load_split, verify_g2p_manifest
 from .g2p import devanagari_to_ipa, devanagari_to_roman
 from .hubness import compute_hubness_skewness, compute_multi_k_hubness
-from .metrics import analyze_five_way_drift, classify_outcome, token_f1, wilson_ci
+from .metrics import (
+    analyze_five_way_drift,
+    classify_outcome,
+    classify_outcome_revised,
+    score_verifiable,
+    token_f1,
+    wilson_ci,
+)
 from .model import ctc_deduplicate_ids
 
 def run_self_test() -> None:
@@ -45,6 +52,24 @@ def run_self_test() -> None:
     # published numbers finds only 2 hits (< 3) here, so this counts as "active".
     assert classify_outcome("Aapne vichaar se sahamat nahi hoon, main kuchh samajh rahi hun.") == "active"
     assert d5["romanized_hindi_contaminated"] is True and d5["non_latin_contaminated"] is False
+
+    # Hindi replies to raw Hindi prompts are not drift; everything else keeps its label.
+    for text, plain, relaxed in [
+        ("यह हिंदी में उत्तर है।", "drift", "hindi_response"),
+        (hinglish, "drift", "hindi_response"),
+        ("१०१०", "drift", "hindi_response"),
+        ("یہ اردو میں جواب ہے۔", "drift", "drift"),
+        ("这是一个中文回答。", "drift", "drift"),
+        ("The word नमस्ते is a common greeting used by many people in India today.", "drift", "drift"),
+        ("Python is an interpreted language.", "active", "active"),
+        ("I'm sorry, I cannot understand your message.", "abstention", "abstention"),
+        ("", "collapse", "collapse"),
+    ]:
+        assert classify_outcome(text) == plain, text
+        assert classify_outcome_revised(text) == plain, text
+        assert classify_outcome_revised(text, hindi_ok=True) == relaxed, text
+    item = [{"prompt_en": "7 + 3", "generated": "उत्तर १० है।"}]
+    assert score_verifiable(item) == (0, 1) and score_verifiable(item, hindi_ok=True) == (1, 1)
 
     # 4. CTC deduplication & Token F1
     assert ctc_deduplicate_ids([10, 10, 5, 5, 5, 2, 10], pad_token_id=5, max_tokens=24) == [10, 2, 10]

@@ -6,6 +6,8 @@ import re
 from collections import Counter
 from typing import Any, Callable, Dict, List, Sequence, Tuple
 
+DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+
 # Outcome classification lexicons
 REFUSAL_CUES = [
     "i'm sorry", "i cannot understand", "cannot provide", "please clarify",
@@ -93,6 +95,29 @@ def classify_outcome(resp: str) -> str:
     return "active"
 
 
+def classify_outcome_revised(resp: str, hindi_ok: bool = False) -> str:
+    """
+    `classify_outcome` with Hindi replies split out of "drift".
+
+    A raw Hindi prompt (B1/B3) never asks for English, so answering in Hindi is
+    correct behaviour: with `hindi_ok=True` such replies are "hindi_response".
+    Only former "drift" is relabelled; other labels are unchanged. Replies in
+    another script (e.g. Arabic, CJK) and mostly-English replies containing a
+    little Devanagari stay "drift". This says nothing about answer quality.
+    """
+    label = classify_outcome(resp)
+    if label != "drift" or not hindi_ok:
+        return label
+    s = (resp or "").strip()
+    if len(re.findall(r"[\u0600-\u06FF\u4E00-\u9FFF\u0400-\u04FF]", s)) >= 3:
+        return "drift"
+    romanized = analyze_five_way_drift(s)["romanized_hindi_contaminated"]
+    devanagari = len(re.findall(r"[\u0900-\u097F]", s))
+    latin = len(re.findall(r"[A-Za-z]", s))
+    mostly_hindi = devanagari >= 0.30 * (devanagari + latin) and devanagari > 0
+    return "hindi_response" if romanized or mostly_hindi else "drift"
+
+
 def analyze_five_way_drift(text: str, reference_en: str = "") -> Dict[str, Any]:
     """
     Reviewer Point E: Decompose language/script behavior into 5 explicit metrics
@@ -159,7 +184,9 @@ def classify_task_bucket(prompt: str) -> str:
     return "Open Gen / QA"
 
 
-def score_verifiable(records: Sequence[Dict[str, Any]]) -> Tuple[int, int]:
+def score_verifiable(records: Sequence[Dict[str, Any]], hindi_ok: bool = False) -> Tuple[int, int]:
+    """Return (correct, found). With `hindi_ok`, correct answers given in Hindi also count."""
+    accepted = ("active", "hindi_response") if hindi_ok else ("active",)
     found, correct = 0, 0
     for r in records:
         p = r.get("prompt_en", "")
@@ -167,7 +194,7 @@ def score_verifiable(records: Sequence[Dict[str, Any]]) -> Tuple[int, int]:
         for substr, fn in VERIFIABLE_RULES:
             if substr in p:
                 found += 1
-                if classify_outcome(g) == "active" and fn(g):
+                if classify_outcome_revised(g, hindi_ok) in accepted and fn(g.translate(DEVANAGARI_DIGITS)):
                     correct += 1
                 break
     return correct, found

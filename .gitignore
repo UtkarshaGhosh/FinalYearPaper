@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model weights: never commit (CLAUDE.md rule 5)
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+.cache/
+hf_cache/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc

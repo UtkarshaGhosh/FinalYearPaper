@@ -52,24 +52,26 @@ phonetic-prompt-decoding/
 ├── requirements.txt                            # Python dependencies
 ├── .gitignore                                  # Excludes .pth weights, HF cache, and LaTeX temp files
 ├── data/
-│   ├── train_4k.json                           # 4,000 parallel EN / hi_native / hi_ipa pairs
+│   ├── g2p_manifest.json                       # G2P version, settings and split hashes
+│   ├── train_4k.json                           # 4,000 pairs: en / hi_native / hi_ipa / hi_ipa_legacy
 │   ├── val_500.json                            # 500 validation pairs
 │   └── test_500.json                           # 500 held-out test pairs
 ├── src/
-│   └── phonetic_prompt_decoding_pipeline.py    # Unified sectioned CLI pipeline (Sections 0–9)
+│   ├── phonetic_prompt_decoding_pipeline.py    # CLI entry point
+│   └── ppd/                                    # g2p, data, model, train, metrics, eval, timing, hubness, report, cli
+├── notebooks/
+│   └── t4_runner.ipynb                         # Colab T4: train, evaluate, save JSON
 ├── results/
 │   ├── unified_500_b1_devanagari.json
 │   ├── unified_500_b2_raw_ipa.json
-│   ├── unified_500_b3_romanized.json
 │   ├── unified_500_b4_translate_test.json
 │   ├── test_500_results_quantized.json
 │   ├── test_results_direct_aligned.json
-│   └── human_eval_50.csv
+│   └── phase0/                                 # New runs, one folder per LLM and precision
 └── paper/
     ├── main.tex                                # pdfLaTeX-compatible manuscript
     └── Images/
-        ├── fig2_architecture.png
-        └── fig2_outcomes.png
+        └── fig2_outcomes.png                   # fig2_architecture.png still has to be added
 ```
 
 ## Setup & Reproduction
@@ -96,10 +98,19 @@ python src/phonetic_prompt_decoding_pipeline.py train --loss ce --seed 42
 python src/phonetic_prompt_decoding_pipeline.py train --loss idf_ce --save-path adapter_idf.pth --seed 42
 python src/phonetic_prompt_decoding_pipeline.py train --loss infonce --save-path adapter_infonce.pth --seed 42
 
-# 6. Run unified B1–B4 baselines or evaluate a saved checkpoint (GPU)
-python src/phonetic_prompt_decoding_pipeline.py baselines --dataset data/test_500.json
+# 6. Text baselines incl. B1-EN / B3-EN, or a saved checkpoint (GPU; writes to results/phase0/)
+python src/phonetic_prompt_decoding_pipeline.py baselines --llm Qwen/Qwen1.5-4B-Chat --quant none
 python src/phonetic_prompt_decoding_pipeline.py eval-adapter --checkpoint direct_aligned_ipa_adapter.pth
+
+# 7. Hubness against gold and frequency-matched references; latency at equal batch size (GPU)
+python src/phonetic_prompt_decoding_pipeline.py hubness
+python src/phonetic_prompt_decoding_pipeline.py latency --checkpoint direct_aligned_ipa_adapter.pth
+
+# 8. Rebuild hi_ipa with the pinned Epitran
+python src/phonetic_prompt_decoding_pipeline.py regen-ipa
 ```
+
+Published numbers and checkpoints trained before Phase 0 use `hi_ipa_legacy`; new runs use `hi_ipa` (Epitran 1.36.0, `hin-Deva`). Two published inputs are missing from the repository: the raw B3 log and `fig2_architecture.png`.
 
 ## Model Checkpoints
 Adapter checkpoints (`*.pth`) are excluded from Git history to avoid repository bloat and are published under **GitHub Releases**.
@@ -107,7 +118,8 @@ Adapter checkpoints (`*.pth`) are excluded from Git history to avoid repository 
 ## Major Revision Roadmap
 - [x] Unified `N = 500` evaluation across B1–B4, A1, and Ours with Wilson 95% CIs
 - [x] Token fertility audit, Content-Word F1, and Radovanović $S_{N_1}$ hubness calculation
-- [x] Consolidated sectioned CLI pipeline (`src/phonetic_prompt_decoding_pipeline.py`)
+- [x] CLI pipeline (`src/phonetic_prompt_decoding_pipeline.py`, modules in `src/ppd/`)
+- [x] **Phase 0:** single pinned G2P, EN-instruction baselines, matched hubness references, latency parity tooling (GPU runs pending)
 - [ ] **Essential 1:** Natural Hindi evaluation (`aya_dataset` & `aya_evaluation_suite`), 5-way drift breakdown, and `data/DATASET_CARD.md`
 - [ ] **Essential 2:** Controlled hubness mitigation (`idf_ce` & `infonce`) and multi-$k$ ($k \in \{1, 5, 10\}$) skewness analysis
 - [ ] **Essential 3:** Expand verifiable evaluation to 100–200 items, add BERTScore, and complete `results/human_eval_50.csv`

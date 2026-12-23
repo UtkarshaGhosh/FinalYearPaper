@@ -1,0 +1,27 @@
+{
+  "hi_ipa": {
+    "tool": "epitran",
+    "version": "1.36.0",
+    "code": "hin-Deva",
+    "preprocessing": "NFC",
+    "postprocessing": "danda and double danda -> '.'"
+  },
+  "hi_ipa_legacy": "Strings shipped before Phase 0 and used for all published numbers. Generator unknown: Epitran-like symbols, but no tested release (1.33.1-1.36.0) reproduces them, and neither did the rule-based G2P formerly in the pipeline.",
+  "splits": {
+    "train_4k.json": {
+      "rows": 4000,
+      "rows_differing_from_legacy": 3972,
+      "sha256": "ec8683402eb486f594647f31de07181e4f10a6cb880ac2ff8d16a57c97b7c602"
+    },
+    "val_500.json": {
+      "rows": 500,
+      "rows_differing_from_legacy": 499,
+      "sha256": "25d770ce9c914c2e26292333c0545909e54637c7e1aec1c9ed6a4066f6528947"
+    },
+    "test_500.json": {
+      "rows": 500,
+      "rows_differing_from_legacy": 498,
+      "sha256": "19373a9e05fc4d208accf4f19bb868c5a6791dc1f5c91046d08f04d9220953e4"
+    }
+  }
+}

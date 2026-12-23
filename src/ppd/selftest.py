@@ -2,13 +2,28 @@
 from __future__ import annotations
 
 import os
+import re
 
 import numpy as np
 
-from .config import DEFAULT_DATA_DIR, REPO_ROOT, devanagari_ratio
+from .config import (
+    DEFAULT_DATA_DIR,
+    DEFAULT_FIG_PATH,
+    DEFAULT_RESULTS_DIR,
+    REPO_ROOT,
+    default_run_dir,
+    devanagari_ratio,
+)
 from .data import SPLIT_FILES, load_split, verify_g2p_manifest
+from .eval import CONDITIONS, left_pad_embeddings, with_english_instruction
 from .g2p import devanagari_to_ipa, devanagari_to_roman
-from .hubness import compute_hubness_skewness, compute_multi_k_hubness
+from .hubness import (
+    compute_hubness_skewness,
+    compute_multi_k_hubness,
+    matched_baselines,
+    skewness,
+    token_provenance,
+)
 from .metrics import (
     analyze_five_way_drift,
     classify_outcome,
@@ -18,6 +33,75 @@ from .metrics import (
     wilson_ci,
 )
 from .model import ctc_deduplicate_ids
+from .timing import StageTimer
+
+def _check_matched_hubness() -> None:
+    """A Zipfian sample must look normal, and a hub must stand out, against its own baseline."""
+    size = 5000
+    unigram = 1.0 / np.arange(1, size + 1)
+    gold = np.random.default_rng(0).multinomial(4000, unigram / unigram.sum()).astype(float)
+    base = matched_baselines(2000, gold, unigram, draws=50)
+    assert base["uniform"]["hi95"] < base["frequency_matched"]["lo95"]
+    zipf = np.random.default_rng(1).multinomial(2000, unigram / unigram.sum()).astype(float)
+    assert skewness(zipf) < 1.1 * base["frequency_matched"]["hi95"]
+    hub = np.full(size, 0.0)
+    hub[:50], hub[7] = 20.0, 1000.0
+    assert skewness(hub) > base["frequency_matched"]["hi95"]
+
+    # Token 9 is never a target, always last, and only wins once padding is masked.
+    gold_ids = {"train_4k": [[1, 2, 3]] * 4, "val_500": [], "test_500": [[1, 2], [1, 2, 3, 4]]}
+    p = token_provenance(9, "x", [[1, 2, 9], [1, 2, 3]], gold_ids, [[1, 2, 0], [1, 2, 3]], [[1, 2, 9], [1, 2, 3]], pad_id=0)
+    assert (p["emitted"], p["gold_train"], p["mean_relative_position"]) == (1, 0, 1.0)
+    assert p["slots_where_pad_won_before_mask_pct"] == 100.0
+    assert p["mean_gold_len_with"] == 2.0 and p["mean_gold_len_without"] == 4.0
+
+
+def _check_published_logs() -> None:
+    """The scorer behind the paper must keep giving the paper's counts."""
+    expected = {  # active, abstention, drift, collapse, verifiable correct
+        "unified_500_b1_devanagari.json": (19, 1, 478, 2, 2),
+        "unified_500_b2_raw_ipa.json": (102, 316, 78, 4, 1),
+        "test_500_results_quantized.json": (1, 477, 22, 0, 0),
+        "test_results_direct_aligned.json": (218, 272, 0, 10, 0),
+        "unified_500_b4_translate_test.json": (412, 83, 1, 4, 11),
+    }
+    for fname, want in expected.items():
+        rows = load_split(os.path.join(REPO_ROOT, DEFAULT_RESULTS_DIR, fname))
+        cats = [classify_outcome(r["generated"]) for r in rows]
+        got = tuple(cats.count(c) for c in ("active", "abstention", "drift", "collapse"))
+        assert (*got, score_verifiable(rows)[0]) == want, (fname, got)
+
+
+def _check_repo_layout() -> None:
+    with open(os.path.join(REPO_ROOT, "paper", "main.tex"), encoding="utf-8") as f:
+        tex = f.read()
+    assert tex.isascii(), "main.tex must stay ASCII"
+    assert "Images/fig2_outcomes.png" in tex
+    assert os.path.exists(os.path.join(REPO_ROOT, DEFAULT_FIG_PATH))
+    for figure in re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", tex):
+        if not os.path.exists(os.path.join(REPO_ROOT, "paper", figure)):
+            print(f"[WARN] paper/{figure} is missing: main.tex will not compile")
+
+
+def _check_inference_helpers() -> None:
+    assert with_english_instruction("7 + 3 \n") == "7 + 3\n\nAnswer in English."
+    assert {c for c, v in CONDITIONS.items() if v.hindi_ok} == {"b1", "b3"}
+    assert {c for c, v in CONDITIONS.items() if v.ask_english} == {"b1_en", "b3_en"}
+    assert default_run_dir("Qwen/Qwen1.5-4B-Chat", "4bit").endswith(os.path.join("phase0", "qwen1.5-4b-chat_4bit"))
+    try:
+        import torch
+    except ImportError:
+        print("[SKIP] torch is not installed: padding and timer checks not run")
+        return
+    batch, mask = left_pad_embeddings([torch.ones(2, 3), torch.ones(4, 3)])
+    assert mask.tolist() == [[0, 0, 1, 1], [1, 1, 1, 1]] and batch[0, :2].abs().sum() == 0
+    timer = StageTimer()
+    for name in ("a", "b", "a"):
+        with timer.stage(name):
+            pass
+    ms = timer.ms_per_prompt(2)
+    assert set(ms) == {"a", "b", "total"} and all(v >= 0 for v in ms.values())
+
 
 def run_self_test() -> None:
     """Fast offline verification of all pure-Python pipeline components."""
@@ -82,6 +166,11 @@ def run_self_test() -> None:
     cb = np.eye(8, 8, dtype=np.float32)
     mk = compute_multi_k_hubness(q, cb, ks=(1, 3))
     assert 1 in mk and 3 in mk
+
+    _check_matched_hubness()
+    _check_published_logs()
+    _check_repo_layout()
+    _check_inference_helpers()
 
     print("[PASS] All self-tests passed cleanly:")
     print(f"  Sample Devanagari : {sample_hi}")

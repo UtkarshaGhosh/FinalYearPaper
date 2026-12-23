@@ -2,7 +2,10 @@
 from __future__ import annotations
 
 import csv
+import glob
+import json
 import os
+from collections import Counter
 from typing import Dict, List, Tuple
 
 import numpy as np
@@ -11,13 +14,14 @@ from .config import (
     DEFAULT_DATA_DIR,
     DEFAULT_FIG_PATH,
     DEFAULT_RESULTS_DIR,
+    DEFAULT_LLM,
     MBERT_MODEL_NAME,
-    QWEN_MODEL_NAME,
 )
 from .data import get_prompt_fields, load_split
 from .g2p import devanagari_to_roman
 from .metrics import (
     classify_outcome,
+    classify_outcome_revised,
     classify_task_bucket,
     score_verifiable,
     token_f1,
@@ -28,12 +32,13 @@ from .metrics import (
 def run_fertility_audit(
     data_dir: str = DEFAULT_DATA_DIR,
     results_dir: str = DEFAULT_RESULTS_DIR,
+    llm: str = DEFAULT_LLM,
 ) -> None:
-    """Compute exact Qwen BPE + mBERT fertility table on test_500.json."""
+    """Compute exact LLM BPE + mBERT fertility table on test_500.json."""
     from transformers import AutoTokenizer
 
     test_rows = load_split(os.path.join(data_dir, "test_500.json"))
-    qwen_tok = AutoTokenizer.from_pretrained(QWEN_MODEL_NAME)
+    qwen_tok = AutoTokenizer.from_pretrained(llm)
     mbert_tok = AutoTokenizer.from_pretrained(MBERT_MODEL_NAME)
 
     en_lens, hi_lens, ipa_q_lens, ipa_m_lens, rom_lens = [], [], [], [], []
@@ -50,30 +55,30 @@ def run_fertility_audit(
         rom_lens.append(len(qwen_tok.encode(devanagari_to_roman(hi), add_special_tokens=False)))
 
     rows = [
-        ("English Reference (Qwen BPE)", en_lens),
-        ("Native Devanagari (Qwen BPE)", hi_lens),
+        ("English Reference (LLM)", en_lens),
+        ("Native Devanagari (LLM)", hi_lens),
         ("Raw IPA, legacy (published row)", ipa_q_lens),
         ("Raw IPA, pinned Epitran", new_q_lens),
-        ("Romanized ITRANS (Qwen BPE)", rom_lens),
+        ("Romanized ITRANS (LLM)", rom_lens),
         ("mBERT on legacy IPA (published row)", ipa_m_lens),
         ("mBERT on pinned Epitran", new_m_lens),
     ]
 
     ours_path = os.path.join(results_dir, "test_results_direct_aligned.json")
-    if os.path.exists(ours_path):
+    if llm == DEFAULT_LLM and os.path.exists(ours_path):
         ours = load_split(ours_path)
         inj_lens = [len(qwen_tok.encode(r.get("snapped_keywords", ""), add_special_tokens=False)) for r in ours]
-        rows.append(("Snapped Prefix (Ours, Qwen Input)", inj_lens))
+        rows.append(("Snapped Prefix (Ours, LLM Input)", inj_lens))
 
     mt_path = os.path.join(results_dir, "unified_500_b4_translate_test.json")
     if os.path.exists(mt_path):
         mt = load_split(mt_path)
         mt_lens = [len(qwen_tok.encode(r.get("input", ""), add_special_tokens=False)) for r in mt]
-        rows.append(("Translate-Test OpusMT (Qwen BPE)", mt_lens))
+        rows.append(("Translate-Test OpusMT (LLM)", mt_lens))
 
     mean_en = float(np.mean(en_lens))
     print("\n" + "=" * 78)
-    print(f"TOKEN FERTILITY AUDIT (N = {len(en_lens)})")
+    print(f"TOKEN FERTILITY AUDIT | {llm} (N = {len(en_lens)})")
     print("=" * 78)
     for name, arr in rows:
         print(f"{name:<38} | Mean: {np.mean(arr):5.2f} | Med: {np.median(arr):4.1f} | Ratio: {np.mean(arr)/mean_en:4.2f}x")
@@ -143,16 +148,22 @@ def plot_unified_outcomes(plot_rows: Dict[str, List[float]], out_path: str = DEF
     print(f"Saved publication figure -> {out_path}")
 
 
+# The B3 log was never committed. These are its aggregates as printed in the paper.
+B3_LABEL = "B3: Romanized Hindi\n(ITRANS Bypass)"
+B3_PUBLISHED_PCT = [36.40, 6.40, 56.60, 0.60]
+
+
 def reproduce_all_tables_and_fig(
     results_dir: str = DEFAULT_RESULTS_DIR,
     fig_path: str = DEFAULT_FIG_PATH,
     export_human_csv: bool = False,
+    b3_from_paper: bool = False,
 ) -> None:
     """Reproduce all unified tables, Wilson CIs, 5-way drift, fidelity, and Figure 2."""
     conditions = [
         ("B1: Native Devanagari\n(Direct BPE)", "unified_500_b1_devanagari.json"),
         ("B2: Raw IPA Text\n(No Adapter)", "unified_500_b2_raw_ipa.json"),
-        ("B3: Romanized Hindi\n(ITRANS Bypass)", "unified_500_b3_romanized.json"),
+        (B3_LABEL, "unified_500_b3_romanized.json"),
         ("A1: Unmasked Quantized\n(No Mask)", "test_500_results_quantized.json"),
         ("Ours: Masked Direct\nLexical Alignment", "test_results_direct_aligned.json"),
         ("B4: Translate-Test\n(OpusMT 76M Baseline)", "unified_500_b4_translate_test.json"),
@@ -167,6 +178,8 @@ def reproduce_all_tables_and_fig(
         path = os.path.join(results_dir, fname)
         if not os.path.exists(path):
             print(f"{label.replace(chr(10), ' '):<34} | [MISSING: {path}]")
+            if b3_from_paper and label == B3_LABEL:
+                plot_rows["B3: Romanized Hindi\n(paper aggregate, no log)"] = B3_PUBLISHED_PCT
             continue
         data = load_split(path)
         n = len(data)
@@ -220,5 +233,52 @@ def reproduce_all_tables_and_fig(
                     w.writerow([int(idx), classify_task_bucket(r.get("prompt_en", "")), r.get("prompt_en", ""), r.get("snapped_keywords", ""), r.get("generated", ""), "", ""])
             print(f"Exported human evaluation sheet -> {csv_path}")
 
+    print_revised_scoring(results_dir)
+
     if plot_rows:
         plot_unified_outcomes(plot_rows, out_path=fig_path)
+
+
+def _rescore_row(name: str, records: List[Dict], hindi_ok: bool) -> str:
+    n = len(records)
+    cats = Counter(classify_outcome_revised(r.get("generated", ""), hindi_ok) for r in records)
+    lo, hi = wilson_ci(cats["active"], n)
+    correct, found = score_verifiable(records, hindi_ok)
+    shares = " | ".join(f"{cats[c] / n * 100:6.2f}%" for c in ("hindi_response", "abstention", "drift", "collapse"))
+    return f"{name:<20} | {n:3d} | {cats['active'] / n * 100:6.2f}% [{lo:4.1f}, {hi:4.1f}] | {shares} | {correct:2d}/{found}"
+
+
+RESCORE_HEADER = (
+    f"{'Condition':<20} | {'N':>3} | {'Active EN [95% CI]':>20} | {'Hindi':>7} | {'Abst':>7} | {'Drift':>7} | {'Coll':>7} | Verif"
+)
+
+
+def print_revised_scoring(results_dir: str = DEFAULT_RESULTS_DIR) -> None:
+    """Published B1/B3 logs with Hindi replies counted as hindi_response, not drift."""
+    print("\nREVISED SCORING of published logs (not yet in the paper)")
+    print(RESCORE_HEADER)
+    for name, fname in (("B1 raw", "unified_500_b1_devanagari.json"), ("B3 raw", "unified_500_b3_romanized.json")):
+        path = os.path.join(results_dir, fname)
+        print(_rescore_row(name, load_split(path), True) if os.path.exists(path) else f"{name:<20} | [MISSING: {path}]")
+
+
+def summarize_runs(run_dir: str) -> None:
+    """One line per new-format run file: revised outcomes, then latency."""
+    runs = []
+    for path in sorted(glob.glob(os.path.join(run_dir, "*.json"))):
+        with open(path, encoding="utf-8") as f:
+            payload = json.load(f)
+        if isinstance(payload, dict) and {"meta", "records"} <= payload.keys():
+            runs.append((payload["meta"], payload["records"]))
+    if not runs:
+        raise SystemExit(f"no run files in {run_dir}")
+    print(RESCORE_HEADER)
+    for meta, records in runs:
+        print(_rescore_row(meta["condition"], records, meta["hindi_ok"]))
+    print(f"\n{'Condition':<20} | {'batch':>5} | {'in tok':>7} | {'new tok':>7} | {'ms/prompt':>9} | {'VRAM GB':>7}")
+    for meta, _ in runs:
+        print(
+            f"{meta['condition']:<20} | {meta['batch_size']:>5} | {meta['mean_input_tokens']:>7} | {meta['mean_new_tokens']:>7} | "
+            f"{meta['latency_ms_per_prompt']['total']:>9.1f} | {meta['peak_vram_gb']!s:>7}"
+        )
+    print("Answer lengths differ here; use the `latency` command to compare speed.")

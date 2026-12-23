@@ -13,13 +13,14 @@ from .config import (
     DEFAULT_NUM_SLOTS,
     DEFAULT_PAD_WEIGHT,
     DEFAULT_TAU,
+    DEFAULT_LLM,
     MBERT_MODEL_NAME,
-    QWEN_MODEL_NAME,
     get_device,
-    load_pretrained_with_dtype,
+    load_input_embeddings,
     set_seed,
 )
 from .data import get_prompt_fields, load_split
+from .g2p import EPITRAN_CODE, EPITRAN_VERSION
 from .model import build_adapter_model, build_ascii_codebook_mask
 
 def compute_train_idf_weights(
@@ -69,11 +70,13 @@ def train_adapter(
     use_cross_attention: bool = True,
     use_l2_norm: bool = True,
     seed: int = 42,
+    llm: str = DEFAULT_LLM,
+    ipa_field: str = "hi_ipa",
 ) -> Dict[str, Any]:
     """
-    Train CrossAttentivePhoneticAdapter directly against Qwen's frozen,
-    normalized input embedding matrix (zero backpropagation through Qwen's
-    32 transformer layers). Supports:
+    Train CrossAttentivePhoneticAdapter directly against the LLM's frozen,
+    normalized input embedding matrix (zero backpropagation through its
+    transformer layers). Supports:
       - `ce`      : uniform active-token cross-entropy (w_pad = 0.05)
       - `idf_ce`  : train-only IDF-weighted cross-entropy (Essential 2)
       - `infonce` : contrastive InfoNCE over ASCII codebook / in-batch targets (Essential 2)
@@ -82,7 +85,7 @@ def train_adapter(
     import torch.nn.functional as F
     from torch.utils.data import DataLoader, Dataset
     from tqdm.auto import tqdm
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoTokenizer
 
     set_seed(seed)
     device = get_device()
@@ -91,28 +94,21 @@ def train_adapter(
     val_rows = load_split(os.path.join(data_dir, "val_500.json"))
 
     mbert_tok = AutoTokenizer.from_pretrained(MBERT_MODEL_NAME)
-    qwen_tok = AutoTokenizer.from_pretrained(QWEN_MODEL_NAME)
+    qwen_tok = AutoTokenizer.from_pretrained(llm)
     if qwen_tok.pad_token_id is None:
         qwen_tok.pad_token = qwen_tok.eos_token
     pad_id = qwen_tok.pad_token_id
 
-    # Extract Qwen's frozen input embedding matrix and free the 4B transformer immediately
-    print(f"Extracting frozen embedding matrix from {QWEN_MODEL_NAME}...")
-    qwen_tmp = load_pretrained_with_dtype(
-        AutoModelForCausalLM, QWEN_MODEL_NAME, fp16=True, device_map="cpu"
-    )
-    qwen_emb = qwen_tmp.get_input_embeddings().weight.detach().float().clone()
+    print(f"Extracting frozen embedding matrix from {llm}...")
+    qwen_emb = load_input_embeddings(llm)
     vocab_size, qwen_dim = qwen_emb.shape
-    del qwen_tmp
-    if torch.cuda.is_available():
-        torch.cuda.empty_cache()
 
     norm_emb = F.normalize(qwen_emb, p=2, dim=-1).to(device)  # (|V|, 2560)
     ascii_mask = build_ascii_codebook_mask(qwen_tok, vocab_size).to(device)
 
     class ParallelIPADataset(Dataset):
         def __init__(self, rows: List[Dict[str, Any]]) -> None:
-            self.items = [get_prompt_fields(r) for r in rows]
+            self.items = [get_prompt_fields(r, ipa_field) for r in rows]
 
         def __len__(self) -> int:
             return len(self.items)
@@ -203,8 +199,6 @@ def train_adapter(
                         continue
                     q_vec = flat_h[active]
                     pos_ids = flat_y[active]
-                    pos_emb = norm_emb[pos_ids]  # (N_act, D)
-
                     # Combine in-batch unique target tokens + 2048 random ASCII negatives
                     ascii_ids = torch.nonzero(ascii_mask, as_tuple=False).squeeze(-1)
                     neg_idx = ascii_ids[torch.randint(0, ascii_ids.numel(), (2048,), device=device)]
@@ -248,6 +242,9 @@ def train_adapter(
     ckpt = {
         "state_dict": adapter.state_dict(),
         "config": {
+            "llm": llm,
+            "ipa_field": ipa_field,
+            "g2p": f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
             "loss_type": loss_type,
             "epochs": epochs,
             "batch_size": batch_size,
@@ -264,6 +261,7 @@ def train_adapter(
         },
         "history": history,
     }
+    os.makedirs(os.path.dirname(save_path) or ".", exist_ok=True)
     torch.save(ckpt, save_path)
     print(f"Saved checkpoint -> {save_path} ({elapsed_min:.2f} min | Peak VRAM: {peak_gb:.2f} GB)")
     return ckpt["config"]

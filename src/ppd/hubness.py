@@ -196,13 +196,20 @@ def token_provenance(
     return out
 
 
-def _codebook_neighbours(norm_emb, codebook_ids: np.ndarray, k: int) -> np.ndarray:
-    """Top-k codebook positions for every codebook entry used as a query (self included)."""
+def _codebook_neighbours(norm_emb, codebook_ids: np.ndarray, queries: np.ndarray, k: int) -> np.ndarray:
+    """
+    Codebook positions of the k nearest entries (self included), nearest first,
+    for the codebook positions in `queries`. Other rows are left at -1.
+    """
     import torch
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     book = norm_emb[torch.as_tensor(codebook_ids)].to(device)
-    return np.concatenate([(q @ book.t()).topk(k, dim=-1).indices.cpu().numpy() for q in book.split(1024)])
+    out = np.full((codebook_ids.size, k), -1, dtype=np.int64)
+    for chunk in np.array_split(queries, max(1, queries.size // 1024)):
+        sims = book[torch.as_tensor(chunk, device=device)] @ book.t()
+        out[chunk] = sims.topk(k, dim=-1).indices.cpu().numpy()
+    return out
 
 
 def run_hubness_report(
@@ -284,11 +291,15 @@ def run_hubness_report(
     }
 
     has_slots = "slot_topk_ids" in records[0]
-    for k in (k for k in ks if k > 1):
+    larger_ks = [k for k in ks if k > 1]
+    if larger_ks and norm_emb is not None:
+        queries = np.flatnonzero(inside["gold"] + inside["train"])
+        all_neighbours = _codebook_neighbours(norm_emb, codebook_ids, queries, max(larger_ks))
+    for k in larger_ks:
         if norm_emb is None:
             print(f"[Skip] k = {k} needs --embeddings")
             continue
-        neighbours = _codebook_neighbours(norm_emb, codebook_ids, k)
+        neighbours = all_neighbours[:, :k]
         entry: Dict[str, Any] = {
             "gold": describe_counts(_occurrences(inside["gold"], neighbours, codebook_ids.size)),
         }

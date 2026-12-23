@@ -59,8 +59,8 @@ Run these checks after code edits before declaring work complete:
 Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper numbers are untouched.
 - [x] One pinned G2P for all splits. Raw-IPA fertility becomes `62.38` (`3.70x`), mBERT input `40.70` (`2.41x`).
 - [x] B1-EN / B3-EN ("Answer in English."); Hindi replies to raw B1/B3 are `hindi_response`. Published B1 rescored: `95.20%` Hindi response, `0.40%` drift.
-- [x] Matched hubness, k=1, population = 89,853 ASCII-mask ids: published log `S_N1 = 225.63`; gold tokens at equal n `123.64`; train-frequency-matched `121.63 [114.6, 128.4]`. So about half of the skew is ordinary English token frequency.
-- [x] `'Human'` (id 33975): 329 emissions, 0 occurrences in train/val/test targets, mean relative position `0.95`, mostly short prompts. It is not a learned function-word prior. Hypothesis: the mask forbids padding, so trailing slots snap to the nearest ASCII token. **Unconfirmed** until `hubness --embeddings` runs on a new adapter log.
+- [x] Matched hubness, k=1, population = 89,853 ASCII-mask ids: published log `S_N1 = 225.63`; gold tokens at equal n `123.64`; train-frequency-matched `121.63 [114.6, 128.4]`. So about half of the skew is ordinary English token frequency. Gold tokens match the frequency baseline at k = 5 (`70.63` vs `70.95`) and k = 10 (`63.26` vs `64.32`). Report: `results/phase0/qwen1.5-4b-chat_fp16/hubness_published_log.json`.
+- [x] `'Human'` (id 33975): 329 emissions, 0 occurrences in train/val/test targets, mean relative position `0.95`, mostly short prompts. It is not a learned function-word prior. The simple explanation "nearest ASCII token to the pad embedding" is **ruled out** (rank 4,302 of 89,853). Still open: whether padding wins those slots before the mask (`slots_where_pad_won_before_mask_pct`), which needs a new adapter log.
 - [x] Latency parity tooling: one batch size, synchronized per-stage timing, fixed decode length.
 - [x] `--llm` / `--quant`; modules split with identical results.
 - [ ] GPU: retrain on the new `hi_ipa`, run all baselines, hubness for k = 5, 10, and latency.
@@ -69,4 +69,4 @@ Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper num
 Known issues to handle in the text:
 - The published baselines truncated inputs at 256 tokens, cutting the assistant header off 6 B1 and 3 B2 prompts. New runs allow 1024.
 - The Hinglish lexicon has low recall, so some Romanized Hindi replies may count as `active`.
-- The model's own `repetition_penalty` is kept; it sees text prompts but not `inputs_embeds`. Each run logs its value.
+- Qwen1.5's default `repetition_penalty` (1.1) is kept even under greedy decoding; it sees text prompts but not `inputs_embeds`. Each run logs its value.

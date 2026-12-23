@@ -1,0 +1,278 @@
+{
+  "results": "results/test_results_direct_aligned.json",
+  "llm": "Qwen/Qwen1.5-4B-Chat",
+  "population": "ids permitted by the ASCII mask",
+  "population_size": 89853,
+  "vocab_size": 151936,
+  "emitted_ids": "re-tokenized from snapped_keywords (approximate)",
+  "dropped_outside_mask": {
+    "emitted": 1,
+    "gold": 228,
+    "train": 1776
+  },
+  "S_N1_full_vocab": {
+    "emitted": 293.4,
+    "gold": 157.05
+  },
+  "k": {
+    "1": {
+      "emitted": {
+        "S_N": 225.63,
+        "emissions": 4432,
+        "unique_tokens": 141,
+        "top10_share_pct": 64.46
+      },
+      "gold": {
+        "S_N": 124.6,
+        "emissions": 7781,
+        "unique_tokens": 2141,
+        "top10_share_pct": 28.42
+      },
+      "baselines_same_n": {
+        "gold_subsampled": {
+          "mean": 123.64,
+          "lo95": 119.2,
+          "hi95": 127.85
+        },
+        "frequency_matched": {
+          "mean": 121.63,
+          "lo95": 114.61,
+          "hi95": 128.44
+        },
+        "uniform": {
+          "mean": 4.5,
+          "lo95": 4.44,
+          "hi95": 4.57
+        }
+      }
+    },
+    "5": {
+      "gold": {
+        "S_N": 70.83,
+        "emissions": 38905,
+        "unique_tokens": 8639,
+        "top10_share_pct": 17.63
+      },
+      "baselines_same_n": {
+        "gold_subsampled": {
+          "mean": 70.63,
+          "lo95": 68.98,
+          "hi95": 72.57
+        },
+        "frequency_matched": {
+          "mean": 70.95,
+          "lo95": 68.17,
+          "hi95": 73.45
+        }
+      }
+    },
+    "10": {
+      "gold": {
+        "S_N": 63.39,
+        "emissions": 77810,
+        "unique_tokens": 15076,
+        "top10_share_pct": 14.25
+      },
+      "baselines_same_n": {
+        "gold_subsampled": {
+          "mean": 63.26,
+          "lo95": 61.8,
+          "hi95": 64.8
+        },
+        "frequency_matched": {
+          "mean": 64.32,
+          "lo95": 62.01,
+          "hi95": 66.5
+        }
+      }
+    }
+  },
+  "provenance": [
+    {
+      "token_id": 279,
+      "text": " the",
+      "emitted": 1276,
+      "gold_test": 498,
+      "gold_val": 550,
+      "gold_train": 3960,
+      "over_emission_vs_train": 4.7,
+      "mean_relative_position": 0.563,
+      "mean_gold_len_with": 16.02,
+      "mean_gold_len_without": 15.0,
+      "rank_as_pad_neighbour": 268
+    },
+    {
+      "token_id": 315,
+      "text": " of",
+      "emitted": 345,
+      "gold_test": 219,
+      "gold_val": 223,
+      "gold_train": 1857,
+      "over_emission_vs_train": 2.7,
+      "mean_relative_position": 0.476,
+      "mean_gold_len_with": 14.97,
+      "mean_gold_len_without": 16.98,
+      "rank_as_pad_neighbour": 1057
+    },
+    {
+      "token_id": 33975,
+      "text": "Human",
+      "emitted": 329,
+      "gold_test": 0,
+      "gold_val": 0,
+      "gold_train": 0,
+      "over_emission_vs_train": 4769.3,
+      "mean_relative_position": 0.954,
+      "mean_gold_len_with": 11.26,
+      "mean_gold_len_without": 21.79,
+      "rank_as_pad_neighbour": 4302
+    },
+    {
+      "token_id": 323,
+      "text": " and",
+      "emitted": 159,
+      "gold_test": 90,
+      "gold_val": 85,
+      "gold_train": 770,
+      "over_emission_vs_train": 3.0,
+      "mean_relative_position": 0.691,
+      "mean_gold_len_with": 20.21,
+      "mean_gold_len_without": 15.02,
+      "rank_as_pad_neighbour": 508
+    },
+    {
+      "token_id": 516,
+      "text": "',",
+      "emitted": 156,
+      "gold_test": 0,
+      "gold_val": 0,
+      "gold_train": 5,
+      "over_emission_vs_train": 376.9,
+      "mean_relative_position": 0.867,
+      "mean_gold_len_with": 13.27,
+      "mean_gold_len_without": 16.83,
+      "rank_as_pad_neighbour": 192
+    },
+    {
+      "token_id": 311,
+      "text": " to",
+      "emitted": 151,
+      "gold_test": 149,
+      "gold_val": 148,
+      "gold_train": 1172,
+      "over_emission_vs_train": 1.9,
+      "mean_relative_position": 0.522,
+      "mean_gold_len_with": 17.49,
+      "mean_gold_len_without": 15.59,
+      "rank_as_pad_neighbour": 331
+    },
+    {
+      "token_id": 4427,
+      "text": "'.",
+      "emitted": 121,
+      "gold_test": 2,
+      "gold_val": 8,
+      "gold_train": 29,
+      "over_emission_vs_train": 58.5,
+      "mean_relative_position": 0.798,
+      "mean_gold_len_with": 10.04,
+      "mean_gold_len_without": 17.49,
+      "rank_as_pad_neighbour": 277
+    },
+    {
+      "token_id": 458,
+      "text": " an",
+      "emitted": 113,
+      "gold_test": 51,
+      "gold_val": 57,
+      "gold_train": 492,
+      "over_emission_vs_train": 3.3,
+      "mean_relative_position": 0.178,
+      "mean_gold_len_with": 13.46,
+      "mean_gold_len_without": 16.7,
+      "rank_as_pad_neighbour": 1026
+    },
+    {
+      "token_id": 2701,
+      "text": " following",
+      "emitted": 104,
+      "gold_test": 79,
+      "gold_val": 89,
+      "gold_train": 662,
+      "over_emission_vs_train": 2.3,
+      "mean_relative_position": 0.393,
+      "mean_gold_len_with": 21.17,
+      "mean_gold_len_without": 15.17,
+      "rank_as_pad_neighbour": 554
+    },
+    {
+      "token_id": 369,
+      "text": " for",
+      "emitted": 103,
+      "gold_test": 80,
+      "gold_val": 84,
+      "gold_train": 711,
+      "over_emission_vs_train": 2.1,
+      "mean_relative_position": 0.504,
+      "mean_gold_len_with": 13.98,
+      "mean_gold_len_without": 16.48,
+      "rank_as_pad_neighbour": 442
+    },
+    {
+      "token_id": 11097,
+      "text": " Human",
+      "emitted": 0,
+      "gold_test": 0,
+      "gold_val": 0,
+      "gold_train": 2,
+      "over_emission_vs_train": 0.0,
+      "mean_relative_position": null,
+      "mean_gold_len_with": null,
+      "mean_gold_len_without": 16.02,
+      "rank_as_pad_neighbour": 9855
+    }
+  ],
+  "pad_share_of_training_slots_pct": 55.37,
+  "ascii_neighbours_of_pad": [
+    {
+      "text": ")\n\n",
+      "cosine": 0.1851
+    },
+    {
+      "text": ")\n",
+      "cosine": 0.1787
+    },
+    {
+      "text": ".\n\n",
+      "cosine": 0.1666
+    },
+    {
+      "text": "...\n",
+      "cosine": 0.1654
+    },
+    {
+      "text": "!\")\n",
+      "cosine": 0.159
+    },
+    {
+      "text": ".\n",
+      "cosine": 0.159
+    },
+    {
+      "text": "!\"\n\n",
+      "cosine": 0.1558
+    },
+    {
+      "text": ").\n\n\n\n",
+      "cosine": 0.1558
+    },
+    {
+      "text": "!\n\n",
+      "cosine": 0.1554
+    },
+    {
+      "text": "\")\n\n\n",
+      "cosine": 0.1527
+    }
+  ]
+}

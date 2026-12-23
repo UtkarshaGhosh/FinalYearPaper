@@ -1,0 +1,327 @@
+\documentclass[10pt,twocolumn]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\title{\textbf{Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs}}
+
+\author{
+  \textbf{Utkarsha Ghosh} \\
+  Department of Computer Science and Engineering \\
+  Institute of Engineering \& Management, Kolkata \\
+  \texttt{author@iem.edu.in}
+}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Byte-Pair Encoding (BPE) tokenizers inflate sequence lengths for non-Latin scripts: on our 500-prompt Hindi benchmark, native Devanagari requires 66.30 tokens per prompt on \texttt{Qwen1.5-4B-Chat}, a 3.93$\times$ fertility penalty relative to parallel English (16.86 tokens). We present a single-GPU (15\,GB T4), single-seed diagnostic study evaluating whether a lightweight, non-autoregressive (NAR) phonetic-to-lexical prompt decoder can bypass native BPE tokenization without updating any weights of a frozen 4B LLM. Across a matched 500-prompt test set, we benchmark Native Devanagari (B1), Raw IPA text (B2), deterministic Romanized Hindi (B3), Unmasked Quantization (A1), our Masked Direct Lexical Alignment adapter (Ours), and a 76M-parameter Translate-Test upper bound (\texttt{opus-mt-hi-en}, B4). Training a Cross-Attentive Resampler directly against Qwen's normalized embedding matrix removes backpropagation through the frozen 4B model, reducing training wall-clock time from 188.07 minutes (our internal end-to-end Causal LM baseline) to 7.64 minutes (under 2.5\,GB VRAM) and compressing the decoder prefix to 8.87 tokens (0.53$\times$ of English). Paired with an English ASCII codebook mask and CTC-style deduplication, our adapter attains 0.00\% script/language drift (largely by construction of the ASCII mask, versus 95.60\% for B1, 56.60\% for B3, and 4.40\% for A1) and 43.60\% active English execution (versus 0.20\% for A1 and 82.40\% for B4). However, fine-grained evaluation exposes a severe fidelity bottleneck: content-word F1 is 18.46\%, verifiable exact accuracy on a 20-item math/logic subset is 0.0\% (versus 55.0\% for B4), and Radovanovi\'{c}'s $k=1$ occurrence skewness reaches $S_{N_1} = 293.40$, with ten function words accounting for 64.45\% of all snapped tokens. Although Translate-Test already mitigates BPE fertility (0.86$\times$) and substantially outperforms our adapter on task fidelity, these diagnostics pinpoint intra-vocabulary function-word hubness as the exact barrier preventing differentiable, translator-free NAR phonetic adapters from preserving rare entities.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Multilingual LLMs, BPE Token Fertility, Phonetic Prompt Decoding, High-Dimensional Hubness, Non-Autoregressive Alignment, Indic NLP.
+
+\section{Introduction}
+Subword tokenizers built on Byte-Pair Encoding (BPE) allocate merges unevenly across writing systems. Because vocabulary statistics favor Latin text, non-Latin scripts such as Devanagari shatter into long byte- or character-level sequences \cite{petrov2023language}. On our held-out Hindi evaluation split, \texttt{Qwen1.5-4B-Chat} consumes 66.30 tokens per Devanagari prompt versus 16.86 tokens for parallel English---a 3.93$\times$ fertility penalty that increases decoder cost and degrades cross-lingual instruction following \cite{ahia2023do}.
+
+We deliberately study \texttt{Qwen1.5-4B-Chat} rather than a Hindi-specialized LLM (e.g., Airavata \cite{gala2024airavata}) because it exemplifies the English-dominant open-weight regime where Devanagari suffers severe tokenization inflation and poor cross-lingual alignment. A practical baseline in this setting is \textit{Translate-Test}---translating Hindi into English via a dedicated neural machine translation (NMT) system such as OPUS-MT \cite{tiedemann2020opus} or IndicTrans2 \cite{gala2023indictrans2} before prompting the LLM. As our experiments confirm, Translate-Test already eliminates Devanagari's BPE fertility penalty (0.86$\times$ of English) and achieves strong downstream accuracy.
+
+Why, then, investigate direct pre-transformer phonetic adapters at all? First, Translate-Test requires maintaining an external, language-pair-specific autoregressive seq2seq translator trained on millions of parallel sentences, which is unavailable for many low-resource scripts. Second, a lightweight phonetic-to-lexical adapter explores an end-to-end differentiable, non-autoregressive (NAR) interface into a frozen LLM that eliminates autoregressive translation decoding at inference. Third, testing such adapters under strict micro-compute constraints provides a controlled diagnostic platform for exposing geometric failure modes---especially high-dimensional hubness---that surface-level benchmarks overlook.
+
+Framed candidly, an adapter trained to predict English vocabulary IDs from phonetic embeddings functions as a \textbf{non-autoregressive phonetic-to-lexical prompt decoder} rather than a pure continuous latent projector. Across a matched 500-prompt benchmark on a single 15\,GB Google Colab T4 GPU, we make four contributions:
+\begin{enumerate}
+  \item \textbf{Empirical Fertility Audit:} We measure Qwen's exact token fertility across English (1.00$\times$), Native Devanagari (3.93$\times$), Raw IPA (3.40$\times$), Romanized Hindi (2.01$\times$), Translate-Test (0.86$\times$), and our injected prefix (0.53$\times$), while explicitly reporting the upfront mBERT encoder overhead (2.22$\times$).
+  \item \textbf{Unified $N=500$ Benchmark with Wilson Intervals:} Under one mutually exclusive four-outcome taxonomy with Wilson 95\% confidence intervals and a 20-item verifiable math/logic check, we benchmark phonetic decoding against Romanized Hindi and a 76M-parameter Translate-Test upper bound.
+  \item \textbf{Zero-LLM-Backprop Direct Lexical Training:} Training a Cross-Attentive Resampler directly against Qwen's frozen embedding matrix drops wall-clock training time from 188.07 minutes to 7.64 minutes ($<$2.5\,GB VRAM) by removing backpropagation through 32 frozen transformer layers.
+  \item \textbf{Quantitative Hubness and Fidelity Diagnosis:} By pairing Active English Execution (43.60\%) with Content-Word F1 (18.46\%), Leading Action-Verb Match (46.00\%), verifiable accuracy (0.0\%), and Radovanovi\'{c}'s $k=1$ skewness ($S_{N_1} = 293.40$), we demonstrate why masking suppresses script drift by construction while leaving intra-English function-word hubness unsolved.
+\end{enumerate}
+
+\section{Related Work}
+\textbf{Tokenization Unfairness and Indic LLMs.} Petrov et al.\ \cite{petrov2023language} established that commercial and open-weight tokenizers impose 4$\times$ to 10$\times$ token-length penalties on non-Latin scripts, and Ahia et al.\ \cite{ahia2023do} connected this fertility overhead directly to higher inference cost and lower multilingual accuracy. While Hindi-adapted LLMs such as Airavata \cite{gala2024airavata} and Indic pre-trained encoders such as IndicBERT \cite{kakwani2020indicnlpsuite} improve native Devanagari coverage through targeted data and vocabulary adaptation, general-purpose English-centric LLMs remain heavily penalized on Indic scripts.
+
+\textbf{Phonological Bridging and Transliteration.} Multilingual encoders such as mBERT \cite{devlin2019bert} struggle to align unseen or distant scripts without orthographic overlap. Rule-based Grapheme-to-Phoneme (G2P) frameworks such as Epitran \cite{mortensen2018epitran} and phonological subword adapters \cite{chaudhary2018adapting} map distant writing systems into shared IPA representations. In parallel, Muller et al.\ \cite{muller2021unseen} showed that transliterating non-Latin scripts into Latin letters substantially improves zero-shot transfer in multilingual encoders; our Romanized Hindi (ITRANS) baseline tests whether that script-conversion shortcut transfers to a frozen generative chat LLM.
+
+\textbf{Translate-Test vs.\ Latent Prompt Injection.} Translating non-English queries into English prior to LLM inference (``translate-test'') is a consistently strong baseline for multilingual reasoning and instruction following \cite{shi2023language,etxaniz2024multilingual}, supported in Indic NLP by dedicated bilingual and multilingual NMT systems such as OPUS-MT \cite{tiedemann2020opus} and IndicTrans2 \cite{gala2023indictrans2}. Alternatively, prompt tuning \cite{lester2021power} and cross-modal projection into a frozen LLM's \texttt{inputs\_embeds} space \cite{merullo2023linearly} steer frozen backbones without external translators, though continuous vectors frequently sit off the discrete token manifold of chat-tuned models.
+
+\textbf{Non-Autoregressive Decoding and Hubness.} Predicting target tokens in parallel across fixed slots mirrors Non-Autoregressive Neural Machine Translation (NAT) \cite{gu2018non}, where conditional-independence errors produce token repetition and dropped content words, typically mitigated via Connectionist Temporal Classification (CTC) deduplication \cite{graves2006connectionist}. Simultaneously, Radovanovi\'{c} et al.\ \cite{radovanovic2010hubs} demonstrated that nearest-neighbor search in high-dimensional spaces suffers from distance concentration, causing central ``hub'' points to dominate retrieval, and Lazaridou et al.\ \cite{lazaridou2015hubness} showed that cross-space projections amplify hubness pollution unless target geometry is explicitly regularized.
+
+\section{Methodology}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth, trim=0 36pt 0 0, clip]{Images/fig2_architecture.png}
+\caption{Overview of the Masked Direct Lexical Alignment pipeline. Phase~1 converts Devanagari prompts into deterministic IPA encoded by partially frozen mBERT (layers 1--10 frozen, 11--12 trainable). Phase~2 decodes encoder states non-autoregressively across 36 learnable slots via cross-attention. Phase~3 separates zero-LLM-backprop training against Qwen's frozen embedding matrix (upper dashed path) from English ASCII codebook masking, nearest-neighbor snapping, and CTC deduplication during inference (lower solid path).}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Deterministic G2P and Romanization}
+Every Devanagari prompt $x_{\text{hi}}$ is mapped deterministically to an IPA string $x_{\text{ipa}}$ via rule-based G2P covering independent vowels, matra diacritics, aspirated and unaspirated consonants, nasalization markers, and virama (\textit{halant}) schwa suppression. Consonants lacking trailing matras or viramas receive an inherent schwa; ASCII numerals and punctuation pass through unchanged. For the zero-training script-bypass baseline, we also implement a deterministic Devanagari-to-ITRANS transliterator (\texttt{hi\_roman}) applying the same orthographic rules into Latin characters with word-final schwa deletion.
+
+\subsection{Non-Autoregressive Phonetic-to-Lexical Decoder}
+Backpropagating Causal LM gradients through 32 frozen layers of \texttt{Qwen1.5-4B-Chat} ($d_q = 2560$, $|V| = 151{,}936$) saturates a 15\,GB GPU and optimizes continuous prefix vectors without aligning them to Qwen's discrete vocabulary geometry. Moreover, a token-wise MLP cannot reorder Hindi Subject-Object-Verb (SOV) clauses into English Subject-Verb-Object (SVO) templates.
+
+As illustrated in Figure~\ref{fig:arch}, our \texttt{CrossAttentivePhoneticAdapter} operates as a non-autoregressive (NAR) phonetic-to-lexical prompt decoder:
+\begin{enumerate}
+  \item \textbf{Partially Frozen Phonetic Encoder:} \texttt{bert-base-multilingual-cased} (mBERT, $d_m = 768$) encodes $x_{\text{ipa}}$ ($L_{\text{ipa}} = 96$). Layers 1--10 remain frozen while layers 11--12 are unfrozen to specialize on IPA subwords.
+  \item \textbf{Fixed-Slot Cross-Attentive Resampler:} Encoder states $Z \in \mathbb{R}^{L_{\text{ipa}} \times 768}$ are linearly interpolated to $L_{\text{en}} = 36$ slots to form a monotonic positional prior, summed with learnable slot queries $Q \in \mathbb{R}^{36 \times 768}$. An 8-head Transformer Decoder layer cross-attends from $Q$ over $Z$ with key padding masks, followed by a LayerNorm-stabilized MLP ($768 \rightarrow 1024 \rightarrow 2560$).
+  \item \textbf{Direct Vocabulary Cross-Entropy:} Rather than forwarding through Qwen's 32 transformer blocks during training, we compute scaled cosine logits directly against Qwen's normalized native embedding matrix $E \in \mathbb{R}^{|V| \times 2560}$:
+  \begin{equation}
+    \ell_{t, v} = \tau \cdot \left( \frac{h_t}{\|h_t\|_2} \cdot \frac{E_v}{\|E_v\|_2} \right), \quad \tau = 20.0,
+  \end{equation}
+  and minimize cross-entropy loss against ground-truth English prompt token IDs. All active vocabulary classes carry uniform weight ($1.0$), while only the padding/EOS token is down-weighted ($w_{\text{pad}} = 0.05$) so short prompts do not collapse trailing slots to padding.
+  \item \textbf{Masked Codebook Snapping and CTC Deduplication:} At inference, each slot vector $h_t$ snaps via cosine $\arg\max$ under a binary mask $M \in \{0,1\}^{|V|}$ permitting only clean English ASCII alphanumeric and punctuation tokens (excluding CJK, Arabic, and control tokens). Adjacent duplicate IDs are collapsed ($y_t \neq y_{t-1}$) via CTC-style deduplication \cite{graves2006connectionist}, and up to 24 native lookup embeddings $E_{\hat{w}_t}$ are wrapped inside Qwen's frozen ChatML template (``Embedding Sandwich''). Crucially, while early prototype runs manually excluded hubs observed in preliminary logs (e.g., \texttt{Remember}, \texttt{Demon}, \texttt{cdr}), manual blacklisting of test-observed tokens risks test-set leakage; principled deployment must rely solely on script-level ASCII filtering or frequency thresholds derived exclusively on \texttt{val\_500.json}.
+\end{enumerate}
+
+\section{Experimental Setup}
+
+\textbf{Dataset Provenance and Splits.} Our dataset comprises 5,000 parallel English, Devanagari (\texttt{hi\_native}), and deterministic IPA (\texttt{hi\_ipa}) instruction pairs partitioned with zero overlap into \texttt{train\_4k.json} (4,000), \texttt{val\_500.json} (500), and \texttt{test\_500.json} (500). Source instructions are English open-domain prompts translated synthetically into Devanagari using \textbf{[insert exact translation engine / source corpus, e.g., Google Translate / IndicTrans2]} and converted deterministically to IPA; any upstream translation errors therefore propagate directly into the Hindi training pairs. The 500 held-out prompts span five programmatic task buckets: Open Generation/QA ($N=343$), Math/Logic ($N=62$), Editing/Grammar ($N=45$), Classification/Parsing ($N=33$), and Coding/Algorithms ($N=17$).
+
+\textbf{Compute Budget and Objective Comparability.} All runs executed on a single NVIDIA T4 GPU (14.56\,GiB VRAM) in FP16 precision using a single random seed. Table~\ref{tab:compute} reports wall-clock compute and memory across components. Our internally trained End-to-End Causal LM adapter required batch size 1 with 16-step gradient accumulation to fit within 14.56\,GiB VRAM, completing 10 epochs in 188.07 minutes (Causal LM loss $3.1928 \rightarrow 1.8485$). Our Direct Lexical Alignment adapter trained for 15 epochs at batch size 16 with AdamW ($\text{lr} = 4 \times 10^{-4}$, weight decay 0.01) in 7.64 minutes using under 2.5\,GB VRAM (direct vocabulary cross-entropy loss $7.0649 \rightarrow 5.4797$). Because these two runs optimize \textit{different training objectives} (next-token generation over full responses versus 151,936-way prompt-token classification), their terminal loss values are not numerically comparable, and the 7.64-minute speedup reflects eliminating backpropagation through 32 frozen Qwen layers rather than superior downstream quality over an external benchmark. For our Translate-Test upper bound, \texttt{Helsinki-NLP/opus-mt-hi-en} (76.0M parameters) translated all 500 prompts in 27.2 seconds (54.4\,ms/prompt).
+
+\begin{table}[t]
+\centering
+\caption{Compute and memory profile on a single 15\,GB T4 GPU. The 188.07-min End-to-End Causal LM model is an internally trained baseline optimizing a different loss objective than Direct Lexical Alignment; training times reflect architectural backprop cost rather than comparable loss scales.}
+\label{tab:compute}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xccc@{}}
+\toprule
+\textbf{Training / Inference Component} &
+\shortstack{\textbf{Epochs /}\\\textbf{Params}} &
+\shortstack{\textbf{Time}} &
+\shortstack{\textbf{Peak}\\\textbf{VRAM}} \\
+\midrule
+Internal End-to-End Causal LM & 10 ep. & 188.07\,min & $\sim$14.5\,GB \\
+Direct Lexical Adapter (Ours) & 15 ep. & 7.64\,min & $<$2.5\,GB \\
+OpusMT Translate-Test (\texttt{hi-en}) & 76.0M & 54.4\,ms/ex & $\sim$0.9\,GB \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Unified Evaluation Suite.} All six conditions in Table~\ref{tab:main_results} were evaluated on the exact same 500 prompts (\texttt{test\_500.json}) under greedy decoding (\texttt{do\_sample=False}, \texttt{max\_new\_tokens=64}) and scored by one mutually exclusive four-category parser summing to 100.00\%:
+\begin{enumerate}
+  \item \textit{Active English Execution:} Non-abstaining, non-degenerate English response attempting the prompt. We use this single metric consistently throughout the paper rather than pooling collapsed outputs with active responses.
+  \item \textit{Confusion-Driven Abstention:} Explicit inability or clarification boilerplate (e.g., ``I'm sorry, I cannot understand...'', ``please provide more context''), reflecting unintelligible inputs rather than safety-policy refusal.
+  \item \textit{Script / Language Drift:} Output containing non-Latin scripts (Devanagari, Arabic, CJK, Cyrillic), $>15\%$ non-ASCII characters, or Romanized Hindi (Hinglish) detected via Hindi function-word dominance over English stop-words.
+  \item \textit{Decoding Collapse:} Empty/sub-two-word fragments or severe lexical repetition (unique-token ratio $<0.25$ over $\ge 8$ words).
+\end{enumerate}
+We report exact \textbf{Wilson 95\% confidence intervals} for Active English Execution ($N=500$) and Verifiable Accuracy ($n=20$). Because non-abstaining English prose does not imply task correctness, we also evaluate: (a) \textit{All-Token F1} and \textit{Content-Word F1} (stop-words removed) between snapped prompts and reference English prompts, (b) \textit{Leading Action-Verb Match} (whether the gold prompt's first word appears in the first two snapped tokens), (c) mean-pooled mBERT \textit{Semantic Cosine Similarity}, (d) exact \textit{Verifiable Accuracy} on a 20-item objective math, binary-conversion, array, and factual subset inside \texttt{test\_500.json}, and (e) Radovanovi\'{c}'s $k=1$ occurrence skewness $S_{N_1}$ \cite{radovanovic2010hubs}. Because each item in the $n=20$ verifiable subset shifts accuracy by 5.0 percentage points, we treat it strictly as a coarse signal separating Translate-Test from non-MT methods rather than a fine-grained ranking among weak baselines.
+
+\section{Results and Diagnostic Analysis}
+
+\subsection{Token Fertility Across Representations}
+Table~\ref{tab:fertility} quantifies Qwen's tokenization penalty on \texttt{test\_500.json}. Native Devanagari inflates BPE length by \textbf{3.93$\times$} (66.30 vs.\ 16.86 tokens). Raw IPA remains severely fragmented at \textbf{3.40$\times$} (57.41 tokens), while deterministic Romanized Hindi halves fertility to \textbf{2.01$\times$} (33.93 tokens). Translate-Test (\texttt{opus-mt-hi-en}) already eliminates the tokenization penalty completely at \textbf{0.86$\times$} (14.53 tokens). Our deduplicated adapter compresses the frozen 4B decoder prefix further to \textbf{8.87 tokens} (\textbf{0.53$\times$}, a 7.47$\times$ reduction versus Devanagari), but this is not free end-to-end: the 110M-parameter mBERT front-end still processes 37.49 IPA tokens (2.22$\times$) before resampling, shifting sequence length from the 4B autoregressive decoder onto a smaller bidirectional encoder.
+
+\begin{table}[t]
+\centering
+\caption{Measured token fertility on \texttt{test\_500.json} ($N=500$). Ratios are normalized to English prompts under Qwen BPE.}
+\label{tab:fertility}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xccc@{}}
+\toprule
+\textbf{Input Representation (Tokenizer)} & \textbf{Mean} & \textbf{Med.} & \textbf{Ratio} \\
+\midrule
+English Reference (Qwen BPE) & 16.86 & 13.0 & 1.00$\times$ \\
+Native Devanagari (Qwen BPE) & 66.30 & 57.0 & 3.93$\times$ \\
+Raw IPA String (Qwen BPE) & 57.41 & 49.0 & 3.40$\times$ \\
+Romanized ITRANS (Qwen BPE) & 33.93 & 28.0 & 2.01$\times$ \\
+Translate-Test OpusMT (Qwen BPE) & 14.53 & 12.0 & 0.86$\times$ \\
+\midrule
+Raw IPA Front-End (mBERT Enc.) & 37.49 & 32.0 & 2.22$\times$ \\
+Snapped Prefix (Ours, Qwen Input) & \textbf{8.87} & \textbf{9.0} & \textbf{0.53$\times$} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Unified $N=500$ Comparison Against Baselines}
+Table~\ref{tab:main_results} and Figure~\ref{fig:outcomes} present all six conditions evaluated on the identical 500-prompt split.
+
+\begin{table*}[t]
+\centering
+\caption{Unified evaluation across all six conditions on the matched 500-prompt test set (\texttt{Qwen1.5-4B-Chat}, frozen). Outcome rates sum to 100.00\% per row. Brackets report exact Wilson 95\% confidence intervals. At $n=20$ (5.0\,pp per item), Verif.\ Acc.\ rankings among B1, B2, and B3 have widely overlapping intervals and are statistically indistinguishable.}
+\label{tab:main_results}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xccccc@{}}
+\toprule
+\textbf{Evaluation Condition ($N=500$)} &
+\shortstack{\textbf{Active English}\\\textbf{[95\% Wilson CI]}} &
+\shortstack{\textbf{Confusion}\\\textbf{Abstention}} &
+\shortstack{\textbf{Script / Lang.}\\\textbf{Drift}} &
+\shortstack{\textbf{Decoding}\\\textbf{Collapse}} &
+\shortstack{\textbf{Verif.\ Acc.\ ($n=20$)}\\\textbf{[95\% Wilson CI]}} \\
+\midrule
+B1: Native Devanagari (Direct BPE) & 3.80\% [2.5, 5.9] & 0.20\% & 95.60\% & 0.40\% & 10.0\% (2/20) [2.8, 30.1] \\
+B2: Raw IPA Text (No Adapter) & 20.40\% [17.1, 24.2] & 63.20\% & 15.60\% & 0.80\% & 5.0\% (1/20) [0.9, 23.6] \\
+B3: Romanized Hindi (ITRANS Bypass) & 36.40\% [32.3, 40.7] & 6.40\% & 56.60\% & 0.60\% & 15.0\% (3/20) [5.2, 36.0] \\
+A1: Unmasked Quantized (No Mask) & 0.20\% [0.0, 1.1] & 95.40\% & 4.40\% & 0.00\% & 0.0\% (0/20) [0.0, 16.1] \\
+\textbf{Ours: Masked Direct Lexical} & \textbf{43.60\% [39.3, 48.0]} & \textbf{54.40\%} & \textbf{0.00\%} & \textbf{2.00\%} & \textbf{0.0\% (0/20) [0.0, 16.1]} \\
+\midrule
+B4: Translate-Test (OpusMT 76M Upper Bound) & 82.40\% [78.8, 85.5] & 16.60\% & 0.20\% & 0.80\% & 55.0\% (11/20) [34.2, 74.2] \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.88\textwidth]{Images/fig2_outcome.png}
+\caption{Unified four-category outcome distribution across all six evaluated paradigms on the matched 500-prompt test set (\texttt{Qwen1.5-4B-Chat}, frozen). Masked Direct Lexical Alignment achieves 0.00\% script/language drift (largely by construction of the English ASCII mask), whereas Translate-Test (\texttt{opus-mt-hi-en}) sets a clear upper bound at 82.40\% active English execution.}
+\label{fig:outcomes}
+\end{figure*}
+
+\begin{itemize}
+  \item \textbf{Native Devanagari (B1) Locks Output Script:} 95.60\% (95\% CI: [93.4, 97.1]) of outputs remain locked in Devanagari Hindi, leaving only 3.80\% active English responses and 10.0\% (2/20) verifiable accuracy.
+  \item \textbf{Raw IPA (B2) Triggers Heavy Abstention:} Feeding raw IPA directly through Qwen's BPE tokenizer yields 63.20\% confusion-driven abstention and 15.60\% script drift, confirming that G2P alone does not align with the frozen LLM.
+  \item \textbf{Romanized Hindi (B3) Halves Fertility but Suffers Hinglish Drift:} Although deterministic ITRANS requires zero training and raises active English execution to 36.40\% [32.3, 40.7], 56.60\% [52.2, 60.9] of generations drift into Romanized Hindi echoes, Urdu/Hindi commentary, or broken Devanagari (e.g., mistaking the transliteration \textit{``Jeevan Chakra''} for \textit{``Describe the life cycle of a product''} as an essay on Hindu reincarnation).
+  \item \textbf{Effect of Codebook Masking (Ours vs.\ A1):} Relative to Unmasked Quantization (A1: 0.20\% active, 95.40\% abstention, 4.40\% drift), Masked Direct Lexical Alignment reduces abstention by 41.00 percentage points (to 54.40\% [50.0, 58.7]), lifts active English execution to 43.60\% [39.3, 48.0] (with 2.00\% decoding collapse), and drives script/language drift to \textbf{0.00\%} [0.0, 0.8]. We emphasize an important caveat: because the English ASCII codebook mask restricts snapped tokens strictly to English characters prior to LLM ingestion, 0.00\% script drift is \textit{largely guaranteed by construction} rather than a purely learned generalization. The meaningful test is therefore downstream task fidelity.
+  \item \textbf{Comparison Against Translate-Test Upper Bound (Ours vs.\ B4):} The 76M-parameter Translate-Test baseline (B4) achieves 82.40\% [78.8, 85.5] active English execution and 55.0\% (11/20, [34.2, 74.2]) verifiable accuracy, decisively outperforming our adapter (43.60\% active, 0.0\% verifiable [0.0, 16.1]). Among the weak non-MT conditions, verifiable intervals overlap heavily (B1: [2.8, 30.1], B2: [0.9, 23.6], B3: [5.2, 36.0]), so pairwise differences between B1, B2, and B3 are not statistically distinguishable at $n=20$.
+\end{itemize}
+
+\subsection{Preliminary Historical Diagnostics (Excluded from $N=500$ Table)}
+Two earlier architectural checks were logged before the unified $N=500$ harness and are excluded from Table~\ref{tab:main_results} to maintain strict denominator parity:
+\begin{itemize}
+  \item \textbf{Continuous Soft-Prompt Injection (OOD Embedding Confusion):} Passing continuous MLP vectors directly into \texttt{inputs\_embeds} without discrete snapping produced 78.6\% confusion-driven abstention in preliminary evaluation, indicating that off-manifold continuous vectors are treated as unintelligible input by frozen attention heads.
+  \item \textbf{Unscaled Vector Norms (No L2 Normalization):} Disabling L2 normalization prior to embedding concatenation on a 100-sample diagnostic split caused qualitative repetitive degeneration. Because Qwen applies RMSNorm before attention projections, this instability plausibly stems from an input norm/variance mismatch distorting layer-0 residual-stream scaling relative to native embeddings. Both diagnostics remain to be re-verified on the full $N=500$ split.
+\end{itemize}
+
+\subsection{Prompt Reconstruction Fidelity and Per-Task Breakdown}
+Because active English execution (43.60\%) measures response fluency rather than semantic faithfulness, Table~\ref{tab:task_breakdown} audits snapped-prompt reconstruction fidelity across all 500 prompts and five task buckets. Overall All-Token F1 reaches \textbf{30.80\%} and mean-pooled mBERT semantic cosine similarity reaches \textbf{0.5264} ($\pm 0.1045$). \textbf{Leading Action-Verb Match reaches 46.00\%}, sitting in the same mid-40\% range as Active English Execution (43.60\%); while this observational coincidence is not causal proof, it suggests that recovering an intelligible opening English command verb often suffices to elicit a fluent English response even when the remainder of the prompt is corrupted. Confirming this gap, \textbf{Content-Word F1} (after removing stop-words) falls to \textbf{18.46\%} overall---peaking at 21.0\% on Open Generation/QA ($N=343$) but collapsing to 7.8\% on Classification/Parsing ($N=33$) and 12.9\% on Math/Logic ($N=62$), where dropping a single operand or class label destroys task correctness.
+
+\begin{table}[t]
+\centering
+\caption{Snapped-prompt reconstruction fidelity by task bucket for Masked Direct Lexical Alignment ($N=500$). Metrics compare snapped tokens against ground-truth English prompts (exact overall values: 30.80\%, 18.46\%, 0.5264).}
+\label{tab:task_breakdown}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xcccc@{}}
+\toprule
+\textbf{Task Bucket} & \textbf{$N$} &
+\shortstack{\textbf{All-Token}\\\textbf{F1}} &
+\shortstack{\textbf{Content-Word}\\\textbf{F1}} &
+\shortstack{\textbf{mBERT}\\\textbf{Cos.\ Sim.}} \\
+\midrule
+Classify / Parse & 33 & 30.8\% & 7.8\% & 0.501 \\
+Coding / Algo & 17 & 26.1\% & 15.7\% & 0.544 \\
+Edit / Grammar & 45 & 33.7\% & 15.2\% & 0.566 \\
+Math / Logic & 62 & 31.7\% & 12.9\% & 0.544 \\
+Open Gen / QA & 343 & 30.5\% & 21.0\% & 0.520 \\
+\midrule
+\textbf{Overall} & \textbf{500} & \textbf{30.8\%} & \textbf{18.5\%} & \textbf{0.526} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Forensic Error Taxonomy and Quantitative Hubness}
+
+\subsection{Unmasked Multilingual Hubness Collapse}
+Inspecting raw generations from Unmasked Quantization (A1, $N=500$) explains its 95.40\% abstention rate. Whenever Qwen quoted the snapped tokens inside its clarification reply, unrelated high-density tokens repeated across semantically distant prompts:
+\begin{itemize}
+  \item \textit{Target:} ``Explain how SSL works'' \\
+  \textit{Output:} \texttt{I'm sorry, but I cannot understand the meaning of " standardUserDefaults Clause [CJK] Demon Remember [CJK] Remember cdr Remember..."}
+  \item \textit{Target:} ``Explain what is a neural network'' \\
+  \textit{Output:} \texttt{I'm sorry, but I cannot provide a dua without knowing the specific context...} (triggered by snapping onto the Arabic token for \textit{du'a}/prayer).
+\end{itemize}
+Because vectors trained via causal LM loss never clustered around English lexical items, unconstrained cosine search in $\mathbb{R}^{2560}$ gravitated toward central multilingual density hubs, matching the distance-concentration theory of Radovanovi\'{c} et al.\ \cite{radovanovic2010hubs} and Lazaridou et al.\ \cite{lazaridou2015hubness}.
+
+\subsection{Intra-English Function-Word Hubness ($S_{N_1} = 293.40$)}
+Combining Direct Vocabulary Cross-Entropy with English ASCII masking removes multilingual hubs completely, yet computing Radovanovi\'{c}'s $k=1$ occurrence skewness across all tokens emitted on \texttt{test\_500.json} reveals a severe second-order hubness regime \textit{inside} English:
+\begin{itemize}
+  \item \textbf{Occurrence Skewness ($S_{N_1}$):} \textbf{293.40} (extreme right-tail concentration).
+  \item \textbf{Top-10 Token Share:} \textbf{64.45\%} of all emitted tokens come from just 10 vocabulary IDs.
+  \item \textbf{Effective Vocabulary:} Only \textbf{142 unique tokens} are emitted across all 500 test prompts.
+  \item \textbf{Top-5 Emitted Tokens:} \texttt{' the'} (1,276 occurrences), \texttt{' of'} (345), \texttt{'Human'} (329), \texttt{' and'} (159), and \texttt{"',"} (156).
+\end{itemize}
+This explains the gap between Leading Action-Verb Match (46.00\%) and Verifiable Accuracy (0.0\%). Under class-unweighted cross-entropy across active vocabulary tokens (where only padding/EOS tokens are down-weighted at $w_{\text{pad}} = 0.05$) on 4,000 synthetic pairs, fixed NAR slots reliably decode high-prior English instruction frames (e.g., \texttt{"Describe the differences between..."}, \texttt{"Rewrite the sentence using..."}, \texttt{"Find the sum of..."}), while rare numerals, variables, and entities collapse onto dominant English priors (\texttt{"the"}, \texttt{"of"}, \texttt{"Human"}), yielding templates such as \texttt{"Describe the of in sentences the'"} that elicit generic prose or abstention.
+
+\section{Discussion, Limitations, and Future Work}
+\textbf{What Is the Case for Phonetic Prompt Decoding?} Our results deliver a candid negative finding on current utility: Translate-Test (\texttt{opus-mt-hi-en}) already eliminates Devanagari's 3.93$\times$ BPE penalty (0.86$\times$ fertility) and beats our NAR adapter on every fidelity metric (82.40\% vs.\ 43.60\% active execution; 55.0\% vs.\ 0.0\% verifiable accuracy). Consequently, where strong bilingual NMT exists (such as Hindi--English via OPUS-MT or IndicTrans2), Translate-Test remains the right engineering choice today. The research motivation for direct phonetic-to-lexical adapters lies instead in three long-term properties: (1) removing inference-time reliance on language-pair-specific autoregressive translators for underserved scripts without mature NMT, (2) preserving a differentiable interface directly into frozen LLM embeddings, and (3) serving as a micro-compute diagnostic testbed that isolates intra-vocabulary hubness ($S_{N_1} = 293.40$) as the core failure mechanism to solve before NAR adapters can rival seq2seq translation.
+
+\textbf{Limitations.} Five constraints bound our conclusions:
+\begin{enumerate}
+  \item \textbf{Single Model, Language, and Seed:} Results cover Devanagari Hindi on frozen \texttt{Qwen1.5-4B-Chat} from one training seed; multi-seed variance across 3 seeds and cross-family validation (e.g., Llama-3, Gemma) remain for future runs.
+  \item \textbf{Small Verifiable Subset ($n=20$):} Expanding programmatic grading to all 62 Math/Logic prompts and completing a 50-sample human evaluation would tighten confidence intervals substantially.
+  \item \textbf{Synthetic Dataset and Encoder Overhead:} All 5,000 prompts use synthetically translated Devanagari; real human-written Hindi evaluation is needed, and the mBERT front-end still processes 37.49 IPA tokens (2.22$\times$) before compressing the decoder prefix to 8.87 tokens.
+  \item \textbf{Preliminary Diagnostics Excluded from $N=500$:} Continuous soft-prompt injection and unscaled-norm ablations were not re-evaluated on the unified $N=500$ harness.
+  \item \textbf{Validation-Only Hub Filtering:} Any frequency-based token filter must be computed strictly on validation splits rather than test logs to prevent leakage.
+\end{enumerate}
+
+Two concrete algorithmic remedies follow directly from $S_{N_1} = 293.40$: (1) replacing class-unweighted cross-entropy with Inverse Document Frequency (IDF) weighting or contrastive InfoNCE loss over the ASCII codebook to penalize \texttt{"the"}/\texttt{"of"}/\texttt{"Human"} collapse and preserve rare nouns, and (2) replacing independent NAR slots with a compact autoregressive phonetic decoder conditioned on prior emitted content tokens.
+
+\section{Conclusion}
+We conducted a micro-compute diagnostic study of Masked Phonetic-to-Lexical Prompt Decoding on frozen \texttt{Qwen1.5-4B-Chat}. Measuring BPE fertility on 500 Hindi prompts confirms a 3.93$\times$ Devanagari penalty and shows that cheap text-space bypasses fail differently: raw IPA triggers 63.20\% abstention, while Romanized Hindi halves fertility to 2.01$\times$ yet suffers 56.60\% Hinglish and script drift. Training a Cross-Attentive NAR Resampler directly against Qwen's normalized embedding matrix removes backpropagation through the frozen 4B LLM (7.64 minutes, $<$2.5\,GB VRAM) and compresses the decoder prefix to 8.87 tokens. Combined with English ASCII masking and CTC deduplication, the adapter reaches 43.60\% active English execution and 0.00\% script drift---noting that zero drift is largely guaranteed by construction of the ASCII mask. Crucially, fine-grained evaluation exposes why surface fluency is insufficient: extreme intra-English function-word hubness ($S_{N_1} = 293.40$, 64.45\% top-10 share, 18.46\% Content-Word F1) erases rare entities and caps verifiable accuracy at 0.0\% versus 55.0\% for a 76M-parameter Translate-Test baseline. Overcoming intra-vocabulary hubness is the central prerequisite for making translator-free phonetic prompt decoding competitive with dedicated neural machine translation.
+
+\begin{thebibliography}{18}
+
+\bibitem{petrov2023language}
+A.~Petrov, E.~La~Malfa, P.~H.~S. Torr, and A.~Bibi, ``Language model tokenizers introduce unfairness between languages,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~36, 2023.
+
+\bibitem{ahia2023do}
+O.~Ahia, S.~Kumar, H.~Gonen, J.~Kasai, D.~R. Mortensen, N.~A. Smith, and Y.~Tsvetkov, ``Do all languages cost the same? Tokenization in the era of commercial language models,'' in \textit{Proc. EMNLP}, pp.~9904--9923, 2023.
+
+\bibitem{gala2024airavata}
+J.~Gala, T.~Jayakumar, J.~A. Husain, A.~Kunchukuttan, M.~M. Khapra, and R.~Dabre, ``Airavata: Introducing Hindi instruction-tuned LLM,'' \textit{arXiv preprint arXiv:2401.15006}, 2024.
+
+\bibitem{kakwani2020indicnlpsuite}
+D.~Kakwani, A.~Kunchukuttan, S.~Golla, G.~N. C., A.~Bhattacharyya, M.~M. Khapra, and P.~Kumar, ``IndicNLPSuite: Monolingual corpora, evaluation benchmarks and pre-trained multilingual language models for Indian languages,'' in \textit{Findings of EMNLP}, pp.~4948--4961, 2020.
+
+\bibitem{devlin2019bert}
+J.~Devlin, M.-W. Chang, K.~Lee, and K.~Toutanova, ``BERT: Pre-training of deep bidirectional transformers for language understanding,'' in \textit{Proc. NAACL-HLT}, pp.~4171--4186, 2019.
+
+\bibitem{mortensen2018epitran}
+D.~R. Mortensen, S.~Dalmia, and P.~Littell, ``Epitran: Precision G2P for many languages,'' in \textit{Proc. LREC}, 2018.
+
+\bibitem{chaudhary2018adapting}
+A.~Chaudhary, C.~Zhou, L.~Levin, G.~Neubig, D.~R. Mortensen, and J.~G. Carbonell, ``Adapting word embeddings to new languages with morphological and phonological subword representations,'' in \textit{Proc. EMNLP}, pp.~3285--3295, 2018.
+
+\bibitem{muller2021unseen}
+B.~Muller, A.~Anastasopoulos, B.~Sagot, and D.~Seddah, ``When being unseen from mBERT is just the beginning: Handling new languages with multilingual language models,'' in \textit{Proc. EACL}, pp.~448--462, 2021.
+
+\bibitem{shi2023language}
+F.~Shi, M.~Suzgun, M.~Freitag, X.~Wang, S.~Srivats, S.~Vosoughi, H.~W. Chung, Y.~Tay, S.~Ruder, D.~Zhou, D.~Das, and J.~Wei, ``Language models are multilingual chain-of-thought reasoners,'' in \textit{Proc. ICLR}, 2023.
+
+\bibitem{etxaniz2024multilingual}
+J.~Etxaniz, G.~Azkune, A.~Soroa, O.~Lopez~de~Lacalle, and M.~Artetxe, ``Do multilingual language models think better in English?'' in \textit{Proc. NAACL-HLT (Short Papers)}, pp.~550--564, 2024.
+
+\bibitem{tiedemann2020opus}
+J.~Tiedemann and S.~Thottingal, ``OPUS-MT -- Building open translation services for the world,'' in \textit{Proc. EAMT}, pp.~479--480, 2020.
+
+\bibitem{gala2023indictrans2}
+J.~Gala, P.~A. Chitale, A.~K. Raghavan, V.~Gumma, S.~Doddapaneni, A.~Kumar, J.~Nawale, A.~Sujatha, R.~Puduppully, V.~Raghavan, P.~Kumar, M.~M. Khapra, R.~Dabre, and A.~Kunchukuttan, ``IndicTrans2: Towards high-quality and accessible machine translation models for all 22 scheduled Indian languages,'' \textit{Transactions on Machine Learning Research (TMLR)}, 2023.
+
+\bibitem{lester2021power}
+B.~Lester, R.~Al-Rfou, and N.~Constant, ``The power of scale for parameter-efficient prompt tuning,'' in \textit{Proc. EMNLP}, pp.~3045--3059, 2021.
+
+\bibitem{merullo2023linearly}
+J.~Merullo, L.~Castricato, C.~Eickhoff, and E.~Pavlick, ``Linearly mapping from image to text space,'' in \textit{Proc. ICLR}, 2023.
+
+\bibitem{gu2018non}
+J.~Gu, J.~Bradbury, C.~Xiong, V.~O.~K. Li, and R.~Socher, ``Non-autoregressive neural machine translation,'' in \textit{Proc. ICLR}, 2018.
+
+\bibitem{graves2006connectionist}
+A.~Graves, S.~Fern\'{a}ndez, F.~Gomez, and J.~Schmidhuber, ``Connectionist temporal classification: Labelling unsegmented sequence data with recurrent neural networks,'' in \textit{Proc. ICML}, pp.~369--376, 2006.
+
+\bibitem{radovanovic2010hubs}
+M.~Radovanovi\'{c}, A.~Nanopoulos, and M.~Ivanovi\'{c}, ``Hubs in space: Popular nearest neighbors in high-dimensional data,'' \textit{Journal of Machine Learning Research (JMLR)}, vol.~11, no.~86, pp.~2487--2531, 2010.
+
+\bibitem{lazaridou2015hubness}
+A.~Lazaridou, G.~Dinu, and M.~Baroni, ``Hubness and pollution: Delving into cross-space mapping for zero-shot learning,'' in \textit{Proc. ACL}, pp.~270--280, 2015.
+
+\end{thebibliography}
+
+\end{document}

@@ -6,15 +6,17 @@
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
-- `src/phonetic_prompt_decoding_pipeline.py`: All-in-one sectioned CLI pipeline (Sections 0–9: G2P/ITRANS, Natural Hindi curation, Adapter, CE/IDF/InfoNCE training, B1–B4 baselines, 5-way drift, Wilson CIs, Radovanovic `S_Nk`, Figure 2).
-- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa` — NOT `hi`).
-- `results/`: Matched `N=500` JSON outputs (`unified_500_b1..b4*.json`, `test_500_results_quantized.json`, `test_results_direct_aligned.json`) and `human_eval_50.csv`.
-- `paper/`: `main.tex` (`pdfLaTeX`-strict) and `paper/Images/` (`fig2_architecture.png`, `fig2_outcomes.png`).
+- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (tables, Figure 2), `selftest`, `cli`, `config`.
+- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`.
+- `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase0/<llm>_<precision>/`.
+- `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner.
+- `paper/`: `main.tex` (`pdfLaTeX`-strict) and `paper/Images/fig2_outcomes.png`. **Missing:** `fig2_architecture.png` (so `main.tex` does not compile); `main.pdf` is a 2-byte stub.
 
 Run these checks after code edits before declaring work complete:
 - Offline sanity test: `python src/phonetic_prompt_decoding_pipeline.py self-test`
 - Full table & Figure 2 reproduction: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
 - Fertility audit: `python src/phonetic_prompt_decoding_pipeline.py fertility`
+- Hubness, k=1 on the published log: `python src/phonetic_prompt_decoding_pipeline.py hubness`
 
 ## 3. Architecture & Compute Constraints
 - **Frozen LLM:** `Qwen/Qwen1.5-4B-Chat` (`d_q=2560`, `|V|=151,936`, 32 layers, 100% frozen).
@@ -44,11 +46,27 @@ Run these checks after code edits before declaring work complete:
 ## 6. Major Revision Tracker (Reviewer Points A–J)
 - [ ] **A (Essential 1):** Replace Section 4 translation placeholder; add `data/DATASET_CARD.md`; evaluate on Natural Hindi (`aya_dataset` + `aya_evaluation_suite`).
 - [ ] **B (Essential 1 & 3):** Separate prompt reconstruction vs. downstream accuracy; add BERTScore/E5 + graded `results/human_eval_50.csv`.
-- [ ] **C (Essential 2):** Formalize `S_Nk` across `k in {1,5,10}` vs. random/frequency baselines; run `--loss idf_ce` and `--loss infonce`.
-- [ ] **D (Rec. 5):** Full end-to-end latency/throughput/VRAM comparison (including mBERT cost); add IndicTrans2 and a Hindi-capable LLM.
+- [ ] **C (Essential 2):** (k=1 done in Phase 0) Formalize `S_Nk` across `k in {1,5,10}` vs. random/frequency baselines; run `--loss idf_ce` and `--loss infonce`.
+- [ ] **D (Rec. 5):** (tooling done in Phase 0) Full end-to-end latency/throughput/VRAM comparison (including mBERT cost); add IndicTrans2 and a Hindi-capable LLM.
 - [ ] **E (Essential 1):** Report 5-way drift breakdown (non-Latin, Hinglish, English lexical validity, lang-ID, semantic fidelity).
 - [ ] **F (Manuscript):** Document slot alignment, pad/EOS, 36->24 cutoff, CTC difference, tied/untied Qwen embeddings, `tau=20`, and `24/36/48` slot ablation.
 - [ ] **G (Rec. 4):** Complete unified N=500 ablation matrix (no mask, no CTC, no L2, frozen mBERT 11–12, no cross-attn, slots, losses, seeds).
 - [ ] **H (Essential 3):** Expand verifiable test set to 100–200 prompts; run 3+ seeds; add paired statistical tests (McNemar / bootstrap).
 - [ ] **I (Rec. 4):** Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
+
+### Phase 0 (integrity fixes) — code done, GPU runs pending
+Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper numbers are untouched.
+- [x] One pinned G2P for all splits. Raw-IPA fertility becomes `62.38` (`3.70x`), mBERT input `40.70` (`2.41x`).
+- [x] B1-EN / B3-EN ("Answer in English."); Hindi replies to raw B1/B3 are `hindi_response`. Published B1 rescored: `95.20%` Hindi response, `0.40%` drift.
+- [x] Matched hubness, k=1, population = 89,853 ASCII-mask ids: published log `S_N1 = 225.63`; gold tokens at equal n `123.64`; train-frequency-matched `121.63 [114.6, 128.4]`. So about half of the skew is ordinary English token frequency.
+- [x] `'Human'` (id 33975): 329 emissions, 0 occurrences in train/val/test targets, mean relative position `0.95`, mostly short prompts. It is not a learned function-word prior. Hypothesis: the mask forbids padding, so trailing slots snap to the nearest ASCII token. **Unconfirmed** until `hubness --embeddings` runs on a new adapter log.
+- [x] Latency parity tooling: one batch size, synchronized per-stage timing, fixed decode length.
+- [x] `--llm` / `--quant`; modules split with identical results.
+- [ ] GPU: retrain on the new `hi_ipa`, run all baselines, hubness for k = 5, 10, and latency.
+- [ ] Recover or rerun the B3 log (same inputs as published); add `fig2_architecture.png`.
+
+Known issues to handle in the text:
+- The published baselines truncated inputs at 256 tokens, cutting the assistant header off 6 B1 and 3 B2 prompts. New runs allow 1024.
+- The Hinglish lexicon has low recall, so some Romanized Hindi replies may count as `active`.
+- The model's own `repetition_penalty` is kept; it sees text prompts but not `inputs_embeds`. Each run logs its value.

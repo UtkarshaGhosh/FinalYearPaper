@@ -6,6 +6,7 @@ import os
 
 from .config import (
     DEFAULT_DATA_DIR,
+    DEFAULT_FFN_DIM,
     DEFAULT_FIG_PATH,
     DEFAULT_LLM,
     DEFAULT_MAX_INJECTED,
@@ -25,6 +26,7 @@ from .eval import (
     run_unified_baselines,
 )
 from .hubness import run_hubness_report
+from .probe import probe_checkpoint
 from .report import reproduce_all_tables_and_fig, run_fertility_audit, summarize_runs
 from .selftest import run_self_test
 from .train import train_adapter
@@ -42,6 +44,11 @@ def _add_run_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--dataset", default=DEFAULT_TEST)
     p.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE, help="Shared by every stage and condition.")
     p.add_argument("--limit", type=int, default=None, help="Use only the first N prompts.")
+
+
+def _add_layer_args(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--activation", choices=("gelu", "relu"), default=None, help="Cross-attention layer activation.")
+    p.add_argument("--post-norm", action="store_true", help="Normalize after each sublayer instead of before.")
 
 
 def _condition_list(value: str) -> list:
@@ -105,6 +112,8 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_tr.add_argument("--tau", type=float, default=DEFAULT_TAU)
     p_tr.add_argument("--num-slots", type=int, default=DEFAULT_NUM_SLOTS)
     p_tr.add_argument("--unfreeze-layers", type=int, default=2)
+    p_tr.add_argument("--ffn-dim", type=int, default=DEFAULT_FFN_DIM)
+    _add_layer_args(p_tr)
     p_tr.add_argument("--no-cross-attn", action="store_true")
     p_tr.add_argument("--no-l2", action="store_true")
     p_tr.add_argument("--seed", type=int, default=42)
@@ -121,9 +130,17 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_eval.add_argument("--checkpoint", required=True)
     p_eval.add_argument("--ipa-field", choices=IPA_FIELDS, default=None, help="Default: what the checkpoint used.")
     p_eval.add_argument("--out", default=None, help="Default: results/phase0/<llm>_<precision>/adapter_direct_aligned.json")
+    _add_layer_args(p_eval)
     p_eval.add_argument("--no-mask", action="store_true")
     p_eval.add_argument("--no-ctc", action="store_true")
     p_eval.add_argument("--max-injected", type=int, default=DEFAULT_MAX_INJECTED)
+
+    p_probe = sub.add_parser("probe-checkpoint", help="Find which adapter variant produced the published log.")
+    p_probe.add_argument("--checkpoint", required=True)
+    p_probe.add_argument("--published", default=os.path.join(DEFAULT_RESULTS_DIR, "test_results_direct_aligned.json"))
+    p_probe.add_argument("--dataset", default=DEFAULT_TEST)
+    p_probe.add_argument("--limit", type=int, default=None)
+    p_probe.add_argument("--out", default=os.path.join(DEFAULT_RESULTS_DIR, "phase0", "checkpoint_probe.json"))
 
     p_lat = sub.add_parser("latency", help="Per-stage latency at equal batch size and decode length (GPU).")
     _add_run_args(p_lat)
@@ -163,6 +180,9 @@ def main() -> None:
             seed=args.seed,
             llm=args.llm,
             ipa_field=args.ipa_field,
+            ffn_dim=args.ffn_dim,
+            activation=args.activation or "gelu",
+            norm_first=not args.post_norm,
         )
     elif args.command == "baselines":
         run_unified_baselines(
@@ -189,7 +209,13 @@ def main() -> None:
             quant=args.quant,
             ipa_field=args.ipa_field,
             limit=args.limit,
+            variant={
+                **({"activation": args.activation} if args.activation else {}),
+                **({"norm_first": False} if args.post_norm else {}),
+            },
         )
+    elif args.command == "probe-checkpoint":
+        probe_checkpoint(args.checkpoint, args.published, args.dataset, args.out, args.limit)
     elif args.command == "latency":
         run_latency(
             checkpoint_path=args.checkpoint,

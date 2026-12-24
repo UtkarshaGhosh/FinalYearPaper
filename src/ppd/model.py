@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 from typing import List, Optional, Sequence
 
-from .config import DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, MBERT_MODEL_NAME, QWEN_EMBED_DIM
+from .config import DEFAULT_FFN_DIM, DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, MBERT_MODEL_NAME, QWEN_EMBED_DIM
 
 def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int):
     """
@@ -61,6 +61,9 @@ def build_adapter_model(
     use_cross_attention: bool = True,
     use_l2_norm: bool = True,
     mbert_name: str = MBERT_MODEL_NAME,
+    ffn_dim: int = DEFAULT_FFN_DIM,
+    activation: str = "gelu",
+    norm_first: bool = True,
 ):
     """Factory returning an instantiated `CrossAttentivePhoneticAdapter`."""
     import torch
@@ -100,11 +103,11 @@ def build_adapter_model(
                 self.resampler = nn.TransformerDecoderLayer(
                     d_model=hidden_dim,
                     nhead=8,
-                    dim_feedforward=hidden_dim * 4,
+                    dim_feedforward=ffn_dim,
                     dropout=0.1,
-                    activation="gelu",
+                    activation=activation,
                     batch_first=True,
-                    norm_first=True,
+                    norm_first=norm_first,
                 )
             else:
                 self.resampler = None

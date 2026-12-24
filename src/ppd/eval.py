@@ -336,8 +336,15 @@ def run_unified_baselines(
     return metas
 
 
-def _load_adapter(checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen_dim: int, device):
-    """Rebuild the adapter; refuse a checkpoint that does not match this LLM or architecture."""
+def _load_adapter(
+    checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen_dim: int, device, variant: Optional[Dict[str, Any]] = None
+):
+    """
+    Rebuild the adapter; refuse a checkpoint that does not match this LLM or architecture.
+
+    The feed-forward width is read from the weights. Activation and norm order leave
+    no trace there, so `variant` can set them for checkpoints that did not save them.
+    """
     import torch
 
     ckpt = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
@@ -352,12 +359,16 @@ def _load_adapter(checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen
     if ipa_field and ipa_field != trained_ipa:
         print(f"[Warning] checkpoint was trained on {trained_ipa}, evaluating on {ipa_field}")
 
+    layer = {"activation": cfg.get("activation", "gelu"), "norm_first": cfg.get("norm_first", True), **(variant or {})}
+    if "resampler.linear1.weight" in state:
+        layer["ffn_dim"] = state["resampler.linear1.weight"].shape[0]
     adapter = build_adapter_model(
         num_slots=cfg.get("num_slots", DEFAULT_NUM_SLOTS),
         qwen_dim=qwen_dim,
         unfreeze_last_k_layers=cfg.get("unfreeze_layers", 2),
         use_cross_attention=cfg.get("use_cross_attention", True),
         use_l2_norm=cfg.get("use_l2_norm", True),
+        **layer,
     )
     missing, unexpected = adapter.load_state_dict(state, strict=False)
     # position_ids buffers come and go between transformers versions; weights must not.
@@ -380,6 +391,7 @@ def evaluate_adapter_checkpoint(
     ipa_field: Optional[str] = None,
     limit: Optional[int] = None,
     fixed_length: bool = False,
+    variant: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     Evaluate an adapter through the embedding sandwich and return run metadata.
@@ -400,7 +412,7 @@ def evaluate_adapter_checkpoint(
     emb_layer = model.get_input_embeddings()
     norm_emb = F.normalize(emb_layer.weight.detach().float(), p=2, dim=-1).to(device)
     vocab_size, qwen_dim = norm_emb.shape
-    adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device)
+    adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device, variant)
     blocked = ~build_ascii_codebook_mask(tok, vocab_size).to(device)
 
     rows = [get_prompt_fields(r, ipa_field) for r in load_split(dataset_path)[:limit]]
@@ -467,7 +479,7 @@ def evaluate_adapter_checkpoint(
         model, "adapter", llm, quant, batch_size, n_in, n_new, timer,
         hindi_ok=False, dataset=dataset_path, fixed_length=fixed_length, ipa_field=ipa_field,
         g2p=f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
-        checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg,
+        checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant,
         use_mask=use_mask, use_ctc=use_ctc, max_injected=max_injected, pad_token_id=tok.pad_token_id,
     )
     if fixed_length:

@@ -70,7 +70,8 @@ Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper num
   - Its `S_N1` is `147.66`, *lower* than the published log's `225.63` although it is far worse. `S_N` alone does not track quality; report unique tokens and top-10 share with it.
   - Padding won 48% of slots before the mask, mostly becoming `'.'`. `'Human'` is never emitted by this checkpoint, so its origin in the published one is still unproven.
   - Latency at 64 forced tokens (ms/prompt): B1-EN 508.5, B4 510.4, B3-EN 480.6, adapter 478.6. Decoding is about 90% of every total, so fertility savings only show in prefill (51.3 vs 13.8 ms).
-- [ ] Find why the adapter does not reproduce: retrain on `hi_ipa_legacy`, and on `hi_ipa` with other seeds.
+- [x] Neither the old IPA nor another seed reproduces it. Final train loss / active / content-word F1: legacy IPA seed 42 `6.01 / 15.60% / 11.41%`; new IPA seed 43 `5.94 / 20.80% / 11.36%`; new IPA seed 42 `6.23 / 9.20% / 5.59%` (published `5.48 / 43.60% / 18.46%`). A model that ignores its input reaches about `6.63`.
+- [ ] Original checkpoint (`direct_aligned_ipa_adapter.pth`, 756,785,745 bytes, 2026-11-18) is 6.3 MB smaller than this architecture. That fits a cross-attention feed-forward width of 2048, not the 3072 in this code. Run `probe-checkpoint` to identify the variant, then retrain it with `train --ffn-dim / --activation / --post-norm`.
 - [x] B3 rerun (CPU, BF16, same inputs as published): `36.60% [32.5, 40.9] / 6.40% / 56.20% / 0.80%`, 3/20 verifiable; revised scoring `56.00%` Hindi response, `0.20%` drift. Log in `results/phase0/qwen1.5-4b-chat_cpu-bf16/`. The original log is still missing.
 - [ ] Add `fig2_architecture.png`.
 

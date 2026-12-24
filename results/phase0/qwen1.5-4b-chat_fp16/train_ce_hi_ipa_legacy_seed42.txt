@@ -1,0 +1,16 @@
+Epoch 01/15 | train_loss: 7.0110 | val_loss: 6.7117
+Epoch 02/15 | train_loss: 6.6227 | val_loss: 6.5927
+Epoch 03/15 | train_loss: 6.4984 | val_loss: 6.4828
+Epoch 04/15 | train_loss: 6.4275 | val_loss: 6.4432
+Epoch 05/15 | train_loss: 6.3512 | val_loss: 6.3505
+Epoch 06/15 | train_loss: 6.2816 | val_loss: 6.3980
+Epoch 07/15 | train_loss: 6.2280 | val_loss: 6.3065
+Epoch 08/15 | train_loss: 6.1857 | val_loss: 6.2364
+Epoch 09/15 | train_loss: 6.1457 | val_loss: 6.2175
+Epoch 10/15 | train_loss: 6.1229 | val_loss: 6.2425
+Epoch 11/15 | train_loss: 6.1045 | val_loss: 6.1652
+Epoch 12/15 | train_loss: 6.0792 | val_loss: 6.1677
+Epoch 13/15 | train_loss: 6.0544 | val_loss: 6.1349
+Epoch 14/15 | train_loss: 6.0181 | val_loss: 6.1366
+Epoch 15/15 | train_loss: 6.0119 | val_loss: 6.1135
+Saved checkpoint -> checkpoints/ce_hi_ipa_legacy_seed42.pth (9.66 min | Peak VRAM: 4.29 GB)

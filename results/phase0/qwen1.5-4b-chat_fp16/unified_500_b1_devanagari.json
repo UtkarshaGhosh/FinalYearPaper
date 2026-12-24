@@ -1,0 +1,4032 @@
+{
+ "meta": {
+  "condition": "b1_devanagari",
+  "llm": "Qwen/Qwen1.5-4B-Chat",
+  "quant": "none",
+  "n": 500,
+  "dtype": "torch.float16",
+  "batch_size": 8,
+  "repetition_penalty": 1.1,
+  "mean_input_tokens": 85.3,
+  "mean_new_tokens": 57.62,
+  "latency_ms_per_prompt": {
+   "llm_tokenize": 0.355,
+   "llm_prefill": 59.483,
+   "llm_decode": 460.278,
+   "detokenize": 0.081,
+   "total": 520.196
+  },
+  "peak_vram_gb": 8.82,
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "gpu": "Tesla T4",
+  "hindi_ok": true,
+  "dataset": "data/test_500.json",
+  "fixed_length": false,
+  "max_input_tokens": 1024,
+  "truncated_prompts": 0,
+  "ipa_field": null
+ },
+ "records": [
+  {
+   "prompt_en": "Assign a rank to each of the following computer languages: Python, Java, JavaScript, C++",
+   "input": "निम्नलिखित कंप्यूटर भाषाओं में से प्रत्येक को रैंक असाइन करेंः पायथन, जावा, जावास्क्रिप्ट, सी ++",
+   "generated": "पायथन: 3\nजावा: 2\nजावास्क्रिप्ट: 4\nसी ++: 5",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the sentence below to remove any redundant words and make it more concise. I think to myself",
+   "input": "नीचे दिए गए वाक्य को संपादित करें ताकि कोई भी अपर्याप्त शब्द हटाए जाएं और इसे अधिक संक्षिप्त बनाया जा सके।",
+   "generated": "वाक्य: मैं आज खुशी हूँ क्योंकि मैं नया फॉर्मल खरीद लौट रहा हू�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate an appropriate response to the given statement. \"I don't agree with your idea.\"",
+   "input": "दिए गए कथन पर उचित प्रतिक्रिया उत्पन्न करें। \"मैं आपके विचार से सहमत नहीं हूँ।\"",
+   "generated": "होय, मुझे इसका मतलब है कि मैं आपके अभिषेक और दृष्टिकोण से सहमत नहीं ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Select the correct answer: what is the difference between a class and an object?",
+   "input": "सही उत्तर चुनेंः किसी वर्ग और किसी वस्तु के बीच क्या अंतर है?",
+   "generated": "किसी वर्ग और किसी वस्तु के बीच क्या अंतर है, इस प्रश्न में आपको एक समझद",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compare the two following people. John - tall, strong\nAdam - short, weak",
+   "input": "जॉन - ऊंचा, मजबूत आदम - छोटा, कमजोर",
+   "generated": "जॉन एक ऊंचे और मजबूत आदम है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the life cycle of a product",
+   "input": "किसी उत्पाद के जीवन चक्र का वर्णन करें",
+   "generated": "मैं एक AI हूँ और मुझे इस प्रकार की संभावना नहीं होती है। कृपया अगर आप �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a business name for a company that sells Jewelry.",
+   "input": "आभूषण बेचने वाली कंपनी के लिए एक व्यवसाय का नाम उत्पन्न करें।",
+   "generated": "\"चमकदार आभूषण सुरक्षा और प्रोडक्टिंग कंपनी\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the following text to make it easier to read In the 20th centuary,developments in the fields of technology, science and medicin,applied by humans, have brought about unprecedented changes",
+   "input": "20वीं शताब्दी में, प्रौद्योगिकी, विज्ञान और चिकित्सा के क्षेत्र में विकास, मानव द्वारा लागू, अभूतपूर्व परिवर्तन लाया है",
+   "generated": "20वीं शताब्दी में, प्रौद्योगिकी, विज्ञान और चिकित्सा के क्षेत्र में वि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a valid email address for this person John Smith",
+   "input": "इस व्यक्ति के लिए एक मान्य ईमेल पता उत्पन्न करें जॉन स्मिथ",
+   "generated": "जॉन स्मिथ\n\nदेश: अमेरिका\nपत्रार्थक: john.smith@example.com\nफोन: 123-456-7890\nमोबाइल ड",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name five popular NLP applications.",
+   "input": "पांच लोकप्रिय एनएलपी अनुप्रयोगों का नाम बताइए।",
+   "generated": "1. टेक्स्टमैटिक प्रशिक्षण: टेक्स्टमैटिक प्रशिक्षण एक उपयोग है जो व",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "You are given a list of ingredients and you need to create a recipe to make a cake. Flour - 2 cups, Butter - 1 cup, Sugar - 3/4 cup, Eggs - 2, Baking Soda - 1 teaspoon, Vanilla Extract - 2 teaspoons",
+   "input": "आपको सामग्री की एक सूची दी जाती है और आपको एक केक बनाने के लिए एक नुस्खा बनाना होगा। आटा - 2 कप, मक्खन - 1 कप, चीनी - 3/4 कप, अंडे - 2, बेकिंग सोडा - 1 चम्मच, वैनिला अर्क - 2 चम्मच",
+   "generated": "तुलना: \n\n- आटा - 2 कप \n- मक्खन - 1 कप \n- चीनी - 3/4 कप \n- अंडे - 2 \n- बेकिंग सो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a table of ten of the world's wealthiest people.",
+   "input": "दुनिया के सबसे अमीर लोगों में से दस लोगों की एक तालिका बनाएं।",
+   "generated": "1. जॉन डैविन्स - 2023 के लिए विश्व के सबसे अमीर लोगों में से पहले थे,",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate five questions on the given topic. The Impact of Technology on Education",
+   "input": "दिए गए विषय पर पांच प्रश्न उत्पन्न करें। शिक्षा पर प्रौद्योगिकी का प्रभाव",
+   "generated": "1. शिक्षा पर प्रौद्योगिकी के प्रभाव कैसे हो सकता है?\n2. शिक्षा पर प्रौद्यो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the character Cinderella in 5 sentences.",
+   "input": "सिंड्रेला चरित्र को 5 वाक्य में वर्णन करें।",
+   "generated": "सिंड्रेला एक बहुत ही प्रभावशाली और समृद्ध चरित्र हैं, जो अपने दिमाग के",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the following sentence and find the direct object. She wrote a book.",
+   "input": "निम्नलिखित वाक्य का विश्लेषण करें और सीधे वस्तु को खोजें। उसने एक पुस्तक लिखी।",
+   "generated": "वाक्य: उसने एक पुस्तक लिखी।\n\nविश्लेषण: \n- वाक्य में दो अंग्रेजी भाषा क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Choose the most appropriate synonym to fill in the blank. The man was filled with a sense of _______ as he skipped out of the room.",
+   "input": "इस दौरान वह अपने कमरे से बाहर निकलते ही एक तरह से _______ महसूस कर रहा था।",
+   "generated": "वह अपने कमरे से बाहर निकलते ही एक तरह से आश्चर्य महसूस कर रहा था। (She felt shock",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide 3 examples of countries that have recently experienced war",
+   "input": "हाल ही में युद्ध में घिरे देशों के 3 उदाहरण बताएँ",
+   "generated": "1. पूर्वी अफ्रीका: इस देश में युद्ध सबसे पहले हुई थी। यह युद्ध जनवरी ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the difference between an AI system and a human system.",
+   "input": "एक एआई प्रणाली और एक मानव प्रणाली के बीच अंतर का वर्णन करें।",
+   "generated": "एआई प्रणाली और मानव प्रणाली दोनों आपूर्ति संसाधनों का उपयोग करते हैं, ल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Take the following noun and turn it into a verb. Dream",
+   "input": "निम्नलिखित संज्ञा को लो और उसे क्रिया में बदल दो।",
+   "generated": "मैं एक AI हूँ, इसलिए मुझे लिखित वाक्यों की पहचान और अनुवाद करने की क्ष",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a slogan that represents the concept of Artificial Intelligence",
+   "input": "कृत्रिम बुद्धिमत्ता की अवधारणा का प्रतिनिधित्व करने वाला एक नारा बनाएं",
+   "generated": "एक नारा जो कृत्रिम बुद्धिमत्ता की अवधारणा करता है, यह एक समस्ति होगा �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence by adding one adjective. The student was able to understand the difficult concepts.",
+   "input": "एक विशेषण जोड़कर निम्नलिखित वाक्य को फिर से लिखें। छात्र कठिन अवधारणाओं को समझने में सक्षम था।",
+   "generated": "छात्र गहरी अवधारणाओं को समझने में दुश्मनता था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compare and contrast two types of computer networks.",
+   "input": "दो प्रकार के कंप्यूटर नेटवर्क की तुलना और तुलना करें।",
+   "generated": "दो प्रकार के कंप्यूटर नेटवर्क होते हैं - समयगत विश्वसनीय नेटवर्क (Real-time Network) �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Invent a new word with a definition.",
+   "input": "एक परिभाषा के साथ एक नया शब्द का आविष्कार करें।",
+   "generated": "\"प्रतिस्पर्धा\" - इस शब्द में, \"प्रतिस्पर्धा\" होता है जो विशेषता या अंत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a fictional creature with three unique characteristics.",
+   "input": "तीन अद्वितीय विशेषताओं के साथ एक काल्पनिक प्राणी बनाएँ।",
+   "generated": "1. चमकदार नाम: जैसा हो सकता है, यह एक छोटा और आकर्षक नाम हो सकता है",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate five creative marketing ideas to promote a product.",
+   "input": "किसी उत्पाद को बढ़ावा देने के लिए पांच रचनात्मक विपणन विचार उत्पन्न करें।",
+   "generated": "1. सुझाव: इस उत्पाद के लिए अपने ग्राहकों को यह समझने के लिए एक शीर्षक �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a storyline for a short movie.",
+   "input": "एक लघु फिल्म के लिए कहानी बनाएं।",
+   "generated": "मैं आपको एक लघु फिल्म के लिए कहानी बनाने का साथ हूँ।\n\nसमय पर एक छोटा",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify three ways organizations can reduce their carbon emissions.",
+   "input": "संगठन अपने कार्बन उत्सर्जन को कम करने के तीन तरीकों की पहचान करें।",
+   "generated": "1. विश्वविद्यालयों और संगठनों के माध्यम से ग्रीति और आर्थिक सुधार: विश",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the moon in a poetic way.",
+   "input": "चंद्रमा का कवितात्मक रूप से वर्णन करें।",
+   "generated": "चंद्रमा, जो पृथ्वी के महत्वपूर्ण हिस्सा है, एक अद्भुत आकाशगंगा है ज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name two artificial intelligence methods that are used in natural language processing",
+   "input": "प्राकृतिक भाषा प्रसंस्करण में उपयोग की जाने वाली दो कृत्रिम बुद्धिमत्ता विधियों का नाम बताइए",
+   "generated": "1. अनुवाद: एक प्राकृतिक भाषा का अनुवाद होता है जब एक अन्य प्राकृतिक �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Construct three positive adjectives that describe a person.",
+   "input": "एक व्यक्ति के वर्णन के लिए तीन सकारात्मक विशेषण बनाएं।",
+   "generated": "1. उत्कृष्ट: इस व्यक्ति अपने जीवन में उत्कृष्ट प्रदर्शन का दिखाने क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence to use the verb ‘formulate’:\n  \nThe scientist created a new hypothesis.",
+   "input": "क्रिया formulate का प्रयोग करने के लिए निम्नलिखित वाक्य को पुनः लिखेंः वैज्ञानिक ने एक नया परिकल्पना बनाया।",
+   "generated": "वैज्ञानिक ने एक नया परिकल्पना बनाया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the given sentence using a different but similar word. She partook in the event.",
+   "input": "एक अलग लेकिन समान शब्द का उपयोग करके दिए गए वाक्य को फिर से लिखें। वह घटना में भाग लेती थी।",
+   "generated": "वह घटना में भाग लेती थी।\n\nउसके बारे में जानकारी है कि वह घटना में भाग",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Replace every instance of the word 'accordingly' with a synonym in the following sentence: The police closed the streets accordingly.",
+   "input": "निम्नलिखित वाक्य में 'अनुरूप' शब्द के प्रत्येक उदाहरण को पर्यायवाची शब्द से प्रतिस्थापित करेंः पुलिस ने तदनुसार सड़कों को बंद कर दिया।",
+   "generated": "पुलिस ने अनुरूप रूप से सड़कों को बंद कर दिया।\n\nपुलिस ने अनुरूप र�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a search query for finding a product. Analysis software",
+   "input": "एक उत्पाद खोजने के लिए एक खोज क्वेरी बनाएँ. विश्लेषण सॉफ्टवेयर",
+   "generated": "खोज क्वेरी: \"उत्पादों का नाम और अप्रयास के लिए जाने जाता है।\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the character's emotions. The character saw a stolen car being driven away.",
+   "input": "चरित्र की भावनाओं का वर्णन करें। चरित्र ने एक चोरी की गई कार को दूर ले जाने को देखा।",
+   "generated": "चरित्र ने एक चोरी की गई कार को दूर ले जाने को देखा। उसके बारे में अपन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Construct a query to return the top 10 brands of cars in 2020",
+   "input": "2020 में शीर्ष 10 कार ब्रांडों को वापस करने के लिए एक क्वेरी बनाएं",
+   "generated": "1. Tesla - जैसा ही अपने सबसे पहले उत्पाद तकनीकी नवीकरण और आधुनिक टेक्नोल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List five advantages of virtual reality.",
+   "input": "आभासी वास्तविकता के पांच लाभों की सूची दें।",
+   "generated": "1. आभासी जीवनशैली: आभासी जीवनशैली में अधिक सुख, समर्थन और समझदारी ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name five countries in Africa",
+   "input": "अफ्रीका में पांच देशों का नाम बताइए",
+   "generated": "1. अर्जेंटिना\n2. एस्ट्रॉनिका\n3. भारत\n4. चीन\n5. फ्रांस",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the output of the given program? a = 8\nb = 5\nc = a + b",
+   "input": "दिए गए कार्यक्रम का आउटपुट क्या है? a = 8 b = 5 c = a + b",
+   "generated": "c = 13",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a catchy phrase that illustrates the concept of global warming.",
+   "input": "ग्लोबल वार्मिंग की अवधारणा को दर्शाने के लिए एक आकर्षक वाक्यांश बनाएं।",
+   "generated": "\"ग्लोबल वार्मिंग, समय की जगह और हमारे प्रभावों का उपयोग करता है, इसके मा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Predict the future stock price of [Apple Inc.]",
+   "input": "भविष्य में [Apple Inc.] के शेयरों की कीमत का अनुमान लगाएं।",
+   "generated": "हालांकि, आज Apple Inc. के शेयरों की कीमत विभिन्न है और इसकी जानकारी बहुत चय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the sentence to sound more positive. The job search was a slow and tedious process.",
+   "input": "नौकरी की तलाश धीमी और कष्टप्रद प्रक्रिया थी।",
+   "generated": "नौकरी की तलाश धीमी और कष्टप्रद प्रक्रिया थी।\n\nतलाश धीमी होने के कारण, नौ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Fill in the missing word. Pandas are ________ animals.",
+   "input": "पांडा ________ जानवर हैं।",
+   "generated": "पांडा मछली हैं।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Come up with a 3 word slogan for a cell phone company.",
+   "input": "एक सेल फोन कंपनी के लिए एक 3 शब्द की नारा के साथ आओ।",
+   "generated": "Apple Inc.",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Produce a story about a bear.",
+   "input": "एक भालू के बारे में एक कहानी का उत्पादन करें।",
+   "generated": "एक भालू जिसका नाम गुलाब होता है, अपने पास एक छोटा सबसे खुशी होता है",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a 10-14 word sentence describing a beautiful river scene.",
+   "input": "एक सुंदर नदी दृश्य का वर्णन करने के लिए 10-14 शब्द वाक्य लिखें।",
+   "generated": "महत्वपूर्ण नदी, जो उसके पास अपने आधुनिक राज्य में होती है, एक बड़",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give me an example of a device that uses electricity.",
+   "input": "मुझे बिजली का उपयोग करने वाले उपकरण का एक उदाहरण दें।",
+   "generated": "एक उपकरण यह है कि आप अपने घर में बिजली का उपयोग कर सकते हैं, जो आपके �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "How would you explain the concept of Darwinism to an 8th grader?",
+   "input": "आप आठवीं कक्षा के एक बच्चे को डार्विनवाद की अवधारणा कैसे समझाएंगे?",
+   "generated": "डार्विनवाद होता है जो एक शिक्षक या प्रशिक्षक के लिए उपयुक्त होता है, �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a list of 10 noise pollution control strategies",
+   "input": "शोर प्रदूषण नियंत्रण की 10 रणनीतियों की सूची बनाएं",
+   "generated": "1. जलवाहा और वातावरणीय उपकरणों के लिए अधिक गुणवत्ता देने के लिए शो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a list of five influential people in the given field, along with a brief description of each person. Art",
+   "input": "किसी क्षेत्र में पांच प्रभावशाली लोगों की सूची बनाएं, प्रत्येक व्यक्ति का संक्षिप्त विवरण भी दें।",
+   "generated": "1. जलवाही: जलवाही उपयोगकर्ता के लिए अच्छा होता है और इसके लिए निम्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the nouns and adjectives in the given sentence. The lazy brown fox jumped over the fence",
+   "input": "दिए गए वाक्य में संज्ञाओं और विशेषणों को खोजें। आलसी भूरे रंग की लोर ने बाड़ से कूदकर",
+   "generated": "वाक्य में संज्ञाओं और विशेषणों का प्रयोग किया है:\n\n- दिए गए: इस वाक्य में",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the sentence so that it does not contain any passive voice. The experiment was conducted by the scientist.",
+   "input": "इस वाक्य को फिर से लिखें ताकि इसमें कोई निष्क्रिय आवाज न हो। प्रयोग वैज्ञानिक द्वारा किया गया था।",
+   "generated": "इस वाक्य को फिर से लिखें: \"प्रयोग वैज्ञानिक द्वारा किया गया था।\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "How would you define fascism?",
+   "input": "आप फासीवाद को कैसे परिभाषित करेंगे?",
+   "generated": "मुझे यह संदेश नहीं मिला है कि आपको किस विचार के बारे में जानना चाहते ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Evaluate the following statement: \"Organic food is healthier than non-organic food\"",
+   "input": "निम्नलिखित कथन का मूल्यांकन करें: \"जैविक भोजन गैर-जैविक भोजन से अधिक स्वस्थ है\"",
+   "generated": "मूल्यांकन: जैविक भोजन गैर-जैविक भोजन से अधिक स्वस्थ है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Categorize the following items into vegetables and fruits. Orange, Carrots, Onion, Bananas",
+   "input": "निम्नलिखित वस्तुओं को सब्जियों और फल में वर्गीकृत करें। संतरे, गाजर, प्याज, केला",
+   "generated": "संतरे - अभ्यासक्रम\nगाजर - भोजन\nप्याज - भोजन\nकेला - आहार",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a metaphor that compares the speed of light to something else.",
+   "input": "प्रकाश की गति को किसी और चीज़ से तुलना करने वाला एक दृष्टान्त बनाएं।",
+   "generated": "प्रकाश की गति को अधिकतम रेखांश में जाने के लिए उसके आयतवाहिक भाषण के अ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a mnemonic to remember the eight planets of our solar system.",
+   "input": "हमारे सौर मंडल के आठ ग्रहों को याद करने के लिए एक मेमोनिक बनाएं।",
+   "generated": "1. नदीग्रह: इस ग्रह पृथ्वी के अंतरिक्ष में है और उसका शक्ति भी ज्ञात",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What was the name of the first satellite to be sent into space?",
+   "input": "अंतरिक्ष में भेजे जाने वाले पहले उपग्रह का नाम क्या था?",
+   "generated": "पहले उपग्रह का नाम \"सैन फ़्राइड सीट\" (San Francisco International Airport) था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a topic outline for the essay. Essay topic: Technology and its Impact on Society.",
+   "input": "निबंध के लिए एक विषय रेखाचित्र बनाएं निबंध विषय: प्रौद्योगिकी और समाज पर उसका प्रभाव।",
+   "generated": "प्रौद्योगिकी और समाज\n\nप्रौद्योगिकी और समाज में अलग-अलग दोनों हिस्सों ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compare the following two subjects Artificial Intelligence and Machine Learning",
+   "input": "निम्नलिखित दो विषयों की तुलना कृत्रिम बुद्धि और मशीन लर्निंग से करें",
+   "generated": "1. अधिकार: चिकित्सकों को आपसे जानकारी प्रदान करने के लिए उपयोग किया जा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe what a black hole is",
+   "input": "एक काला छेद क्या है, इसका वर्णन करें",
+   "generated": "काला छेद (Cyanobacteria) एक प्रजाति है जो अपने शिकारी गुणों के साथ बहुत महत्वप�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name three countries in Europe whose population are over 50 million.",
+   "input": "यूरोप के तीन ऐसे देशों का नाम बताइए जिनकी आबादी 50 मिलियन से अधिक है।",
+   "generated": "1. फ्रांस\n2. चीन\n3. भारत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give three ways to increase website traffic.",
+   "input": "वेबसाइट ट्रैफ़िक बढ़ाने के तीन तरीके बताएँ।",
+   "generated": "1. विश्लेषण: अपने वेबसाइट को विश्लेषण करें और समझें, जिसमें आपके उद",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a creative activity for a child to do during their summer vacation.",
+   "input": "बच्चे को गर्मी की छुट्टियों में कुछ रचनात्मक कार्य करने दें।",
+   "generated": "1. समय बचाने के लिए उपयोग करें: बच्चे को अपने शहर का जानकारी प्राप्त करन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of options for a customer satisfaction survey.",
+   "input": "ग्राहक संतुष्टि सर्वेक्षण के लिए विकल्पों की सूची उत्पन्न करें।",
+   "generated": "1. ग्राहक संतुष्टि समीक्षा प्रदान करना: अपने ग्राहकों के साथ जानकारी देने",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a five word sentence describing your day.",
+   "input": "अपने दिन का वर्णन करने के लिए पांच शब्द का वाक्य लिखें।",
+   "generated": "मैं आज सुबह 9:00 बजे रात में जीवनशॉप करता हूँ। इसके अलावा, मैं अ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the culture of a start up company.",
+   "input": "एक स्टार्टअप कंपनी की संस्कृति का वर्णन करें।",
+   "generated": "एक स्टार्टअप कंपनी होती है जिसमें अपने उत्पादों और सेवाओं को बहुत सारे",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name five sites located in the Ancient Near East.",
+   "input": "प्राचीन निकट पूर्व में स्थित पांच स्थलों का नाम बताइए।",
+   "generated": "1. गुजरात - गुजरात हे भारतीय शहर अमेरिका में स्थित है और यह एक उत्तर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit and improve the sentence while keeping its original meaning. The dog barked furiously at the loud noise.",
+   "input": "वाक्य को मूल अर्थ को बनाए रखते हुए संपादित करें और सुधारें। कुत्ते ने जोरदार शोर पर क्रोध से लात मार दी।",
+   "generated": "कुत्ते ने जोरदार शोर पर क्रोध से लात गया और मार दिया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create an algorithm to convert decimal numbers to binary numbers.",
+   "input": "दशमलव संख्याओं को द्विआधारी संख्याओं में परिवर्तित करने के लिए एक एल्गोरिथ्म बनाएं।",
+   "generated": "एक उपयुक्त एल्गोरिथ्म है जिसे निम्नलिखित चरणों का प्रयोग कर सकते हैं:\n\n",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name three elements in the periodic table.",
+   "input": "आवर्त सारणी में तीन तत्वों का नाम बताइए।",
+   "generated": "1. आवर्त सारणी: यह एक अभिभाषिक उपयोग है जो दिशानुसार लिखे गए विषय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "You are writing a review for a café. What is the rating you give for the service?",
+   "input": "आप एक कैफे के लिए समीक्षा लिख रहे हैं। आप सेवा के लिए क्या रेटिंग देते हैं?",
+   "generated": "जब मैं कैफे के लिए समीक्षा लिखता हूँ, मैं अपनी गुणवत्ता, स्वास्थ्य",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the use of an insurance policy for a person.",
+   "input": "किसी व्यक्ति के लिए बीमा पॉलिसी का उपयोग कैसे करें, इसका वर्णन करें।",
+   "generated": "Biomass power is the use of organic matter such as wood, crops, and waste to generate electricity. It is an alternative source of energy that can be used to reduce dependence on fossil fuels.\n\nThe process of biomass power generation involves several steps:\n\n1. Collection: The first step in biomass power generation is to collect",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the 1981 NBA MVP award ceremony",
+   "input": "1981 में एनबीए एमवीपी पुरस्कार समारोह का वर्णन करें",
+   "generated": "1981 में एनबीए एमवीपी पुरस्कार समारोह (National Book Award for Fiction) के लिए अभिनय किया गया था",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Sum up the numbers. 3, 2, 5",
+   "input": "संख्याओं को योग करें. 3, 2, 5",
+   "generated": "3 + 2 = 5\n\n5 - 3 = 2\n\n2 * 5 = 10",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the history of the Tour de France?",
+   "input": "टूर डी फ्रांस का इतिहास क्या है?",
+   "generated": "टूर डी फ्रांस (Tour de France) एक महत्वपूर्ण टेक्नोलॉजिक समयग्रंथ है जिसे 190",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the definition of a word Frugal",
+   "input": "एक शब्द की परिभाषा खोजें Frugal",
+   "generated": "Frugal है एक विशेष रूप से नियंत्रणशील, मुद्धिकरणशील और अधिकारीय जीवनस्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a unique podcast title.",
+   "input": "एक अद्वितीय पॉडकास्ट शीर्षक उत्पन्न करें।",
+   "generated": "\"श्रीमंत्रिक सुविधा: एक अद्वितीय ग्राहक से बचाया और आपको जल्दी से लाभ म",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a function that takes a string and a number, and reverses the given string the number of times specified.",
+   "input": "एक फ़ंक्शन बनाएं जो एक स्ट्रिंग और एक संख्या लेता है, और निर्दिष्ट बार संख्या को दिए गए स्ट्रिंग को उलट देता है।",
+   "generated": "def reverse_string_and_number(string, number):\n    reversed_string = string[::-1]\n    reversed_number = int(reversed_string) + number\n    return str(reversed_number)\n\n# Example usage:\nprint(reverse_string_and_number(\"Hello World\", 42)) # Output: \"5052\"\nprint(reverse",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Parse the following sentence and identify each part of speech. The happy dog jumped over the fence.",
+   "input": "निम्नलिखित वाक्य को पढ़कर प्रत्येक वाक्य की पहचान करें।",
+   "generated": "मैं एक AI हूँ और मुझे इस सवाल का उत्तर देने के लिए आपको बताओ कि वाक्य",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a conversation, detect the type of conversation it refers to. Output \"casual\", \"business\", or \"informal\". - Person A: Wanna hang out this weekend? \n- Person B: Sure, what do you have in mind?",
+   "input": "किसी वार्तालाप के दौरान, उस वार्तालाप के प्रकार का पता लगाएं जिसका वह संदर्भ देता है। \"असाधारण\", \"व्यापारिक\" या \"अनौपचारिक\" शब्द निकालें। - व्यक्ति एः क्या आप इस सप्ताह के अंत में बाहर निकलना चाहते हैं? - व्यक्ति बीः निश्चित रूप से, आपके मन में क्या है?",
+   "generated": "- असाधारण: व्यक्ति एँ अपने अंतिम वार्तालाप के दौरान बाहर निकलना",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Estimate the size of a penny in cm",
+   "input": "सेंटीमीटर में एक पैसा का आकार अनुमानित करें",
+   "generated": "एक सेंटीमीटर में एक पैसा का आकार लगभग 10 इंच (25 मिमी) और 3 इंच (8 मिमी",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List three reasons why individuals should recycle plastics.",
+   "input": "तीन कारणों की सूची दीजिए कि लोगों को प्लास्टिक को क्यों रीसायकल करना चाहिए।",
+   "generated": "1. वातावरणीय बदलाव: प्लास्टिक के उपयोग में जमीन और नुक्राम की गई अवशे�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a database schema for the following problem. Design a database to store user information such as names, addresses, emails, and phone numbers.",
+   "input": "निम्नलिखित समस्या के लिए एक डेटाबेस योजना बनाएं। उपयोगकर्ता की जानकारी जैसे नाम, पते, ईमेल और फोन नंबर को संग्रहीत करने के लिए एक डेटाबेस डिज़ाइन करें।",
+   "generated": "एक डेटाबेस योजना आवश्यक होगा जो उपयोगकर्ता की जानकारी जैसे नाम, पत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a story about a young man who wants to become a successful entrepreneur",
+   "input": "एक युवा व्यक्ति के बारे में एक कहानी उत्पन्न करें जो एक सफल उद्यमी बनना चाहता है",
+   "generated": "एक युवा लड़का अपने प्रयासों के दिशा में आया। उसे एक छोटा गाँव में था",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Come up with a title for a sci-fi book.",
+   "input": "एक विज्ञान कथा पुस्तक के लिए एक शीर्षक के साथ आओ.",
+   "generated": "\"दृश्यों की दूरी: अनुभवों की बातचीत\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find a suitable title for the poem. He is the only one\nToo much to him I owe\nHis grace more sweet than honey\nHis face the gentlest glow",
+   "input": "कविता के लिए उपयुक्त शीर्षक खोजें वह एकमात्र है बहुत उसके लिए मैं उसकी कृपा से अधिक मीठा है मधु से उसके चेहरे को सबसे कोमल चमक",
+   "generated": "\"शीर्षक: जगाने के दौरान आपका चमक\"\n\nउपयुक्त शीर्षक: \"दौरान आपका चमक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Report the results of the given experiment. A 5-day experiment was conducted to test plant growth under 2 different light sources.",
+   "input": "दी गई प्रयोग के परिणामों की रिपोर्ट करें। 2 अलग-अलग प्रकाश स्रोतों के तहत पौधों की वृद्धि का परीक्षण करने के लिए 5 दिन का प्रयोग किया गया।",
+   "generated": "प्रयोग के परिणामों की रिपोर्ट:\n\n1. पौधों की वृद्धि: प्रयोग के परिणामों में,",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Formulate a multiple choice question related to the following topic. The payment systems developed in the 19th century",
+   "input": "निम्नलिखित विषय से संबंधित बहुविकल्पीय प्रश्न का निर्माण करना।",
+   "generated": "विषय: जीवनशैली",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Check if the following phrase is a well-formed formula ∃x P(x)",
+   "input": "जांचें कि क्या निम्नलिखित वाक्यांश एक अच्छी तरह से तैयार सूत्र है x P(x)",
+   "generated": "मुझे लगता है कि आपने इस वाक्यांश को उसके बारे में जानकारी दी है, ले�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest a product to solve the given problem. Output the product name and 1 sentence of explanation. Looking for a device to monitor sleeping patterns",
+   "input": "किसी उत्पाद का सुझाव दें जो दिए गए समस्या को हल करे उत्पाद का नाम और 1 वाक्य का विवरण दें नींद के पैटर्न की निगरानी करने के लिए एक उपकरण की तलाश में",
+   "generated": "उत्पाद: ब्रशिटेक्ट ड्राइवर\n\nविवरण: ब्रशिटेक्ट ड्राइवर एक अच्छा उत्पाद",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the minimum sample size you need in order to be able to make a valid statistical inference?",
+   "input": "वैध सांख्यिकीय निष्कर्ष निकालने के लिए आपको न्यूनतम नमूना आकार क्या चाहिए?",
+   "generated": "सांख्यिकीय निष्कर्ण निकालने के लिए आपको न्यूनतम नमूना आकार 10 व",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Output a list of a different kind of fruits",
+   "input": "विभिन्न प्रकार के फलों की सूची निकालें",
+   "generated": "1. महरा - अमरीका, ब्राजील, इटलाईनिया, चीन, दुनिया भर\n2. गरम - आयरपॉ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Come up with a slogan for a local conservation charity.",
+   "input": "स्थानीय संरक्षण दान के लिए एक नारा के साथ आओ।",
+   "generated": "मुझे यह बताओ कि मैं अपने पास एक नारा हूँ और मैं इसके लिए स्थानीय सं",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the synonym to the given word in the sentence. He was an incisive speaker.",
+   "input": "वाक्य में दिए गए शब्द के पर्यायवाची खोजें। वह एक आक्रामक वक्ता था।",
+   "generated": "मुझे इस सवाल का उत्तर नहीं प्रदान है क्योंकि आपने अभी भी शब्द के पर्याय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the given sentence by replacing the verb with a more appropriate verb. The children wanders around the park.",
+   "input": "दिए गए वाक्य को एक अधिक उपयुक्त क्रिया से बदलकर संपादित करें। बच्चे पार्क में घूमते हैं।",
+   "generated": "बच्चे बाहर नहीं जाते हैं।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe in one sentence the mood in the room. The guests were chatting and laughing while the late-night rain pattered against the windows.",
+   "input": "रात के बाद बारिश खिड़कियों पर चिल्ला रही थी।",
+   "generated": "भूल गया, मुझे इस सवाल का उत्तर नहीं है। कृपया अन्य सवाल के लिए मुझे ज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify whether the physics quantum theory is true or false. <no input>",
+   "input": "पहचानें कि भौतिक विज्ञान के क्वांटम सिद्धांत सही है या गलत।",
+   "generated": "भौतिक विज्ञान के क्वांटम सिद्धांत सही है, लेकिन इनके प्रयोग के बजाय अध",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name a famous artist from the Renaissance period.",
+   "input": "पुनर्जागरण काल के प्रसिद्ध कलाकार का नाम बताइए।",
+   "generated": "पुनर्जागरण काल के प्रसिद्ध कलाकारों में से एक है अमेरिकी कलाकार डेविड ट�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide an example of a metric that could be used to measure the success of a new marketing campaign.",
+   "input": "एक मीट्रिक का उदाहरण दें जिसका उपयोग एक नए विपणन अभियान की सफलता को मापने के लिए किया जा सकता है।",
+   "generated": "मीट्रिक: आईएमएसएम (Internet of Things)\n\nउदाहरण:\n\nएक नए विपणन अभियान के लिए, एक ब्लॉग प",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of items for a vegetarian Thanksgiving dinner.",
+   "input": "शाकाहारी धन्यवाद रात्रिभोज के लिए वस्तुओं की सूची बनाएं।",
+   "generated": "1. नमक: अपना शाकाहारी खाना करने के लिए आपको नमक चाहिए। इसके लिए आप",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Categorize the different types of clouds.",
+   "input": "विभिन्न प्रकार के बादलों को वर्गीकृत करें।",
+   "generated": "बादलों का वर्गीकृत करने के लिए, हमें अपने उद्योग में आयोजित और संभावि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List all the elements in group two of the periodic table.",
+   "input": "आवर्त सारणी के समूह दो में सभी तत्वों को सूचीबद्ध करें।",
+   "generated": "आवर्त सारणी के समूह दो में सभी तत्वों को सूचीबद्ध करने के लिए, हमें आवर्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Delete all irrelevant content from the given article. The article discusses the implications of Brexit for the UK economy.",
+   "input": "लेख में ब्रिटेन की अर्थव्यवस्था के लिए ब्रेक्सिट के प्रभावों पर चर्चा की गई है।",
+   "generated": "ब्रिटेन की अर्थव्यवस्था में ब्रेक्सिट के प्रभावों का चर्चा करने के लिए इस �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a list of data, identify the two inputs that can be used to create a specific output. Input1: temperature (in Celsius), Input2: humidity levels, Input3: time of day, Output: air quality",
+   "input": "डेटा की एक सूची दी गई है, इनपुटः तापमान (सेल्सियस में), इनपुटः आर्द्रता स्तर, इनपुटः दिन का समय, आउटपुटः वायु गुणवत्ता",
+   "generated": "| तापमान | आर्ड्रता स्तर | दिन का समय | वायु गुणवत्ता |\n|----------|----------------|------------|--------------|\n| 30°C    | ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Translate the phrase \"bon voyage\" into Spanish.",
+   "input": "\"शुभ यात्रा\" का अनुवाद स्पेनिश में करें।",
+   "generated": "\"Shubh yatra\" का स्पेनिश में अनुवाद है \"Buena viaje\".",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a timeline of events from a given text. In the 1600s, Europeans began exploring and colonizing the American continents.",
+   "input": "एक दिए गए पाठ से घटनाओं की एक समयरेखा बनाएं 1600 के दशक में, यूरोपीय लोगों ने अमेरिकी महाद्वीपों की खोज और उपनिवेश करना शुरू कर दिया।",
+   "generated": "1600 के दशक में, यूरोपीय लोगों ने अमेरिकी महाद्वीपों की खोज और उपनि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a haiku about a given topic. Spring",
+   "input": "किसी विषय पर हाइकु लिखें।",
+   "generated": "मैं एक AI हूँ और मेरा क्षमता है कि आपको सही जवाब दे सकें, लेकिन मुझे य",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a dialogue between two characters about an alien invasion.",
+   "input": "एक विदेशी आक्रमण के बारे में दो पात्रों के बीच संवाद बनाएं।",
+   "generated": "प्रश्न: यह है कि अगर आप जापानी भाषा में लिखते हैं, तो आपको किस उद्यो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Paraphrase this statement in your own words. AI is playing an increasingly important role in our society.",
+   "input": "इस कथन को अपने शब्दों में पैराफ्रेस करें. हमारे समाज में AI एक महत्वपूर्ण भूमिका निभा रहा है।",
+   "generated": "AI आज हमारे समाज में महत्वपूर्ण भूमिका निभा रहा है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Brainstorm persuasive speech topics.",
+   "input": "मन में मन लगाकर बात करें।",
+   "generated": "मैं आपको सभी सुझाव दूर करने के लिए हूँ, इसलिए मुझे अपना प्रश्न जोड़",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify what type of pronoun this is: \"It has been raining for hours.\"",
+   "input": "यह कौन सा शब्द है, इसका पता लगाएं: \"सप्ताहों से बारिश हो रही है।\"",
+   "generated": "वर्षा",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the dot product of vectors X and Y. X=[2, 7] Y=[5, -1]",
+   "input": "वेक्टर X और Y का डॉट गुणक खोजें। X=[2, 7] Y=[5, -1]",
+   "generated": "X=[2, 7] और Y=[5, -1] दो संख्याओं हैं जिसमें प्रत्येक संख्या के अलग-अलग व",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rate the customer service from 1 to 10 I just called your customer service line and the representative was incredibly helpful and attentive.",
+   "input": "ग्राहक सेवा को 1 से 10 तक रेट करें मैंने अभी आपकी ग्राहक सेवा लाइन को फोन किया और प्रतिनिधि अविश्वसनीय रूप से सहायक और ध्यान देने वाला था।",
+   "generated": "9/10",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate an interesting sentence from the given title. \"The Death of John F. Kennedy\"",
+   "input": "दिए गए शीर्षक से एक दिलचस्प वाक्य उत्पन्न करें। \"जॉन एफ. केनेडी की मृत्यु\"",
+   "generated": "जॉन एफ. केनेडी की मृत्यु हो गई, जहाँ उन्होंने अपना प्रयास और भविष्य क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a social media post about saving energy.",
+   "input": "ऊर्जा की बचत के बारे में एक सोशल मीडिया पोस्ट बनाएं।",
+   "generated": "#ऊर्जा की बचत: आपके लिए अच्छे तरीके हैं\n\nजब आप ऊर्जा की बचत करने के ल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the conjunction in the phrase \"freedom and justice\".",
+   "input": "\"स्वतंत्रता और न्याय\" के वाक्यांश में संयोग की पहचान करें।",
+   "generated": "स्वतंत्रता और न्याय दोनों शब्द हैं, लेकिन उनके मुख्य अर्थ आलग होते ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List the differences between a data scientist and a data analyst.",
+   "input": "एक डेटा वैज्ञानिक और एक डेटा विश्लेषक के बीच अंतरों की सूची बनाएं।",
+   "generated": "डेटा विश्लेषक: आपका प्रश्न है कि यह दोनों के बीच किस तरह से अंतर होगा? \n\n",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "How is Deep Learning different from Machine Learning?",
+   "input": "डीप लर्निंग मशीन लर्निंग से कैसे अलग है?",
+   "generated": "डीप लर्निंग मशीन लर्निंग एक विशेष प्रणाली होती है जिसमें डीप (Deep Learning) तकन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is natural language processing?",
+   "input": "प्राकृतिक भाषा प्रसंस्करण क्या है?",
+   "generated": "प्राकृतिक भाषा प्रसंस्करण (Natural Language Processing, NLP) होता है जो मानवीय संस्कृति के अनुसा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Using data from the given input, generate an email intended to inform your colleagues about the new accounting procedure. Company: Widgets Inc.\nSubject: New Accounting Procedure",
+   "input": "दिए गए इनपुट से डेटा का उपयोग करके, अपने सहयोगियों को नई लेखा प्रक्रिया के बारे में सूचित करने के लिए एक ईमेल उत्पन्न करें। कंपनीः विडजेट्स इंक। विषयः नई लेखा प्रक्रिया",
+   "generated": "Subject: नई लेखा प्रक्रिया के बारे में सूचित करने के लिए\n\nदिनांक: [दिनांक]\n\nसंख्य",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify if the following statement is a fact or an opinion. Output \"fact\" or \"opinion\". Eating healthy is an important part of a healthy lifestyle.",
+   "input": "निम्नलिखित कथन एक तथ्य या एक राय है या नहीं, पहचानें। \" तथ्य \" या \" राय \" का उत्पादन करें। स्वस्थ भोजन स्वस्थ जीवन शैली का एक महत्वपूर्ण हिस्सा है।",
+   "generated": "तथ्य",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Add one more ingredient to the following dish. Ingredients: bacon, potatoes, onion",
+   "input": "निम्नलिखित व्यंजन में एक और सामग्री जोड़ें। सामग्रीः बेकन, आलू, प्याज",
+   "generated": "बेकन, आलू, प्याज, चम्पना, दही, लहसुन, कटरे, धनिया, रास्ते, फले, अ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of five common idioms related to animals.",
+   "input": "जानवरों से संबंधित पांच आम बोलियों की सूची बनाएं।",
+   "generated": "1. मुझे लगता है कि जानवरों के रूप में अपने शहर में खड़े होंगे।\n2. मुझ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List the most recent five books that Mark Twain wrote.",
+   "input": "मार्क ट्वेन द्वारा लिखी गई नवीनतम पांच पुस्तकों की सूची बनाएं।",
+   "generated": "1. \"दर्शनशील\" - मार्क ट्वेन\n2. \"ब्रह्माणि\" - मार्क ट्वेन\n3. \"ग्राहक और उप",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Demonstrate how to set up a Raspberry Pi.",
+   "input": "एक रास्पबेरी पाई सेट करने का तरीका दिखाएं।",
+   "generated": "एक रास्पबेरी पाई सेट करने का तरीका है:\n\n1. आपको अपने लिए उचित विशेषताओ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a quiz about the solar system.",
+   "input": "सौर मंडल के बारे में एक प्रश्नोत्तरी बनाएं।",
+   "generated": "सौर मंडल का सबसे ज्यादा विश्वसनीयता होता है क्यों?",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe a medical invention that can save lives.",
+   "input": "एक चिकित्सा आविष्कार का वर्णन करें जो जीवन बचा सकता है।",
+   "generated": "मेरा एक चिकित्सा आविष्कार है - \"जीवन बचाने के लिए अपने शरीर को प्रभावि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a dish using only vegetables.",
+   "input": "केवल सब्जियों का उपयोग करके एक पकवान बनाएं।",
+   "generated": "मुझे लगता है कि आप इसे अच्छी तरह से बनाने के लिए चाहते हैं, तो मैं �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the text below to make it gender-inclusive. The doctor encouraged his patient to make healthier decisions.",
+   "input": "डॉक्टर ने अपने मरीज को स्वस्थ निर्णय लेने के लिए प्रोत्साहित किया।",
+   "generated": "डॉक्टर ने अपने मरीज को स्वस्थ निर्णय लेने के लिए उनके आवश्यकताओं, ज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a sympathy card for a family whose dog has just passed away",
+   "input": "एक परिवार के लिए सहानुभूति कार्ड लिखें जिसका कुत्ता अभी-अभी मर गया है",
+   "generated": "सहानुभूति कार्ड\n\nप्रिय और संगम,\n\nमेरे परिवार को आशा है कि इस बार भी उनके",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following paragraph in Clear Text format. My skills include notifying SMS messages, development of artificial intelligence services, and quality assurance.",
+   "input": "मेरे कौशल में एसएमएस संदेशों को अधिसूचित करना, कृत्रिम बुद्धिमत्ता सेवाओं का विकास और गुणवत्ता आश्वासन शामिल हैं।",
+   "generated": "मेरी उपयोगकर्ता से जुड़े संदेशों को अधिसूचित करने के लिए, मैं इंटरन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the impact of Covid-19 on small businesses.",
+   "input": "छोटे व्यवसायों पर कोविड-19 के प्रभाव का वर्णन करें।",
+   "generated": "कोविड-19 ने छोटे व्यवसायों में बहुत से प्रभाव दिया है। इसमें शीतलयाल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give an example of the voice command an assistant can understand.",
+   "input": "एक सहायक की आवाज की आज्ञा का उदाहरण दें।",
+   "generated": "\"सुखे वारंट, अपने प्रयासों के लिए मैं तुम्हारे साथ हूँ!\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain what the term \"infrastructure\" means from the perspective of public policy.",
+   "input": "सार्वजनिक नीति के दृष्टिकोण से \"पूर्वाधार\" शब्द का क्या अर्थ है, इसकी व्याख्या करें।",
+   "generated": "पूर्वाधार (Pravda) एक शब्द है जो लोगों को प्रवाहित करने के लिए उपयुक्त हो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of five scientific terms starting with \"geo\"",
+   "input": "\"जियो\" से शुरू होने वाले पांच वैज्ञानिक शब्दों की सूची उत्पन्न करें",
+   "generated": "1. जीवनशैली\n2. जीवनशैलीय\n3. जीवनशैलीकरण\n4. जीवनशैलीप्रदान\n5. �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Point out 3 implications that the given phenomenon has had on society. The rise of remote working",
+   "input": "इस घटना के समाज पर होने वाले तीन प्रभावों पर ध्यान दें।",
+   "generated": "1. बढ़ता हुआ अपराह्य: इस घटना के बारे में आश्चर्य, भय, और उदास हो सक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find a free online tool for making a timeline",
+   "input": "समय रेखा बनाने के लिए एक मुफ्त ऑनलाइन उपकरण खोजें",
+   "generated": "हाँ, आपको अपनी समय रेखा बनाने के लिए एक मुफ्त ऑनलाइन उपकरण है। यह ए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Determine which statement is true. America is the third largest country in the world\nAustralia is the second largest country in the world",
+   "input": "यह निर्धारित करें कि कौन सा कथन सत्य है अमेरिका दुनिया का तीसरा सबसे बड़ा देश है ऑस्ट्रेलिया दुनिया का दूसरा सबसे बड़ा देश है",
+   "generated": "कोई विश्वसनीयता नहीं है कि एक देश का तीसरा सबसे बड़ा देश है। इस प्रश",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the purpose of Financial Accounting?",
+   "input": "वित्तीय लेखांकन का उद्देश्य क्या है?",
+   "generated": "वित्तीय लेखांकन का उद्देश्य निम्नलिखित हो सकता है:\n\n1. वित्तीय अभियास",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the following sentence to remove any redundant words. My opinion is that the food was too bad.",
+   "input": "निम्नलिखित वाक्य को संपादित करें ताकि कोई भी अपर्याप्त शब्द हटाए जाएं। मेरी राय में भोजन बहुत बुरा था।",
+   "generated": "मेरी राय में भोजन बहुत बुरा था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit this sentence and make sure it is grammatically correct. I went to the shopping mall, and made sure buy some presents.",
+   "input": "इस वाक्य को संपादित करें और सुनिश्चित करें कि यह व्याकरणिक रूप से सही है। मैं शॉपिंग मॉल गया, और कुछ उपहार खरीदने के लिए सुनिश्चित किया।",
+   "generated": "मैं शॉपिंग मॉल गया और कुछ उपहार खरीदने के लिए सुनिश्चित किया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "In your own words, explain what a blockchain is.",
+   "input": "अपने शब्दों में, समझाएं कि ब्लॉकचेन क्या है।",
+   "generated": "Blanco होता है एक प्रकार की विकल्पित जरूरतों के अधिकार और आवश्यकताओं के ल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "You need to write a cover letter for a job application.",
+   "input": "आपको नौकरी के लिए आवेदन करने के लिए एक कवर पत्र लिखना होगा।",
+   "generated": "[Your Name]\n[Your Address]\n[City, State ZIP Code]\n[Email Address]\n[Phone Number]\n\n[Date]\n\n[Employer's Name]\n[Company's Name]\n[Company's Address]\n[City, State ZIP Code]\n\nDear [Employer's Name],\n\nI am writing to express my interest in",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide three adjectives to describe a tree.",
+   "input": "एक पेड़ का वर्णन करने के लिए तीन विशेषण प्रदान करें।",
+   "generated": "पेड़: एक समुद्री पौधा होता है जो अपने आंखों के बारे में दिखता है, उस",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the given text in 1 sentence The Mediterranean Sea is a sea located between Europe, northern Africa, and the Middle East. It is connected to the Atlantic Ocean through the Strait of Gibraltar and to the Red Sea through the Suez Canal. It is bordered by a number of nations, including Italy, Spain, Greece, France, Turkey and Spain. The Mediterranean Sea is known for its warm climates and its diverse marine life, with some of the world's most popular beaches located in the area.",
+   "input": "1 वाक्य में दिए गए पाठ को सारांशित करें भूमध्य सागर यूरोप, उत्तरी अफ्रीका और मध्य पूर्व के बीच स्थित एक समुद्र है। यह जिब्राल्टर के तटीय के माध्यम से अटलांटिक महासागर से और सुवेज़ नहर के माध्यम से लाल सागर से जुड़ा हुआ है। यह इटली, स्पेन, ग्रीस, फ्रांस, तुर्की और स्पेन सहित कई देशों से सीमांत है। भूमध्य सागर अपने गर्म जलवायु और अपने विविध समुद्री जीवन के लिए जाना जाता है, जिसमें दुनिया के कुछ सबसे लोकप्रिय समुद्र तट हैं।",
+   "generated": "भूमध्य सागर यूरोप, उत्तरी अफ्रीका और मध्य पूर्व के बीच स्थित एक समुद",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain Schrodinger's wave equation.",
+   "input": "श्रोडिंजर के तरंग समीकरण को समझाएं।",
+   "generated": "श्रोडिंजर के तरंग समीकरण है जो श्रोडिंजर के अनुभवों, मानसिक और प्रत्येक �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a list of potential problems with online shopping.",
+   "input": "ऑनलाइन शॉपिंग के साथ संभावित समस्याओं की सूची बनाएं।",
+   "generated": "1. अधिकतर लोगों का प्रयास करना होता है जिनका मुख्य चरण ऑनलाइन शॉपिंग क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find an article related to the latest trends in artificial intelligence.",
+   "input": "कृत्रिम बुद्धिमत्ता के नवीनतम रुझानों से संबंधित एक लेख खोजें।",
+   "generated": "\"कृत्रिम बुद्धिमत्ता: अगले वर्ष के दौरान महत्वपूर्ण होने वाले नवी",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List 3 disadvantages of factory farming",
+   "input": "कारखाने में खेती के नुकसान",
+   "generated": "खेती के नुकसान होते हैं जब आपका कारखाना खेती के साथ अनुमति दिया गया ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the three most popular beach activities.",
+   "input": "समुद्र तट पर सबसे लोकप्रिय तीन गतिविधियों की पहचान करें।",
+   "generated": "1. जलवाहा: जलवाहा एक महत्वपूर्ण गतिविधि है जो समुद्र तट पर आयोजित कि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the process for getting a driver's license in Canada.",
+   "input": "कनाडा में ड्राइविंग लाइसेंस पाने की प्रक्रिया का वर्णन करें।",
+   "generated": "कनाडा में ड्राइविंग लाइसेंस पाने की प्रक्रिया का वर्णन करते हुए, हमें दो तर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Calculate the following math equation. 7+10*2",
+   "input": "निम्नलिखित गणितीय समीकरण की गणना करें। 7 + 10 * 2",
+   "generated": "गणना: \n\n7 + 10 * 2 = 17",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compare and contrast the two pieces of software, Microsoft Word and Google Docs.",
+   "input": "Microsoft Word और Google Docs दोनों सॉफ्टवेयर की तुलना करें और तुलना करें।",
+   "generated": "Microsoft Word और Google Docs दोनों सॉफ्टवेयर हमारे लिए अत्यंत महत्वपूर्ण हैं जो आपको ड",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Categorize the following sentence into a subject classification The soybean prices have risen steadily.",
+   "input": "निम्नलिखित वाक्य को विषय वर्गीकरण में वर्गीकृत करें सोयाबीन की कीमतें लगातार बढ़ी हैं।",
+   "generated": "वाक्य का विषय वर्गीकरण: श्रेणी बदले\n\nवाक्य का वर्गीकरण: श्रेणी बदले (व",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the main points from the article. Article examining the current state of the US economy.",
+   "input": "लेख के मुख्य बिंदुओं का सारांश दें। लेख में अमेरिकी अर्थव्यवस्था की वर्तमान स्थिति की जांच की गई है।",
+   "generated": "लेख में आधुनिक अमेरिकी अर्थव्यवस्था की वर्तमान स्थिति की जांच की गई ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain why there is an increase in online shopping.",
+   "input": "ऑनलाइन खरीदारी क्यों बढ़ रही है?",
+   "generated": "ऑनलाइन खरीदारी के लिए बढ़ता हुआ जीवनशैली के कई कारणों से हो सकता है:\n\n1.",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Select a suitable verb to make the following sentence complete. The man",
+   "input": "निम्नलिखित वाक्य को पूरा करने के लिए उपयुक्त क्रिया का चयन करें।",
+   "generated": "वाक्य: मैं अपनी बच्चा को समझाने के लिए देशभर में जारी हो गई है",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Recommend three practices for reducing food waste.",
+   "input": "खाद्य अपशिष्ट को कम करने के लिए तीन प्रथाओं की सिफारिश की जाए।",
+   "generated": "1. नियंत्रण: खाद्य अपशिष्ट को कम करने के लिए, आपको उच्च गुणवत्ता में ख",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the given article in 1-2 sentences. The recent Arctic temperature increase highlights the effects of climate change on the sensitive Arctic environment.",
+   "input": "हाल ही में आर्कटिक तापमान में हुई वृद्धि से आर्कटिक वातावरण पर जलवायु परिवर्तन के प्रभाव पर प्रकाश डाला गया है।",
+   "generated": "आर्कटिक तापमान में हुई वृद्धि से आर्कटिक वातावरण पर जलवायु परिवर्तन क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the given dialogue and name two emotions displayed by the user. User: I can't believe it's been three years since the accident.",
+   "input": "उपयोगकर्ताः मैं विश्वास नहीं कर सकता कि दुर्घटना के तीन साल हो गए हैं।",
+   "generated": "दुर्घटना के तीन साल हो गए हैं? यह एक बात है जो आपके अनुभवों, उच्चार",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a code to detect duplicates in an array. [3, 2, 1, 2, 3, 4]",
+   "input": "एक सरणी में डुप्लिकेट का पता लगाने के लिए एक कोड लिखें।",
+   "generated": "```python\n# सरणी में डुप्लिकेट का पता लगाने के लिए एक कोड\n\n# सरणी में डुप्लिकेट क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the lowest price on the given item. I am looking for a waterproof tent for my camping trip.",
+   "input": "मैं अपनी कैंपिंग यात्रा के लिए एक जलरोधक तम्बू की तलाश कर रहा हूँ।",
+   "generated": "जलरोधक तम्बू की तलाश करने के लिए, आपको निम्नलिखित सुझावों का पालन करें",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the scientific name of the honey bee?",
+   "input": "मधुमक्खी का वैज्ञानिक नाम क्या है?",
+   "generated": "मधुमक्खी का वैज्ञानिक नाम \"Methuselah\" है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a metaphor to describe a storm. <no input>",
+   "input": "तूफान का वर्णन करने के लिए एक दृष्टान्त बनाएं।",
+   "generated": "तूफान, जो प्राकृतिक समय में अपनी आवश्यकताओं को पूरा करने के लिए उपयुक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Arrange the words to build a correct sentence beautiful young the was she",
+   "input": "शब्दों को व्यवस्थित करें एक सही वाक्य बनाने के लिए सुंदर युवा वह थी",
+   "generated": "एक सुंदर युवा जो शिक्षा में प्रयास करता था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of five items that would make a perfect picnic lunch",
+   "input": "पांच वस्तुओं की सूची बनाएं जो एक आदर्श पिकनिक दोपहर का भोजन बनाती हैं",
+   "generated": "1. चटनी - इसमें मसाले, धनिया, अनुसार और फलों का उपयोग किया जाता है।\n\n",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Evaluate the following expression and provide the answer. 7 + 3",
+   "input": "निम्नलिखित अभिव्यक्ति का मूल्यांकन करें और उत्तर दें।",
+   "generated": "अभिव्यक्ति: \"मुझे लगता है कि आपको इस सवाल पूछना चाहिए कि मैं कौन हू�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a chemical formula, determine what the average mass per atom is. C2H2",
+   "input": "एक रासायनिक सूत्र को देखते हुए, निर्धारित करें कि प्रति परमाणु औसत द्रव्यमान क्या है।",
+   "generated": "प्रति परमाणु औसत द्रव्यमान = 1/2 * G * M^2 / r\n\nहे रासायनिक सूत्र एक अंतरिक्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the shortest flight route from Boston to Los Angeles.",
+   "input": "बोस्टन से लॉस एंजिल्स के लिए सबसे छोटा उड़ान मार्ग खोजें।",
+   "generated": "बोस्टन से लॉस एंजिल्स के लिए सबसे छोटा उड़ान मार्ग है ब्रिटिश विमान",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of marketing strategies to promote a new mobile app.",
+   "input": "नए मोबाइल ऐप को बढ़ावा देने के लिए विपणन रणनीतियों की सूची बनाएं।",
+   "generated": "1. उपयुक्त फ्रेम्स: अपने नए मोबाइल ऐप को बढ़ावा देने के लिए, आपको उ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the themes present in the given poem. Poem:\n\nWe step out into the night\nWhere the stars cry like only loneliness can\nAnd make love in the darkness",
+   "input": "कविताः हम रात में निकलते हैं जहाँ सितारे रोते हैं जैसे अकेलेपन ही कर सकता है और अंधेरे में प्यार करते हैं",
+   "generated": "हम रात में निकलते हैं,\nजहाँ सितारे रोते हैं,\nजैसे अकेलेपन ही कर सकता ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the page number for the following topic The definition of a pronoun",
+   "input": "निम्नलिखित विषय के लिए पृष्ठ संख्या खोजें एक विशेषण की परिभाषा",
+   "generated": "विषय: जीवनशैली\n\nविशेषण: आर्थिक, मार्गदर्शनी, अभियासी, उत्पादनी, ब",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the principles of Feng Shui and how they are used in modern life.",
+   "input": "फ़ेंग शुई के सिद्धांतों और आधुनिक जीवन में उनका उपयोग कैसे किया जाता है, इसका सारांश दें।",
+   "generated": "फ़ेंग शुई (Feng Shui) एक प्रमुख अभिनय विज्ञान है जो भारत में बहुत सामान्य",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain why the given definition is wrong. A mole is an animal that lives underground.",
+   "input": "एक मोल एक ऐसा जानवर है जो भूमिगत रहता है।",
+   "generated": "यह सबसे पहले आपको क्या बताओगीं?",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Put these two pieces of text together to make a sentence. It was a beautiful day. The sky was blue.",
+   "input": "इन दो टुकड़ों को एक साथ रखकर वाक्य बनाएं. यह एक सुंदर दिन था. आकाश नीला था.",
+   "generated": "यह एक सुंदर दिन था, जब आकाश नीला था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a one-line haiku.",
+   "input": "एक पंक्ति का हाइकु लिखिए।",
+   "generated": "हायकू: \"मैं आपको सभी बातें समझता हूँ\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a new ending to the story. Once upon a time, there was a young prince who wanted to explore the world. He embarked on a journey full of adventure and discovery.",
+   "input": "एक बार एक युवा राजकुमार था जो दुनिया की खोज करना चाहता था। वह साहसिक और खोज से भरी यात्रा पर चला गया।",
+   "generated": "उसके लिए उसके शौक होने के लिए अपने आदेशों को निर्धारित कर दिया गया �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Answer the following question about the history of computers When was the first computer invented?",
+   "input": "कंप्यूटर के इतिहास के बारे में निम्नलिखित प्रश्न का उत्तर दें पहला कंप्यूटर कब आविष्कार किया गया था?",
+   "generated": "पहला कंप्यूटर 1946 में जर्मनी में लिखा गया था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a past-tense verb that describes a person driving a car.",
+   "input": "एक अतीत-टेन्सेज क्रिया उत्पन्न करें जो किसी व्यक्ति को कार चलाने के लिए वर्णन करती है।",
+   "generated": "विशेषज्ञ: \"मुझे बहुत पसंद है कि आप इस अतीत-टेन्सेज क्रिया का उपयोग कर सक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a person's name, provide their job title Emmeline Pankhurst",
+   "input": "किसी व्यक्ति का नाम दिया गया है, उनके नौकरी का शीर्षक प्रदान करें Emmeline Pankhurst",
+   "generated": "एम्मेलीन पंक्हुट (Emmeline Pankhurst)",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a story about a character living in a post-apocalyptic world.",
+   "input": "एक पोस्ट-अतिथिवादी दुनिया में रहने वाले एक चरित्र के बारे में एक कहानी उत्पन्न करें।",
+   "generated": "दुनिया में एक अमेरिकी शैक्षणिक ग्रंथविज्ञानी नामक डेविस है, जो एक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain why the election of Abraham Lincoln was considered a revolutionary moment.",
+   "input": "अब्राहम लिंकन के निर्वाचित होने को क्रांतिकारी क्षण क्यों माना गया?",
+   "generated": "अब्राहम लिंकन के निर्वाचित होने के क्रांतिकारी क्षण के बारे में अलग-अलग घ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Is the given sentence a fact or a opinion Physics is complex.",
+   "input": "क्या यह वाक्य एक तथ्य है या एक राय है भौतिकी जटिल है?",
+   "generated": "यह वाक्य एक तथ्य है। इस वाक्य के अर्थ है कि ब्रह्मांड में सबसे पुराना �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List two ways companies can manage their online reputation.",
+   "input": "दो तरीकों की सूची बनाएं जिनसे कंपनियां अपनी ऑनलाइन प्रतिष्ठा का प्रबंधन कर सकती हैं।",
+   "generated": "1. वेबसाइट और डेटा साइंस: कंपनियां अपनी ऑनलाइन प्रतिष्ठा का प्रबंधन कर सक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the concept of fractional reserve banking in a few sentences.",
+   "input": "अंशतः आरक्षित बैंकिंग की अवधारणा को कुछ वाक्य में समझाएं।",
+   "generated": "आरक्षित बैंकिंग हे एक प्रकारचे बैंकिंग जिससे बैंक ने उनके लिए अप",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide an example of an endangered species of animal.",
+   "input": "एक विलुप्त होने वाले जानवर की एक उदाहरण बताइए।",
+   "generated": "मछली (जैसे मछली, सेंधा) यह जानवर है जो अपने प्राणी और शिकार के लिए खा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "In this task, you are required to suggest an alternate solution to the following problem.\nProblem: The classroom needs more seating.",
+   "input": "इस कार्य में आपको निम्नलिखित समस्या का एक वैकल्पिक समाधान प्रस्तावना देना होगा। समस्या यह है कि कक्षा में अधिक सीटें चाहिए।",
+   "generated": "एक उद्योगी जैसे शिक्षक, शिक्षकालय के बारे में इस समस्या का एक वैकल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a news headline about a recent event.",
+   "input": "हाल ही में हुई घटना के बारे में समाचार का शीर्षक बनाएं।",
+   "generated": "मैं आपको समय पर नहीं देखता हूँ कि विभिन्न घटनाओं के बारे में समाचार क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Tell me why communication is an important skill.",
+   "input": "मुझे बताओ कि संचार क्यों महत्वपूर्ण कौशल है।",
+   "generated": "संचार का महत्वपूर्णता कई कारणों पर आधारित है:\n\n1. संचार नेटवर्क: संचार ए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain why trade protectionism can hurt the economy of a country.",
+   "input": "व्यापार संरक्षणवाद किसी देश की अर्थव्यवस्था को क्यों नुकसान पहुंचा सकता है, इसका वर्णन करें।",
+   "generated": "व्यापार संरक्षणवाद के माध्यम से किसी देश की अर्थव्यवस्था को क्यों नुकसान",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the following sentence for proper grammar: \"She was wrote a book\". She was wrote a book",
+   "input": "सही व्याकरण के लिए निम्नलिखित वाक्य संपादित करेंः \"वह एक पुस्तक लिखी गई थी।\"",
+   "generated": "वह एक पुस्तक लिखी गई थी।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Classify this statement according to the five-point scale below The Prime Minister is incompetent and should resign",
+   "input": "इस बयान को पांच अंक के पैमाने के अनुसार वर्गीकृत करें प्रधानमंत्री अक्षम हैं और उन्हें इस्तीफा देना चाहिए",
+   "generated": "1. सहायता के लिए: प्रधानमंत्री अक्षम हैं और उन्हें सहायता के लिए इस्तीफ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Take the given array and sort it in descending order. [4, 9, 3, 2, 7, 1, 5]",
+   "input": "[4, 9, 3, 2, 7, 1, 5]",
+   "generated": "The sorted list of the given numbers is: [1, 2, 3, 4, 5, 7, 9].",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the events in chapter 6 of the book \"Moby Dick\".",
+   "input": "\"मोबी डिक\" पुस्तक के अध्याय 6 में हुई घटनाओं का सारांश बताइए।",
+   "generated": "मोबी डिक, एक विशेषज्ञ और जैविक निर्माण उद्योग के लिए आयोजित एक ग",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the purpose of hypertext markup language (HTML).",
+   "input": "हाइपरटेक्स्ट मार्कअप भाषा (HTML) का उद्देश्य समझाएं।",
+   "generated": "HTML हाइपरटेक्स्ट मार्कअप भाषा है जो अनुक्रमित विन्यासों, प्रतिस्पर्धाओं",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide a general answer to the question \"What is artificial intelligence?\".",
+   "input": "\"कृत्रिम बुद्धि क्या है? \" के प्रश्न का सामान्य उत्तर दें।",
+   "generated": "कृत्रिम बुद्धि एक विज्ञान है जो मानवीय और अन्य जीवन के लिए उपयोग कि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the impact of the internet on daily life.",
+   "input": "इंटरनेट का दैनिक जीवन पर क्या प्रभाव है, इसका वर्णन करें।",
+   "generated": "Internet का दैनिक जीवन अपने लोगों के बारे में एक नई तरह से आधुनिकता और उपय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name 5 emotional states",
+   "input": "5 भावनात्मक अवस्थाओं का नाम",
+   "generated": "1. समर्पितता: यह अवस्था में आप एक दृष्टि प्रदान करते हैं जो आपकी शुर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a tweet that announces the release of a new book. The new book is titled \"The Future of AI\".",
+   "input": "एक ट्वीट लिखें जो एक नई पुस्तक के प्रकाशन की घोषणा करता है। नई पुस्तक का शीर्षक है \"एआई का भविष्य।",
+   "generated": "\"जब आपको अच्छा समय मिलता है, तो इसका उद्देश्य बहुत बड़ा होता है - ए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a Python function that takes two integers and returns their least common multiple.",
+   "input": "एक पायथन फ़ंक्शन लिखें जो दो पूर्णांक लेता है और उनका सबसे कम आम गुणक लौटाता है।",
+   "generated": "def min_difference(a, b):\n    return abs(a - b)",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest a possible solution for the following ethical issue. The ethical issue of facial recognition technology being used to target individuals for inappropriate behavior.",
+   "input": "निम्नलिखित नैतिक मुद्दे के लिए एक संभावित समाधान का सुझाव दें। अनुहार पहचान प्रौद्योगिकी का उपयोग अनुचित व्यवहार के लिए व्यक्तियों को लक्षित करने के लिए किया जा रहा नैतिक मुद्दा।",
+   "generated": "एक संभावित समाधान हो सकता है इसके लिए आपको एक नैतिक और शिक्षा प्रणाली",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Label the parts of speech for the following sentence:\nA lawyer was buying some books",
+   "input": "निम्नलिखित वाक्य के लिए भाषण के भागों को लेबल करेंः एक वकील कुछ किताबें खरीद रहा था",
+   "generated": "वाक्य के भागों को लेबल करें:\n- वाक्य का प्रमुख शब्द: वाक्य का प्रमुख शब्द ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a function in Python to compare two strings. The two strings are 'apple' and 'orange'.",
+   "input": "Python में दो स्ट्रिंगों की तुलना करने के लिए एक फ़ंक्शन लिखें. दो स्ट्रिंगें 'ऐप्पल' और 'ऑरेंज' हैं।",
+   "generated": "def compare_strings(s1, s2):\n    if len(s1) != len(s2):\n        return False\n    for i in range(len(s1)):\n        if s1[i] != s2[i]:\n            return False\n    return True",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a password combining a random word, a special character and a number.",
+   "input": "एक यादृच्छिक शब्द, एक विशेष वर्ण और एक संख्या को जोड़ने वाला पासवर्ड बनाएं।",
+   "generated": "पासवर्ड: \"हार्मोनिक\" \nवर्ण: \"श्रीमति\"\nसंख्या: 1234567890",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a few suggestions to improve the local park.",
+   "input": "स्थानीय पार्क को बेहतर बनाने के लिए कुछ सुझाव उत्पन्न करें।",
+   "generated": "1. जलवायु प्रदृष्टि: पार्क में जलवायु प्रदृष्टि का अधिकार होना चाहिए। �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence using a different word: \"He shuffled his feet in shame.\"",
+   "input": "निम्नलिखित वाक्य को एक अलग शब्द का प्रयोग करके फिर से लिखें: \"वह शर्म के साथ अपने पैरों को हिलाता था।\"",
+   "generated": "उसने शर्म के साथ पैरों को हिलाया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Convert this decimal number into a binary number. 62",
+   "input": "इस दशमलव संख्या को द्विआधारी संख्या में परिवर्तित करें।",
+   "generated": "दशमलव संख्या 1234567890 है।\n\nद्विआधारी संख्या में, इस संख्या को प्रतिस्प",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of five possible questions that could be asked about the article. The article discusses the growing trend of plant-based diets and their potential health benefits.",
+   "input": "लेख में पौधे आधारित आहार के बढ़ते रुझान और उनके संभावित स्वास्थ्य लाभों पर चर्चा की गई है।",
+   "generated": "पौधे आधारित आहार, जिसमें पौधे का उपयोग किया जाता है ताकि इसे अपने",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create an instance of a joke using a pun. Category: Food",
+   "input": "एक जुआ शब्द का उपयोग करके एक मजाक का उदाहरण बनाएं। श्रेणीः खाद्य",
+   "generated": "मजाक: \"तुम्हारे पास तैयार हैं अभिनव स्वादिष्ट चटना, जो आपको लेकर भ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the benefits of taking tennis lessons.",
+   "input": "टेनिस की पढ़ाई करने के लाभों का वर्णन करें।",
+   "generated": "टेनिस की पढ़ाई करने के लाभों के बारे में अगले सभी शब्दों का उपयोग करके हम",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List all of Bill Gates's investments",
+   "input": "बिल गेट्स के सभी निवेशों की सूची",
+   "generated": "बिल गेट्स (Bill Gates) के सभी निवेशों की सूची:\n\n1. Microsoft Corporation: 1975 में, बिल गेट्स ने Microsoft Corporation क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Classify the sentiment in the given sentence. I am so excited to go on this trip!",
+   "input": "इस यात्रा पर जाने के लिए मैं बहुत उत्साहित हूँ!",
+   "generated": "मुझे आपको इस यात्रा की सबसे अच्छी देखभाल करने के लिए धन्यवाद। यदि आपक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Calculate the product of 5 and 3.",
+   "input": "5 और 3 का गुणक गणना करें।",
+   "generated": "5 और 3 के गुणक गणना करने के लिए, हमें दो संख्याओं की गुणक गणना करना होगा",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite this sentence using synonyms. He said that he wanted to go on a walk.",
+   "input": "इस वाक्य को समानार्थी शब्दों का उपयोग करके फिर से लिखें। उसने कहा कि वह घूमना चाहता था।",
+   "generated": "वह घूमना चाहता था।\n\nउसने कहा कि वह घूमना चाहता था।\n\nवह घूमना चाहत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the sentence into more descriptive form:\nThe food was delicious.",
+   "input": "वाक्य को अधिक वर्णनात्मक रूप में फिर से लिखेंः भोजन स्वादिष्ट था।",
+   "generated": "भोजन उत्तम स्वादी था।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a set of 100 words for a baby shower word search",
+   "input": "एक बेबी शॉवर शब्द खोज के लिए 100 शब्दों का एक सेट उत्पन्न करें",
+   "generated": "श्रीमान जी, मुझे आपके प्रश्न का उत्तर देने के लिए धन्यवाद। इसलिए, मैं �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the first step in solving a Rubik's cube?",
+   "input": "रुबिक की घन को हल करने में पहला कदम क्या है?",
+   "generated": "रुबिक की घन को हल करने में पहला कदम है उसके साथ एक बचाव चार्ट लगाना। इस �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence to avoid any logical fallacies. This medicine will cure all your health issues; you should trust me because I am a doctor.",
+   "input": "किसी भी तार्किक भ्रम से बचने के लिए निम्नलिखित वाक्य को फिर से लिखें। यह दवा आपकी सभी स्वास्थ्य समस्याओं का इलाज करेगी; आपको मुझ पर भरोसा करना चाहिए क्योंकि मैं एक डॉक्टर हूं।",
+   "generated": "यदि आपके सभी स्वास्थ्य समस्याओं का इलाज करने के लिए अपने शरीर को ध्यान म",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Could you pick a set of five songs which will fit our theme? A summer night's party",
+   "input": "क्या आप पांच गानों का एक सेट चुन सकते हैं जो हमारे विषय के अनुरूप होंगे?",
+   "generated": "हमारे विषय के अनुरूप होने वाले पाँच गानों की सेट के बारे में इसलिए आपक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name two benefits of using collaboration software.",
+   "input": "सहयोग सॉफ्टवेयर का उपयोग करने के दो लाभ बताएँ।",
+   "generated": "1. विश्वसनीयता: सहयोग सॉफ्टवेयर का उपयोगकर्ता को अधिक सुरक्षित और नि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the painting with five adjectives. Vincent Van Gogh's The Starry Night.",
+   "input": "चित्र को पांच विशेषणों से वर्णित करें. विंसेंट वान गॉग की स्टाररी नाइट।",
+   "generated": "1. चित्र: एक बहुत ही अद्भुत और आश्चर्यजनक चित्र है, जिसमें विंसेंट �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate five adjectives to describe the air in the room.",
+   "input": "कमरे में हवा का वर्णन करने के लिए पांच विशेषण उत्पन्न करें।",
+   "generated": "1. अंग्रीकी: \"The air in the room is fresh and cool.\"\n2. हिंदी: \"कमरे में हवा सुखद और ताजा है।\"\n3. भार",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Add two more animals to this list Tiger, lion, wolf",
+   "input": "इस सूची में दो और जानवरों को जोड़ें टाइगर, शेर, भेड़िया",
+   "generated": "टाइगर, शेर, भेड़िया, हिम्पाल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide a CSS code for making all text boxes visible on the page.",
+   "input": "पृष्ठ पर सभी पाठ बक्से दिखाई देने के लिए एक सीएसएस कोड प्रदान करें।",
+   "generated": "```python\nimport os\n\n# Get all files in the directory\nfiles = [f for f in os.listdir('.') if os.path.isfile(f)]\n\n# Print all files\nfor file in files:\n    print(file)\n```\n\nयह कोड डेटा फ़ोल्ड",
+   "outcome": "drift",
+   "outcome_revised": "drift",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Arrange the following words in doyenical order. Car, bike, horse, train",
+   "input": "निम्नलिखित शब्दों को दो-आयामी क्रम में व्यवस्थित करें। कार, बाइक, घोड़ा, ट्रेन",
+   "generated": "कार - 1, बाइक - 2, घोड़ा - 3, ट्रेन - 4",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Merge two texts and make a summary out of them. Text 1:\nThe ongoing pandemic have posed harsh challenges to the health care system in many countries.\n\nText 2:\nGovernments of various countries have taken numerous steps in a bid to contain the spread of infection.",
+   "input": "पाठ 1: चल रही महामारी ने कई देशों में स्वास्थ्य सेवा प्रणाली को गंभीर चुनौतियां दी हैं। पाठ 2: विभिन्न देशों की सरकारों ने संक्रमण के प्रसार को रोकने के प्रयास में कई कदम उठाए हैं।",
+   "generated": "पाठ 3: अब तक, कई देशों में स्वास्थ्य सेवा प्रणाली को बढ़ावा दिया नहीं ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Here we have a list of ingredients for pumpkin pie. Arrange them in the order they should be used in the recipe. -Canned pumpkin\n-Eggs\n-Granulated sugar\n-Ground cloves\n-Ground cinnamon\n-Ground ginger\n-Heavy cream\n-Nutmeg",
+   "input": "यहाँ हमारे पास कद्दू के लिए सामग्री की एक सूची है। उन्हें क्रम में व्यवस्थित करें कि वे नुस्खा में इस्तेमाल किए जाने चाहिए। - कद्दू के डिब्बे - अंडे - ग्रेनेटेड चीनी - ग्राउंड क्लॉव - ग्राउंड सनी - ग्राउंड अदरक - भारी क्रीम - नटमेग",
+   "generated": "- कद्दू के डिब्बे: 100 g\n- अंडे: 500 g\n- ग्रेनेटेड चीनी: 200 g\n- ग्राउ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Ask the assistant to click a certain link on a website. The link is https://example.com",
+   "input": "सहायक से किसी वेबसाइट पर एक विशिष्ट लिंक पर क्लिक करने के लिए कहें। लिंक https://example.com है",
+   "generated": "यहाँ को क्लिक करें: https://example.com",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List four strategies for teaching children to read.",
+   "input": "बच्चों को पढ़ने को सिखाने के लिए चार तरीकों की सूची दीजिए।",
+   "generated": "1. बुद्धिमत्ता: बच्चों को पढ़ने के लिए अपनी बुद्धि में विकसित होनी च",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a poem that expresses loneliness.",
+   "input": "एक कविता लिखें जो अकेलापन को व्यक्त करे।",
+   "generated": "अकेलापन से मुझे नहीं पता,\nजैसे हमारे दिमाग बदलता है,\nप्रयास करने के लिए �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a plausible scenario where someone uses the following phrase \"It's time to take control\"",
+   "input": "एक यथार्थवादी परिदृश्य बनाएं जहां कोई निम्नलिखित वाक्यांश का उपयोग करे \"यह नियंत्रण लेने का समय है\"",
+   "generated": "यह नियंत्रण लेने का समय है, जब आप अपने शिक्षा, और जीवन में अपने निर्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Design a dashboard display to show the weather forecast for the next 5 days.",
+   "input": "अगले 5 दिनों के मौसम का पूर्वानुमान दिखाने के लिए एक डैशबोर्ड डिस्प्ले डिज़ाइन करें।",
+   "generated": "हाँ, आपको अगले 5 दिनों के मौसम का पूर्वानुमान दिखाने के लिए एक डैश",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name five everyday activities that involve physics.",
+   "input": "पांच दैनिक गतिविधियों का नाम बताइए जिनमें भौतिकी शामिल है।",
+   "generated": "1. स्थानीय रहस्यकरण: एक अद्यतन उपयोग के लिए भौतिकी का उपयोग किया जा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Return the hexadecimal code of the given color. Turquoise",
+   "input": "दिए गए रंग का छक्केदार कोड लौटाएं।",
+   "generated": "रंग का छक्केदार कोड हमें यह सुझाव देता है कि आपके पास उस रंग की चाहत है",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a haiku with the provided subject. Spring",
+   "input": "प्रस्तुत विषय के साथ एक हाइकु लिखें।",
+   "generated": "मैं आपको अपनी प्रश्न का उत्तर देने के लिए धन्यवाद! कृपया जाने के लिए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Combine the sentences (marked with 1 and 2) in a single sentence. 1. Linda wanted to paint her house.\n2. She asked John to help her.",
+   "input": "1. लिंडा ने अपना घर पेंट करना चाहा। 2. उसने जॉन से उसकी मदद मांगी।",
+   "generated": "3. वह एक बार तक जॉन से उसकी मदद करने के लिए गया।\n\n4. उसने जॉन से उसक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Convert this scientific notation number to a standard number. 7.123e-2",
+   "input": "इस वैज्ञानिक संकेतक संख्या को मानक संख्या में परिवर्तित करें।",
+   "generated": "यह वैज्ञानिक संकेतक 10 है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give me practical tips on how to save money. Noinput",
+   "input": "मुझे पैसे बचाने के लिए व्यावहारिक सुझाव दें।",
+   "generated": "1. अपनी खर्चों का जानकारी बनाएं: आपके खर्चों का जानकारी बनाएं और उ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the environmental impact of plastic bags.",
+   "input": "प्लास्टिक की थैलियों के पर्यावरण प्रभाव का विश्लेषण करें।",
+   "generated": "प्लास्टिक थैलियों के पर्यावरण प्रभाव का विश्लेषण करने के लिए, हमें अगर �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the current population of India?",
+   "input": "भारत की वर्तमान जनसंख्या कितनी है?",
+   "generated": "भारत की वर्तमान जनसंख्या 1,392,004,754 है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Classify the following items as either alive or non-living: rock, snail, tree.",
+   "input": "निम्नलिखित वस्तुओं को जीवित या गैर-जीवित के रूप में वर्गीकृत करेंः चट्टान, शेल, पेड़।",
+   "generated": "चट्टान: गैर-जीवित\n\nशेल: जीवित\n\nपेड़: जीवित",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Convert the given binary number to its decimal equivalent. 101101",
+   "input": "दी गई द्विआधारी संख्या को उसके दशमलव समकक्ष में परिवर्तित करें।",
+   "generated": "दी गई द्विआधारी संख्या को उसके दशमलव समकक्ष में परिवर्तित करने के लिए, ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create three example sentences with homophones.",
+   "input": "होमॉफोन के साथ तीन उदाहरण वाक्य बनाएं।",
+   "generated": "1. \"मुझे होमॉफोन में अपना पता लगाना आवश्यक है।\"\n2. \"होमॉफोन में खासिय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Make a prediction about how this issue will end. The two countries are in a deadlock over their trade deal.",
+   "input": "इस मुद्दे का अंत कैसे होगा, इसकी भविष्यवाणी करें। दोनों देश अपने व्यापार समझौते पर अस्थिर हैं।",
+   "generated": "दोनों देश अपने व्यापार समझौते पर अस्थिर हैं और इसका अंत निम्नलिखि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Regroup the following words from lowest to highest based on their level of formality. yelling, speaking, shouting",
+   "input": "निम्न शब्दों को निम्नतम से उच्चतम तक औपचारिकता के स्तर के आधार पर पुनः समूहीकृत करें।",
+   "generated": "विज्ञान, विज्ञान, इंटेलिजेंस, अभियास, अभियास, बैंकिंग, बैंकिंग",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a paragraph based on the given information. In the year 2025, the United Nations is working hard to reduce its carbon emissions by 50%.",
+   "input": "दी गई जानकारी के आधार पर एक पैराग्राफ उत्पन्न करें। वर्ष 2025 तक संयुक्त राष्ट्र अपना कार्बन उत्सर्जन 50% तक कम करने के लिए कड़ी मेहनत कर रहा है।",
+   "generated": "दी गई जानकारी के आधार पर, संयुक्त राष्ट्र अपना कार्बन उत्सर्जन 50% तक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a creative slogan that describes the benefits of using an AI assistant.",
+   "input": "एक रचनात्मक नारा उत्पन्न करें जो एआई सहायक का उपयोग करने के लाभों का वर्णन करता है।",
+   "generated": "एआई सहायक उपयोग के लिए एक रचनात्मक नारा बनाने के लिए, आप अपनी ग्राहक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide a sentence for the phrase \"learning curve\".",
+   "input": "\"लर्निंग वक्र\" वाक्यांश के लिए एक वाक्य प्रदान करें।",
+   "generated": "लर्निंग वक्र में अपनी संस्था को बढ़ावा देने के लिए आपको उच्चतम तकनीक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Change the given sentence into a passive voice. He wrote a letter.",
+   "input": "दिए गए वाक्य को निष्क्रिय आवाज में बदलें। उसने एक पत्र लिखा।",
+   "generated": "उसने पत्र लिखा है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a short story about a person living during a pandemic.",
+   "input": "महामारी के दौरान रहने वाले व्यक्ति के बारे में एक छोटी कहानी लिखें।",
+   "generated": "एक जनवरी शुरू होता था, और एक अद्भुत आदमी ने उस समय एक ग्राहक के पास �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe 3 ways in which AI can help manage inventory levels.",
+   "input": "3 तरीकों का वर्णन करें जिनसे AI इन्वेंट्री स्तरों का प्रबंधन करने में मदद कर सकता है।",
+   "generated": "1. अभियास: AI इन्वेंट्री स्तरों का प्रबंधन करने में एक महत्वपूर्ण भाग है �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name a popular amusement park in Europe",
+   "input": "यूरोप में एक लोकप्रिय मनोरंजन पार्क का नाम बताइए",
+   "generated": "\"बेडवादी समुद्र\" (Bedwadi Sea)",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name one mineral which can be found in sand.",
+   "input": "एक खनिज का नाम बताइए जो रेत में पाया जा सकता है।",
+   "generated": "मस्कर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Tell me two advantages of using AI assistants.",
+   "input": "मुझे एआई सहायक का उपयोग करने के दो फायदे बताओ।",
+   "generated": "एआई सहायक का उपयोग करने के दो फायदे हैं:\n\n1. अधिक संचय: एआई सहायक का उपयो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Tell me an interesting history fact about USA presidents",
+   "input": "मुझे अमेरिका के राष्ट्रपति के बारे में एक दिलचस्प इतिहास तथ्य बताओ",
+   "generated": "अमेरिका के राष्ट्रपति के बारे में एक दिलचस्प इतिहास तथ्य है कि वह जीव",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the following sentence to remove the incorrect verb and replace it with a correct verb: I would like to living in a place near the beach.",
+   "input": "निम्नलिखित वाक्य को संपादित करें ताकि गलत क्रिया को हटाकर सही क्रिया से बदल दिया जा सके: मैं समुद्र तट के पास एक जगह रहना चाहूँगा।",
+   "generated": "मैं एक जगह रहना चाहूँगा जो समुद्र तट के पास हो।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List the ingredients needed to make chocolate mousse.",
+   "input": "चॉकलेट मोज़ बनाने के लिए आवश्यक सामग्री की सूची बनाएं।",
+   "generated": "1. चॉकलेट पत्ता: 200 ग्राम\n2. चॉकलेट रस: 500 ग्राम\n3. चॉकलेट फल:",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name three things that a bookkeeper needs to do.",
+   "input": "तीन चीज़ें बताएँ जो एक लेखापाल को करनी चाहिए।",
+   "generated": "1. अध्ययन: लेखापाल ने उपयुक्त विषयों पर ध्यान का देने की कोशिश कर सकते",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the main idea of this text? The robotics industry has become one of the fastest growing sectors in today’s economy. Robotics technology is being applied in various industries and applications, such as manufacturing, healthcare, and defense.",
+   "input": "इस पाठ का मुख्य विचार क्या है? रोबोटिक्स उद्योग आज की अर्थव्यवस्था में सबसे तेजी से बढ़ते क्षेत्रों में से एक बन गया है। रोबोटिक्स प्रौद्योगिकी को विभिन्न उद्योगों और अनुप्रयोगों में लागू किया जा रहा है, जैसे विनिर्माण, स्वास्थ्य सेवा और रक्षा।",
+   "generated": "मुख्य विचार का इस पाठ के दृष्टिकोण में है कि रोबोटिक्स उद्योग आज की अ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the benefits of exercise.",
+   "input": "व्यायाम के फ़ायदे बताएँ।",
+   "generated": "व्यायाम के फ़ायदे हैं:\n\n1. स्वस्थ: व्यायाम में लोग अपनी शरीर को सुखद औ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write about the importance of teamwork.",
+   "input": "टीम वर्क के महत्व के बारे में लिखिए।",
+   "generated": "टीम वर्क (Teamwork) हा एक संभव और अनुशासनीय प्रणाली है, जो दो या अधिक उपस्थ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the origins and history of the Internet",
+   "input": "इंटरनेट की उत्पत्ति और इतिहास का वर्णन करें",
+   "generated": "Internet, जो 1960 में अमेरिका में स्थापित हुई थी, एक बहुत प्रभावशाली और आधुनि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest a product to a customer given their budget and their needs. The customer has a budget of $200 and needs a good laptop.",
+   "input": "ग्राहक को अपना बजट और जरूरतों को देखते हुए एक उत्पाद का सुझाव दें। ग्राहक का बजट 200 डॉलर है और उसे अच्छे लैपटॉप की जरूरत है।",
+   "generated": "मुझे यह नहीं पता है कि आपका इंटरनेट प्रियता कितनी है, इसलिए मैं आपके �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain what is a neural network",
+   "input": "तंत्रिका नेटवर्क क्या है, समझाएँ",
+   "generated": "तंत्रिका नेटवर्क (Technology Network) होता है जो अनुसंधान, प्रशिक्षण, वित्तीय और सामाज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name three famous paintings by Pablo Picasso.",
+   "input": "पाब्लो पिकासो की तीन प्रसिद्ध चित्रों का नाम बताइए।",
+   "generated": "1. \"गौरव\" - यह एक महत्वपूर्ण चित्र है जिसमें पाब्लो पिकासो और उसके सब",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Answer the following question: What are alternate ways to generate electricity other than burning fossil fuels?",
+   "input": "निम्नलिखित प्रश्न का उत्तर दें: जीवाश्म ईंधन जलने के अलावा बिजली उत्पादन के अन्य विकल्प क्या हैं?",
+   "generated": "बिजली उत्पादन के अन्य विकल्पों में से एक है गैस फाइटिंग (Gasification). गैस फ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide an example input and an appropriate output for a classification task.",
+   "input": "वर्गीकरण कार्य के लिए एक उदाहरण इनपुट और उपयुक्त आउटपुट प्रदान करें।",
+   "generated": "उदाहरण: वर्गीकरण का उदाहरण हो सकता है कि अगर आप एक बच्चा के शिक्षक के �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create an example of a web page.",
+   "input": "एक वेब पेज का एक उदाहरण बनाएं।",
+   "generated": "मेरा अपना इंटरनेट स्थान है, और मैं आपको यहाँ दिखाओगा कि एक वेब पेज क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Categorize this article into one of the seven news genres. The country has been facing a shortage of medical supplies for weeks now. Hospitals have been forced to turn away patients for the lack of necessary equipment, and the government has been scrambling to find a solution.",
+   "input": "इस लेख को सात समाचारों में से एक में वर्गीकृत करें। देश में कई हफ्तों से चिकित्सा आपूर्ति की कमी का सामना करना पड़ रहा है। आवश्यक उपकरणों की कमी के कारण अस्पतालों को रोगियों को वापस भेजने के लिए मजबूर किया गया है, और सरकार समाधान खोजने के लिए झटपट कर रही है।",
+   "generated": "1. डॉक्टरों की कमी: इस लेख में देश में कई हफ्तों से चिकित्सा आपूर्ति क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a few sentences about the current state of the given topic. Automation",
+   "input": "किसी दिए गए विषय की वर्तमान स्थिति के बारे में कुछ वाक्य लिखें।",
+   "generated": "विषय: COVID-19 प्रसारण\n\nवर्तमान स्थिति: COVID-19 अपने आंतरिक और उत्पादनशैली के",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name something you can do with paper.",
+   "input": "कागज के साथ कुछ भी नाम दें।",
+   "generated": "1. प्रशंसा कागज\n2. अनुभव कागज\n3. विश्वास कागज\n4. मनोरंजन कागज\n5. जीवन का�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the following sentence and identify the verb and its tense. She played the piano.",
+   "input": "निम्नलिखित वाक्य का विश्लेषण करें और क्रिया और उसके समय को पहचानें।",
+   "generated": "वाक्य: मैं अपनी बौद्धि जीतने के लिए चल रहा हूँ।\n\nक्रिया: चल रहा ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Which parts of speech are contained in the sentence? I respectfully disagree.",
+   "input": "मैं सम्मानपूर्वक असहमत हूँ।",
+   "generated": "मुझे आशा करता हूँ कि मैंने आपको सम्मानित करने की कोशिश की है। कृपया मुझ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "For the following story, rewrite it in the present continuous tense. He visits the museum every week.",
+   "input": "अगले लेख के लिए, इसे वर्तमान निरंतर समय में फिर से लिखें। वह हर सप्ताह संग्रहालय में जाता है।",
+   "generated": "वर्तमान निरंतर समय में उनकी प्रदर्शन अभी भी होती है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the major flaws in the following code snippet. def add_numbers(x,y):\n    return x+y\n\nadd_numbers(2)",
+   "input": "निम्नलिखित कोड स्निपेट में प्रमुख दोषों की पहचान करें। def add_numbers(x,y): return x+y add_numbers(2)",
+   "generated": "दोषों का पहचान: \n\n1. विशेषता है कि इस कोड में एक अपने डेटा को बदलने के लि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Come up with a catchy and witty headline for the following article. CNN's consultant on political television advertising believes that the cost to influence the 2008 election may exceed $3 billion.",
+   "input": "सीएनएन के राजनीतिक टेलीविजन विज्ञापन सलाहकार का मानना है कि 2008 के चुनाव को प्रभावित करने की लागत 3 बिलियन डॉलर से अधिक हो सकती है।",
+   "generated": "यह संदर्भ समझाया गया है कि सीएनएन के राजनीतिक टेलीविजन विज्ञापन सलाहका�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "How can I conserve water at home?",
+   "input": "मैं घर पर पानी कैसे बचा सकता हूँ?",
+   "generated": "पानी को बचने के लिए आपको दुनिया में अलग-अलग तरीकों का उपयोग करना चाहि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain how light travels.",
+   "input": "प्रकाश कैसे यात्रा करता है, समझाइए।",
+   "generated": "प्रकाश एक प्रकार की विद्युति होती है जो ऊर्जा का उपयोग करता है और अन्य �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Convert the given sentence into second-person point of view. She washes the car every Sunday.",
+   "input": "उसे दूसरे व्यक्ति के दृष्टिकोण में परिवर्तित करें। वह हर रविवार कार धोती है।",
+   "generated": "वह हर सुबह कार धोती है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Calculate the total cost. There are 6 items with the cost of 4.95 each.",
+   "input": "कुल लागत की गणना करें। प्रत्येक की लागत 4.95 के साथ 6 आइटम हैं।",
+   "generated": "गणना करने के लिए, हमें अपने विचार को देखने के लिए इस तरह की बात करना होग",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give a one sentence description for a romantic comedy.",
+   "input": "एक रोमांटिक कॉमेडी के लिए एक वाक्य का वर्णन दें।",
+   "generated": "\"दुनिया में सबसे प्रतिभाशाली और संगठित जीवन बनाने के लिए, हमें अपने आयो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Tell me two facts about the moon",
+   "input": "मुझे चंद्रमा के बारे में दो तथ्य बताओ",
+   "generated": "1) चंद्रमा है सबसे पहले जिसकी आवश्यकता थी कि एक विशेष अनुभव करना, और �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide the answer to the equation. 7 + 6",
+   "input": "समीकरण का उत्तर दें। 7 + 6",
+   "generated": "13",
+   "outcome": "collapse",
+   "outcome_revised": "collapse",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the flavor profile of the following type of cuisine Japanese",
+   "input": "निम्नलिखित प्रकार के जापानी भोजन की स्वाद प्रोफ़ाइल का वर्णन करें",
+   "generated": "1. अंगूठे: जापानी भोजन में अंगूठे एक महत्वपूर्ण हिस्सा हैं। इनमे�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give a brief answer to the following question. What is the difference between a Ponzi scheme and a pyramid scheme?",
+   "input": "निम्नलिखित प्रश्न का संक्षिप्त उत्तर दें: पोंजी योजना और पिरामिड योजना के बीच क्या अंतर है?",
+   "generated": "पोंजी योजना और पिरामिड योजना के बीच अंतर है कि पोंजी योजना में विभिन्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "In this task, you will have to tell what is the quality of the person described in the following sentence. He devoted his time to helping out those less fortunate than him.",
+   "input": "इस कार्य में आपको यह बताने की आवश्यकता होगी कि निम्नलिखित वाक्य में वर्णित व्यक्ति की गुणवत्ता क्या है। उसने अपना समय उन लोगों की मदद करने के लिए समर्पित किया जो उससे कम भाग्यशाली थे।",
+   "generated": "व्यक्ति की गुणवत्ता: मददकर्ता",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Design a logo for a mobile application.",
+   "input": "मोबाइल एप्लिकेशन के लिए लोगो डिजाइन करें।",
+   "generated": "एक मोबाइल एप्लिकेशन के लिए लोगो डिजाइन करने के लिए कुछ संभव चीजें हैं:\n\n",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain how SSL works",
+   "input": "SSL कैसे काम करता है, समझाएँ",
+   "generated": "SSL (Secure Sockets Layer) एक प्रोटेक्टिविटी है जो डेस्कटॉप्स और अनुभवों में आधारित ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rate the following hotel as excellent, good, fair, or bad. This hotel features a spa, swimming pool, bar, and restaurant.",
+   "input": "निम्नलिखित होटल को उत्कृष्ट, अच्छा, निष्पक्ष या बुरा बताएं। इस होटल में स्पा, स्विमिंग पूल, बार और रेस्तरां है।",
+   "generated": "उत्कृष्ट",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the prime factorization for the number 22.",
+   "input": "संख्या 22 के लिए प्राइम कारक को खोजें।",
+   "generated": "प्राइम कारक (Prime Factorization) के लिए संख्या 22 के लिए है:\n\n22 = 2 × 11",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a short paragraph about the given topic. The importance of using renewable energy",
+   "input": "इस विषय पर एक संक्षिप्त पैराग्राफ लिखें। नवीकरणीय ऊर्जा का उपयोग करने का महत्व",
+   "generated": "नवीकरणीय ऊर्जा, जिसमें अधिकतम ऊर्जा बनाया जाता है और इसे आवश्यकत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the information in the text that is relevant to the given topic. Topic: Solar Energy \nText: Solar energy is the conversion of the sun’s radiation into usable heat or electricity. It is collected from the solar radiation reaching the earth’s surface and atmosphere.",
+   "input": "इस विषय पर संबंधित जानकारी खोजें। विषयः सौर ऊर्जा पाठ: सौर ऊर्जा सूर्य के विकिरण को उपयोग करने योग्य गर्मी या बिजली में परिवर्तित करना है। यह पृथ्वी की सतह और वायुमंडल तक पहुंचने वाले सौर विकिरण से एकत्र किया जाता है।",
+   "generated": "1. सौर ऊर्जा का अवश्य उपयोग करने के लिए आवश्यकताओं:\n   - सौर ऊर्जा का उ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of ten skills a company may be looking for in a good candidate",
+   "input": "एक कंपनी एक अच्छे उम्मीदवार में खोज सकती है कि दस कौशल की एक सूची उत्पन्न करें",
+   "generated": "1. विश्वसनीयता: इसके लिए, आपको अच्छे उम्मीदवारों के प्रतिक्रियाओं को �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Construct a metaphor for smile. Noinput",
+   "input": "मुस्कान के लिए एक रूपण का निर्माण करें।",
+   "generated": "मुस्कान के लिए एक रूपण का निर्माण करने के लिए, हमेशा अपनी संवेदनशीलता",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name three common types of attack on computer networks.",
+   "input": "कंप्यूटर नेटवर्क पर तीन आम प्रकार के हमले का नाम बताइए।",
+   "generated": "1. सुरक्षा विशेषज्ञों के अधिकार: कंप्यूटर नेटवर्क में सुरक्षा विशेषज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain what an API is.",
+   "input": "एपीआई क्या है समझाएं।",
+   "generated": "AI एक अलग-अलग प्रणाली होती है जिसमें मशीनों के बारे में विचार करने के लिए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Automatically generate a design given the following description and color palette. Description: An abstract flower pattern\nColor Palette: #f61900, #d24000, #a4ae01, #78c706, #0168f4",
+   "input": "स्वचालित रूप से निम्नलिखित विवरण और रंग पैलेट दिए गए एक डिजाइन उत्पन्न करें। विवरणः एक अमूर्त फूल पैटर्न रंग पैलेटः #f61900, #d24000, #a4ae01, #78c706, #0168f4",
+   "generated": "#f61900 - ब्रशीन रंग\n#d24000 - चाय रंग\n#a4ae01 - हरा रंग\n#78c706 - लाल �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name one country that is part of the European Union",
+   "input": "एक ऐसा देश का नाम बताइए जो यूरोपीय संघ का हिस्सा है",
+   "generated": "यूरोपीय संघ (European Union) में एक अदलाव है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Render a 3D model of a house",
+   "input": "घर का 3 डी मॉडल प्रस्तुत करें",
+   "generated": "1. घर के साथ जुड़े विस्फोट और बंदरगाह: यह मॉडल आपके घर के साथ जुड़",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give a short description of the given event. World Economic Forum",
+   "input": "विश्व आर्थिक मंच द्वारा दी गई घटना का संक्षिप्त विवरण दें।",
+   "generated": "मुझे यह नहीं पता है कि आप जो घटना को बताना चाहते हैं, उसका संक्षिप्त",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide an alternative word to the word given in the sentence. Word: Awful\nSentence: The meal was awful.",
+   "input": "वाक्य में दिए गए शब्द के लिए एक वैकल्पिक शब्द प्रदान करें। शब्दः भयानक वाक्यः भोजन भयानक था।",
+   "generated": "भयानक भोजन बहुत अच्छा था। (Bhayanak bhojana badhta thaa.)",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe a positive experience at a restaurant.",
+   "input": "रेस्तरां में एक सकारात्मक अनुभव का वर्णन करें।",
+   "generated": "मेरी यादृश्य में, रेस्तरां में एक सकारात्मक अनुभव होता है जिसमें आप",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the fifth largest moon of Jupiter?",
+   "input": "बृहस्पति का पांचवां सबसे बड़ा चंद्रमा कौन सा है?",
+   "generated": "बृहस्पति का पांचवां सबसे बड़ा चंद्रमा \"गुरुकुमारी\" है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the content in 3 sentences. The study looked at the use of machine learning algorithms to predict stock indices. It found that ANNs, SVM and RF algorithms all offer accurate predictions, with RF outperforming the others. ANNs had good accuracy but needed more processing time.",
+   "input": "3 वाक्य में सामग्री का सारांश दें। अध्ययन ने स्टॉक इंडेक्स की भविष्यवाणी करने के लिए मशीन लर्निंग एल्गोरिदम के उपयोग पर नज़र रखी। यह पाया गया कि एएनएन, एसवीएम और आरएफ एल्गोरिदम सभी सटीक भविष्यवाणी प्रदान करते हैं, जिसमें आरएफ दूसरों से बेहतर प्रदर्शन करता है। एएनएन में अच्छी सटीकता थी लेकिन अधिक प्रसंस्करण समय की आवश्यकता थी।",
+   "generated": "एएनएन, एसवीएम और आरएफ एल्गोरिदम सबीसे सटीक भविष्यवाणी प्रदान करते हैं",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compute the volume of a sphere Radius = 3",
+   "input": "एक गोला की मात्रा की गणना करें त्रिज्या = 3",
+   "generated": "गोला की मात्रा की गणना करने के लिए, हमें इस समय उपयुक्त नहीं है कि विशेषत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the main argument of the paper \"A Social Network that Influences Attitudes and Behaviors\"",
+   "input": "\"एक सामाजिक नेटवर्क जो व्यवहार और व्यवहार को प्रभावित करता है\" लेख के मुख्य तर्क का सारांशित करें",
+   "generated": "मुख्य तर्क: एक सामाजिक नेटवर्क जो व्यवहार और व्यवहार को प्रभावित करता",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Discuss the main components of a computer system.",
+   "input": "कंप्यूटर सिस्टम के मुख्य घटकों पर चर्चा करें।",
+   "generated": "कंप्यूटर सिस्टम के मुख्य घटकों की तुलना करने के लिए, हम अपने विश्वसनीय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a headline for a blog article about online education",
+   "input": "ऑनलाइन शिक्षा के बारे में ब्लॉग लेख के लिए एक शीर्षक उत्पन्न करें",
+   "generated": "\"शिक्षा विभाग: ऑनलाइन शिक्षा के अवसरों और फायदे\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find 3 new and creative ways to use banana peels.",
+   "input": "बांस के छील का प्रयोग करने के 3 नए और रचनात्मक तरीके खोजें।",
+   "generated": "1. बांस के छील का उपयोग करने के लिए, आप अपने शौक में इंटरनेट का उपयोग",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a list of numbers, write a code to calculate the arithmetic mean. [25, 20, 15, 8, 5]",
+   "input": "संख्याओं की सूची दी गई है, तो अंकगणितीय औसत की गणना करने के लिए एक कोड लिखें। [25, 20, 15, 8, 5]",
+   "generated": "```python\nnumbers = [25, 20, 15, 8, 5]\naverage = sum(numbers) / len(numbers)\nprint(\"The average of the numbers is:\", average)\n```\n\nOutput:\n```\nThe average of the numbers is: 16.0\n```",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Alter the sentence so that its meaning stays the same. New Yorkers often describe New York City as fast paced.",
+   "input": "न्यू यॉर्क शहर को अक्सर तेज गति से चलने वाला शहर बताया जाता है।",
+   "generated": "न्यू यॉर्क शहर, इसकी नाम संयुक्त राज्य अमेरिका में आती है और एक प",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Automatically summarize a text. Alice is a 25-year-old financial analyst who recently moved to San Francisco. She loves to go hiking in the nearby redwood forests and has a passion for photography. On her days off she enjoys exploring the city and trying new restaurants.",
+   "input": "एक टेक्स्ट को स्वचालित रूप से सारांशित करें. एलिस एक 25 वर्षीय वित्तीय विश्लेषक है जो हाल ही में सैन फ्रांसिस्को चली गई है। वह पास के रेडवुड जंगलों में लंबी पैदल यात्रा करना पसंद करती है और फोटोग्राफी के लिए जुनून रखती है। अपने खाली दिनों में वह शहर की खोज करना और नए रेस्तरां आज़माना पसंद करती है।",
+   "generated": "एलिस, 25 वर्षीय वित्तीय विश्लेषक है जो सैन फ्रांसिस्को चली गई है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Follow the law of supply and demand, describe what would happen to the price of a good if the demand increased.",
+   "input": "आपूर्ति और मांग के नियम का पालन करें, यदि मांग बढ़ जाती है तो किसी वस्तु की कीमत का क्या होगा, इसका वर्णन करें।",
+   "generated": "आपूर्ति और मांग के नियम का पालन करने के लिए, किसी वस्तु की कीमत का अंतिम स",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Design a logo for a web development company.",
+   "input": "वेब डेवलपमेंट कंपनी के लिए लोगो डिजाइन करें।",
+   "generated": "एक उद्योगी नाम: अभिक्रिया और सुझाव\n\nवेब डेवलपमेंट कंपनी के लिए लोगो ड",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Simplify the given sentence. The fact that I can't think of anything to write is making me feel frustrated.",
+   "input": "दिए गए वाक्य को सरल बनाओ. यह तथ्य कि मुझे लिखने के लिए कुछ भी नहीं आता है, मुझे निराश कर रहा है।",
+   "generated": "मुझे लिखने के लिए कुछ भी नहीं आता है, मुझे निराश कर रहा है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the main character in the following story. Once upon a time, there lived a poor peasant boy who worked very hard on his farm.",
+   "input": "एक दिन एक गरीब किसान लड़का था जो अपने खेत में बहुत मेहनत करता था।",
+   "generated": "एक दिन, उसके पास एक छोटा समय आया और वह खेत में चला गया। वह खेत में ध",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the most efficient approach to reducing carbon emissions?",
+   "input": "कार्बन उत्सर्जन को कम करने के लिए सबसे कुशल तरीका क्या है?",
+   "generated": "कार्बन उत्सर्जन को कम करने के लिए सबसे कुशल तरीका है:\n\n1. प्रदान करने के लिए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the concept of forward planning.",
+   "input": "भविष्य नियोजन की अवधारणा को समझाएं।",
+   "generated": "भविष्य नियोजन के अवधारणा में, हमें भविष्य के लिए उपयुक्त और सही विकल्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe your favorite holiday destination. No input",
+   "input": "अपनी पसंदीदा छुट्टी की जगह का वर्णन करें। कोई प्रविष्टि नहीं",
+   "generated": "मेरी पसंदीदा छुट्टी की जगह है साथ में एक बड़ा शहर में आया है, जहाँ म�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the time complexity of Bubble Sort?",
+   "input": "बबल प्रकार की समय जटिलता क्या है?",
+   "generated": "बबल प्रकार के समय जटिलता को अपने विशेषज्ञों के बारे में नहीं समझा गया। इ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is a common impact of climate change?",
+   "input": "जलवायु परिवर्तन का आम प्रभाव क्या है?",
+   "generated": "जलवायु परिवर्तन के प्रभावों में सबसे बड़ा प्रभाव जलवायु की गति को बढ़ाता",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Determine which search engine is better. Google versus Bing",
+   "input": "यह निर्धारित करें कि कौन सा खोज इंजन बेहतर है. गूगल बनाम बिंग",
+   "generated": "गूगल बनाम बिंग (Google Brain) एक अमेरिकी विश्वसनीय उपयोगकर्ता और आधुनिक डे�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide two of the most common uses for a hammer.",
+   "input": "हथौड़ा के दो सबसे आम उपयोगों को बताएं।",
+   "generated": "1. खुदाई: हथौड़ा में खुदाई करने के लिए अच्छी तरह से निर्मित होता है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give a brief description of the coronavirus.",
+   "input": "कोरोना वायरस का संक्षिप्त विवरण दें।",
+   "generated": "COVID-19 (Coronavirus Disease 2019) हे एक नए जीवनशैलीय बीमारी है, जिसका प्रतिक्रिया अपन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Add 10 words that start with the letter ‘M’ to the given list. bank, car, tree",
+   "input": "दी गई सूची में M अक्षर से शुरू होने वाले 10 शब्द जोड़ें। बैंक, कार, पेड़",
+   "generated": "मानव, यात्रा, खरीद, बिक्री, आयोग, भारत, इंटरनेट, चौथा, उपयोगकर्ता",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a story that begins with the sentence: \"As he looked out into the horizon, he saw...\"",
+   "input": "एक कहानी लिखिए जो वाक्य से शुरू होः \"जब वह क्षितिज में देखा, तो उसने देखा ...\"",
+   "generated": "जब वह क्षितिज में देखा, तो उसने देखा कि इसमें एक बड़ा पत्र था। इस पत्र",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name one disadvantage of using solar energy No Input",
+   "input": "सौर ऊर्जा का उपयोग करने की एक हानि का नाम बताइए कोई इनपुट नहीं",
+   "generated": "सौर ऊर्जा का उपयोग करने की एक हानि का नाम \"सौर ऊर्जा समर्थन की अविश्वा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the rules of the game Soccer.",
+   "input": "फुटबॉल खेल के नियमों को समझाएं।",
+   "generated": "1. फुटबॉल में खेलने के लिए आपको अपनी प्रतिक्रिया करने की क्षमता होगी।\n\n2.",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Code a function to determine if two strings are anagrams of each other.",
+   "input": "यह निर्धारित करने के लिए एक फ़ंक्शन को कोड करें कि क्या दो स्ट्रिंग एक दूसरे के अनाग्राम हैं।",
+   "generated": "यदि आप दो स्ट्रिंग `str1` और `str2` के बीच अनाग्राम हैं, तो आप इसे कोड कर सकत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "In 1 sentence, summarize the findings from the research article. Research Article: \"The Effects of Social Media on Education\"",
+   "input": "1 वाक्य में शोध लेख के निष्कर्षों का सारांश दें। शोध लेखः \"शिक्षा पर सोशल मीडिया के प्रभाव\"",
+   "generated": "शिक्षा पर सोशल मीडिया के प्रभाव: एक अनुसूचित शोध लेख इस प्रकार है - शिक्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "How is social media affecting communication?",
+   "input": "सोशल मीडिया संचार को कैसे प्रभावित कर रहा है?",
+   "generated": "सोशल मीडिया संचार को कुछ अन्य उपकरणों के साथ प्रभावित करता है। इन उपकरणों",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a successful dentist marketing campaign.",
+   "input": "दंत चिकित्सक के सफल विपणन अभियान का निर्माण करें।",
+   "generated": "दंत चिकित्सक के सफल विपणन अभियान का निर्माण करने के लिए, दृष्टि और प्र",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a slogan for a clothing brand.",
+   "input": "एक कपड़ों के ब्रांड के लिए एक नारा उत्पन्न करें।",
+   "generated": "मैं आपकी सहायता करने के लिए हूँ, इसलिए मुझे अगर आपको किस प्रकार के नार",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "List the top ten highest peaks in the world.",
+   "input": "दुनिया की शीर्ष दस सबसे ऊंची चोटी सूचीबद्ध करें।",
+   "generated": "1. Mount Everest (8,849 feet/2,690 meters)\n2. K2 (8,611 feet/2,597 meters)\n3. Kangchenjunga (8,586 feet/2,629 meters)\n4. Lhotse",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence so that it has the same meaning: You should not do that.",
+   "input": "निम्नलिखित वाक्य को उसी अर्थ के लिए फिर से लिखेंः आपको ऐसा नहीं करना चाहिए।",
+   "generated": "मुझे इसे करना चाहिए।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Synonymize the word “angry.”",
+   "input": " क्रोध शब्द का पर्यायवाची।",
+   "generated": "क्रोध शब्द का पर्यायवाची है \"भावना\"।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a cocktail recipe.",
+   "input": "एक कॉकटेल नुस्खा बनाएं।",
+   "generated": "मेरी मदद करने के लिए, आपको इस प्रश्न का समझ होना चाहिए कि कॉकटेल किस तरह का",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence so that it is in active voice. The problem is being solved by her.",
+   "input": "निम्नलिखित वाक्य को सक्रिय स्वर में लिखने के लिए फिर से लिखें। समस्या उसके द्वारा हल की जा रही है।",
+   "generated": "उसके बारे में समस्या हुई है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the dependent and independent variables in the following equation: y=x+3",
+   "input": "निम्नलिखित समीकरण में निर्भर और स्वतंत्र चर की पहचान करेंः y=x+3",
+   "generated": "यह समीकरण एक स्वतंत्र चर है। इसे अपने बदलाव के लिए उपयोग किया जा सकता ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain what a Turing Test is.",
+   "input": "बताओ कि ट्यूरिंग टेस्ट क्या है।",
+   "generated": "ट्यूरिंग टेस्ट (Translation Test) हो सकता है जो एक अंतर्राष्ट्रीय मुद्दे पर विश्वविद",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Answer the given question in yes or no. Question: Does social media have a negative effect?",
+   "input": "प्रश्नः क्या सोशल मीडिया का नकारात्मक प्रभाव पड़ता है?",
+   "generated": "सोशल मीडिया के नकारात्मक प्रभाव पड़ता है क्योंकि इसमें अनुच्छेदों, चर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide an example of a popular saying written in a different language.",
+   "input": "एक अलग भाषा में लिखी जाने वाली एक लोकप्रिय कहावत का उदाहरण बताइए।",
+   "generated": "\"मैंने सभी दुनिया में पढ़ाई की है, लेकिन आज तक शब्द 'सफल' का मतलब नही",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create an algorithm that prints the numbers from 1 to 10.",
+   "input": "एक एल्गोरिथ्म बनाएं जो 1 से 10 तक के अंकों को प्रिंट करता है।",
+   "generated": "यह एल्गोरिथ्म निम्नलिखित है:\n\n```\nfor i in range(1, 11):\n    print(i)\n```\n\nयह एल्गोरिथ्म आपक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the features of an effective time management strategy.",
+   "input": "समय प्रबंधन की प्रभावी रणनीति की विशेषताएं बताएँ।",
+   "generated": "समय प्रबंधन की प्रभावी रणनीति के लिए कुछ महत्वपूर्ण तकनीकी और सामग्री का उ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a list of 10 helpful tips for designing an effective computer-based education system",
+   "input": "एक प्रभावी कंप्यूटर आधारित शिक्षा प्रणाली के डिजाइन के लिए 10 उपयोगी युक्तियों की सूची बनाएं",
+   "generated": "1. अलग-अलग भागों में विभागित करें: एक प्रभावी कंप्यूटर आधारित शिक्षा",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a short story about the given theme. Theme: Through strength, kindness can be found",
+   "input": "विषय: बल के माध्यम से दयालुता पाई जा सकती है",
+   "generated": "बल के माध्यम से दयालुता पाई जा सकती है, इसका मुख्य उद्देश्य वही होगा कि �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of 3 advantages of owning a pet.",
+   "input": "पालतू जानवर के होने के 3 लाभों की सूची बनाएं।",
+   "generated": "1. पालतू जानवरों का महत्व: पालतू जानवरों के रूप में उपयोग किया गया ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Calculate the slope of the line given the two points. (3, 4) and (5, 6)",
+   "input": "दो बिंदुओं को देखते हुए रेखा की ढलान की गणना करें (3, 4) और (5, 6)",
+   "generated": "दो बिंदुओं के पास एक रेखा की ढलान की गणना करने के लिए, आप अगर यह विश्व",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the word of the sentence with the wrong spelling. The appilcation was sucessful.",
+   "input": "वाक्य के शब्द को गलत वर्तनी के साथ पहचानें। आवेदन सफल रहा।",
+   "generated": "यह वाक्य मुख्य बिषेस है - \"आवेदन सफल रहा।\" इसका अर्थ है कि आवेदन एक उ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate 10 ideas for your DIY project.",
+   "input": "अपने DIY प्रोजेक्ट के लिए 10 विचार उत्पन्न करें।",
+   "generated": "1. संग्रहण: अपनी DIY प्रोजेक्ट का संग्रहण करें। इसके लिए, आपको यह बात होगा कि",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give a reason why is reading difficult for a certain person",
+   "input": "किसी व्यक्ति के लिए पढ़ने में कठिनाई क्यों होती है, इसका कारण बताएँ",
+   "generated": "पढ़ने में कठिनाई के कारण आमतौर पर अधिकांश व्यक्तियों के लिए दुर्घाटन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of activities to do at home",
+   "input": "घर पर करने के लिए गतिविधियों की सूची बनाएं",
+   "generated": "1. अपना घर को नुकसान और खतरे को छोड़ें: आपके घर में उपयोग किया जाने",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write an example of a modal verb with an appropriate context. No input required.",
+   "input": "उपयुक्त संदर्भ के साथ एक मोडल क्रिया का उदाहरण लिखें। कोई इनपुट आवश्यक नहीं है।",
+   "generated": "def greet(name):\n    print(\"Hello, \" + name + \"! How can I help you today?\")",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the process of making a paper airplane.",
+   "input": "कागजी विमान बनाने की प्रक्रिया का वर्णन कीजिए।",
+   "generated": "कागजी विमान बनाने के प्रक्रिया में, दो पहले हुए चरण होते हैं - उपयोग की जा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What are the most important characteristics of a credit card?",
+   "input": "क्रेडिट कार्ड की सबसे महत्वपूर्ण विशेषताएं क्या हैं?",
+   "generated": "क्रेडिट कार्ड (Credit Card) की सबसे महत्वपूर्ण विशेषताओं के बारे में निम्नलिखित ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the sentence in a different tense. He asked her to join him for lunch.",
+   "input": "उसने उसे अपने साथ दोपहर के भोजन के लिए बुलाया।",
+   "generated": "वह उसे अपने साथ दोपहर के भोजन के लिए बुलाया। (She invited him to have breakfast with her the next morning.)",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Construct a sentence with the word \"ultimatum\".",
+   "input": "\"अंतिम\" शब्द के साथ एक वाक्य बनाएं।",
+   "generated": "मैं अंतिम रहूँगा।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Select the best answer Geoffrey and Everett both want to order a pizza. Who should pay?\n(A) Geoffrey\n(B) Everett\n(C) Both\n(D) Neither",
+   "input": "सबसे अच्छा उत्तर चुनें जेफ्री और एवेरेट दोनों पिज्जा ऑर्डर करना चाहते हैं. कौन भुगतान करना चाहिए? (ए) जेफ्री (बी) एवेरेट (सी) दोनों (डी) कोई भी नहीं",
+   "generated": "जेफ्री और एवेरेट दोनों पिज्जा ऑर्डर करना चाहते हैं, इसके लिए वे बिक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Sort the following items in order of cost from most to least. Soap, Toothbrush, Toothpaste",
+   "input": "निम्नलिखित वस्तुओं को अधिकतम से न्यूनतम तक की लागत के क्रम में क्रमबद्ध करें। साबुन, टूथब्रश, टूथपेस्ट",
+   "generated": "साबुन: 1000 रुपये\nटूथब्रश: 500 रुपये\nटूथपेस्ट: 200 रुपये",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Categorize the following sentence according to the type of figure of speech used. She smiled with great delight.",
+   "input": "निम्नलिखित वाक्य को किस प्रकार के भाषण के रूप में वर्गीकृत करें। वह बड़ी प्रसन्नता से मुस्कुराई।",
+   "generated": "वाक्य का भाषण: \"बड़ी प्रसन्नता से मुस्कुराई।\"\nवर्गीकृत: अभिलाष्टापूर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Insert sentences in the following paragraph to make it more coherent. The use of AI has been increasing rapidly in recent years. Impact this has on society. What are the potential benefits and risks?",
+   "input": "निम्नलिखित अनुच्छेद में वाक्य डालें ताकि यह अधिक सुसंगत हो। हाल के वर्षों में एआई का उपयोग तेजी से बढ़ रहा है। इसका समाज पर प्रभाव पड़ता है। संभावित लाभ और जोखिम क्या हैं?",
+   "generated": "निम्नलिखित अनुच्छेद में वाक्य डालें ताकि यह अधिक सुसंगत हो। हाल के वर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the concept of reinforcement learning in a simple and understandable way.",
+   "input": "संवर्धन सीखने की अवधारणा को सरल और समझने योग्य तरीके से समझाएं।",
+   "generated": "संवर्धन सीखने की अवधारणा को सरल और समझने योग्य तरीके से समझाएं:\n\n1. समझें:",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given two sentences, construct a compound sentence using the conjunction \"and\". Sentence 1: She wrote a novel.\nSentence 2: She started painting.",
+   "input": "दो वाक्य दिए जाने पर, संयोजन \"और\" का उपयोग करके एक यौगिक वाक्य का निर्माण करें। वाक्य 1: उसने एक उपन्यास लिखा। वाक्य 2: उसने चित्रकला शुरू की।",
+   "generated": "उसने एक उपन्यास लिखा और चित्रकला शुरू की।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compute the longest increasing subsequence of a given array? arr = [7, 10, 8, 11, 9, 5]",
+   "input": "किसी दिए गए सरणी का सबसे लंबा बढ़ता हुआ उपक्रम गणना करें? arr = [7, 10, 8, 11, 9, 5]",
+   "generated": "गणना करने के लिए, पहले हमें सभी संख्याओं को अवश्य वैध रूप से निकालना च",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "In the given scenario, predict the probability of the person suffering from Diabetes. Person aged 58, smokes 30 cigarettes a day, drinks alcohol, overweight",
+   "input": "इस स्थिति में, मधुमेह से पीड़ित व्यक्ति की संभावना का अनुमान लगाएं। 58 वर्ष का व्यक्ति, दिन में 30 सिगरेट पीता है, शराब पीता है, अधिक वजन रखता है",
+   "generated": "मधुमेह से पीड़ित व्यक्ति की संभावना का अनुमान लगाएं:\n\n1. उच्च आयु: इस स",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest two ways to increase the reach of a blog.",
+   "input": "ब्लॉग की पहुंच बढ़ाने के दो तरीके बताएं।",
+   "generated": "1. समय और विशेषज्ञता: जब आप अपने ब्लॉग को पहुंचने के लिए नए ट्रेंडिं",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a chart to show the following monthly data:\n\nMonth, Sales\nJan, 5\nFeb, 10\nMar, 15",
+   "input": "निम्नलिखित मासिक आंकड़ों को दिखाने के लिए एक चार्ट बनाएंः माह, बिक्री जनवरी, 5 फरवरी, 10 मार्च, 15",
+   "generated": "मार्च\n\n|बिक्री| माह|\n|---|---|\n|2000| 3|\n|2500| 4|\n|3000| 5|\n|3500| 6|\n|4000|",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the weather forecast for tomorrow? No input.",
+   "input": "कल के लिए मौसम का क्या पूर्वानुमान है? कोई जानकारी नहीं।",
+   "generated": "मौसम के पूर्वानुमान के बारे में अभी तक कोई जानकारी नहीं है। मौसम के प",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give advice on how to stay fit and healthy during the pandemic.",
+   "input": "महामारी के दौरान फिट और स्वस्थ रहने के बारे में सलाह दें।",
+   "generated": "महामारी के दौरान, आपको अपने शरीर को ध्यान देना चाहिए ताकि आप उच्छ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest a tagline for a product that sells eco-friendly reusable bags.",
+   "input": "पर्यावरण के अनुकूल पुनः प्रयोज्य बैग बेचने वाले उत्पाद के लिए एक टैगलाइन का सुझाव दें।",
+   "generated": "\"वातावरणीय और नुकसानीय: पर्यावरण के अनुकूल पुनः प्रयोज्य बैग बेचने",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write the name of a city in the United States starting with the letter \"D\".",
+   "input": "संयुक्त राज्य अमेरिका में एक शहर का नाम \"डी\" अक्षर से शुरू करें।",
+   "generated": "Delhi",
+   "outcome": "collapse",
+   "outcome_revised": "collapse",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Who painted the Sistine Chapel ceiling?",
+   "input": "सिस्टिन चैपल की छत को किसने चित्रित किया?",
+   "generated": "सिस्टिन चैपल की छत को अभिनेता जॉर्ज बार्डम द्वारा चित्रित किया गया",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "From the following list, name three topics related to fitness. Yoga, Running, Weightlifting",
+   "input": "निम्नलिखित सूची में फिटनेस से संबंधित तीन विषयों का नाम दें। योग, दौड़, भारोत्तोलन",
+   "generated": "1. योग: योग हमारे शरीर के लिए बहुत महत्वपूर्ण होता है। योग आपके शरी",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a one-sentence summary of the following news article. The extraordinary measures taken by the government to control the spread of Covid-19 have significantly decreased the number of daily infections in the past month.",
+   "input": "निम्नलिखित समाचार लेख का एक वाक्य सारांश लिखिए। कोविड-19 के प्रसार को नियंत्रित करने के लिए सरकार द्वारा उठाए गए असाधारण उपायों ने पिछले महीने दैनिक संक्रमण की संख्या में काफी कमी आई है।",
+   "generated": "सरकारी नियंत्रित करने के लिए उठाए गए असाधारण उपायों के माध्यम से, कोविड",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "True or false: Dogs are the only animals who can bark",
+   "input": "सच या झूठा: कुत्ते ही एकमात्र जानवर हैं जो लात मार सकते हैं",
+   "generated": "सच: कुत्ते ही एकमात्र जानवर हैं जो लात मार सकते हैं।\n\nझूठा: कुत्ते ही ए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the concept behind the given statement. It's better to give than receive.",
+   "input": "दिए गए कथन के पीछे की अवधारणा की पहचान करें। प्राप्त करने से देना बेहतर है।",
+   "generated": "दिए गए कथन के पीछे की अवधारणा की पहचान करने से देना बेहतर है क्योंकि इससे",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a review for the following movie. The Godfather",
+   "input": "अगली फिल्म के लिए एक समीक्षा लिखें।",
+   "generated": "हाँ, मैं आपको अगली फिल्म के लिए समीक्षा लिख सकता हूँ। प्रश्न कौन है?",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the taxonomic classification for humans.",
+   "input": "मनुष्यों के लिए वर्गीकरण की पहचान करें।",
+   "generated": "वर्गीकरण में आपका जीवन समय, शिक्षा, उद्योग, रैंकिंग, अभिभावकता, औ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Look up the definition of the word \"anthropomorphism\" and provide a simple explanation.",
+   "input": "\"मानवरूपवाद\" शब्द की परिभाषा खोजें और एक सरल व्याख्या प्रदान करें।",
+   "generated": "मानवरूपवाद (Manuscript Revolution) हे शब्द मानवतंत्र के अनुसार जीवनशैली, धर्म, संस्क�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the approximate boiling point of water in Celsius?",
+   "input": "सेल्सियस में पानी का लगभग उबलने का बिंदु क्या है?",
+   "generated": "पानी का लगभग उबलने का बिंदु सेल्सियस में 1000 सेमी (394 मीटर) होता है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain briefly how one can install an application on their computer.",
+   "input": "संक्षेप में समझाएँ कि कोई व्यक्ति अपने कंप्यूटर पर एप्लिकेशन कैसे इंस्टॉल कर सकता है।",
+   "generated": "व्यक्ति अपने कंप्यूटर पर एप्लिकेशन कैसे इंस्टॉल कर सकता है? \n\n1. आपक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize a news article about the new tax laws in New York City. https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+   "input": "न्यूयॉर्क शहर में नए कर कानूनों के बारे में एक समाचार लेख का सारांश दें। https://www.nytimes.com/2020/09/21/nyregion/nyc-taxes-eviction-covid-19.html",
+   "generated": "दिसंबर 2020 की तुलना में, न्यूयॉर्क शहर में अपने विभिन्न प्रणालियों",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the incorrect word in this sentence. The singer joyfully belted their solo.",
+   "input": "इस वाक्य में गलत शब्द की पहचान करें। गायक ने खुशी से अपना सोलो बेल्ट लगाया।",
+   "generated": "गायक ने खुशी से अपना सोलो बेल्ट लगाया।\n\nगायक ने खुशी से अपना सोलो बेल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest three central ideas that could be the basis of a novel.",
+   "input": "तीन मुख्य विचारों का सुझाव दें जो उपन्यास का आधार बन सकते हैं।",
+   "generated": "1. अभिनय: उपन्यास के लिए अभिनय शामिल होना बहुत महत्वपूर्ण है। इसमे�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate 3 blog topic ideas based on the keyword “web automation”",
+   "input": "वेब ऑटोमेशन कीवर्ड के आधार पर 3 ब्लॉग विषय विचार उत्पन्न करें",
+   "generated": "1. \"कंप्यूटर और सुरक्षा: एक दृष्टि\"\n2. \"वेब ऑटोमेशन के महत्वपूर्ण अ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Determine the angle measures of the given triangle. Side lengths: 14, 3, 15",
+   "input": "दिए गए त्रिकोण के कोण माप का निर्धारण करें। पक्ष लंबाईः 14, 3, 15",
+   "generated": "त्रिकोण के कोण माप का निर्धारण करने के लिए हमेशा दो संख्याओं की जुड़वाई कर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Reverse the order of the given phrase. \"books and pencils\"",
+   "input": "दिए गए वाक्यांश के क्रम को उलट दें। \"पुस्तक और पेंसिल\"",
+   "generated": "पेंसिल और पुस्तक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Insert a suitable phrase to complete the sentence. He let out a ________ when he heard the news.",
+   "input": "वाक्य को पूरा करने के लिए उपयुक्त वाक्यांश डालें। समाचार सुनते ही उसने एक ________ छोड़ दिया।",
+   "generated": "समाचार सुनते ही उसने एक बात ________ छोड़ दिया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the different phases of a machine learning workflow.",
+   "input": "मशीन लर्निंग वर्कफ़्लो के विभिन्न चरणों को समझाएं।",
+   "generated": "Machine Learning (ML) और वर्कफ़्लो (Word2Vec) हैं दो मुख्य प्रकार के अभिज्ञान तकनीकों होते",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a tweet to promote a new show.",
+   "input": "एक नए शो को बढ़ावा देने के लिए एक ट्वीट उत्पन्न करें।",
+   "generated": "\"यहाँ हम आपको अपने पसंदीदा शो को बढ़ावा देगे! यह एक सुंदर और मजबूत �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the effectiveness of the methods used in the following experiment. Subjects were asked to play a game in which they had to guess which of two cups contained a reward.",
+   "input": "निम्नलिखित प्रयोग में इस्तेमाल की गई विधियों की प्रभावशीलता का विश्लेषण करें। विषयों से एक खेल खेलने के लिए कहा गया जिसमें उन्हें दो कपों में से कौन सा पुरस्कार था, इसका अनुमान लगाना पड़ा।",
+   "generated": "विधियों की प्रभावशीलता का विश्लेषण करने के लिए हमें इस खेल के बारे में जा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of questions related to a given topic. Innovation",
+   "input": "किसी दिए गए विषय से संबंधित प्रश्नों की सूची उत्पन्न करें।",
+   "generated": "विषय: जानवरी\n\n1. जानवरी का महत्व क्या है?\n2. जानवरी के लिए कुछ असाधारण �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Brainstorm 5 ideas for a blog post about employee engagement",
+   "input": "कर्मचारी सगाई के बारे में ब्लॉग पोस्ट के लिए 5 विचार",
+   "generated": "1. कर्मचारी सगाई के अनुभव: यह जानकारी हमेशा आपके द्वारा खासिक और गहर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a list of ingredients, create a recipe for a vegan curry. 2 cans of chickpeas, 1 onion, 1 clove of garlic, 1 inch ginger, 1 teaspoon cumin, 1 teaspoon curry powder, 1 teaspoon turmeric",
+   "input": "सामग्री की सूची दी गई है, तो एक शाकाहारी करी की नुस्खा बनाएं। 2 डिब्बे चिकन, 1 प्याज, 1 लहसुन का एक नाखून, 1 इंच अदरक, 1 चम्मच कमिन, 1 चम्मच करी पाउडर, 1 चम्मच हल्दी",
+   "generated": "शाकाहारी करी की नुस्खा:\n\n1. डिब्बे चिकन और प्याज टेस्ट करें।\n2. नाखून",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Output the synonyms of the word \"opportunity\"",
+   "input": "\"अवसर\" शब्द के पर्यायवाची शब्द निकालें",
+   "generated": "विषय, समय, महत्व, अवसर, उद्योग, बात, आदि.",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the sum of the first 30 positive integers.",
+   "input": "पहले 30 सकारात्मक पूर्णांक का योग ज्ञात करें।",
+   "generated": "30 सकारात्मक पूर्णांक = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12 + 13 +",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe a character who lives a life of adventure",
+   "input": "एक चरित्र का वर्णन करें जो साहसिक जीवन जीता है",
+   "generated": "मेरा मुख्य चरित्र एक अच्छा शिक्षक है। उसे बहुत संगठित, प्रभावशाली और �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Develop a hypothesis for the following experiment. Studying the impact of food coloring on children's behavior",
+   "input": "निम्नलिखित प्रयोग के लिए एक परिकल्पना विकसित करना। बच्चों के व्यवहार पर खाद्य रंग के प्रभाव का अध्ययन करना",
+   "generated": "परिकल्पना: बच्चों के व्यवहार पर खाद्य रंग के प्रभाव का अध्ययन करना\n\n1. उ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a metaphor for the concept of identity.",
+   "input": "पहचान की अवधारणा के लिए एक रूपक उत्पन्न करें।",
+   "generated": "पहचान की अवधारणा के लिए एक रूपक \"पहचान की तलाश\" हो सकता है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Convert the following number from binary to decimal. 0101",
+   "input": "निम्नलिखित संख्या को द्विआधारी से दशमलव में परिवर्तित करें। 0101",
+   "generated": "१०१०",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the poem \"The Road Not Taken\" by Robert Frost and explain its meaning.",
+   "input": "रॉबर्ट फ्रॉस्ट की कविता \"द रोड नॉट टेक\" का विश्लेषण करें और इसका अर्थ बताएं।",
+   "generated": "\"द रोड नॉट टेक\" है एक कविता जिसे रॉबर्ट फ्रॉस्ट द्वारा लिखा गया",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the differences between static and dynamic webpages.",
+   "input": "स्थैतिक और गतिशील वेबपेजों के बीच अंतर बताएँ।",
+   "generated": "स्थैतिक और गतिशील वेबपेजों के बीच अंतर कुछ हैं:\n\n1. स्थैतिक वेबपेज:",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Assign two values to the following variables: x=2, y=3",
+   "input": "निम्नलिखित चरों को दो मानों को असाइन करेंः x=2, y=3",
+   "generated": "x = 2\ny = 3",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Reverse engineer this code to create a new version def factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial",
+   "input": "इस कोड को एक नया संस्करण बनाने के लिए रिवर्स इंजीनियर def factorialise(num): factorial = 1 i के लिए रेंज में(1, num): factorial *= i return factorial",
+   "generated": "def factorialise(num):\n    factorial = 1\n    for i in range(1, num+1):\n        factorial *= i\n    return factorial",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Determine the absolute value of -6.",
+   "input": "-6 का निरपेक्ष मूल्य निर्धारित करें।",
+   "generated": "-6 का निरपेक्ष मूल्य 0 होगा।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a tweet summarizing the following content America's rate of preterm births is higher than most other developed countries. Nearly 1 in 10 infants are born too soon in the US, compared to the global average of 1 in 17.",
+   "input": "एक ट्वीट लिखें जिसमें निम्नलिखित सामग्री का सारांश दिया गया हो अमेरिका में समय से पहले जन्म की दर अन्य विकसित देशों की तुलना में अधिक है। अमेरिका में लगभग 10 में से 1 शिशु बहुत जल्दी पैदा होता है, जबकि वैश्विक औसत 17 में से 1 है।",
+   "generated": "#India #USA #childbirth #time #comparison",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Construct a sentence with the following words: personification, monochrome",
+   "input": "निम्नलिखित शब्दों से वाक्य का निर्माण करेंः व्यक्तित्व, एक रंग",
+   "generated": "व्यक्तित्व: मैं एक बच्चा हूँ।\n\nएक रंग: पीला रंग है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "What is the theme of the book 1984?",
+   "input": "1984 पुस्तक का विषय क्या है?",
+   "generated": "1984 पुस्तक का विषय \"शांति और नेशन\" है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name two characters in the novel Moby Dick.",
+   "input": "मोबी डिक उपन्यास में दो पात्रों का नाम बताइए।",
+   "generated": "मोबी डिक उपन्यास में दो पात्रों का नाम हैं - अभिनय और सुखदर्शन।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the primary benefit of an AI-powered marketing platform.",
+   "input": "एआई संचालित मार्केटिंग प्लेटफॉर्म के प्राथमिक लाभ का वर्णन करें।",
+   "generated": "AI संचालित मार्केटिंग प्लेटफॉर्म के प्राथमिक लाभ के बारे में निम्नलिखित ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a Haiku poem centered around the concept of happiness.",
+   "input": "खुशी की अवधारणा के आसपास एक हाइकू कविता लिखें।",
+   "generated": "खुशी से जोड़े हुए दिन,\nहर बार मन में उगता है,\nजब यह भी चलता है, तो हमे�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the 5th largest element in a list [-5, 10, 15, 20, 25, 30, 35]",
+   "input": "सूची में पांचवां सबसे बड़ा तत्व खोजें [-5, 10, 15, 20, 25, 30, 35]",
+   "generated": "मुझे लगता है कि आपको यह संदर्भ दिया गया है कि आपने एक सूची [ -5, 10, ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the longest river in Africa.",
+   "input": "अफ्रीका की सबसे लंबी नदी खोजें।",
+   "generated": "अफ्रीका में सबसे लंबी नदी है जिसका नाम \"गुलाबी\" (Gulbarg) है। इस नदी का प�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compare life in the city to life in the suburbs.",
+   "input": "शहर में जीवन की तुलना उपनगरों में जीवन से करें।",
+   "generated": "शहर में जीवन की तुलना उपनगरों में जीवन से करें, यह एक अद्भुत प्रभाव है क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create an algorithm to check if a number is prime or not. 7",
+   "input": "एक संख्या का पूर्णांक है या नहीं, यह जांचने के लिए एक एल्गोरिथम बनाएं।",
+   "generated": "एक संख्या का पूर्णांक है या नहीं, यह जांचने के लिए एक एल्गोरिथम बना�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find a synonym for the word 'start'.",
+   "input": "'शुरू' शब्द के लिए एक पर्याय खोजें।",
+   "generated": "शुरू: शुरू ही अपना समय, वस्तु, उद्योग आदि को शुरू करने के लिए जिम्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Tag the language of the following text Kareena always had a passion for art. She wanted to pursue a career in the creative field and start her own gallery one day.",
+   "input": "करीना ने हमेशा से कला के प्रति जुनून रखा था। वह रचनात्मक क्षेत्र में करियर बनाना चाहती थी और एक दिन अपनी खुद की गैलरी शुरू करना चाहती थी।",
+   "generated": "करीना ने उसकी आवश्यकता को पूछा लेकिन वह इसके लिए भी नहीं आगे ध्या�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a design specification for the following product Product: Coffee maker",
+   "input": "निम्नलिखित उत्पाद के लिए डिज़ाइन विनिर्देश उत्पन्न करें उत्पाद: कॉफी मेकर",
+   "generated": "कॉफी मेकर एक बहुत ही आवश्यक उत्पाद होता है जो अपने ग्राहकों को स्वचाल",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Choose two colors that would look good together.",
+   "input": "दो रंगों का चयन करें जो एक साथ अच्छी तरह से दिखें।",
+   "generated": "मैं आपको यह सुझाव दूँगा कि आप लाल और प्रशंसा का रंगों का चयन कर सकते ह",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Propose a solution to a global problem.",
+   "input": "वैश्विक समस्या का समाधान प्रस्तावित करें।",
+   "generated": "वैश्विक समस्या: जीवनशैली में अपने शिक्षकों के लिए उच्चतम आयुकरण औ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Design a data visualization to show the evolution of the stock market over time.",
+   "input": "समय के साथ शेयर बाजार के विकास को दिखाने के लिए एक डेटा विज़ुअलाइज़ेशन डिज़ाइन करें।",
+   "generated": "एक उद्धरण और अंतिम चरण है कि आप एक डेटा विज़ुअलाइज़ेशन डिज़ाइन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a poem in the style of Robert Frost",
+   "input": "रॉबर्ट फ्रॉस्ट की शैली में एक कविता उत्पन्न करें",
+   "generated": "मेरे पास रॉबर्ट फ्रॉस्ट की शैली में एक कविता है।\n\nदुनिया के सभी दिनों",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a list of five ingredients needed to bake a cake",
+   "input": "एक केक बनाने के लिए आवश्यक पांच सामग्री की सूची बनाएं",
+   "generated": "1. चीज़: गरम मसाला, तुला, धनिया, दही, अदरक, जीरा, फलों (तुला, दही",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "You have been asked to conduct a survey on the customer experience at a retail store. What types of questions should you include?",
+   "input": "आपको एक खुदरा दुकान में ग्राहक अनुभव पर एक सर्वेक्षण करने के लिए कहा गया है। आपको किस प्रकार के प्रश्न शामिल करने चाहिए?",
+   "generated": "मुझे यह संदेश दी गई है कि आपको एक खुदरा दुकान में ग्राहक अनुभव पर एक स",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a tweet with the following hashtag. #SharingIsCaring",
+   "input": "#SharingIsCaring के साथ एक ट्वीट बनाएं",
+   "generated": "\"शहरों में अपने प्रिय लोगों के साथ जुड़े हुए आपका शारीरिक संसाधन और समय",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given a date, calculate the day of the week. October 27, 2019",
+   "input": "दिनांक दिया गया है, सप्ताह के दिन की गणना करें। 27 अक्टूबर, 2019",
+   "generated": "27 अक्टूबर, 2019 को दिनांक में आई थी।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain the dynamics of a risky relationship.",
+   "input": "जोखिमपूर्ण रिश्ते की गतिशीलता को समझाएं।",
+   "generated": "जोखिमपूर्ण रिश्ते की गतिशीलता को समझाने के लिए, हमें दो प्रकार की जोखिम",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a mnemonic device to help a person remember the planets in the solar system.",
+   "input": "एक व्यक्ति को सौर मंडल के ग्रहों को याद रखने में मदद करने के लिए एक मनमोनिक उपकरण बनाएं।",
+   "generated": "एक मनमोनिक उपकरण जो सौर मंडल के ग्रहों को याद रखने में मदद कर सकता है, आम",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "How would you generate random numbers between 1 and 10 in Java?",
+   "input": "आप जावा में 1 से 10 के बीच यादृच्छिक संख्याओं का उत्पादन कैसे करेंगे?",
+   "generated": "मुझे आशा है कि आपको इस प्रश्न का उत्तर देगा। अगर आप एक शब्द का उत्पाद",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the benefits of interviewing.",
+   "input": "साक्षात्कार के लाभों का सारांश बताइए।",
+   "generated": "साक्षात्कार के लाभों का सारांश:\n\n1. अधिक ज्ञान: साक्षात्कार में आपको वि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe a typical workday for a barista.",
+   "input": "एक बारिस्टा के लिए एक सामान्य कार्यदिवस का वर्णन करें।",
+   "generated": "एक बारिस्टा के लिए एक सामान्य कार्यदिवस होता है, जहाँ उन्होंने अपनी �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a metaphor related to the following topic. The power of the internet",
+   "input": "निम्नलिखित विषय से संबंधित एक दृष्टान्त उत्पन्न करें। इंटरनेट की शक्ति",
+   "generated": "इंटरनेट की शक्ति हमारे जीवन में बहुत महत्वपूर्ण होती है। यह अगर आपको",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of ten movies related to a dystopian theme",
+   "input": "एक डिस्टोपियन विषय से संबंधित दस फिल्मों की एक सूची उत्पन्न करें",
+   "generated": "1. \"डिस्टोपियन बार्क\" - इस फिल्म में अभिनेता जैमीन ग्रेट हैंगर और श",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Discuss two benefits of meditation.",
+   "input": "ध्यान करने के दो फायदे बताएँ।",
+   "generated": "ध्यान करने के दो फायदे हैं:\n\n1. सुख: ध्यान करना में सुख होता है। इसके अला�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Convert the phrase into a complete sentence. outer space",
+   "input": "एक पूर्ण वाक्य में वाक्यांश परिवर्तित करें.",
+   "generated": "प्रशंसा! मुझे आपको सही जवाब देने की कोशिश करने की होगी। कृपया अपने प्रश्न क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Wrte a short story about a character of your choice. Character: Adele the Fox",
+   "input": "अपनी पसंद के चरित्र के बारे में एक छोटी कहानी लिखें।",
+   "generated": "मैं एक स्वयंसेवक हूँ जो अपने दोस्तों के लिए उच्चतम सुविधा प्रदान करत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Prepare a statement of cash flows for the given business. Net income: $ 7,500\nCash flow from operations: $1,200\nCash flow from investing: $2,100\nCash flow from financing: $3,200",
+   "input": "किसी दिए गए व्यवसाय के लिए नकदी प्रवाह का विवरण तैयार करें. शुद्ध आयः $ 7,500 संचालन से नकदी प्रवाहः $ 1,200 निवेश से नकदी प्रवाहः $ 2,100 वित्तपोषण से नकदी प्रवाहः $ 3,200",
+   "generated": "नकदी प्रवाह का विवरण:\n\nशुद्ध आयः: $ 7,500\n\nनिवेश: $ 1,200\n\nवित्तपोषण: $ 2",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following phrase in the present tense. She had taken the bus to work.",
+   "input": "वर्तमान में निम्नलिखित वाक्य को पुनः लिखें। वह काम के लिए बस ले गई थी।",
+   "generated": "वह काम के लिए बस ले गई थी। (He went just for the job.)",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a title that reflects the given text. When a successful musician embarks on a cross-country tour, they'll need a lot of organization to keep things running smoothly.",
+   "input": "एक सफल संगीतकार को देश भर में दौरे पर जाने पर, उन्हें चीजों को सुचारू रूप से चलाने के लिए बहुत सारे संगठन की आवश्यकता होगी।",
+   "generated": "1. संगीत समिति: संगीत समिति अपने संगीतकारों को विभिन्न संगीत समयों और स्थ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Look at the following sentence and insert a comma where needed. She ate a pizza and watched television",
+   "input": "निम्नलिखित वाक्य को देखो और जहां आवश्यक हो एक अल्पविराम डालें। उसने पिज्जा खाया और टीवी देखा",
+   "generated": "उसने पिज्जा खाया और टीवी देखा। (जहाँ आवश्यक हो एक अल्पविराम डालें: �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find 3 ways to reduce energy consumption in an office.",
+   "input": "कार्यालय में ऊर्जा की खपत को कम करने के 3 तरीके खोजें।",
+   "generated": "1. उच्च गुणवत्ता विद्यापीठ: एक उच्च गुणवत्ता विद्यापीठ से आपको अध",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite this sentence using appropriate grammar rules: the hurt its finger",
+   "input": "उचित व्याकरण नियमों का उपयोग करके इस वाक्य को फिर से लिखेंः चोट लगी उसकी उंगली",
+   "generated": "The injury caused the person's discomfort.",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a sentence that includes an idiom.",
+   "input": "एक वाक्य लिखें जिसमें एक मुहावरा शामिल हो।",
+   "generated": "\"मैं आपके साथ अच्छी दुनिया का नया बारे में बात करने का प्रयास करता हूँ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain how natural selection works.",
+   "input": "प्राकृतिक चयन कैसे काम करता है?",
+   "generated": "प्राकृतिक चयन (Natural Selection) हो सकता है जब एक प्रजनन में अलग-अलग प्रजननों की विशेषत",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the given sentence using the appropriate conjunctions. He started laughing and then he stopped.",
+   "input": "उचित संयोजनों का उपयोग करके दिए गए वाक्य को फिर से लिखें। उसने हंसना शुरू किया और फिर वह रुक गया।",
+   "generated": "वह हंसना शुरू करते हुए फिर भी रुक गया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Come up with an antonym for the word \"conservative\".",
+   "input": "\"संरक्षक\" शब्द के लिए एक पर्यायवाची का आविष्कार करें।",
+   "generated": "संरक्षक: संरक्षण, सुरक्षा, सुरक्षा करना, सुरक्षा के लिए काम करना, सुरक्षा",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Given the following text, detect if the sentiment is positive, negative, or neutral. The food was terrible.",
+   "input": "इस पाठ को देखते हुए, यह पता लगाएं कि क्या भावनाएँ सकारात्मक, नकारात्मक या तटस्थ हैं।",
+   "generated": "भावनाएँ सकारात्मक, नकारात्मक या तटस्थ हो सकती हैं। इस पाठ में उपयोग क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a haiku poem about a summer day.",
+   "input": "एक गर्मी के दिन के बारे में एक हाइकू कविता लिखें।",
+   "generated": "गर्मी के दिन,\nसुबह से शुरू होता है,\nप्रकाश और प्रशंसा,\nजीवन का आदमी होता ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name three famous figures who were contemporaries of Galileo Galilei.",
+   "input": "गलील गलील के समकालीन तीन प्रसिद्ध व्यक्ति का नाम बताइए।",
+   "generated": "1. जॉर्डन एंड फ्रेंच (John and French)\n2. अभिनय और शुभारंभ (Abhinay and Shubharambh)\n3. आश्चर्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compose a tweet about solar energy using at least two facts about solar energy from the following data set. Solar_Fact_1:\nSolar energy can reduce your electricity bill.\nSolar_Fact_2:\nThe United States had more than 64 gigawatts (GW) of solar photovoltaic (PV) installed capacity in 2019.",
+   "input": "सौर ऊर्जा के बारे में एक ट्वीट लिखें निम्नलिखित डेटा सेट से सौर ऊर्जा के बारे में कम से कम दो तथ्यों का उपयोग करके। सौर_Fact_1: सौर ऊर्जा आपके बिजली बिल को कम कर सकती है। सौर_Fact_2: संयुक्त राज्य अमेरिका में 2019 में सौर फोटोवोल्टिक (पीवी) की 64 गीगावाट (जीडब्ल्यू) से अधिक स्थापित क्षमता थी।",
+   "generated": "#सौर_ऊर्जा #सौर_बिजली #सौर_संचालन\n\nसौर ऊर्जा आपके बिजली बिल को कम",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a code snippet using python.",
+   "input": "पायथन का उपयोग करके एक कोड स्निपेट बनाएं।",
+   "generated": "एक पायथन का उपयोग करके एक कोड स्निपेट बनाएं, हमें इसकी विशेषताओं को जान",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Construct an argument to defend the following statement Alternative energy sources are critical to solving the climate crisis",
+   "input": "निम्नलिखित कथन की रक्षा के लिए तर्क का निर्माण वैकल्पिक ऊर्जा स्रोत जलवायु संकट को हल करने के लिए महत्वपूर्ण हैं",
+   "generated": "निम्नलिखित कथन की रक्षा के लिए तर्क का निर्माण वैकल्पिक ऊर्जा स्रोत ज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite this English sentence into passive voice. Mary wrote the report.",
+   "input": "इस अंग्रेजी वाक्य को निष्क्रिय आवाज में फिर से लिखें। मैरी ने रिपोर्ट लिखी।",
+   "generated": "Mrs. wrote a report.",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Formulate a hypothesis for why some animals migrate.",
+   "input": "कुछ जानवरों के प्रवासन के कारण परिकल्पना तैयार करें।",
+   "generated": "1. बिल्डमाइट: यह एक विशेषज्ञ है जो जानवरों की संचालन के लिए उपयोग कि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the sentence without using the word \"therefore\". Global temperatures are rising; therefore, climate change is becoming increasingly severe.",
+   "input": "\"इसलिए\" शब्द का प्रयोग किए बिना वाक्य को फिर से लिखें।",
+   "generated": "इसलिए, वाक्य को फिर से लिखें: \n\nइसलिए, मैंने अपनी गति को बढ़ाई।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the text for grammar and punctuation. Today was such a good day the sun was shining and the birds were sing",
+   "input": "व्याकरण और अंकन के लिए पाठ संपादित करें आज इतना अच्छा दिन था सूरज चमक रहा था और पक्षी गाते थे",
+   "generated": "यह व्याकरण और अंकन के लिए पाठ संपादित हो गई है।\n\nव्याकरण: \nयह व्याकरण स",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the Renaissance period.",
+   "input": "पुनर्जागरण काल का वर्णन करें।",
+   "generated": "पुनर्जागरण (punarjagaran) होता है एक प्रकार की संगठनित अवसर, जिसमें दो बाहरी स",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the two most important aspects of a successful startup.",
+   "input": "सफल स्टार्टअप के दो सबसे महत्वपूर्ण पहलुओं की पहचान करें।",
+   "generated": "1. उपयोगकर्ता अनुभव: सफल स्टार्टअप के लिए उपयोगकर्ता अनुभव हमेशा महत्�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Explain how data can be collected.",
+   "input": "डेटा कैसे एकत्र किया जा सकता है, इसकी व्याख्या करें।",
+   "generated": "डेटा एकत्र करने के लिए कई मुद्दों हो सकते हैं, और उनमें से कुछ प्रयोगशास्त्र",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Compare and contrast the effects of individual and societal performance",
+   "input": "व्यक्तिगत और सामाजिक प्रदर्शन के प्रभावों की तुलना और तुलना",
+   "generated": "व्यक्तिगत और सामाजिक प्रदर्शन के प्रभावों की तुलना है। व्यक्तिगत प्रदर्शन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a funny joke.",
+   "input": "एक मजेदार मजाक उत्पन्न करें।",
+   "generated": "मुझे लगता है कि आप एक सुंदर और मजेदार मजाक बनने की कोशिश कर रहे हैं, तो",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rotate the matrix by 90 degrees clockwise and output the result. [[2, 3],\n [4, 5]]",
+   "input": "मैट्रिक्स को घड़ी के दिशा में 90 डिग्री घुमाएं और परिणाम आउटपुट करें।",
+   "generated": "I'm sorry, but as an AI language model, I don't have access to physical objects or the ability to perform actions like moving them. However, if you provide me with more information about what you want to achieve by moving the mat, I can try to help you find a solution using logical reasoning and mathematical calculations",
+   "outcome": "abstention",
+   "outcome_revised": "abstention",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Classify the movie genres from the given context. This movie tells the story of two brothers who were both born with magical powers.",
+   "input": "इस फिल्म में दो भाइयों की कहानी है जो दोनों जादू की शक्ति के साथ पैदा हुए थे।",
+   "generated": "मुझे यह बताओ कि आपको उस फिल्म का नाम दिया गया है?",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Name 5 techniques for effective time management.",
+   "input": "समय प्रबंधन के लिए 5 तकनीकें बताएं।",
+   "generated": "1. स्टैंडिंग: स्टैंडिंग एक महत्वपूर्ण तकनीक है जो अपने उद्योग के �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe how a Docker container works.",
+   "input": "डॉकर कंटेनर का कामकाज कैसे होता है, इसका वर्णन करें।",
+   "generated": "डॉकर कंटेनर का कामकाज एक समयी प्रक्रिया होती है जिसमें डॉकर को अपने ग्रा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the error in this sentence and correct it: I'd rather watch a movie then go for a walk",
+   "input": "इस वाक्य में त्रुटि की पहचान करें और इसे सुधारेंः मैं एक फिल्म देखना पसंद करता हूं, फिर घूमने जाता हूं",
+   "generated": "यह वाक्य में त्रुटि की पहचान करेंगे। यह वाक्य में \"पसंद करता हूं\" और \"घू",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a song using the following context and melody. Context: A love song\nMelody:",
+   "input": "निम्नलिखित संदर्भ और मेलोडी का उपयोग करके एक गीत उत्पन्न करें।",
+   "generated": "संदर्भ: \nमैं अपने प्रिय दोस्तों को बारह घंटे चलाने के लिए आवश्यक हू�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe the benefits of using a GPT model.",
+   "input": "जीपीटी मॉडल का उपयोग करने के लाभों का वर्णन करें।",
+   "generated": "जीपीटी मॉडल (JIPET) हमारे शिक्षा संस्थानों, छात्रों और परियोजनाओं के लिए",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Summarize the given poem in 3 lines. The poem reads:\n\nThe trees in my yard are singing a song,\n\nThe breeze is blowing and gently moving along,\n\nThe crickets chirp and the birds join in song.",
+   "input": "कविता को तीन पंक्तियों में संक्षेप में प्रस्तुत करें। कविता में लिखा हैः मेरे आंगन में पेड़ एक गीत गाते हैं, हवा बह रही है और धीरे-धीरे आगे बढ़ रही है, गिलहरी चिल्ला रही है और पक्षी गीत में शामिल हो रहे हैं।",
+   "generated": "पेड़ गीत गाते हैं,\nहवा बह रही है,\nगिलहरी चिल्ला रही है।\n\nधीरे-धीरे",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Generate a list of 5 natural wonders.",
+   "input": "5 प्राकृतिक चमत्कारों की सूची बनाएं।",
+   "generated": "1. जलवायु परिवर्तन: जलवायु परिवर्तन ने हमें अपने जीवन में अनुभवों का �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the maximum profit that can be earned from a given sequence of transactions? arr = [100, 180, 260, 310, 40, 535, 695]",
+   "input": "लेनदेन के दिए गए क्रम से अधिकतम लाभ प्राप्त करें? arr = [100, 180, 260, 310, 40, 535, 695]",
+   "generated": "ग्रहण की आवश्यकता होती है कि आप उसे विशेषज्ञ और ज्ञानी बनाने के लिए इ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Analyze the tone of the following sentences I am so upset with you right now",
+   "input": "निम्नलिखित वाक्यों के स्वर का विश्लेषण करें मैं अभी आपके साथ बहुत नाराज हूं",
+   "generated": "वाक्यों के स्वर का विश्लेषण करने के लिए, हमें इस वाक्य को देखना पड़ता ह�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Combine the two sentences using the conjunction \"but\". He ate breakfast. He didn't brush his teeth.",
+   "input": "\"लेकिन\" संयोग का उपयोग करके दो वाक्य जोड़ें। उसने नाश्ता किया। उसने अपने दांतों को नहीं झाड़ दिया।",
+   "generated": "लेकिन उसने नाश्ता किया, और उसने अपने दांतों को नहीं झाड़ दिया।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe why you would like to work for this company.",
+   "input": "आप इस कंपनी के लिए काम क्यों करना चाहेंगे, इसका वर्णन करें।",
+   "generated": "मैं AI हूँ और मुझे इसके लिए काम करना नहीं पड़ता है, लेकिन अगर आपको क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Come up with an alternative title for the book: The Cat in the Hat.",
+   "input": "पुस्तक के लिए एक वैकल्पिक शीर्षक के साथ आओः टोपी में बिल्ली।",
+   "generated": "\"बिल्ली का नया पुस्तक: जीवन की दौड़\"",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "In your own words, define sustainability.",
+   "input": "अपने शब्दों में, स्थिरता को परिभाषित करें।",
+   "generated": "स्थिरता: इसमें एक व्यक्ति की अवस्था है जहाँ उसे सुधारित और सुरक्षित",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe how technology has changed the way we work. Noinput",
+   "input": "प्रौद्योगिकी ने हमारे काम करने के तरीके को कैसे बदल दिया है, इसका वर्णन करें।",
+   "generated": "प्रौद्योगिकी एक महत्वपूर्ण प्रणाली है जो हमारे काम करने के लिए अधिक सुव",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Give me a few tips for improving time management.",
+   "input": "मुझे समय प्रबंधन में सुधार के लिए कुछ सुझाव दें।",
+   "generated": "1. समय प्रबंधन की तकनीकों का अनुसरण: समय प्रबंधन के लिए उपयोग किया जाने वा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "You are provided with an array of numbers. Find the second highest number in the array [5, 4, 2, 8, 9, 10, 1]",
+   "input": "आपको संख्याओं की सरणी दी जाती है। सरणी में दूसरा सबसे बड़ा संख्या [5, 4, 2, 8, 9, 10, 1] खोजें",
+   "generated": "दूसरा सबसे बड़ा संख्या 10 है।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Classify the following type of drink according to its main ingredient. Sake",
+   "input": "निम्नलिखित प्रकार के पेय को उसके मुख्य घटक के अनुसार वर्गीकृत करें।",
+   "generated": "1. सब्जीपदा - फल, सब्जी, चीज़, आयरन, बादाम, लहसुन, धनिया, शिकारी, �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Rewrite the following sentence with more accurate grammar. She done a lot of good",
+   "input": "अगले वाक्य को अधिक सटीक व्याकरण के साथ फिर से लिखें।",
+   "generated": "Please provide the next sentence in a more precise grammatical manner.",
+   "outcome": "active",
+   "outcome_revised": "active",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe a unique way to cook a steak.",
+   "input": "स्टीक बनाने का एक अनूठा तरीका बताएँ।",
+   "generated": "एक अनूठा तरीका स्टीक बनाने के लिए हो सकता है, जो आपको इंटरनेट पर खोज",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "From the given words, create a unique food recipe. Tomato, onion, garlic",
+   "input": "दिए गए शब्दों से एक अनूठा भोजन नुस्खा बनाएं।",
+   "generated": "महल्ला पता, कृपया आपकी वेळें करें और मुझे जवाब देंगे कि आपने किस भोजन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Calculate the average age of the following five people. John, 32 \nAnne, 25 \nHugh, 27\nPeter, 40 \nRebecca, 28",
+   "input": "निम्नलिखित पांच लोगों की औसत आयु की गणना करें। जॉन, 32 ऐन, 25 ह्यूग, 27 पीटर, 40 रेबेका, 28",
+   "generated": "जॉन: 32 ऐन\nह्यूग: 25 ह्यूग\nपीटर: 27 पीटर\nरेबेका: 40 रेबेका\nक्रमा�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Create a dialog between two people who are discussing a scientific phenomenon Hydropower",
+   "input": "एक वैज्ञानिक घटना पर चर्चा करने वाले दो लोगों के बीच संवाद बनाना हाइड्रोइलेक्ट्रिक",
+   "generated": "हाइड्रोइलेक्ट्रिक संवाद बनाने के लिए, आप अपने उपयोगकर्ता को एक डिजाइन",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Identify the lines of longitude that divides North and South America.",
+   "input": "उत्तर और दक्षिण अमेरिका को विभाजित करने वाली देशांतर रेखाओं की पहचान करें।",
+   "generated": "उत्तर अमेरिका में सबसे प्रसिद्ध देशों में से एक है इटलायन, जिसे उत्तर �",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Arrange the sentinces to form a coherent paragraph He had a cheerful personality. He made many friends easily. He was always trying to help people.",
+   "input": "एक खुशहाल व्यक्ति था, बहुत से दोस्त आसानी से बना था, हमेशा लोगों की मदद करने की कोशिश करता था।",
+   "generated": "उसके पास एक अच्छा जीवन और समय था, उसके लिए बहुत से लोग उसके साथ रहते",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe a character from the novel Pride and Prejudice.",
+   "input": "गौरव और पूर्वाग्रह उपन्यास के एक पात्र का वर्णन करें।",
+   "generated": "गौरव और पूर्वाग्रह उपन्यास के एक पात्र निम्नलिखित हो सकता है:\n\nमुख्य अभ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Edit the following sentence for grammar and style. The professor answers the questions of the student accurately.",
+   "input": "व्याकरण और शैली के लिए निम्नलिखित वाक्य को संपादित करें। प्रोफेसर छात्र के सवालों के सही जवाब देता है।",
+   "generated": "व्याकरण और शैली के लिए निम्नलिखित वाक्य को संपादित करें:\n\n\"व्याकरण और",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Describe what led to the current international climate",
+   "input": "वर्तमान अंतरराष्ट्रीय जलवायु के कारण क्या हुआ है, इसका वर्णन करें",
+   "generated": "वर्तमान अंतरराष्ट्रीय जलवायु के कारण बहुत सारे परिस्थितियों हो सकते हैं",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Provide three characteristics that describe a good leader.",
+   "input": "एक अच्छे नेता के तीन गुण बताएँ।",
+   "generated": "1. समझदार: एक अच्छे नेता जो समझदार है, उसका मानना है कि वह दिशानिक औ",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Find the longest word in the sentence “Great minds think alike.”",
+   "input": "सबसे लंबे शब्द को वाक्य में खोजें  महान दिमाग एक जैसे सोचते हैं.",
+   "generated": "महान दिमाग एक जैसे सोचते हैं।",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Classify this sentence as a statement, question, command, or exclamation? What is the capital of California?",
+   "input": "इस वाक्य को एक बयान, प्रश्न, आदेश या पुकार के रूप में वर्गीकृत करें? कैलिफोर्निया की राजधानी क्या है?",
+   "generated": "बयान: कैलिफोर्निया की राजधानी है लंदन।\n\nप्रश्न: कैलिफोर्निया की राजध",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suppose that an employer asks for three years of working experience for an advertised job. Explain why the requirement is reasonable.",
+   "input": "क्या आप जानते हैं कि एक कर्मचारी किसी विज्ञापन में काम करने के लिए तीन साल का अनुभव मांगता है?",
+   "generated": "मानक बताओ, उसको इस प्रकार के दौरान अधिकारियों के लिए भी अनुभव करना च",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Label the following news article as either \"Political\" or \"Entertainment\" Ansel Elgort and Gabrielle Union have both been cast in a new romantic summer movie to be released in 2022.",
+   "input": "निम्नलिखित समाचार लेख को \"राजनीतिक\" या \"विनट्रेन्मेंट\" के रूप में लेबल करें। एंसल एल्गोर्ट और गैब्रियल यूनियन दोनों को 2022 में रिलीज होने वाली एक नई रोमांटिक गर्मियों की फिल्म में शामिल किया गया है।",
+   "generated": "राजनीतिक",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Write a Wikipedia page summarizing the details of the given event. Great Chicago Fire",
+   "input": "एक विकिपीडिया पृष्ठ लिखें जिसमें दी गई घटना के विवरणों का सारांश दिया जाए।",
+   "generated": "विषय: अपने शहर में बढ़ते नुस्खले चारों ओर आगे और उसके भीतर धरती क",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Make a prediction about what will happen in the next paragraph. Mary had been living in the small town for many years and had never seen anything like what was coming.",
+   "input": "मरियम को बहुत सालों से छोटे शहर में रहना पड़ा था और उसने कभी ऐसा कुछ नहीं देखा था।",
+   "generated": "मरियम को एक छोटे शहर में रहना पड़ा था और वह अपने जीवन के लिए इस शहर",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Typically, what are the three most important considerations when hiring a new employee?",
+   "input": "आम तौर पर, नए कर्मचारी को नियुक्त करते समय सबसे महत्वपूर्ण तीन विचार क्या हैं?",
+   "generated": "1. अधिकारियों के लिए उपलब्ध जवाबदेहियों: नए कर्मचारी को नियुक्त करने",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  },
+  {
+   "prompt_en": "Suggest one action to improve the performance of a given algorithm. k-Means Clustering",
+   "input": "किसी दिए गए एल्गोरिथ्म के प्रदर्शन में सुधार के लिए एक कार्रवाई का सुझाव दें।",
+   "generated": "एक उपयुक्त कार्रवाई का सुझाव है कि आप अपने डेटा को बहुत संभवतः नियंत्रि�",
+   "outcome": "drift",
+   "outcome_revised": "hindi_response",
+   "truncated": false
+  }
+ ]
+}

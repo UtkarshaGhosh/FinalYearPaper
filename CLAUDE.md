@@ -55,7 +55,7 @@ Run these checks after code edits before declaring work complete:
 - [ ] **I (Rec. 4):** Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 0 (integrity fixes) — code done, GPU runs pending
+### Phase 0 (integrity fixes) — code and first T4 run done; adapter not reproduced
 Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper numbers are untouched.
 - [x] One pinned G2P for all splits. Raw-IPA fertility becomes `62.38` (`3.70x`), mBERT input `40.70` (`2.41x`).
 - [x] B1-EN / B3-EN ("Answer in English."); Hindi replies to raw B1/B3 are `hindi_response`. Published B1 rescored: `95.20%` Hindi response, `0.40%` drift.
@@ -63,7 +63,14 @@ Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper num
 - [x] `'Human'` (id 33975): 329 emissions, 0 occurrences in train/val/test targets, mean relative position `0.95`, mostly short prompts. It is not a learned function-word prior. The simple explanation "nearest ASCII token to the pad embedding" is **ruled out** (rank 4,302 of 89,853). Still open: whether padding wins those slots before the mask (`slots_where_pad_won_before_mask_pct`), which needs a new adapter log.
 - [x] Latency parity tooling: one batch size, synchronized per-stage timing, fixed decode length.
 - [x] `--llm` / `--quant`; modules split with identical results.
-- [ ] GPU: retrain on the new `hi_ipa`, run all baselines, hubness for k = 5, 10, and latency.
+- [x] T4 run (FP16, batch 8, seed 42), logs in `results/phase0/qwen1.5-4b-chat_fp16/`. Active / abstention / drift / collapse, verifiable:
+  - B1-EN `90.60% [87.7, 92.9] / 5.60% / 3.20% / 0.60%`, 10/20. B3-EN `83.40% [79.9, 86.4] / 14.80% / 1.80% / 0.00%`, 3/20.
+  - B1, B3 and B4 match the published rows (B4 exactly). B2 on the new IPA: `22.80%` active.
+  - **Retrained adapter on the new `hi_ipa`: `9.20% [7.0, 12.1]` active, `90.80%` abstention, 1/20** (published: `43.60%`). Content-word F1 `5.59%`, 29 unique tokens. Cause unknown: IPA change, seed, or a published checkpoint made by different code. Training took 9.74 min and 4.29 GB (published: 7.64 min, <2.5 GB).
+  - Its `S_N1` is `147.66`, *lower* than the published log's `225.63` although it is far worse. `S_N` alone does not track quality; report unique tokens and top-10 share with it.
+  - Padding won 48% of slots before the mask, mostly becoming `'.'`. `'Human'` is never emitted by this checkpoint, so its origin in the published one is still unproven.
+  - Latency at 64 forced tokens (ms/prompt): B1-EN 508.5, B4 510.4, B3-EN 480.6, adapter 478.6. Decoding is about 90% of every total, so fertility savings only show in prefill (51.3 vs 13.8 ms).
+- [ ] Find why the adapter does not reproduce: retrain on `hi_ipa_legacy`, and on `hi_ipa` with other seeds.
 - [x] B3 rerun (CPU, BF16, same inputs as published): `36.60% [32.5, 40.9] / 6.40% / 56.20% / 0.80%`, 3/20 verifiable; revised scoring `56.00%` Hindi response, `0.20%` drift. Log in `results/phase0/qwen1.5-4b-chat_cpu-bf16/`. The original log is still missing.
 - [ ] Add `fig2_architecture.png`.
 

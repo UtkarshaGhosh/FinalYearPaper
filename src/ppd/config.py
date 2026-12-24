@@ -25,7 +25,17 @@ QWEN_EMBED_DIM = 2560
 MBERT_HIDDEN_DIM = 768
 DEFAULT_MAX_IPA_LEN = 96
 DEFAULT_NUM_SLOTS = 36
-DEFAULT_FFN_DIM = 3072
+# How the adapter's layers are wired. The published checkpoint used another variant;
+# `probe-checkpoint` identifies it and `--variant` applies it.
+DEFAULT_VARIANT = {
+    "ffn_dim": 3072,             # cross-attention feed-forward width
+    "activation": "gelu",        # cross-attention activation: gelu | relu
+    "norm_first": True,          # normalize before (True) or after each sublayer
+    "proj_norm": "before",       # projector LayerNorm: before or after its first linear layer
+    "proj_activation": "gelu",   # gelu | relu | silu | tanh
+    "prior": "add",              # interpolated states: add to queries | none | residual after attention
+    "memory_mask": True,         # hide IPA padding from cross-attention
+}
 DEFAULT_MAX_INJECTED = 24
 DEFAULT_TAU = 20.0
 DEFAULT_PAD_WEIGHT = 0.05

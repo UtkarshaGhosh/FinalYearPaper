@@ -336,21 +336,33 @@ def run_unified_baselines(
     return metas
 
 
+# Module names used by the original (pre-repo) training code.
+_ORIGINAL_NAMES = {"target_queries": "slot_queries", "cross_attn.": "resampler.", "projection.": "projector."}
+
+
+def _current_name(key: str) -> str:
+    for old, new in _ORIGINAL_NAMES.items():
+        if key.startswith(old):
+            return new + key[len(old):]
+    return key
+
+
 def _load_adapter(
     checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen_dim: int, device, variant: Optional[Dict[str, Any]] = None
 ):
     """
     Rebuild the adapter; refuse a checkpoint that does not match this LLM or architecture.
 
-    The feed-forward width is read from the weights. Activation and norm order leave
-    no trace there, so `variant` can set them for checkpoints that did not save them.
+    Feed-forward width and projector layout are read from the weights. The other
+    `variant` settings leave no trace there, so checkpoints that did not save them
+    need them passed in.
     """
     import torch
 
     ckpt = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
     wrapped = isinstance(ckpt, dict) and "state_dict" in ckpt
     cfg = ckpt.get("config", {}) if wrapped else {}
-    state = ckpt["state_dict"] if wrapped else ckpt
+    state = {_current_name(k): t for k, t in (ckpt["state_dict"] if wrapped else ckpt).items()}
 
     trained_llm = cfg.get("llm", DEFAULT_LLM)
     if trained_llm != llm:
@@ -359,16 +371,17 @@ def _load_adapter(
     if ipa_field and ipa_field != trained_ipa:
         print(f"[Warning] checkpoint was trained on {trained_ipa}, evaluating on {ipa_field}")
 
-    layer = {"activation": cfg.get("activation", "gelu"), "norm_first": cfg.get("norm_first", True), **(variant or {})}
+    variant = {**cfg.get("variant", {}), **(variant or {})}
     if "resampler.linear1.weight" in state:
-        layer["ffn_dim"] = state["resampler.linear1.weight"].shape[0]
+        variant["ffn_dim"] = state["resampler.linear1.weight"].shape[0]
+    variant["proj_norm"] = "before" if state["projector.0.weight"].dim() == 1 else "after"
     adapter = build_adapter_model(
         num_slots=cfg.get("num_slots", DEFAULT_NUM_SLOTS),
         qwen_dim=qwen_dim,
         unfreeze_last_k_layers=cfg.get("unfreeze_layers", 2),
         use_cross_attention=cfg.get("use_cross_attention", True),
         use_l2_norm=cfg.get("use_l2_norm", True),
-        **layer,
+        variant=variant,
     )
     missing, unexpected = adapter.load_state_dict(state, strict=False)
     # position_ids buffers come and go between transformers versions; weights must not.

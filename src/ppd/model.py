@@ -2,9 +2,9 @@
 from __future__ import annotations
 
 import re
-from typing import List, Optional, Sequence
+from typing import Any, Dict, List, Optional, Sequence
 
-from .config import DEFAULT_FFN_DIM, DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, MBERT_MODEL_NAME, QWEN_EMBED_DIM
+from .config import DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, DEFAULT_VARIANT, MBERT_MODEL_NAME, QWEN_EMBED_DIM
 
 def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int):
     """
@@ -61,15 +61,19 @@ def build_adapter_model(
     use_cross_attention: bool = True,
     use_l2_norm: bool = True,
     mbert_name: str = MBERT_MODEL_NAME,
-    ffn_dim: int = DEFAULT_FFN_DIM,
-    activation: str = "gelu",
-    norm_first: bool = True,
+    variant: Optional[Dict[str, Any]] = None,
 ):
     """Factory returning an instantiated `CrossAttentivePhoneticAdapter`."""
     import torch
     import torch.nn as nn
     import torch.nn.functional as F
     from transformers import AutoModel
+
+    unknown = set(variant or {}) - set(DEFAULT_VARIANT)
+    if unknown:
+        raise ValueError(f"unknown adapter variant settings: {sorted(unknown)}")
+    v = {**DEFAULT_VARIANT, **(variant or {})}
+    proj_acts = {"gelu": nn.GELU, "relu": nn.ReLU, "silu": nn.SiLU, "tanh": nn.Tanh}
 
     class CrossAttentivePhoneticAdapter(nn.Module):
         """
@@ -84,6 +88,8 @@ def build_adapter_model(
             self.num_slots = num_slots
             self.use_cross_attention = use_cross_attention
             self.use_l2_norm = use_l2_norm
+            self.prior = v["prior"]
+            self.memory_mask = v["memory_mask"]
 
             self.encoder = AutoModel.from_pretrained(mbert_name)
             hidden_dim = self.encoder.config.hidden_size  # 768
@@ -103,33 +109,53 @@ def build_adapter_model(
                 self.resampler = nn.TransformerDecoderLayer(
                     d_model=hidden_dim,
                     nhead=8,
-                    dim_feedforward=ffn_dim,
+                    dim_feedforward=v["ffn_dim"],
                     dropout=0.1,
-                    activation=activation,
+                    activation=v["activation"],
                     batch_first=True,
-                    norm_first=norm_first,
+                    norm_first=v["norm_first"],
                 )
             else:
                 self.resampler = None
 
-            self.projector = nn.Sequential(
-                nn.LayerNorm(hidden_dim),
-                nn.Linear(hidden_dim, 1024),
-                nn.GELU(),
-                nn.Dropout(0.1),
-                nn.Linear(1024, qwen_dim),
-            )
+            proj_act = proj_acts[v["proj_activation"]]()
+            if v["proj_norm"] == "before":
+                self.projector = nn.Sequential(
+                    nn.LayerNorm(hidden_dim),
+                    nn.Linear(hidden_dim, 1024),
+                    proj_act,
+                    nn.Dropout(0.1),
+                    nn.Linear(1024, qwen_dim),
+                )
+            else:
+                self.projector = nn.Sequential(
+                    nn.Linear(hidden_dim, 1024), proj_act, nn.LayerNorm(1024), nn.Linear(1024, qwen_dim)
+                )
+
+        def rewire(self, activation: str, norm_first: bool, proj_activation: str, prior: str, memory_mask: bool) -> None:
+            """Change the settings that leave no trace in the weights (used by the checkpoint probe)."""
+            self.resampler.activation = {"gelu": F.gelu, "relu": F.relu}[activation]
+            self.resampler.norm_first = norm_first
+            idx = next(i for i, m in enumerate(self.projector) if isinstance(m, tuple(proj_acts.values())))
+            self.projector[idx] = proj_acts[proj_activation]()
+            self.prior = prior
+            self.memory_mask = memory_mask
 
         def forward(self, input_ids: torch.Tensor, attention_mask: torch.Tensor) -> torch.Tensor:
             enc_out = self.encoder(input_ids=input_ids, attention_mask=attention_mask).last_hidden_state
+            return self.decode_slots(enc_out, attention_mask)
+
+        def decode_slots(self, enc_out: torch.Tensor, attention_mask: torch.Tensor) -> torch.Tensor:
             # Monotonic positional prior via linear interpolation (B, L_ipa, 768) -> (B, num_slots, 768)
             prior = F.interpolate(
                 enc_out.transpose(1, 2), size=self.num_slots, mode="linear", align_corners=False
             ).transpose(1, 2)
-            queries = prior + self.slot_queries.expand(enc_out.size(0), -1, -1)
+            queries = self.slot_queries.expand(enc_out.size(0), -1, -1)
+            if self.prior == "add":
+                queries = prior + queries
 
             if self.resampler is not None:
-                key_padding_mask = attention_mask == 0
+                key_padding_mask = attention_mask == 0 if self.memory_mask else None
                 resampled = self.resampler(
                     tgt=queries,
                     memory=enc_out,
@@ -137,6 +163,8 @@ def build_adapter_model(
                 )
             else:
                 resampled = queries
+            if self.prior == "residual":
+                resampled = resampled + prior
 
             projected = self.projector(resampled)
             if self.use_l2_norm:

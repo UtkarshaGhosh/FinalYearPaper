@@ -2,11 +2,11 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 
 from .config import (
     DEFAULT_DATA_DIR,
-    DEFAULT_FFN_DIM,
     DEFAULT_FIG_PATH,
     DEFAULT_LLM,
     DEFAULT_MAX_INJECTED,
@@ -46,9 +46,19 @@ def _add_run_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--limit", type=int, default=None, help="Use only the first N prompts.")
 
 
-def _add_layer_args(p: argparse.ArgumentParser) -> None:
-    p.add_argument("--activation", choices=("gelu", "relu"), default=None, help="Cross-attention layer activation.")
-    p.add_argument("--post-norm", action="store_true", help="Normalize after each sublayer instead of before.")
+def _variant(text: str) -> dict:
+    """Adapter wiring: inline JSON, or a probe-checkpoint report whose best match is used."""
+    if text.lstrip().startswith("{"):
+        return json.loads(text)
+    with open(text, encoding="utf-8") as f:
+        best = json.load(f)["best"]
+    if not best["identified"]:
+        raise argparse.ArgumentTypeError(f"{text} did not identify the original variant")
+    return best["variant"]
+
+
+def _add_variant_arg(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--variant", type=_variant, default=None, help="Adapter wiring: JSON or a probe-checkpoint report.")
 
 
 def _condition_list(value: str) -> list:
@@ -112,8 +122,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_tr.add_argument("--tau", type=float, default=DEFAULT_TAU)
     p_tr.add_argument("--num-slots", type=int, default=DEFAULT_NUM_SLOTS)
     p_tr.add_argument("--unfreeze-layers", type=int, default=2)
-    p_tr.add_argument("--ffn-dim", type=int, default=DEFAULT_FFN_DIM)
-    _add_layer_args(p_tr)
+    _add_variant_arg(p_tr)
     p_tr.add_argument("--no-cross-attn", action="store_true")
     p_tr.add_argument("--no-l2", action="store_true")
     p_tr.add_argument("--seed", type=int, default=42)
@@ -130,7 +139,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_eval.add_argument("--checkpoint", required=True)
     p_eval.add_argument("--ipa-field", choices=IPA_FIELDS, default=None, help="Default: what the checkpoint used.")
     p_eval.add_argument("--out", default=None, help="Default: results/phase0/<llm>_<precision>/adapter_direct_aligned.json")
-    _add_layer_args(p_eval)
+    _add_variant_arg(p_eval)
     p_eval.add_argument("--no-mask", action="store_true")
     p_eval.add_argument("--no-ctc", action="store_true")
     p_eval.add_argument("--max-injected", type=int, default=DEFAULT_MAX_INJECTED)
@@ -180,9 +189,7 @@ def main() -> None:
             seed=args.seed,
             llm=args.llm,
             ipa_field=args.ipa_field,
-            ffn_dim=args.ffn_dim,
-            activation=args.activation or "gelu",
-            norm_first=not args.post_norm,
+            variant=args.variant,
         )
     elif args.command == "baselines":
         run_unified_baselines(
@@ -209,10 +216,7 @@ def main() -> None:
             quant=args.quant,
             ipa_field=args.ipa_field,
             limit=args.limit,
-            variant={
-                **({"activation": args.activation} if args.activation else {}),
-                **({"norm_first": False} if args.post_norm else {}),
-            },
+            variant=args.variant,
         )
     elif args.command == "probe-checkpoint":
         probe_checkpoint(args.checkpoint, args.published, args.dataset, args.out, args.limit)

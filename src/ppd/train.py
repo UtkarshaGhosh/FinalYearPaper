@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import os
 import time
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
 
@@ -13,7 +13,7 @@ from .config import (
     DEFAULT_NUM_SLOTS,
     DEFAULT_PAD_WEIGHT,
     DEFAULT_TAU,
-    DEFAULT_FFN_DIM,
+    DEFAULT_VARIANT,
     DEFAULT_LLM,
     MBERT_MODEL_NAME,
     get_device,
@@ -74,9 +74,7 @@ def train_adapter(
     seed: int = 42,
     llm: str = DEFAULT_LLM,
     ipa_field: str = "hi_ipa",
-    ffn_dim: int = DEFAULT_FFN_DIM,
-    activation: str = "gelu",
-    norm_first: bool = True,
+    variant: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     Train CrossAttentivePhoneticAdapter directly against the LLM's frozen,
@@ -147,9 +145,7 @@ def train_adapter(
         unfreeze_last_k_layers=unfreeze_layers,
         use_cross_attention=use_cross_attention,
         use_l2_norm=use_l2_norm,
-        ffn_dim=ffn_dim,
-        activation=activation,
-        norm_first=norm_first,
+        variant=variant,
     ).to(device)
 
     trainable_params = sum(p.numel() for p in adapter.parameters() if p.requires_grad)
@@ -264,9 +260,7 @@ def train_adapter(
             "unfreeze_layers": unfreeze_layers,
             "use_cross_attention": use_cross_attention,
             "use_l2_norm": use_l2_norm,
-            "ffn_dim": ffn_dim,
-            "activation": activation,
-            "norm_first": norm_first,
+            "variant": {**DEFAULT_VARIANT, **(variant or {})},
             "seed": seed,
             "trainable_params": trainable_params,
             "elapsed_min": round(elapsed_min, 2),

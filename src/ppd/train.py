@@ -16,6 +16,7 @@ from .config import (
     DEFAULT_LLM,
     MBERT_MODEL_NAME,
     get_device,
+    half_precision,
     load_input_embeddings,
     set_seed,
 )
@@ -179,7 +180,7 @@ def train_adapter(
             targets = targets.to(device)
 
             optimizer.zero_grad(set_to_none=True)
-            with torch.amp.autocast("cuda", enabled=torch.cuda.is_available()):
+            with torch.amp.autocast(device.type, dtype=half_precision()):
                 h = adapter(input_ids, attn_mask)  # (B, S, D)
                 h_norm = F.normalize(h, p=2, dim=-1) if use_l2_norm else h
 
@@ -245,6 +246,8 @@ def train_adapter(
             "llm": llm,
             "ipa_field": ipa_field,
             "g2p": f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
+            "device": device.type,
+            "autocast": str(half_precision()),
             "loss_type": loss_type,
             "epochs": epochs,
             "batch_size": batch_size,

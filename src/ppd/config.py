@@ -51,6 +51,10 @@ def get_device():
     return torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
+def _dtype_key(model_cls) -> str:
+    return "dtype" if "dtype" in inspect.signature(model_cls.from_pretrained).parameters else "torch_dtype"
+
+
 def load_pretrained_with_dtype(model_cls, model_name: str, fp16: bool = True, **kwargs):
     """Load HF models cleanly across Transformers v4 (`torch_dtype`) and v5+ (`dtype`)."""
     import torch
@@ -76,9 +80,24 @@ def devanagari_ratio(text: str) -> float:
     return dev / len(letters)
 
 
+def half_precision():
+    """FP16 on GPU. CPUs have no fast FP16 kernels, so they use BF16 instead."""
+    import torch
+
+    return torch.float16 if torch.cuda.is_available() else torch.bfloat16
+
+
 def run_slug(llm: str, quant: str = "none") -> str:
-    """Directory name for one LLM + precision, e.g. `qwen1.5-4b-chat_fp16`."""
-    return f"{llm.rstrip('/').split('/')[-1].lower()}_{'fp16' if quant == 'none' else quant}"
+    """
+    Directory name for one LLM + precision, e.g. `qwen1.5-4b-chat_fp16`.
+    Unquantized CPU runs get `_cpu-bf16`, so they never mix with GPU results.
+    """
+    precision = quant
+    if quant == "none":
+        import torch
+
+        precision = "fp16" if torch.cuda.is_available() else "cpu-bf16"
+    return f"{llm.rstrip('/').split('/')[-1].lower()}_{precision}"
 
 
 def default_run_dir(llm: str, quant: str = "none") -> str:
@@ -92,7 +111,7 @@ def load_llm(llm: str, quant: str = "none"):
     from transformers import AutoModelForCausalLM
 
     if quant == "none":
-        model = load_pretrained_with_dtype(AutoModelForCausalLM, llm, fp16=True, device_map="auto")
+        model = AutoModelForCausalLM.from_pretrained(llm, **{_dtype_key(AutoModelForCausalLM): half_precision()}, device_map="auto")
     elif quant in QUANT_CHOICES:
         from transformers import BitsAndBytesConfig
 

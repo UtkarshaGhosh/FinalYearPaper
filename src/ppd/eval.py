@@ -188,6 +188,7 @@ def _run_meta(model, tag: str, llm: str, quant: str, batch_size: int, n_in, n_ne
         "llm": llm,
         "quant": quant,
         "n": n,
+        "dtype": str(model.dtype),
         "batch_size": batch_size,
         # Not overridden: with inputs_embeds it cannot see the prompt, for text it can.
         "repetition_penalty": getattr(gen_cfg, "repetition_penalty", None),

@@ -64,7 +64,8 @@ Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper num
 - [x] Latency parity tooling: one batch size, synchronized per-stage timing, fixed decode length.
 - [x] `--llm` / `--quant`; modules split with identical results.
 - [ ] GPU: retrain on the new `hi_ipa`, run all baselines, hubness for k = 5, 10, and latency.
-- [ ] Recover or rerun the B3 log (same inputs as published); add `fig2_architecture.png`.
+- [x] B3 rerun (CPU, BF16, same inputs as published): `36.60% [32.5, 40.9] / 6.40% / 56.20% / 0.80%`, 3/20 verifiable; revised scoring `56.00%` Hindi response, `0.20%` drift. Log in `results/phase0/qwen1.5-4b-chat_cpu-bf16/`. The original log is still missing.
+- [ ] Add `fig2_architecture.png`.
 
 Known issues to handle in the text:
 - The published baselines truncated inputs at 256 tokens, cutting the assistant header off 6 B1 and 3 B2 prompts. New runs allow 1024.

@@ -105,6 +105,12 @@ def _word_to_ipa(word: str) -> str:
     return _epitran().transliterate(word)
 
 
+def reset_g2p_cache() -> None:
+    """Forget transcribed words (not the loaded rules), so each timed run starts equal."""
+    _epitran()
+    _word_to_ipa.cache_clear()
+
+
 def devanagari_to_ipa(text: str) -> str:
     """
     The project's only G2P: Epitran `hin-Deva`, pinned to EPITRAN_VERSION.

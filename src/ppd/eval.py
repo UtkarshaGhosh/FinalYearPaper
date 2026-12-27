@@ -26,7 +26,7 @@ from .config import (
     load_llm,
 )
 from .data import get_prompt_fields, load_split
-from .g2p import G2P_ID, devanagari_to_ipa, devanagari_to_roman
+from .g2p import G2P_ID, devanagari_to_ipa, devanagari_to_roman, reset_g2p_cache
 from .metrics import analyze_five_way_drift, classify_outcome, classify_outcome_revised
 from .model import build_adapter_model, build_ascii_codebook_mask, ctc_deduplicate_ids
 from .timing import StageTimer, cuda_sync, first_token_clock
@@ -286,7 +286,7 @@ def run_unified_baselines(
     timers = {name: StageTimer() for name in conditions}
     needed = {CONDITIONS[c].source for c in conditions}
     if "ipa" in needed:
-        devanagari_to_ipa(hi_list[0])
+        reset_g2p_cache()
     for name in conditions:
         source = CONDITIONS[name].source
         if source == "ipa":
@@ -511,7 +511,7 @@ def evaluate_adapter_checkpoint(
         model, tok, min(batch_size, len(rows)), adapter_inputs(warm, []), warm, batch_size, 8, False, "adapter warm-up"
     )
     timer = StageTimer()
-    devanagari_to_ipa(rows[0][1])
+    reset_g2p_cache()
     with timer.stage("g2p"):
         for r in rows:
             devanagari_to_ipa(r[1])

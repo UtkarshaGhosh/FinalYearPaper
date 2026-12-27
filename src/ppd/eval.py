@@ -42,6 +42,18 @@ TOP_K_LOGGED = 10
 CHATML_PREFIX = "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n"
 CHATML_SUFFIX = "<|im_end|>\n<|im_start|>assistant\n"
 
+# Optional system instructions. "keywords" is the authors' text behind the published
+# adapter row (43.60%); the published baselines ran without it. Compare conditions
+# only under the same instruction.
+INSTRUCTIONS = {
+    "none": None,
+    "keywords": (
+        "You are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter "
+        "and may contain slightly unordered English keywords. Infer the intended task from the keywords and "
+        "answer directly in English. Never apologize or ask for clarification."
+    ),
+}
+
 
 class Condition(NamedTuple):
     tag: str
@@ -77,15 +89,20 @@ def left_pad_embeddings(seqs: Sequence[Any]):
     return batch, mask
 
 
-def chat_sandwich(tok, llm: str) -> Tuple[str, str]:
+def chat_sandwich(tok, llm: str, instruction: str = "none") -> Tuple[str, str]:
     """
     Text before and after the user message. The published ChatML strings are kept
     for the default LLM; other models use their own chat template.
     """
+    system = INSTRUCTIONS[instruction]
     if llm == DEFAULT_LLM:
+        if system:  # the line breaks before <|im_end|> are part of the published format
+            return f"<|im_start|>system\n{system}\n<|im_end|>\n<|im_start|>user\n", "\n" + CHATML_SUFFIX
         return CHATML_PREFIX, CHATML_SUFFIX
     slot = "USERPROMPTSLOT"
-    text = tok.apply_chat_template([{"role": "user", "content": slot}], tokenize=False, add_generation_prompt=True)
+    messages = [{"role": "system", "content": system}] if system else []
+    messages.append({"role": "user", "content": slot})
+    text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     prefix, suffix = text.split(slot)
     return prefix, suffix
 
@@ -249,6 +266,8 @@ def run_unified_baselines(
     max_input_tokens: int = DEFAULT_MAX_INPUT_TOKENS,
     limit: Optional[int] = None,
     fixed_length: bool = False,
+    instruction: str = "none",
+    max_new_tokens: int = DEFAULT_NEW_TOKENS,
 ) -> List[Dict[str, Any]]:
     """
     Evaluate text-input conditions on one split and return their run metadata.
@@ -289,10 +308,15 @@ def run_unified_baselines(
         prompts = sources[cond.source]
         if cond.ask_english:
             prompts = [with_english_instruction(p) for p in prompts]
-        formatted = [
-            tok.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True)
-            for p in prompts
-        ]
+        if instruction == "none":
+            formatted = [
+                tok.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True)
+                for p in prompts
+            ]
+        else:
+            prefix, suffix = chat_sandwich(tok, llm, instruction)
+            formatted = [prefix + p + suffix for p in prompts]
+        tag = cond.tag if instruction == "none" else f"{cond.tag}_{instruction}"
         truncated = [
             len(ids) > max_input_tokens for ids in tok(formatted, add_special_tokens=False)["input_ids"]
         ]
@@ -310,11 +334,12 @@ def run_unified_baselines(
         outs, n_in, n_new = _generate_all(
             model, tok, len(prompts),
             _text_inputs(tok, model.device, formatted, timer, max_input_tokens),
-            timer, batch_size, DEFAULT_NEW_TOKENS, fixed_length, cond.tag,
+            timer, batch_size, max_new_tokens, fixed_length, tag,
         )
         meta = _run_meta(
-            model, cond.tag, llm, quant, batch_size, n_in, n_new, timer,
+            model, tag, llm, quant, batch_size, n_in, n_new, timer,
             hindi_ok=cond.hindi_ok, dataset=dataset_path, fixed_length=fixed_length,
+            instruction=instruction, max_new_tokens=max_new_tokens,
             max_input_tokens=max_input_tokens, truncated_prompts=sum(truncated),
             ipa_field=ipa_field if cond.source == "ipa" else None,
         )
@@ -332,7 +357,7 @@ def run_unified_baselines(
             }
             for en, prompt, out, cut in zip(en_list, prompts, outs, truncated)
         ]
-        write_run(os.path.join(results_dir, f"unified_{len(prompts)}_{cond.tag}.json"), meta, records)
+        write_run(os.path.join(results_dir, f"unified_{len(prompts)}_{tag}.json"), meta, records)
     return metas
 
 
@@ -409,6 +434,8 @@ def evaluate_adapter_checkpoint(
     fixed_length: bool = False,
     variant: Optional[Dict[str, Any]] = None,
     codebook: str = "ascii",
+    instruction: str = "none",
+    max_new_tokens: int = DEFAULT_NEW_TOKENS,
 ) -> Dict[str, Any]:
     """
     Evaluate an adapter through the embedding sandwich and return run metadata.
@@ -433,7 +460,7 @@ def evaluate_adapter_checkpoint(
     blocked = ~build_ascii_codebook_mask(tok, vocab_size, codebook).to(device)
 
     rows = [get_prompt_fields(r, ipa_field) for r in load_split(dataset_path)[:limit]]
-    prefix, suffix = chat_sandwich(tok, llm)
+    prefix, suffix = chat_sandwich(tok, llm, instruction)
     with torch.no_grad():
         prefix_emb, suffix_emb = (
             emb_layer(tok.encode(t, add_special_tokens=False, return_tensors="pt").to(model.device))[0]
@@ -490,10 +517,11 @@ def evaluate_adapter_checkpoint(
             devanagari_to_ipa(r[1])
     slots: List[Dict[str, Any]] = []
     outs, n_in, n_new = _generate_all(
-        model, tok, len(rows), adapter_inputs(timer, slots), timer, batch_size, DEFAULT_NEW_TOKENS, fixed_length, "adapter"
+        model, tok, len(rows), adapter_inputs(timer, slots), timer, batch_size, max_new_tokens, fixed_length, "adapter"
     )
     meta = _run_meta(
-        model, "adapter", llm, quant, batch_size, n_in, n_new, timer,
+        model, "adapter" if instruction == "none" else f"adapter_{instruction}", llm, quant, batch_size, n_in, n_new, timer,
+        instruction=instruction, max_new_tokens=max_new_tokens,
         hindi_ok=False, dataset=dataset_path, fixed_length=fixed_length, ipa_field=ipa_field,
         g2p=G2P_ID if ipa_field == "hi_ipa" else "legacy",
         checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant, codebook=codebook if use_mask else None,

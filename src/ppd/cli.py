@@ -22,7 +22,9 @@ from .eval import (
     CONDITIONS,
     DEFAULT_BATCH_SIZE,
     DEFAULT_MAX_INPUT_TOKENS,
+    DEFAULT_NEW_TOKENS,
     DEFAULT_TEST,
+    INSTRUCTIONS,
     evaluate_adapter_checkpoint,
     run_latency,
     run_unified_baselines,
@@ -61,6 +63,11 @@ def _variant(text: str) -> dict:
 
 def _add_variant_arg(p: argparse.ArgumentParser) -> None:
     p.add_argument("--variant", type=_variant, default=None, help="Adapter wiring: JSON or a probe-checkpoint report.")
+
+
+def _add_prompt_args(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--instruction", choices=tuple(INSTRUCTIONS), default="none", help="System instruction for Qwen.")
+    p.add_argument("--max-new-tokens", type=int, default=DEFAULT_NEW_TOKENS)
 
 
 def _condition_list(value: str) -> list:
@@ -134,6 +141,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_base = sub.add_parser("baselines", help="Run text baselines (B1, B1-EN, B2, B3, B3-EN, B4) on GPU.")
     _add_run_args(p_base)
     p_base.add_argument("--conditions", type=_condition_list, default=list(CONDITIONS), help="Comma-separated subset.")
+    _add_prompt_args(p_base)
     p_base.add_argument("--ipa-field", choices=IPA_FIELDS, default="hi_ipa")
     p_base.add_argument("--max-input-tokens", type=int, default=DEFAULT_MAX_INPUT_TOKENS)
     p_base.add_argument("--results-dir", default=None, help="Default: results/phase0/<llm>_<precision>/")
@@ -144,6 +152,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_eval.add_argument("--ipa-field", choices=IPA_FIELDS, default=None, help="Default: what the checkpoint used.")
     p_eval.add_argument("--out", default=None, help="Default: results/phase0/<llm>_<precision>/adapter_direct_aligned.json")
     _add_variant_arg(p_eval)
+    _add_prompt_args(p_eval)
     p_eval.add_argument("--codebook", choices=tuple(CODEBOOKS), default="ascii", help="Inference mask.")
     p_eval.add_argument("--no-mask", action="store_true")
     p_eval.add_argument("--no-ctc", action="store_true")
@@ -209,6 +218,8 @@ def main() -> None:
             ipa_field=args.ipa_field,
             max_input_tokens=args.max_input_tokens,
             limit=args.limit,
+            instruction=args.instruction,
+            max_new_tokens=args.max_new_tokens,
         )
     elif args.command == "eval-adapter":
         evaluate_adapter_checkpoint(
@@ -225,6 +236,8 @@ def main() -> None:
             limit=args.limit,
             variant=args.variant,
             codebook=args.codebook,
+            instruction=args.instruction,
+            max_new_tokens=args.max_new_tokens,
         )
     elif args.command == "probe-checkpoint":
         probe_checkpoint(args.checkpoint, args.published, args.dataset, args.out, args.limit)

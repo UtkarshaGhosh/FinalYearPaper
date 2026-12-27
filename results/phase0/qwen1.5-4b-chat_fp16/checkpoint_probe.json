@@ -1,0 +1,282 @@
+{
+ "saved_config": null,
+ "saved_history": null,
+ "mbert_parts_trained": [
+  "encoder.layer.10",
+  "encoder.layer.11"
+ ],
+ "shapes": {
+  "target_queries": [
+   1,
+   36,
+   768
+  ],
+  "cross_attn.self_attn.in_proj_weight": [
+   2304,
+   768
+  ],
+  "cross_attn.self_attn.in_proj_bias": [
+   2304
+  ],
+  "cross_attn.self_attn.out_proj.weight": [
+   768,
+   768
+  ],
+  "cross_attn.self_attn.out_proj.bias": [
+   768
+  ],
+  "cross_attn.multihead_attn.in_proj_weight": [
+   2304,
+   768
+  ],
+  "cross_attn.multihead_attn.in_proj_bias": [
+   2304
+  ],
+  "cross_attn.multihead_attn.out_proj.weight": [
+   768,
+   768
+  ],
+  "cross_attn.multihead_attn.out_proj.bias": [
+   768
+  ],
+  "cross_attn.linear1.weight": [
+   2048,
+   768
+  ],
+  "cross_attn.linear1.bias": [
+   2048
+  ],
+  "cross_attn.linear2.weight": [
+   768,
+   2048
+  ],
+  "cross_attn.linear2.bias": [
+   768
+  ],
+  "cross_attn.norm1.weight": [
+   768
+  ],
+  "cross_attn.norm1.bias": [
+   768
+  ],
+  "cross_attn.norm2.weight": [
+   768
+  ],
+  "cross_attn.norm2.bias": [
+   768
+  ],
+  "cross_attn.norm3.weight": [
+   768
+  ],
+  "cross_attn.norm3.bias": [
+   768
+  ],
+  "projection.0.weight": [
+   1024,
+   768
+  ],
+  "projection.0.bias": [
+   1024
+  ],
+  "projection.2.weight": [
+   1024
+  ],
+  "projection.2.bias": [
+   1024
+  ],
+  "projection.3.weight": [
+   2560,
+   1024
+  ],
+  "projection.3.bias": [
+   2560
+  ]
+ },
+ "best": {
+  "codebook": "letters_quote_min2",
+  "ipa_field": "hi_ipa_legacy",
+  "max_ipa_len": 96,
+  "variant": {
+   "activation": "relu",
+   "norm_first": false,
+   "proj_activation": "gelu",
+   "prior": "add",
+   "memory_mask": true,
+   "ffn_dim": 2048,
+   "proj_norm": "after"
+  },
+  "n": 500,
+  "identical_to_published": 494,
+  "similarity_to_published": 0.999,
+  "token_f1_to_published": 0.999,
+  "loss_active_tokens": 6.1305,
+  "human_slots": 2863,
+  "human_slots_wanted": [
+   [
+    "<|im_end|>",
+    2863
+   ]
+  ],
+  "slots_won_before_mask": {
+   "<|endoftext|>": 0,
+   "<|im_end|>": 8984
+  },
+  "examples": [
+   "Classategor following into following the of the',Human',Human",
+   "Given the given sentence the and the",
+   "Generate the given for the given the and the",
+   "What is the between the",
+   "Find the of the to the is theThe the',The",
+   "Describe the of the given the', the', the',Human', theHuman",
+   "Generate an creative for the product of product theHuman",
+   "Add the",
+   "Generate an creative for given for product theThe theHuman theHuman",
+   "Name the countries of the'. the'.','.Human fiveHuman five",
+   "Given the list of to the list the and', for the and', for and is for',",
+   "Create an plan for the about the',Human"
+  ],
+  "identified": true
+ },
+ "finalists": [
+  {
+   "codebook": "letters_quote_min2",
+   "ipa_field": "hi_ipa_legacy",
+   "max_ipa_len": 96,
+   "variant": {
+    "activation": "relu",
+    "norm_first": false,
+    "proj_activation": "gelu",
+    "prior": "add",
+    "memory_mask": true
+   },
+   "n": 500,
+   "identical_to_published": 494,
+   "similarity_to_published": 0.999,
+   "token_f1_to_published": 0.999,
+   "loss_active_tokens": 6.1305,
+   "human_slots": 2863,
+   "human_slots_wanted": [
+    [
+     "<|im_end|>",
+     2863
+    ]
+   ],
+   "slots_won_before_mask": {
+    "<|endoftext|>": 0,
+    "<|im_end|>": 8984
+   }
+  },
+  {
+   "codebook": "letters_basic_min2",
+   "ipa_field": "hi_ipa_legacy",
+   "max_ipa_len": 96,
+   "variant": {
+    "activation": "relu",
+    "norm_first": false,
+    "proj_activation": "gelu",
+    "prior": "add",
+    "memory_mask": true
+   },
+   "n": 500,
+   "identical_to_published": 494,
+   "similarity_to_published": 0.999,
+   "token_f1_to_published": 0.999,
+   "loss_active_tokens": 6.1305,
+   "human_slots": 2863,
+   "human_slots_wanted": [
+    [
+     "<|im_end|>",
+     2863
+    ]
+   ],
+   "slots_won_before_mask": {
+    "<|endoftext|>": 0,
+    "<|im_end|>": 8984
+   }
+  },
+  {
+   "codebook": "letters_ending_min2",
+   "ipa_field": "hi_ipa_legacy",
+   "max_ipa_len": 96,
+   "variant": {
+    "activation": "relu",
+    "norm_first": false,
+    "proj_activation": "gelu",
+    "prior": "add",
+    "memory_mask": true
+   },
+   "n": 500,
+   "identical_to_published": 494,
+   "similarity_to_published": 0.999,
+   "token_f1_to_published": 0.999,
+   "loss_active_tokens": 6.1305,
+   "human_slots": 2863,
+   "human_slots_wanted": [
+    [
+     "<|im_end|>",
+     2863
+    ]
+   ],
+   "slots_won_before_mask": {
+    "<|endoftext|>": 0,
+    "<|im_end|>": 8984
+   }
+  },
+  {
+   "codebook": "letters_quote_min2",
+   "ipa_field": "hi_ipa_legacy",
+   "max_ipa_len": 96,
+   "variant": {
+    "activation": "relu",
+    "norm_first": false,
+    "proj_activation": "silu",
+    "prior": "add",
+    "memory_mask": true
+   },
+   "n": 500,
+   "identical_to_published": 306,
+   "similarity_to_published": 0.9603,
+   "token_f1_to_published": 0.9493,
+   "loss_active_tokens": 6.1293,
+   "human_slots": 2881,
+   "human_slots_wanted": [
+    [
+     "<|im_end|>",
+     2881
+    ]
+   ],
+   "slots_won_before_mask": {
+    "<|endoftext|>": 0,
+    "<|im_end|>": 8934
+   }
+  },
+  {
+   "codebook": "letters_basic_min2",
+   "ipa_field": "hi_ipa_legacy",
+   "max_ipa_len": 96,
+   "variant": {
+    "activation": "relu",
+    "norm_first": false,
+    "proj_activation": "silu",
+    "prior": "add",
+    "memory_mask": true
+   },
+   "n": 500,
+   "identical_to_published": 306,
+   "similarity_to_published": 0.9603,
+   "token_f1_to_published": 0.9493,
+   "loss_active_tokens": 6.1293,
+   "human_slots": 2881,
+   "human_slots_wanted": [
+    [
+     "<|im_end|>",
+     2881
+    ]
+   ],
+   "slots_won_before_mask": {
+    "<|endoftext|>": 0,
+    "<|im_end|>": 8934
+   }
+  }
+ ]
+}

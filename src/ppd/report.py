@@ -6,13 +6,12 @@ import glob
 import json
 import os
 from collections import Counter
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 
 from .config import (
     DEFAULT_DATA_DIR,
-    DEFAULT_FIG_PATH,
     DEFAULT_RESULTS_DIR,
     DEFAULT_LLM,
     MBERT_MODEL_NAME,
@@ -84,7 +83,7 @@ def run_fertility_audit(
         print(f"{name:<38} | Mean: {np.mean(arr):5.2f} | Med: {np.median(arr):4.1f} | Ratio: {np.mean(arr)/mean_en:4.2f}x")
 
 
-def plot_unified_outcomes(plot_rows: Dict[str, List[float]], out_path: str = DEFAULT_FIG_PATH) -> None:
+def plot_unified_outcomes(plot_rows: Dict[str, List[float]], out_path: str) -> None:
     """Render the watermark-free 300-DPI Figure 2 directly from evaluated counts."""
     import matplotlib.pyplot as plt
 
@@ -155,7 +154,7 @@ B3_PUBLISHED_PCT = [36.40, 6.40, 56.60, 0.60]
 
 def reproduce_all_tables_and_fig(
     results_dir: str = DEFAULT_RESULTS_DIR,
-    fig_path: str = DEFAULT_FIG_PATH,
+    fig_path: Optional[str] = None,
     export_human_csv: bool = False,
     b3_from_paper: bool = False,
 ) -> None:
@@ -235,7 +234,7 @@ def reproduce_all_tables_and_fig(
 
     print_revised_scoring(results_dir)
 
-    if plot_rows:
+    if plot_rows and fig_path:
         plot_unified_outcomes(plot_rows, out_path=fig_path)
 
 

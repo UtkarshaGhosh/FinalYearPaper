@@ -1,0 +1,310 @@
+{
+  "results": "results/phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed44.json",
+  "llm": "Qwen/Qwen1.5-4B-Chat",
+  "population": "ids permitted by the 'letters_quote_min2' mask",
+  "population_size": 76252,
+  "vocab_size": 151936,
+  "emitted_ids": "logged",
+  "dropped_outside_mask": {
+    "emitted": 0,
+    "gold": 1884,
+    "train": 15123
+  },
+  "S_N1_full_vocab": {
+    "emitted": 289.37,
+    "gold": 157.05
+  },
+  "k": {
+    "1": {
+      "emitted": {
+        "S_N": 205.0,
+        "emissions": 4327,
+        "unique_tokens": 138,
+        "top10_share_pct": 64.2
+      },
+      "gold": {
+        "S_N": 152.5,
+        "emissions": 6125,
+        "unique_tokens": 2025,
+        "top10_share_pct": 23.18
+      },
+      "baselines_same_n": {
+        "gold_subsampled": {
+          "mean": 151.57,
+          "lo95": 144.52,
+          "hi95": 158.69
+        },
+        "frequency_matched": {
+          "mean": 147.35,
+          "lo95": 135.48,
+          "hi95": 161.3
+        },
+        "uniform": {
+          "mean": 4.2,
+          "lo95": 4.14,
+          "hi95": 4.27
+        }
+      }
+    },
+    "5": {
+      "gold": {
+        "S_N": 75.12,
+        "emissions": 30625,
+        "unique_tokens": 8259,
+        "top10_share_pct": 18.19
+      },
+      "emitted_all_slots": {
+        "S_N": 118.18,
+        "emissions": 90000,
+        "unique_tokens": 354,
+        "top10_share_pct": 63.94
+      },
+      "baselines_same_n": {
+        "gold_subsampled": {
+          "mean": 75.12,
+          "lo95": 75.12,
+          "hi95": 75.12
+        },
+        "frequency_matched": {
+          "mean": 76.22,
+          "lo95": 75.44,
+          "hi95": 77.12
+        }
+      }
+    },
+    "10": {
+      "gold": {
+        "S_N": 78.58,
+        "emissions": 61250,
+        "unique_tokens": 14077,
+        "top10_share_pct": 15.86
+      },
+      "emitted_all_slots": {
+        "S_N": 76.81,
+        "emissions": 180000,
+        "unique_tokens": 604,
+        "top10_share_pct": 50.64
+      },
+      "baselines_same_n": {
+        "gold_subsampled": {
+          "mean": 78.58,
+          "lo95": 78.58,
+          "hi95": 78.58
+        },
+        "frequency_matched": {
+          "mean": 79.96,
+          "lo95": 79.3,
+          "hi95": 80.62
+        }
+      }
+    }
+  },
+  "provenance": [
+    {
+      "token_id": 279,
+      "text": " the",
+      "emitted": 1229,
+      "gold_test": 498,
+      "gold_val": 550,
+      "gold_train": 3960,
+      "over_emission_vs_train": 4.6,
+      "mean_relative_position": 0.601,
+      "mean_gold_len_with": 15.92,
+      "mean_gold_len_without": 31.67,
+      "slots_snapped_here": 8673,
+      "slots_where_pad_won_before_mask_pct": 53.4,
+      "rank_as_pad_neighbour": 1252
+    },
+    {
+      "token_id": 33975,
+      "text": "Human",
+      "emitted": 385,
+      "gold_test": 0,
+      "gold_val": 0,
+      "gold_train": 0,
+      "over_emission_vs_train": 5717.9,
+      "mean_relative_position": 0.961,
+      "mean_gold_len_with": 12.28,
+      "mean_gold_len_without": 23.68,
+      "slots_snapped_here": 3766,
+      "slots_where_pad_won_before_mask_pct": 100.0,
+      "rank_as_pad_neighbour": 1
+    },
+    {
+      "token_id": 315,
+      "text": " of",
+      "emitted": 319,
+      "gold_test": 219,
+      "gold_val": 223,
+      "gold_train": 1857,
+      "over_emission_vs_train": 2.5,
+      "mean_relative_position": 0.507,
+      "mean_gold_len_with": 15.39,
+      "mean_gold_len_without": 16.63,
+      "slots_snapped_here": 641,
+      "slots_where_pad_won_before_mask_pct": 3.7,
+      "rank_as_pad_neighbour": 7969
+    },
+    {
+      "token_id": 311,
+      "text": " to",
+      "emitted": 161,
+      "gold_test": 149,
+      "gold_val": 148,
+      "gold_train": 1172,
+      "over_emission_vs_train": 2.0,
+      "mean_relative_position": 0.594,
+      "mean_gold_len_with": 18.68,
+      "mean_gold_len_without": 15.18,
+      "slots_snapped_here": 423,
+      "slots_where_pad_won_before_mask_pct": 0.9,
+      "rank_as_pad_neighbour": 23868
+    },
+    {
+      "token_id": 374,
+      "text": " is",
+      "emitted": 138,
+      "gold_test": 70,
+      "gold_val": 71,
+      "gold_train": 578,
+      "over_emission_vs_train": 3.5,
+      "mean_relative_position": 0.607,
+      "mean_gold_len_with": 18.95,
+      "mean_gold_len_without": 15.21,
+      "slots_snapped_here": 456,
+      "slots_where_pad_won_before_mask_pct": 2.2,
+      "rank_as_pad_neighbour": 5853
+    },
+    {
+      "token_id": 458,
+      "text": " an",
+      "emitted": 130,
+      "gold_test": 51,
+      "gold_val": 57,
+      "gold_train": 492,
+      "over_emission_vs_train": 3.9,
+      "mean_relative_position": 0.189,
+      "mean_gold_len_with": 13.21,
+      "mean_gold_len_without": 16.91,
+      "slots_snapped_here": 139,
+      "slots_where_pad_won_before_mask_pct": 0.0,
+      "rank_as_pad_neighbour": 39857
+    },
+    {
+      "token_id": 323,
+      "text": " and",
+      "emitted": 124,
+      "gold_test": 90,
+      "gold_val": 85,
+      "gold_train": 770,
+      "over_emission_vs_train": 2.4,
+      "mean_relative_position": 0.707,
+      "mean_gold_len_with": 20.13,
+      "mean_gold_len_without": 15.08,
+      "slots_snapped_here": 725,
+      "slots_where_pad_won_before_mask_pct": 6.6,
+      "rank_as_pad_neighbour": 42300
+    },
+    {
+      "token_id": 304,
+      "text": " in",
+      "emitted": 113,
+      "gold_test": 107,
+      "gold_val": 123,
+      "gold_train": 885,
+      "over_emission_vs_train": 1.9,
+      "mean_relative_position": 0.606,
+      "mean_gold_len_with": 16.8,
+      "mean_gold_len_without": 15.86,
+      "slots_snapped_here": 384,
+      "slots_where_pad_won_before_mask_pct": 0.0,
+      "rank_as_pad_neighbour": 7483
+    },
+    {
+      "token_id": 369,
+      "text": " for",
+      "emitted": 95,
+      "gold_test": 80,
+      "gold_val": 84,
+      "gold_train": 711,
+      "over_emission_vs_train": 2.0,
+      "mean_relative_position": 0.519,
+      "mean_gold_len_with": 14.86,
+      "mean_gold_len_without": 16.25,
+      "slots_snapped_here": 296,
+      "slots_where_pad_won_before_mask_pct": 0.0,
+      "rank_as_pad_neighbour": 8858
+    },
+    {
+      "token_id": 2701,
+      "text": " following",
+      "emitted": 84,
+      "gold_test": 79,
+      "gold_val": 89,
+      "gold_train": 662,
+      "over_emission_vs_train": 1.9,
+      "mean_relative_position": 0.377,
+      "mean_gold_len_with": 23.13,
+      "mean_gold_len_without": 14.92,
+      "slots_snapped_here": 112,
+      "slots_where_pad_won_before_mask_pct": 0.0,
+      "rank_as_pad_neighbour": 4146
+    },
+    {
+      "token_id": 11097,
+      "text": " Human",
+      "emitted": 0,
+      "gold_test": 0,
+      "gold_val": 0,
+      "gold_train": 2,
+      "over_emission_vs_train": 0.0,
+      "mean_relative_position": null,
+      "mean_gold_len_with": null,
+      "mean_gold_len_without": 16.02,
+      "rank_as_pad_neighbour": 113
+    }
+  ],
+  "pad_share_of_training_slots_pct": 55.37,
+  "ascii_neighbours_of_pad": [
+    {
+      "text": "Human",
+      "cosine": 0.1933
+    },
+    {
+      "text": ",...\n\n",
+      "cosine": 0.1567
+    },
+    {
+      "text": " https",
+      "cosine": 0.1488
+    },
+    {
+      "text": "https",
+      "cosine": 0.1488
+    },
+    {
+      "text": "Posted",
+      "cosine": 0.1409
+    },
+    {
+      "text": " QUESTION",
+      "cosine": 0.135
+    },
+    {
+      "text": " ...\n\n",
+      "cosine": 0.1322
+    },
+    {
+      "text": "...\n\n",
+      "cosine": 0.1246
+    },
+    {
+      "text": "...\n\n\n",
+      "cosine": 0.1241
+    },
+    {
+      "text": ",...\n",
+      "cosine": 0.1225
+    }
+  ]
+}

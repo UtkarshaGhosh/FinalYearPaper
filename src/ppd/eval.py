@@ -26,7 +26,7 @@ from .config import (
     load_llm,
 )
 from .data import get_prompt_fields, load_split
-from .g2p import EPITRAN_CODE, EPITRAN_VERSION, devanagari_to_ipa, devanagari_to_roman
+from .g2p import G2P_ID, devanagari_to_ipa, devanagari_to_roman, reset_g2p_cache
 from .metrics import analyze_five_way_drift, classify_outcome, classify_outcome_revised
 from .model import build_adapter_model, build_ascii_codebook_mask, ctc_deduplicate_ids
 from .timing import StageTimer, cuda_sync, first_token_clock
@@ -41,6 +41,18 @@ TOP_K_LOGGED = 10
 
 CHATML_PREFIX = "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n"
 CHATML_SUFFIX = "<|im_end|>\n<|im_start|>assistant\n"
+
+# Optional system instructions. "keywords" is the authors' text behind the published
+# adapter row (43.60%); the published baselines ran without it. Compare conditions
+# only under the same instruction.
+INSTRUCTIONS = {
+    "none": None,
+    "keywords": (
+        "You are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter "
+        "and may contain slightly unordered English keywords. Infer the intended task from the keywords and "
+        "answer directly in English. Never apologize or ask for clarification."
+    ),
+}
 
 
 class Condition(NamedTuple):
@@ -77,15 +89,20 @@ def left_pad_embeddings(seqs: Sequence[Any]):
     return batch, mask
 
 
-def chat_sandwich(tok, llm: str) -> Tuple[str, str]:
+def chat_sandwich(tok, llm: str, instruction: str = "none") -> Tuple[str, str]:
     """
     Text before and after the user message. The published ChatML strings are kept
     for the default LLM; other models use their own chat template.
     """
+    system = INSTRUCTIONS[instruction]
     if llm == DEFAULT_LLM:
+        if system:  # the line breaks before <|im_end|> are part of the published format
+            return f"<|im_start|>system\n{system}\n<|im_end|>\n<|im_start|>user\n", "\n" + CHATML_SUFFIX
         return CHATML_PREFIX, CHATML_SUFFIX
     slot = "USERPROMPTSLOT"
-    text = tok.apply_chat_template([{"role": "user", "content": slot}], tokenize=False, add_generation_prompt=True)
+    messages = [{"role": "system", "content": system}] if system else []
+    messages.append({"role": "user", "content": slot})
+    text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     prefix, suffix = text.split(slot)
     return prefix, suffix
 
@@ -188,6 +205,7 @@ def _run_meta(model, tag: str, llm: str, quant: str, batch_size: int, n_in, n_ne
         "llm": llm,
         "quant": quant,
         "n": n,
+        "dtype": str(model.dtype),
         "batch_size": batch_size,
         # Not overridden: with inputs_embeds it cannot see the prompt, for text it can.
         "repetition_penalty": getattr(gen_cfg, "repetition_penalty", None),
@@ -248,6 +266,8 @@ def run_unified_baselines(
     max_input_tokens: int = DEFAULT_MAX_INPUT_TOKENS,
     limit: Optional[int] = None,
     fixed_length: bool = False,
+    instruction: str = "none",
+    max_new_tokens: int = DEFAULT_NEW_TOKENS,
 ) -> List[Dict[str, Any]]:
     """
     Evaluate text-input conditions on one split and return their run metadata.
@@ -266,7 +286,7 @@ def run_unified_baselines(
     timers = {name: StageTimer() for name in conditions}
     needed = {CONDITIONS[c].source for c in conditions}
     if "ipa" in needed:
-        devanagari_to_ipa(hi_list[0])
+        reset_g2p_cache()
     for name in conditions:
         source = CONDITIONS[name].source
         if source == "ipa":
@@ -288,10 +308,15 @@ def run_unified_baselines(
         prompts = sources[cond.source]
         if cond.ask_english:
             prompts = [with_english_instruction(p) for p in prompts]
-        formatted = [
-            tok.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True)
-            for p in prompts
-        ]
+        if instruction == "none":
+            formatted = [
+                tok.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True)
+                for p in prompts
+            ]
+        else:
+            prefix, suffix = chat_sandwich(tok, llm, instruction)
+            formatted = [prefix + p + suffix for p in prompts]
+        tag = cond.tag if instruction == "none" else f"{cond.tag}_{instruction}"
         truncated = [
             len(ids) > max_input_tokens for ids in tok(formatted, add_special_tokens=False)["input_ids"]
         ]
@@ -309,11 +334,12 @@ def run_unified_baselines(
         outs, n_in, n_new = _generate_all(
             model, tok, len(prompts),
             _text_inputs(tok, model.device, formatted, timer, max_input_tokens),
-            timer, batch_size, DEFAULT_NEW_TOKENS, fixed_length, cond.tag,
+            timer, batch_size, max_new_tokens, fixed_length, tag,
         )
         meta = _run_meta(
-            model, cond.tag, llm, quant, batch_size, n_in, n_new, timer,
+            model, tag, llm, quant, batch_size, n_in, n_new, timer,
             hindi_ok=cond.hindi_ok, dataset=dataset_path, fixed_length=fixed_length,
+            instruction=instruction, max_new_tokens=max_new_tokens,
             max_input_tokens=max_input_tokens, truncated_prompts=sum(truncated),
             ipa_field=ipa_field if cond.source == "ipa" else None,
         )
@@ -331,18 +357,37 @@ def run_unified_baselines(
             }
             for en, prompt, out, cut in zip(en_list, prompts, outs, truncated)
         ]
-        write_run(os.path.join(results_dir, f"unified_{len(prompts)}_{cond.tag}.json"), meta, records)
+        write_run(os.path.join(results_dir, f"unified_{len(prompts)}_{tag}.json"), meta, records)
     return metas
 
 
-def _load_adapter(checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen_dim: int, device):
-    """Rebuild the adapter; refuse a checkpoint that does not match this LLM or architecture."""
+# Module names used by the original (pre-repo) training code.
+_ORIGINAL_NAMES = {"target_queries": "slot_queries", "cross_attn.": "resampler.", "projection.": "projector."}
+
+
+def _current_name(key: str) -> str:
+    for old, new in _ORIGINAL_NAMES.items():
+        if key.startswith(old):
+            return new + key[len(old):]
+    return key
+
+
+def _load_adapter(
+    checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen_dim: int, device, variant: Optional[Dict[str, Any]] = None
+):
+    """
+    Rebuild the adapter; refuse a checkpoint that does not match this LLM or architecture.
+
+    Feed-forward width and projector layout are read from the weights. The other
+    `variant` settings leave no trace there, so checkpoints that did not save them
+    need them passed in.
+    """
     import torch
 
     ckpt = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
     wrapped = isinstance(ckpt, dict) and "state_dict" in ckpt
     cfg = ckpt.get("config", {}) if wrapped else {}
-    state = ckpt["state_dict"] if wrapped else ckpt
+    state = {_current_name(k): t for k, t in (ckpt["state_dict"] if wrapped else ckpt).items()}
 
     trained_llm = cfg.get("llm", DEFAULT_LLM)
     if trained_llm != llm:
@@ -351,12 +396,20 @@ def _load_adapter(checkpoint_path: str, llm: str, ipa_field: Optional[str], qwen
     if ipa_field and ipa_field != trained_ipa:
         print(f"[Warning] checkpoint was trained on {trained_ipa}, evaluating on {ipa_field}")
 
+    if (ipa_field or trained_ipa) == trained_ipa == "hi_ipa" and cfg.get("g2p") != G2P_ID:
+        raise ValueError(f"checkpoint was trained on superseded IPA ({cfg.get('g2p')}); retrain it on {G2P_ID}")
+
+    variant = {**cfg.get("variant", {}), **(variant or {})}
+    if "resampler.linear1.weight" in state:
+        variant["ffn_dim"] = state["resampler.linear1.weight"].shape[0]
+    variant["proj_norm"] = "before" if state["projector.0.weight"].dim() == 1 else "after"
     adapter = build_adapter_model(
         num_slots=cfg.get("num_slots", DEFAULT_NUM_SLOTS),
         qwen_dim=qwen_dim,
         unfreeze_last_k_layers=cfg.get("unfreeze_layers", 2),
         use_cross_attention=cfg.get("use_cross_attention", True),
         use_l2_norm=cfg.get("use_l2_norm", True),
+        variant=variant,
     )
     missing, unexpected = adapter.load_state_dict(state, strict=False)
     # position_ids buffers come and go between transformers versions; weights must not.
@@ -379,6 +432,10 @@ def evaluate_adapter_checkpoint(
     ipa_field: Optional[str] = None,
     limit: Optional[int] = None,
     fixed_length: bool = False,
+    variant: Optional[Dict[str, Any]] = None,
+    codebook: str = "ascii",
+    instruction: str = "none",
+    max_new_tokens: int = DEFAULT_NEW_TOKENS,
 ) -> Dict[str, Any]:
     """
     Evaluate an adapter through the embedding sandwich and return run metadata.
@@ -399,11 +456,11 @@ def evaluate_adapter_checkpoint(
     emb_layer = model.get_input_embeddings()
     norm_emb = F.normalize(emb_layer.weight.detach().float(), p=2, dim=-1).to(device)
     vocab_size, qwen_dim = norm_emb.shape
-    adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device)
-    blocked = ~build_ascii_codebook_mask(tok, vocab_size).to(device)
+    adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device, variant)
+    blocked = ~build_ascii_codebook_mask(tok, vocab_size, codebook).to(device)
 
     rows = [get_prompt_fields(r, ipa_field) for r in load_split(dataset_path)[:limit]]
-    prefix, suffix = chat_sandwich(tok, llm)
+    prefix, suffix = chat_sandwich(tok, llm, instruction)
     with torch.no_grad():
         prefix_emb, suffix_emb = (
             emb_layer(tok.encode(t, add_special_tokens=False, return_tensors="pt").to(model.device))[0]
@@ -454,19 +511,20 @@ def evaluate_adapter_checkpoint(
         model, tok, min(batch_size, len(rows)), adapter_inputs(warm, []), warm, batch_size, 8, False, "adapter warm-up"
     )
     timer = StageTimer()
-    devanagari_to_ipa(rows[0][1])
+    reset_g2p_cache()
     with timer.stage("g2p"):
         for r in rows:
             devanagari_to_ipa(r[1])
     slots: List[Dict[str, Any]] = []
     outs, n_in, n_new = _generate_all(
-        model, tok, len(rows), adapter_inputs(timer, slots), timer, batch_size, DEFAULT_NEW_TOKENS, fixed_length, "adapter"
+        model, tok, len(rows), adapter_inputs(timer, slots), timer, batch_size, max_new_tokens, fixed_length, "adapter"
     )
     meta = _run_meta(
-        model, "adapter", llm, quant, batch_size, n_in, n_new, timer,
+        model, "adapter" if instruction == "none" else f"adapter_{instruction}", llm, quant, batch_size, n_in, n_new, timer,
+        instruction=instruction, max_new_tokens=max_new_tokens,
         hindi_ok=False, dataset=dataset_path, fixed_length=fixed_length, ipa_field=ipa_field,
-        g2p=f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
-        checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg,
+        g2p=G2P_ID if ipa_field == "hi_ipa" else "legacy",
+        checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant, codebook=codebook if use_mask else None,
         use_mask=use_mask, use_ctc=use_ctc, max_injected=max_injected, pad_token_id=tok.pad_token_id,
     )
     if fixed_length:
@@ -496,6 +554,7 @@ def run_latency(
     conditions: Sequence[str] = tuple(CONDITIONS),
     n: int = 96,
     out_path: Optional[str] = None,
+    codebook: str = "ascii",
 ) -> None:
     """
     Latency parity benchmark: same prompts, batch size and decode length for every
@@ -514,7 +573,8 @@ def run_latency(
         torch.cuda.empty_cache()
     if checkpoint_path:
         metas.append(evaluate_adapter_checkpoint(
-            checkpoint_path, dataset_path, batch_size=batch_size, llm=llm, quant=quant, limit=n, fixed_length=True
+            checkpoint_path, dataset_path, batch_size=batch_size, llm=llm, quant=quant, limit=n, fixed_length=True,
+            codebook=codebook,
         ))
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:

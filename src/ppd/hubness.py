@@ -88,6 +88,13 @@ def compute_multi_k_hubness(
 BASELINE_DRAWS = 200
 
 
+def target_pad_id(meta: Dict[str, Any], tokenizer) -> Optional[int]:
+    """Token that filled empty target slots in training; not always the tokenizer's pad token."""
+    if meta.get("checkpoint_config", {}).get("pad_target") == "eos":
+        return tokenizer.eos_token_id
+    return meta.get("pad_token_id", tokenizer.pad_token_id)
+
+
 def skewness(counts: np.ndarray) -> float:
     """Population skewness E[(N - mu)^3] / sigma^3 of an occurrence vector."""
     sigma = counts.std()
@@ -221,11 +228,12 @@ def run_hubness_report(
     out_path: Optional[str] = None,
     tokenizer=None,
     vocab_size: Optional[int] = None,
+    codebook: Optional[str] = None,
 ) -> Dict[str, Any]:
     """
     Compare hubness of emitted tokens with the gold references they should equal.
 
-    Population: only ids the ASCII mask can emit (the full vocabulary inflates S_N
+    Population: only ids the run's mask can emit (the full vocabulary inflates S_N
     with entries that can never occur). Gold and training tokens outside the mask
     are dropped and counted. k = 1 needs just a tokenizer; k > 1 needs
     `with_embeddings` and, for the adapter row, a log with `slot_topk_ids`.
@@ -261,7 +269,8 @@ def run_hubness_report(
 
         norm_emb = F.normalize(load_input_embeddings(llm), p=2, dim=-1)
         vocab_size = norm_emb.shape[0]
-    mask = build_ascii_codebook_mask(tokenizer, vocab_size).numpy()
+    codebook = codebook or meta.get("codebook") or "ascii"
+    mask = build_ascii_codebook_mask(tokenizer, vocab_size, codebook).numpy()
     codebook_ids = np.flatnonzero(mask)
 
     flat = {
@@ -275,7 +284,7 @@ def run_hubness_report(
     report: Dict[str, Any] = {
         "results": results_path,
         "llm": llm,
-        "population": "ids permitted by the ASCII mask",
+        "population": f"ids permitted by the '{codebook}' mask",
         "population_size": int(mask.sum()),
         "vocab_size": vocab_size,
         "emitted_ids": "logged" if exact else "re-tokenized from snapped_keywords (approximate)",
@@ -315,7 +324,7 @@ def run_hubness_report(
     masked = [[s[0] for s in r["slot_topk_ids"]] for r in records] if has_slots else None
     top_ids = [int(i) for i in np.argsort(-full["emitted"], kind="stable")[:10]]
     human = [int(i) for i in range(len(tokenizer)) if mask[i] and tokenizer.decode([i]).strip() == "Human"]
-    pad_id = meta.get("pad_token_id", tokenizer.pad_token_id)
+    pad_id = target_pad_id(meta, tokenizer)
     report["provenance"] = [
         token_provenance(t, tokenizer.decode([t]), emitted, gold, unmasked, masked, pad_id)
         for t in dict.fromkeys(top_ids + human)

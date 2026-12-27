@@ -25,8 +25,36 @@ QWEN_EMBED_DIM = 2560
 MBERT_HIDDEN_DIM = 768
 DEFAULT_MAX_IPA_LEN = 96
 DEFAULT_NUM_SLOTS = 36
+# Inference masks: allowed characters, and minimum length without surrounding space.
+# "ascii" is the documented mask. The published log contains no digits and no
+# one-character tokens, so it used a stricter one. "letters_quote_min2" reproduces it;
+# the other *_min2 letter masks do so equally well.
+_ASCII_CHARS = r"A-Za-z0-9\s.,!?;:'\"()\-/+*=_%"
+CODEBOOKS = {
+    "ascii": (_ASCII_CHARS, 1),
+    "ascii_min2": (_ASCII_CHARS, 2),
+    "letters_basic_min2": (r"A-Za-z\s.,!?'\-", 2),
+    "letters_ending_min2": (r"A-Za-z\s.,!?'", 2),
+    "letters_quote_min2": (r"A-Za-z\s.,'", 2),
+    "letters_quote": (r"A-Za-z\s.,'", 1),
+}
+
+# How the adapter's layers are wired. The published checkpoint used another variant;
+# `probe-checkpoint` identifies it and `--variant` applies it.
+DEFAULT_VARIANT = {
+    "ffn_dim": 3072,             # cross-attention feed-forward width
+    "activation": "gelu",        # cross-attention activation: gelu | relu
+    "norm_first": True,          # normalize before (True) or after each sublayer
+    "proj_norm": "before",       # projector LayerNorm: before or after its first linear layer
+    "proj_activation": "gelu",   # gelu | relu | silu | tanh
+    "prior": "add",              # interpolated states: add to queries | none | residual after attention
+    "memory_mask": True,         # hide IPA padding from cross-attention
+}
 DEFAULT_MAX_INJECTED = 24
 DEFAULT_TAU = 20.0
+# Token that fills unused target slots. The authors' notebooks set pad = eos, i.e.
+# <|im_end|>; its nearest ASCII-mask neighbour is 'Human', <|endoftext|>'s is ')\n\n'.
+PAD_TARGETS = {"pad": "<|endoftext|>", "eos": "<|im_end|>"}
 DEFAULT_PAD_WEIGHT = 0.05
 
 
@@ -49,6 +77,10 @@ def get_device():
     import torch
 
     return torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+
+def _dtype_key(model_cls) -> str:
+    return "dtype" if "dtype" in inspect.signature(model_cls.from_pretrained).parameters else "torch_dtype"
 
 
 def load_pretrained_with_dtype(model_cls, model_name: str, fp16: bool = True, **kwargs):
@@ -76,9 +108,24 @@ def devanagari_ratio(text: str) -> float:
     return dev / len(letters)
 
 
+def half_precision():
+    """FP16 on GPU. CPUs have no fast FP16 kernels, so they use BF16 instead."""
+    import torch
+
+    return torch.float16 if torch.cuda.is_available() else torch.bfloat16
+
+
 def run_slug(llm: str, quant: str = "none") -> str:
-    """Directory name for one LLM + precision, e.g. `qwen1.5-4b-chat_fp16`."""
-    return f"{llm.rstrip('/').split('/')[-1].lower()}_{'fp16' if quant == 'none' else quant}"
+    """
+    Directory name for one LLM + precision, e.g. `qwen1.5-4b-chat_fp16`.
+    Unquantized CPU runs get `_cpu-bf16`, so they never mix with GPU results.
+    """
+    precision = quant
+    if quant == "none":
+        import torch
+
+        precision = "fp16" if torch.cuda.is_available() else "cpu-bf16"
+    return f"{llm.rstrip('/').split('/')[-1].lower()}_{precision}"
 
 
 def default_run_dir(llm: str, quant: str = "none") -> str:
@@ -92,7 +139,7 @@ def load_llm(llm: str, quant: str = "none"):
     from transformers import AutoModelForCausalLM
 
     if quant == "none":
-        model = load_pretrained_with_dtype(AutoModelForCausalLM, llm, fp16=True, device_map="auto")
+        model = AutoModelForCausalLM.from_pretrained(llm, **{_dtype_key(AutoModelForCausalLM): half_precision()}, device_map="auto")
     elif quant in QUANT_CHOICES:
         from transformers import BitsAndBytesConfig
 

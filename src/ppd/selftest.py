@@ -1,6 +1,7 @@
 """Fast offline checks: no GPU, network or model download."""
 from __future__ import annotations
 
+import json
 import os
 import re
 
@@ -24,6 +25,7 @@ from .hubness import (
     skewness,
     token_provenance,
 )
+from .paper import NUMBERS_PATH
 from .metrics import (
     analyze_five_way_drift,
     classify_outcome,
@@ -72,11 +74,27 @@ def _check_published_logs() -> None:
         assert (*got, score_verifiable(rows)[0]) == want, (fname, got)
 
 
+def _check_paper_table(tex: str) -> None:
+    """Every outcome row in the paper must equal paper_numbers.json."""
+    with open(os.path.join(REPO_ROOT, NUMBERS_PATH), encoding="utf-8") as f:
+        outcomes = json.load(f)["outcomes"]
+    for prompt, rows in outcomes.items():
+        for name, r in rows.items():
+            if name.startswith(("legacy", "original")) or name == "adapter-mean":
+                continue
+            lo, hi = r["active_ci"]
+            cells = [f"{r['active']:.1f} [{lo:.1f}, {hi:.1f}]"]
+            cells += [f"{r[c]:.1f}" for c in ("hindi_response", "abstention", "drift", "collapse", "on_topic")]
+            cells.append(r["verifiable"].split("/")[0])
+            assert " & ".join(cells) in tex, f"paper table differs from the logs: {prompt} {name}"
+
+
 def _check_repo_layout() -> None:
     with open(os.path.join(REPO_ROOT, "paper", "main.tex"), encoding="utf-8") as f:
         tex = f.read()
     assert tex.isascii(), "main.tex must stay ASCII"
     assert "Images/fig2_outcomes.png" in tex
+    _check_paper_table(tex)
     assert os.path.exists(os.path.join(REPO_ROOT, DEFAULT_FIG_PATH))
     for figure in re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", tex):
         if not os.path.exists(os.path.join(REPO_ROOT, "paper", figure)):
@@ -112,7 +130,7 @@ def run_self_test() -> None:
     assert len(ipa) > 0 and len(rom) > 0 and devanagari_ratio(sample_hi) > 0.9
 
     # The pinned G2P must regenerate the committed splits, and leave no Devanagari letters.
-    assert ipa == "b\u0324a\u02d0rt\u0259 ki\u02d0 ra\u02d0d\u0361\u0292d\u0324a\u02d0ni\u02d0 kja\u02d0 \u0266\u00e6\u02d0?", ipa
+    assert ipa == "b\u0324a\u02d0r\u0259t ki\u02d0 ra\u02d0d\u0361\u0292d\u0324a\u02d0ni\u02d0 kja\u02d0 \u0266\u00e6\u02d0?", ipa
     data_dir = os.path.join(REPO_ROOT, DEFAULT_DATA_DIR)
     verify_g2p_manifest(data_dir)
     for fname in SPLIT_FILES:

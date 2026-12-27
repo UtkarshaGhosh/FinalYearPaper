@@ -2,30 +2,31 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** Major Revision required before submission (see Section 6 tracker).
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; reviewer points A-J remain (Section 6).
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
 - `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (tables, Figure 2), `selftest`, `cli`, `config`.
-- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`.
+- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`, word by word; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`.
 - `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase0/<llm>_<precision>/`.
 - `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner.
-- `paper/`: `main.tex` (`pdfLaTeX`-strict) and `paper/Images/fig2_outcomes.png`. **Missing:** `fig2_architecture.png` (so `main.tex` does not compile); `main.pdf` is a 2-byte stub.
+- `paper/`: `main.tex` (`pdfLaTeX`-strict, compiles), `main.pdf`, and `Images/fig2_{architecture,outcomes}.png`. `paper` recomputes `results/phase0/paper_numbers.json` and both figures; edit numbers in `main.tex` only from that file, `hubness_ce_hi_ipa_seed*.json`, `latency_bs8.json` and the training logs.
 
 Run these checks after code edits before declaring work complete:
 - Offline sanity test: `python src/phonetic_prompt_decoding_pipeline.py self-test`
-- Full table & Figure 2 reproduction: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
+- Paper numbers and figures: `python src/phonetic_prompt_decoding_pipeline.py paper`
+- First-draft tables: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
 - Fertility audit: `python src/phonetic_prompt_decoding_pipeline.py fertility`
 - Hubness, k=1 on the published log: `python src/phonetic_prompt_decoding_pipeline.py hubness`
 
 ## 3. Architecture & Compute Constraints
 - **Frozen LLM:** `Qwen/Qwen1.5-4B-Chat` (`d_q=2560`, `|V|=151,936`, 32 layers, 100% frozen).
 - **Phonetic Encoder:** `bert-base-multilingual-cased` (`d_m=768`, `L_ipa=96`; layers 1–10 frozen, 11–12 trainable).
-- **Adapter (`CrossAttentivePhoneticAdapter`):** Linear interpolation prior + 36 learnable queries (`36x768`) -> 8-head cross-attention -> LayerNorm MLP (`768->1024->2560`) -> L2 norm.
-- **Training:** Scaled cosine CE (`tau=20.0`) directly against normalized frozen Qwen input embeddings `E` (zero LLM backprop). Active class weight `1.0`; padding/EOS weight `w_pad=0.05`. Hardware: single T4 (15 GB, FP16), 7.64 min, <2.5 GB VRAM, 15 epochs (loss `7.0649 -> 5.4797`).
-- **Inference:** English ASCII codebook mask -> cosine `argmax` snapping -> CTC consecutive dedup (max 24 tokens) -> ChatML Embedding Sandwich.
+- **Adapter (`CrossAttentivePhoneticAdapter`, variant in `checkpoint_probe.json`):** interpolation prior (96 -> 36) added to 36 learned queries -> one post-norm decoder layer (8 heads, FFN 2048, ReLU, IPA padding hidden) -> `Linear 768->1024, GELU, LayerNorm, Linear 1024->2560` -> L2 norm. 25.5M trainable parameters. The code's `DEFAULT_VARIANT` differs: pass `--variant` and `--pad-target eos`.
+- **Training:** scaled cosine CE (`tau=20.0`) over all 151,936 normalized input embeddings, position by position, padded with `<|im_end|>` (`w_pad=0.05`), lr 4e-4, 15 epochs, T4: 9.4 min, 4.26 GB, loss `5.25 / 5.24 / 5.27` (seeds 42/43/44).
+- **Inference:** mask `letters_quote_min2` (76,252 tokens, no digits) -> cosine `argmax` -> merge adjacent repeats (max 24) -> ChatML. Default setting has no system message; the instructed one uses `INSTRUCTIONS["keywords"]` for every condition.
 
-## 4. Verified Baseline Metrics (Matched N=500 Split)
+## 4. First-Draft Metrics (superseded; the paper now uses `results/phase0/paper_numbers.json`)
 - **Token Fertility (Qwen BPE mean):** EN `16.86` (`1.00x`) | Devanagari `66.30` (`3.93x`) | Raw IPA `57.41` (`3.40x`) | ITRANS `33.93` (`2.01x`) | OpusMT `14.53` (`0.86x`) | Snapped prefix `8.87` (`0.53x`). Upfront mBERT IPA input: `37.49` (`2.22x`).
 - **Outcomes (Active [95% Wilson CI] / Abstention / Drift / Collapse | Verif. Acc. n=20):**
   - B1 Devanagari: `3.80% [2.5, 5.9] / 0.20% / 95.60% / 0.40%` | `10.0%` (2/20)
@@ -55,16 +56,46 @@ Run these checks after code edits before declaring work complete:
 - [ ] **I (Rec. 4):** Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 0 (integrity fixes) — code done, GPU runs pending
-Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper numbers are untouched.
-- [x] One pinned G2P for all splits. Raw-IPA fertility becomes `62.38` (`3.70x`), mBERT input `40.70` (`2.41x`).
+### Phase 0 (integrity fixes) — complete; paper updated
+Direction: analysis paper on fertility vs. hubness across frozen LLMs.
+- [x] One pinned G2P for all splits: Epitran 1.36.0 `hin-Deva`, word by word, punctuation kept. Raw-IPA fertility `58.87` (`3.49x`); mBERT input `39.01` (`2.31x`).
 - [x] B1-EN / B3-EN ("Answer in English."); Hindi replies to raw B1/B3 are `hindi_response`. Published B1 rescored: `95.20%` Hindi response, `0.40%` drift.
 - [x] Matched hubness, k=1, population = 89,853 ASCII-mask ids: published log `S_N1 = 225.63`; gold tokens at equal n `123.64`; train-frequency-matched `121.63 [114.6, 128.4]`. So about half of the skew is ordinary English token frequency. Gold tokens match the frequency baseline at k = 5 (`70.63` vs `70.95`) and k = 10 (`63.26` vs `64.32`). Report: `results/phase0/qwen1.5-4b-chat_fp16/hubness_published_log.json`.
-- [x] `'Human'` (id 33975): 329 emissions, 0 occurrences in train/val/test targets, mean relative position `0.95`, mostly short prompts. It is not a learned function-word prior. The simple explanation "nearest ASCII token to the pad embedding" is **ruled out** (rank 4,302 of 89,853). Still open: whether padding wins those slots before the mask (`slots_where_pad_won_before_mask_pct`), which needs a new adapter log.
+- [x] `'Human'` (id 33975): 329 emissions, 0 occurrences in train/val/test targets, mean relative position `0.95`. It is the **nearest ASCII-mask token to `<|im_end|>`** (rank 1 of 89,853, cosine 0.193), and the authors' notebooks pad targets with `<|im_end|>` (`pad_token = eos_token`). The checkpoint probe confirms it: in the three finalist variants, every slot that became `'Human'` wanted `<|im_end|>` before the mask. It is masked padding, not a word prior. (This repo's trainer pads with `<|endoftext|>`; `train --pad-target eos` matches the original.)
 - [x] Latency parity tooling: one batch size, synchronized per-stage timing, fixed decode length.
 - [x] `--llm` / `--quant`; modules split with identical results.
-- [ ] GPU: retrain on the new `hi_ipa`, run all baselines, hubness for k = 5, 10, and latency.
-- [ ] Recover or rerun the B3 log (same inputs as published); add `fig2_architecture.png`.
+- [x] T4 run (FP16, batch 8, seed 42), logs in `results/phase0/qwen1.5-4b-chat_fp16/` (new-IPA runs superseded, see below). Active / abstention / drift / collapse, verifiable:
+  - B1-EN `90.60% [87.7, 92.9] / 5.60% / 3.20% / 0.60%`, 10/20. B3-EN `83.40% [79.9, 86.4] / 14.80% / 1.80% / 0.00%`, 3/20.
+  - B1, B3 and B4 match the published rows (B4 exactly). B2 on the new IPA: `22.80%` active.
+  - **Retrained adapter on the new `hi_ipa`: `9.20% [7.0, 12.1]` active, `90.80%` abstention, 1/20** (published: `43.60%`). Content-word F1 `5.59%`, 29 unique tokens. Cause unknown: IPA change, seed, or a published checkpoint made by different code. Training took 9.74 min and 4.29 GB (published: 7.64 min, <2.5 GB).
+  - Its `S_N1` is `147.66`, *lower* than the published log's `225.63` although it is far worse. `S_N` alone does not track quality; report unique tokens and top-10 share with it.
+  - Padding won 48% of slots before the mask, mostly becoming `'.'`. `'Human'` is never emitted by this checkpoint, so its origin in the published one is still unproven.
+  - Latency at 64 forced tokens (ms/prompt): B1-EN 508.5, B4 510.4, B3-EN 480.6, adapter 478.6. Decoding is about 90% of every total, so fertility savings only show in prefill (51.3 vs 13.8 ms).
+- [x] Neither the old IPA nor another seed reproduces it. Final train loss / active / content-word F1: legacy IPA seed 42 `6.01 / 15.60% / 11.41%`; new IPA seed 43 `5.94 / 20.80% / 11.36%`; new IPA seed 42 `6.23 / 9.20% / 5.59%` (published `5.48 / 43.60% / 18.46%`). A model that ignores its input reaches about `6.63`.
+- [ ] **The published checkpoint is not the architecture in this repo or in Section 3.** `direct_aligned_ipa_adapter.pth` (2026-11-18) has cross-attention feed-forward width 2048 (not 3072) and projector `Linear -> activation -> LayerNorm(1024) -> Linear` (not `LayerNorm -> Linear -> GELU -> Dropout -> Linear`). mBERT layers 11-12 were trained, as stated. Section 3 must be corrected.
+- [x] **Published run identified** (`results/phase0/qwen1.5-4b-chat_fp16/checkpoint_probe.json`). The original checkpoint reproduces 494 of 500 published snapped prompts exactly; the other 6 differ by one or two tokens. Setup: ReLU, post-norm, FFN 2048, projector `Linear -> GELU -> LayerNorm -> Linear`, prior added to queries, IPA padding hidden, `hi_ipa_legacy`, 96 tokens, targets padded with `<|im_end|>`, cosine argmax, CTC dedup. Learning rate, seed and training code remain unknown.
+- [ ] **Its inference mask is not the documented one.** It allows letters and `. , '` in tokens of at least two characters, and no double quotes or parentheses (`--codebook letters_quote_min2`; whether `! ? : ; - /` were allowed cannot be told from the log). So the published model could not emit a digit, a lone comma or full stop, or `' a'`: 95 of 500 gold prompts and 18 of the 20 verifiable ones contain digits. Same checkpoint, all-token / content F1: published mask `30.8 / 18.5`, documented mask `33.8 / 17.0`. Fix Section 3 and report the mask as an ablation (G).
+- [x] Padding: 8,984 of 18,000 slots want `<|im_end|>` before the mask, against 9,991 true padding slots; the predicted prompt length correlates 0.90 with the true one. The published decoder snapped these slots to junk (`'Human'`, `"',"`) instead of dropping them. Dropping them gives F1 `32.4 / 19.3` and removes `'Human'`. Offline reconstruction only; downstream effect not measured.
+- [x] Matched hubness with the true mask (population 76,252): emitted `S_N1 = 207.85`; gold at equal n `151.39 [143.9, 158.3]`; train-frequency-matched `147.43 [135.9, 158.8]`. About 71% of the skew is ordinary English token frequency; use this instead of the 225.63 figures above (`results/phase0/qwen1.5-4b-chat_fp16/hubness_published_log_true_mask.json`).
+- [x] Training reproduces (identified setup, `hi_ipa_legacy`, lr 4e-4, T4). Final train loss `5.45 / 5.89 / 5.41` for seeds 42 / 43 / 44 (published `5.48`); content F1 `17.4 / 13.2 / 18.5` (published `18.5`). Seed variance is large.
+- [ ] **The published 43.60% used a different prompt from the paper's and the baselines'.** With the documented ChatML prompt the original checkpoint gives `28.00% [24.2, 32.1] / 72.00% / 0.00% / 0.00%`, 0/20, although 494 snapped prompts are identical (paired McNemar on those: 120 vs 44, p = 2e-9). 126 published replies say "intended task" and 71 say "keyword", while no run made with the documented prompt says "intended task"; 24 replies exceed 70 tokens (max 99) against the stated limit of 64. The user has since supplied the instruction (`INSTRUCTIONS["keywords"]` in `src/ppd/eval.py`: infer the task from keywords, answer in English, never apologize or ask for clarification). With it, 6 of 12 sampled replies match the published ones word for word on a CPU (BF16), against at most 1 without its line breaks. The published limit was 96 new tokens (21 replies stop at exactly 96), not 64. Telling the model never to apologize also lowers measured abstention directly, since abstention is detected from apologies. B1-B3 did not have it, so 43.60% vs 36.40% (B3) is not a fair comparison: under the same prompt the adapter is below B3. Active rate with the documented prompt, seeds 42 / 43 / 44: `39.20 / 19.80 / 42.80%`.
+- [ ] Active rate is a weak proxy for quality: the original checkpoint and seed 44 have the same content F1 (18.45 vs 18.47) but 28.0% vs 42.8% active.
+- [x] **43.60% is confirmed as a result of the undocumented instruction.** With it, the original checkpoint gives `44.40% [40.1, 48.8] / 53.40% / 0.00% / 2.20%` at 64 and at 96 tokens (vs published on the same prompts: McNemar p = 0.48); without it, 28.00%.
+- [x] **Under equal instructions the adapter loses to every baseline** (`--instruction keywords`, 64 tokens; active / verifiable): B1 `96.40%`, 6/20; B2 `89.60%`, 1/20; B3 `96.80%`, 1/20; B4 `91.20%`, 8/20; adapter seeds 42/43/44 `55.20 / 51.20 / 45.60%`, 0/20 (each vs B3: p < 1e-50). Paper must state the instruction and report both prompts.
+- [ ] Active rate saturates under an instruction, so it cannot be the main metric. Exploratory proxy, active and sharing a content word with the gold English prompt, with instruction: B1 `91.0%`, B4 `71.4%`, B3 `46.4%`, B2 `15.8%`, adapter `17.0-20.8%`. Needs a graded human or judge evaluation (B, H).
+- [x] Adapter on the corrected `hi_ipa` (identified setup, documented prompt, `letters_quote_min2`, seeds 42/43/44): train loss `5.25 / 5.24 / 5.27`, content F1 `18.7 / 19.0 / 18.6`, active `48.80 / 40.40 / 40.80%` (mean 43.3, SD 4.7), 0/20 each. On `hi_ipa_legacy`: mean 33.9, SD 12.4. The corrected IPA (which keeps punctuation) gives lower loss and steadier seeds; three seeds only. Against B3 without instruction (37.6%): seed 42 higher (p = 4e-4), seeds 43 and 44 not significant.
+- [x] Hubness is stable across these seeds: `S_N1 = 201.2 / 212.0 / 205.0` vs frequency-matched about 147; 138-147 unique tokens; top-10 share 63-64%.
+- [x] Latency, final adapter (T4, batch 8, 64 forced tokens, ms/prompt): B1 505.3, B1-EN 500.0, B2 500.8, B3 471.6, B3-EN 475.4, B4 503.0, adapter 476.1. Prefill: B1 51.3, B4 18.4, adapter 14.9 plus 15.2 for encoding and snapping. The adapter's `g2p` stage (0.03 ms) was timed with warm caches; the real cost is about 0.3 ms. Fixed for later runs.
+- [x] G2P defect fixed. The first Phase 0 `hi_ipa` passed whole sentences to Epitran, leaving a final schwa on 38% of words; regenerated word by word it is 7.3%, equal to `hi_ipa_legacy`. The B2 and two adapter runs on the old strings are superseded (`superseded_sentence_g2p/`). B2 is rerun: `27.40% [23.7, 31.5] / 54.40% / 17.80% / 0.40%`, 1/20. `eval-adapter` rejects the old checkpoints. Runs on `hi_ipa_legacy`, B1, B3 and B4 stand. "New IPA" elsewhere in this list means the superseded strings.
+- [x] Dataset provenance (from the authors' notebooks, checked): English = first 5,000 rows of `tatsu-lab/alpaca`, instruction plus input (5,000/5,000 identical); Hindi = `facebook/nllb-200-distilled-600M` (stated in the notebook, not re-run); splits = `train_test_split(random_state=42)`, 4000/500/500 (order reproduced exactly). No English prompt is shared between train and val/test. Use for reviewer point A.
+- [ ] The uploaded notebooks are earlier experiments (frozen mBERT, no cross-attention; InfoNCE, MSE and causal losses). Neither trains the published checkpoint. At test time they convert Hindi with a rule-based G2P that differs from the Epitran training data. The probe finds the published log closest to `hi_ipa_legacy`, not to that G2P.
+- [x] B3 rerun (CPU, BF16, same inputs as published): `36.60% [32.5, 40.9] / 6.40% / 56.20% / 0.80%`, 3/20 verifiable; revised scoring `56.00%` Hindi response, `0.20%` drift. Log in `results/phase0/qwen1.5-4b-chat_cpu-bf16/`. The original log is still missing.
+- [x] `fig2_architecture.png` drawn for the identified architecture (`src/ppd/figures.py`).
+- [x] Final adapters, traced slots: 50-51% of slots want `<|im_end|>` before the mask; every `'Human'` (269-385 per seed) and 51-58% of `' the'` come from them. Dropping them (offline) raises content F1 `18.7 -> 20.4` but leaves `S_N1` at 212-218. Without the mask as well: all-token F1 `36.7`, content F1 `20.5`.
+- [x] Multi-k, final adapters vs frequency-matched: k=5 `112-120` vs `76`; k=10 `76-80` vs `80` (no excess).
+- [x] Shuffled control for mBERT cosine: adapter `0.541` matched, `0.462` with unrelated prompts; B4 `0.832 / 0.500`.
+- [x] First-draft claims removed from the results because no log supports them: 188.07 min causal baseline, 78.6% soft-prompt abstention, 7.64 min / <2.5 GB. A1 also differed in training, so it does not isolate the mask.
+- [ ] Author input still needed: real e-mail address, funding, competing interests, contributions, AI-assistance statement. The title says "LLMs" but only one is studied.
 
 Known issues to handle in the text:
 - The published baselines truncated inputs at 256 tokens, cutting the assistant header off 6 B1 and 3 B2 prompts. New runs allow 1024.

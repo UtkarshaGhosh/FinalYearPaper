@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import os
 import time
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
 
@@ -13,14 +13,16 @@ from .config import (
     DEFAULT_NUM_SLOTS,
     DEFAULT_PAD_WEIGHT,
     DEFAULT_TAU,
+    DEFAULT_VARIANT,
     DEFAULT_LLM,
     MBERT_MODEL_NAME,
     get_device,
+    half_precision,
     load_input_embeddings,
     set_seed,
 )
 from .data import get_prompt_fields, load_split
-from .g2p import EPITRAN_CODE, EPITRAN_VERSION
+from .g2p import G2P_ID
 from .model import build_adapter_model, build_ascii_codebook_mask
 
 def compute_train_idf_weights(
@@ -72,6 +74,8 @@ def train_adapter(
     seed: int = 42,
     llm: str = DEFAULT_LLM,
     ipa_field: str = "hi_ipa",
+    variant: Optional[Dict[str, Any]] = None,
+    pad_target: str = "pad",
 ) -> Dict[str, Any]:
     """
     Train CrossAttentivePhoneticAdapter directly against the LLM's frozen,
@@ -97,7 +101,7 @@ def train_adapter(
     qwen_tok = AutoTokenizer.from_pretrained(llm)
     if qwen_tok.pad_token_id is None:
         qwen_tok.pad_token = qwen_tok.eos_token
-    pad_id = qwen_tok.pad_token_id
+    pad_id = {"pad": qwen_tok.pad_token_id, "eos": qwen_tok.eos_token_id}[pad_target]
 
     print(f"Extracting frozen embedding matrix from {llm}...")
     qwen_emb = load_input_embeddings(llm)
@@ -142,6 +146,7 @@ def train_adapter(
         unfreeze_last_k_layers=unfreeze_layers,
         use_cross_attention=use_cross_attention,
         use_l2_norm=use_l2_norm,
+        variant=variant,
     ).to(device)
 
     trainable_params = sum(p.numel() for p in adapter.parameters() if p.requires_grad)
@@ -179,7 +184,7 @@ def train_adapter(
             targets = targets.to(device)
 
             optimizer.zero_grad(set_to_none=True)
-            with torch.amp.autocast("cuda", enabled=torch.cuda.is_available()):
+            with torch.amp.autocast(device.type, dtype=half_precision()):
                 h = adapter(input_ids, attn_mask)  # (B, S, D)
                 h_norm = F.normalize(h, p=2, dim=-1) if use_l2_norm else h
 
@@ -244,7 +249,9 @@ def train_adapter(
         "config": {
             "llm": llm,
             "ipa_field": ipa_field,
-            "g2p": f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
+            "g2p": G2P_ID if ipa_field == "hi_ipa" else "legacy",
+            "device": device.type,
+            "autocast": str(half_precision()),
             "loss_type": loss_type,
             "epochs": epochs,
             "batch_size": batch_size,
@@ -254,6 +261,8 @@ def train_adapter(
             "unfreeze_layers": unfreeze_layers,
             "use_cross_attention": use_cross_attention,
             "use_l2_norm": use_l2_norm,
+            "pad_target": pad_target,
+            "variant": {**DEFAULT_VARIANT, **(variant or {})},
             "seed": seed,
             "trainable_params": trainable_params,
             "elapsed_min": round(elapsed_min, 2),

@@ -112,7 +112,7 @@ def run_self_test() -> None:
     assert len(ipa) > 0 and len(rom) > 0 and devanagari_ratio(sample_hi) > 0.9
 
     # The pinned G2P must regenerate the committed splits, and leave no Devanagari letters.
-    assert ipa == "b\u0324a\u02d0rt\u0259 ki\u02d0 ra\u02d0d\u0361\u0292d\u0324a\u02d0ni\u02d0 kja\u02d0 \u0266\u00e6\u02d0?", ipa
+    assert ipa == "b\u0324a\u02d0r\u0259t ki\u02d0 ra\u02d0d\u0361\u0292d\u0324a\u02d0ni\u02d0 kja\u02d0 \u0266\u00e6\u02d0?", ipa
     data_dir = os.path.join(REPO_ROOT, DEFAULT_DATA_DIR)
     verify_g2p_manifest(data_dir)
     for fname in SPLIT_FILES:

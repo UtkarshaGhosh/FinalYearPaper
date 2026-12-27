@@ -26,7 +26,7 @@ from .config import (
     load_llm,
 )
 from .data import get_prompt_fields, load_split
-from .g2p import EPITRAN_CODE, EPITRAN_VERSION, devanagari_to_ipa, devanagari_to_roman
+from .g2p import G2P_ID, devanagari_to_ipa, devanagari_to_roman
 from .metrics import analyze_five_way_drift, classify_outcome, classify_outcome_revised
 from .model import build_adapter_model, build_ascii_codebook_mask, ctc_deduplicate_ids
 from .timing import StageTimer, cuda_sync, first_token_clock
@@ -371,6 +371,9 @@ def _load_adapter(
     if ipa_field and ipa_field != trained_ipa:
         print(f"[Warning] checkpoint was trained on {trained_ipa}, evaluating on {ipa_field}")
 
+    if (ipa_field or trained_ipa) == trained_ipa == "hi_ipa" and cfg.get("g2p") != G2P_ID:
+        raise ValueError(f"checkpoint was trained on superseded IPA ({cfg.get('g2p')}); retrain it on {G2P_ID}")
+
     variant = {**cfg.get("variant", {}), **(variant or {})}
     if "resampler.linear1.weight" in state:
         variant["ffn_dim"] = state["resampler.linear1.weight"].shape[0]
@@ -491,7 +494,7 @@ def evaluate_adapter_checkpoint(
     meta = _run_meta(
         model, "adapter", llm, quant, batch_size, n_in, n_new, timer,
         hindi_ok=False, dataset=dataset_path, fixed_length=fixed_length, ipa_field=ipa_field,
-        g2p=f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
+        g2p=G2P_ID if ipa_field == "hi_ipa" else "legacy",
         checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant,
         use_mask=use_mask, use_ctc=use_ctc, max_injected=max_injected, pad_token_id=tok.pad_token_id,
     )

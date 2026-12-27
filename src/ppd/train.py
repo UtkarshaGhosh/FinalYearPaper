@@ -22,7 +22,7 @@ from .config import (
     set_seed,
 )
 from .data import get_prompt_fields, load_split
-from .g2p import EPITRAN_CODE, EPITRAN_VERSION
+from .g2p import G2P_ID
 from .model import build_adapter_model, build_ascii_codebook_mask
 
 def compute_train_idf_weights(
@@ -249,7 +249,7 @@ def train_adapter(
         "config": {
             "llm": llm,
             "ipa_field": ipa_field,
-            "g2p": f"epitran {EPITRAN_VERSION} {EPITRAN_CODE}" if ipa_field == "hi_ipa" else "legacy",
+            "g2p": G2P_ID if ipa_field == "hi_ipa" else "legacy",
             "device": device.type,
             "autocast": str(half_precision()),
             "loss_type": loss_type,

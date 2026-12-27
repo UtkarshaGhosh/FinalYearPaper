@@ -4,24 +4,25 @@
     "version": "1.36.0",
     "code": "hin-Deva",
     "preprocessing": "NFC",
+    "unit": "each Devanagari word separately",
     "postprocessing": "danda and double danda -> '.'"
   },
   "hi_ipa_legacy": "Strings shipped before Phase 0 and used for all published numbers. Epitran hin-Deva applied to each whitespace-separated word after stripping its punctuation. Release 1.36.0 used that way reproduces 4,898 of 5,000 rows; the inspected mismatches involve the vowel U+0911, which the original release left untranscribed.",
   "splits": {
     "train_4k.json": {
       "rows": 4000,
-      "rows_differing_from_legacy": 3972,
-      "sha256": "ec8683402eb486f594647f31de07181e4f10a6cb880ac2ff8d16a57c97b7c602"
+      "rows_differing_from_legacy": 3482,
+      "sha256": "ab334378c6a721b2fc5edb41e4b2532e056d978c493ffb1d5fc1259683a43ad0"
     },
     "val_500.json": {
       "rows": 500,
-      "rows_differing_from_legacy": 499,
-      "sha256": "25d770ce9c914c2e26292333c0545909e54637c7e1aec1c9ed6a4066f6528947"
+      "rows_differing_from_legacy": 435,
+      "sha256": "088f3c101b0df6e96defbbbc06615db06dd8dda5dd71f4d5c46f06251ca1b90f"
     },
     "test_500.json": {
       "rows": 500,
-      "rows_differing_from_legacy": 498,
-      "sha256": "19373a9e05fc4d208accf4f19bb868c5a6791dc1f5c91046d08f04d9220953e4"
+      "rows_differing_from_legacy": 444,
+      "sha256": "8013d834a2938096b7ac301f5ca54d4c5a11e39744d7bf87d48fd3cac90a7de3"
     }
   }
 }

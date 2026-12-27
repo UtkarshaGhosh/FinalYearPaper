@@ -110,7 +110,7 @@ python src/phonetic_prompt_decoding_pipeline.py latency --checkpoint direct_alig
 python src/phonetic_prompt_decoding_pipeline.py regen-ipa
 ```
 
-Published numbers and checkpoints trained before Phase 0 use `hi_ipa_legacy`; new runs use `hi_ipa` (Epitran 1.36.0, `hin-Deva`). Two published inputs are missing from the repository: the raw B3 log and `fig2_architecture.png`.
+Published numbers and checkpoints trained before Phase 0 use `hi_ipa_legacy`; new runs use `hi_ipa` (Epitran 1.36.0, `hin-Deva`, word by word). Two published inputs are missing from the repository: the raw B3 log and `fig2_architecture.png`.
 
 ## Model Checkpoints
 Adapter checkpoints (`*.pth`) are excluded from Git history to avoid repository bloat and are published under **GitHub Releases**.

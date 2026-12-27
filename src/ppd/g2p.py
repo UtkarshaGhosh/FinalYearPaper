@@ -1,6 +1,7 @@
 """Devanagari G2P (IPA) and ITRANS-style romanization."""
 from __future__ import annotations
 
+import re
 import unicodedata
 from functools import lru_cache
 from importlib.metadata import PackageNotFoundError, version
@@ -8,6 +9,12 @@ from typing import Dict, List
 
 EPITRAN_VERSION = "1.36.0"
 EPITRAN_CODE = "hin-Deva"
+# Recorded in every run and checkpoint. Runs tagged without "word-by-word" used
+# whole-sentence input, which left final schwas on most words.
+G2P_ID = f"epitran {EPITRAN_VERSION} {EPITRAN_CODE} word-by-word"
+
+# Devanagari letters, signs and digits plus the zero-width joiners, but not the danda.
+_DEVANAGARI_WORD = re.compile("[\u0900-\u0963\u0966-\u097f\u200c\u200d]+")
 
 ITRANS_INDEP_VOWELS = {
     "अ": "a", "आ": "aa", "इ": "i", "ई": "ee", "उ": "u", "ऊ": "oo", "ऋ": "ri",
@@ -93,16 +100,20 @@ def _epitran():
     return epitran.Epitran(EPITRAN_CODE)
 
 
+@lru_cache(maxsize=None)
+def _word_to_ipa(word: str) -> str:
+    return _epitran().transliterate(word)
+
+
 def devanagari_to_ipa(text: str) -> str:
     """
     The project's only G2P: Epitran `hin-Deva`, pinned to EPITRAN_VERSION.
 
-    Input is NFC-normalized. Epitran passes the danda through as Devanagari, so
-    it is mapped to "."; nothing else is post-processed. Epitran
-    deletes final schwas only at the end of its input, so passing whole sentences
-    keeps them on most words. See "G2P defect" in CLAUDE.md.
+    Input is NFC-normalized and transcribed one word at a time, because Epitran
+    deletes final schwas only at the end of the string it is given. Punctuation
+    and Latin text are kept; the danda is written as ".".
     """
-    ipa = _epitran().transliterate(unicodedata.normalize("NFC", text))
+    ipa = _DEVANAGARI_WORD.sub(lambda m: _word_to_ipa(m.group()), unicodedata.normalize("NFC", text))
     return ipa.replace("\u0964", ".").replace("\u0965", ".")
 
 

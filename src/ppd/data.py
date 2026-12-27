@@ -73,6 +73,7 @@ def regenerate_ipa(data_dir: str = DEFAULT_DATA_DIR) -> None:
             "version": EPITRAN_VERSION,
             "code": EPITRAN_CODE,
             "preprocessing": "NFC",
+            "unit": "each Devanagari word separately",
             "postprocessing": "danda and double danda -> '.'",
         },
         "hi_ipa_legacy": (

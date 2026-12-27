@@ -8,6 +8,7 @@ import os
 from .config import (
     DEFAULT_DATA_DIR,
     DEFAULT_FIG_PATH,
+    CODEBOOKS,
     DEFAULT_LLM,
     PAD_TARGETS,
     DEFAULT_MAX_INJECTED,
@@ -142,6 +143,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_eval.add_argument("--ipa-field", choices=IPA_FIELDS, default=None, help="Default: what the checkpoint used.")
     p_eval.add_argument("--out", default=None, help="Default: results/phase0/<llm>_<precision>/adapter_direct_aligned.json")
     _add_variant_arg(p_eval)
+    p_eval.add_argument("--codebook", choices=tuple(CODEBOOKS), default="ascii", help="Inference mask.")
     p_eval.add_argument("--no-mask", action="store_true")
     p_eval.add_argument("--no-ctc", action="store_true")
     p_eval.add_argument("--max-injected", type=int, default=DEFAULT_MAX_INJECTED)
@@ -220,6 +222,7 @@ def main() -> None:
             ipa_field=args.ipa_field,
             limit=args.limit,
             variant=args.variant,
+            codebook=args.codebook,
         )
     elif args.command == "probe-checkpoint":
         probe_checkpoint(args.checkpoint, args.published, args.dataset, args.out, args.limit)

@@ -4,9 +4,9 @@ from __future__ import annotations
 import re
 from typing import Any, Dict, List, Optional, Sequence
 
-from .config import DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, DEFAULT_VARIANT, MBERT_MODEL_NAME, QWEN_EMBED_DIM
+from .config import CODEBOOKS, DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, DEFAULT_VARIANT, MBERT_MODEL_NAME, QWEN_EMBED_DIM
 
-def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int):
+def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int, codebook: str = "ascii"):
     """
     Build a principled, zero-leakage binary English ASCII mask M in {0,1}^{|V|}.
     Permits clean ASCII alphanumeric/punctuation tokens; excludes CJK, Arabic,
@@ -16,14 +16,15 @@ def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int):
 
     mask = torch.zeros(vocab_size, dtype=torch.bool)
     special_ids = set(getattr(qwen_tokenizer, "all_special_ids", []))
-    valid_re = re.compile(r"^[A-Za-z0-9\s.,!?;:'\"()\-/+*=_%]+$")
+    chars, min_chars = CODEBOOKS[codebook]
+    valid_re = re.compile(f"^[{chars}]+$")
 
     limit = min(vocab_size, len(qwen_tokenizer))
     for tid in range(limit):
         if tid in special_ids:
             continue
         piece = qwen_tokenizer.decode([tid], skip_special_tokens=False)
-        if piece and valid_re.match(piece) and piece.strip() != "":
+        if piece and valid_re.match(piece) and len(piece.strip()) >= min_chars:
             mask[tid] = True
     return mask
 

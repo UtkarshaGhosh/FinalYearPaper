@@ -408,6 +408,7 @@ def evaluate_adapter_checkpoint(
     limit: Optional[int] = None,
     fixed_length: bool = False,
     variant: Optional[Dict[str, Any]] = None,
+    codebook: str = "ascii",
 ) -> Dict[str, Any]:
     """
     Evaluate an adapter through the embedding sandwich and return run metadata.
@@ -429,7 +430,7 @@ def evaluate_adapter_checkpoint(
     norm_emb = F.normalize(emb_layer.weight.detach().float(), p=2, dim=-1).to(device)
     vocab_size, qwen_dim = norm_emb.shape
     adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device, variant)
-    blocked = ~build_ascii_codebook_mask(tok, vocab_size).to(device)
+    blocked = ~build_ascii_codebook_mask(tok, vocab_size, codebook).to(device)
 
     rows = [get_prompt_fields(r, ipa_field) for r in load_split(dataset_path)[:limit]]
     prefix, suffix = chat_sandwich(tok, llm)
@@ -495,7 +496,7 @@ def evaluate_adapter_checkpoint(
         model, "adapter", llm, quant, batch_size, n_in, n_new, timer,
         hindi_ok=False, dataset=dataset_path, fixed_length=fixed_length, ipa_field=ipa_field,
         g2p=G2P_ID if ipa_field == "hi_ipa" else "legacy",
-        checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant,
+        checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant, codebook=codebook if use_mask else None,
         use_mask=use_mask, use_ctc=use_ctc, max_injected=max_injected, pad_token_id=tok.pad_token_id,
     )
     if fixed_length:

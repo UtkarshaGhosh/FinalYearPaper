@@ -25,6 +25,19 @@ QWEN_EMBED_DIM = 2560
 MBERT_HIDDEN_DIM = 768
 DEFAULT_MAX_IPA_LEN = 96
 DEFAULT_NUM_SLOTS = 36
+# Inference masks: allowed characters, and minimum length without surrounding space.
+# "ascii" is the documented mask. The published log contains no digits and no
+# one-character tokens, so it used a stricter one; `probe-checkpoint` tests these.
+_ASCII_CHARS = r"A-Za-z0-9\s.,!?;:'\"()\-/+*=_%"
+CODEBOOKS = {
+    "ascii": (_ASCII_CHARS, 1),
+    "ascii_min2": (_ASCII_CHARS, 2),
+    "letters_basic_min2": (r"A-Za-z\s.,!?'\-", 2),
+    "letters_ending_min2": (r"A-Za-z\s.,!?'", 2),
+    "letters_quote_min2": (r"A-Za-z\s.,'", 2),
+    "letters_quote": (r"A-Za-z\s.,'", 1),
+}
+
 # How the adapter's layers are wired. The published checkpoint used another variant;
 # `probe-checkpoint` identifies it and `--variant` applies it.
 DEFAULT_VARIANT = {

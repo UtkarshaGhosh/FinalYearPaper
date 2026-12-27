@@ -98,8 +98,9 @@ def devanagari_to_ipa(text: str) -> str:
     The project's only G2P: Epitran `hin-Deva`, pinned to EPITRAN_VERSION.
 
     Input is NFC-normalized. Epitran passes the danda through as Devanagari, so
-    it is mapped to "."; nothing else is post-processed. Epitran keeps most
-    word-final schwas and drops some initial ones; those are left as they are.
+    it is mapped to "."; nothing else is post-processed. Epitran
+    deletes final schwas only at the end of its input, so passing whole sentences
+    keeps them on most words. See "G2P defect" in CLAUDE.md.
     """
     ipa = _epitran().transliterate(unicodedata.normalize("NFC", text))
     return ipa.replace("\u0964", ".").replace("\u0965", ".")

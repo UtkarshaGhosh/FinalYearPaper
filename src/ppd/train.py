@@ -75,6 +75,7 @@ def train_adapter(
     llm: str = DEFAULT_LLM,
     ipa_field: str = "hi_ipa",
     variant: Optional[Dict[str, Any]] = None,
+    pad_target: str = "pad",
 ) -> Dict[str, Any]:
     """
     Train CrossAttentivePhoneticAdapter directly against the LLM's frozen,
@@ -100,7 +101,7 @@ def train_adapter(
     qwen_tok = AutoTokenizer.from_pretrained(llm)
     if qwen_tok.pad_token_id is None:
         qwen_tok.pad_token = qwen_tok.eos_token
-    pad_id = qwen_tok.pad_token_id
+    pad_id = {"pad": qwen_tok.pad_token_id, "eos": qwen_tok.eos_token_id}[pad_target]
 
     print(f"Extracting frozen embedding matrix from {llm}...")
     qwen_emb = load_input_embeddings(llm)
@@ -260,6 +261,7 @@ def train_adapter(
             "unfreeze_layers": unfreeze_layers,
             "use_cross_attention": use_cross_attention,
             "use_l2_norm": use_l2_norm,
+            "pad_target": pad_target,
             "variant": {**DEFAULT_VARIANT, **(variant or {})},
             "seed": seed,
             "trainable_params": trainable_params,

@@ -7,7 +7,7 @@ from collections import Counter
 from itertools import product
 from typing import Any, Dict, List, Optional
 
-from .config import DEFAULT_LLM, DEFAULT_MAX_IPA_LEN, DEFAULT_TAU, MBERT_MODEL_NAME, get_device, load_input_embeddings
+from .config import DEFAULT_LLM, DEFAULT_TAU, MBERT_MODEL_NAME, PAD_TARGETS, get_device, load_input_embeddings
 from .data import get_prompt_fields, load_split
 from .eval import _load_adapter
 from .metrics import token_f1
@@ -21,6 +21,37 @@ _UNTRACED = {
     "prior": ("add", "none", "residual"),
     "memory_mask": (True, False),
 }
+
+_IPA_LENGTHS = (96, 128)
+
+# Rule-based converter the authors' notebooks applied at test time. The training
+# data came from Epitran, so using this one is a train/test mismatch.
+_NB_VOWELS = {
+    "अ": "ə", "आ": "aː", "इ": "ɪ", "ई": "iː", "उ": "ʊ", "ऊ": "uː", "ऋ": "rɪ", "ए": "eː", "ऐ": "ɛː", "ओ": "oː",
+    "औ": "ɔː", "ा": "aː", "ि": "ɪ", "ी": "iː", "ु": "ʊ", "ू": "uː", "ृ": "rɪ", "े": "eː", "ै": "ɛː", "ो": "oː",
+    "ौ": "ɔː", "्": "", "ं": "\u0303", "ँ": "\u0303", "ः": "h",
+}
+_NB_CONSONANTS = {
+    "क": "k", "ख": "kʰ", "ग": "ɡ", "घ": "ɡʱ", "ङ": "ŋ", "च": "tʃ", "छ": "tʃʰ", "ज": "dʒ", "झ": "dʒʱ", "ञ": "ɲ",
+    "ट": "ʈ", "ठ": "ʈʰ", "ड": "ɖ", "ढ": "ɖʱ", "ण": "ɳ", "त": "t̪", "थ": "t̪ʰ", "द": "d̪", "ध": "d̪ʱ", "न": "n",
+    "प": "p", "फ": "pʰ", "ब": "b", "भ": "bʱ", "म": "m", "य": "j", "र": "r", "ल": "l", "व": "ʋ", "श": "ʃ",
+    "ष": "ʂ", "स": "s", "ह": "ɦ",
+}
+
+
+def notebook_rule_ipa(text: str) -> str:
+    out: List[str] = []
+    i = 0
+    while i < len(text):
+        ch = text[i]
+        if ch in _NB_CONSONANTS:
+            follows = i + 1 < len(text) and text[i + 1] in _NB_VOWELS
+            out.append(_NB_CONSONANTS[ch] + (_NB_VOWELS[text[i + 1]] if follows else "ə"))
+            i += 2 if follows else 1
+        else:
+            out.append(_NB_VOWELS.get(ch, ch))
+            i += 1
+    return "".join(out)
 
 
 def _describe(ckpt: Any) -> Dict[str, Any]:
@@ -87,28 +118,31 @@ def probe_checkpoint(
         targets[i, : len(ids)] = torch.tensor(ids)
     targets = targets.to(device)
 
-    # The encoder does not depend on the wiring, so it runs once per IPA field.
+    # The encoder does not depend on the wiring, so it runs once per input.
+    ipa_texts = {f: [get_prompt_fields(r, f)[2] for r in rows] for f in ("hi_ipa_legacy", "hi_ipa")}
+    ipa_texts["notebook_rules"] = [notebook_rule_ipa(get_prompt_fields(r)[1]) for r in rows]
     encoded = {}
-    for ipa_field in ("hi_ipa_legacy", "hi_ipa"):
+    for ipa_field, max_len in product(ipa_texts, _IPA_LENGTHS):
         batches = []
         for lo in range(0, len(rows), 16):
             enc = mbert_tok(
-                [get_prompt_fields(r, ipa_field)[2] for r in rows[lo : lo + 16]],
-                padding="max_length", truncation=True, max_length=DEFAULT_MAX_IPA_LEN, return_tensors="pt",
+                ipa_texts[ipa_field][lo : lo + 16],
+                padding="max_length", truncation=True, max_length=max_len, return_tensors="pt",
             ).to(device)
             with torch.no_grad():
                 states = adapter.encoder(
                     input_ids=enc["input_ids"], attention_mask=enc["attention_mask"]
                 ).last_hidden_state
             batches.append((states, enc["attention_mask"]))
-        encoded[ipa_field] = batches
+        encoded[ipa_field, max_len] = batches
 
-    def decode(ipa_field: str, variant: Dict[str, Any], n: int) -> Dict[str, Any]:
+    def decode(ipa_field: str, max_len: int, variant: Dict[str, Any], n: int) -> Dict[str, Any]:
         adapter.rewire(**variant)
         got: List[str] = []
         human_wanted: Counter = Counter()
+        unmasked_wins: Counter = Counter()
         loss_sum = 0.0
-        for b, (states, mask) in enumerate(encoded[ipa_field]):
+        for b, (states, mask) in enumerate(encoded[ipa_field, max_len]):
             lo = 16 * b
             if lo >= n:
                 break
@@ -121,12 +155,14 @@ def probe_checkpoint(
                 ).item()
             unmasked = sims.argmax(dim=-1)
             masked = sims.masked_fill(blocked, -1e9).argmax(dim=-1)
+            unmasked_wins.update(unmasked.flatten().tolist())
             human_wanted.update(unmasked[masked == human].tolist())
             for ids in masked.tolist():
                 keep = ctc_deduplicate_ids(ids, tok.pad_token_id, tok.eos_token_id) or [ids[0]]
                 got.append(tok.decode(keep, skip_special_tokens=True).strip())
         return {
             "ipa_field": ipa_field,
+            "max_ipa_len": max_len,
             "variant": variant,
             "n": n,
             "identical_to_published": sum(g == w for g, w in zip(got, want)),
@@ -134,6 +170,7 @@ def probe_checkpoint(
             "loss_active_tokens": round(loss_sum / int((targets[:n] != -100).sum()), 4),
             "human_slots": sum(human_wanted.values()),
             "human_slots_wanted": [[tok.decode([t]), c] for t, c in human_wanted.most_common(5)],
+            "slots_won_before_mask": {t: unmasked_wins[tok.convert_tokens_to_ids(t)] for t in PAD_TARGETS.values()},
             "examples": got[:3],
         }
 
@@ -143,13 +180,13 @@ def probe_checkpoint(
     def show(r: Dict[str, Any]) -> None:
         print(
             f"identical {r['identical_to_published']}/{r['n']}  F1 {r['token_f1_to_published']:.3f}  "
-            f"loss {r['loss_active_tokens']:.3f}  {r['ipa_field']} {r['variant']}", flush=True
+            f"loss {r['loss_active_tokens']:.3f}  {r['ipa_field']} len {r['max_ipa_len']} {r['variant']}", flush=True
         )
 
     n_screen = min(screen, len(rows))
     screened = [
-        decode(ipa_field, dict(zip(_UNTRACED, values)), n_screen)
-        for ipa_field in encoded
+        decode(ipa_field, max_len, dict(zip(_UNTRACED, values)), n_screen)
+        for ipa_field, max_len in encoded
         for values in product(*_UNTRACED.values())
     ]
     screened.sort(key=rank)
@@ -159,13 +196,15 @@ def probe_checkpoint(
     print("lowest loss:")
     show(min(screened, key=lambda r: r["loss_active_tokens"]))
 
-    final = sorted((decode(r["ipa_field"], r["variant"], len(rows)) for r in screened[:finalists]), key=rank)
+    final = sorted((decode(r["ipa_field"], r["max_ipa_len"], r["variant"], len(rows)) for r in screened[:finalists]), key=rank)
     print(f"Best {len(final)} on all {len(rows)} prompts:")
     for r in final:
         show(r)
     print("  ours     :", final[0]["examples"][0])
     print("  published:", want[0])
     best = dict(final[0])
+    print("  'Human' slots wanted:", best["human_slots_wanted"])
+    print("  slots won before the mask:", best["slots_won_before_mask"])
     best["identified"] = best["identical_to_published"] >= 0.9 * len(rows)
     ffn = report["shapes"].get("cross_attn.linear1.weight") or report["shapes"]["resampler.linear1.weight"]
     first = report["shapes"].get("projection.0.weight") or report["shapes"]["projector.0.weight"]

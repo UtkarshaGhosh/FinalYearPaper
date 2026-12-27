@@ -9,6 +9,7 @@ from .config import (
     DEFAULT_DATA_DIR,
     DEFAULT_FIG_PATH,
     DEFAULT_LLM,
+    PAD_TARGETS,
     DEFAULT_MAX_INJECTED,
     DEFAULT_NUM_SLOTS,
     DEFAULT_RESULTS_DIR,
@@ -123,6 +124,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_tr.add_argument("--num-slots", type=int, default=DEFAULT_NUM_SLOTS)
     p_tr.add_argument("--unfreeze-layers", type=int, default=2)
     _add_variant_arg(p_tr)
+    p_tr.add_argument("--pad-target", choices=tuple(PAD_TARGETS), default="pad", help="Token that fills unused slots.")
     p_tr.add_argument("--no-cross-attn", action="store_true")
     p_tr.add_argument("--no-l2", action="store_true")
     p_tr.add_argument("--seed", type=int, default=42)
@@ -190,6 +192,7 @@ def main() -> None:
             llm=args.llm,
             ipa_field=args.ipa_field,
             variant=args.variant,
+            pad_target=args.pad_target,
         )
     elif args.command == "baselines":
         run_unified_baselines(

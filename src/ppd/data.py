@@ -76,9 +76,10 @@ def regenerate_ipa(data_dir: str = DEFAULT_DATA_DIR) -> None:
             "postprocessing": "danda and double danda -> '.'",
         },
         "hi_ipa_legacy": (
-            "Strings shipped before Phase 0 and used for all published numbers. Generator unknown: "
-            "Epitran-like symbols, but no tested release (1.33.1-1.36.0) reproduces them, and "
-            "neither did the rule-based G2P formerly in the pipeline."
+            "Strings shipped before Phase 0 and used for all published numbers. Epitran hin-Deva "
+            "applied to each whitespace-separated word after stripping its punctuation. Release 1.36.0 "
+            "used that way reproduces 4,898 of 5,000 rows; the inspected mismatches involve the vowel "
+            "U+0911, which the original release left untranscribed."
         ),
         "splits": splits,
     }

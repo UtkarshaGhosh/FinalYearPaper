@@ -38,6 +38,9 @@ DEFAULT_VARIANT = {
 }
 DEFAULT_MAX_INJECTED = 24
 DEFAULT_TAU = 20.0
+# Token that fills unused target slots. The authors' notebooks set pad = eos, i.e.
+# <|im_end|>; its nearest ASCII-mask neighbour is 'Human', <|endoftext|>'s is ')\n\n'.
+PAD_TARGETS = {"pad": "<|endoftext|>", "eos": "<|im_end|>"}
 DEFAULT_PAD_WEIGHT = 0.05
 
 

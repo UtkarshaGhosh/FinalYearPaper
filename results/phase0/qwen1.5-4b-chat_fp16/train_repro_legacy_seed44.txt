@@ -1,0 +1,16 @@
+Epoch 01/15 | train_loss: 6.8847 | val_loss: 6.5603
+Epoch 02/15 | train_loss: 6.4371 | val_loss: 6.3600
+Epoch 03/15 | train_loss: 6.2667 | val_loss: 6.2818
+Epoch 04/15 | train_loss: 6.1304 | val_loss: 6.1382
+Epoch 05/15 | train_loss: 6.0149 | val_loss: 6.0875
+Epoch 06/15 | train_loss: 5.9084 | val_loss: 6.0247
+Epoch 07/15 | train_loss: 5.8405 | val_loss: 5.9681
+Epoch 08/15 | train_loss: 5.7727 | val_loss: 5.9297
+Epoch 09/15 | train_loss: 5.7147 | val_loss: 5.8811
+Epoch 10/15 | train_loss: 5.6546 | val_loss: 5.8695
+Epoch 11/15 | train_loss: 5.5957 | val_loss: 5.8536
+Epoch 12/15 | train_loss: 5.5399 | val_loss: 5.8226
+Epoch 13/15 | train_loss: 5.5002 | val_loss: 5.7874
+Epoch 14/15 | train_loss: 5.4561 | val_loss: 5.7980
+Epoch 15/15 | train_loss: 5.4119 | val_loss: 5.7866
+Saved checkpoint -> /content/tmp.pth (9.45 min | Peak VRAM: 4.26 GB)

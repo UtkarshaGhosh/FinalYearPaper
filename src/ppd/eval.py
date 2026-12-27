@@ -526,6 +526,7 @@ def run_latency(
     conditions: Sequence[str] = tuple(CONDITIONS),
     n: int = 96,
     out_path: Optional[str] = None,
+    codebook: str = "ascii",
 ) -> None:
     """
     Latency parity benchmark: same prompts, batch size and decode length for every
@@ -544,7 +545,8 @@ def run_latency(
         torch.cuda.empty_cache()
     if checkpoint_path:
         metas.append(evaluate_adapter_checkpoint(
-            checkpoint_path, dataset_path, batch_size=batch_size, llm=llm, quant=quant, limit=n, fixed_length=True
+            checkpoint_path, dataset_path, batch_size=batch_size, llm=llm, quant=quant, limit=n, fixed_length=True,
+            codebook=codebook,
         ))
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:

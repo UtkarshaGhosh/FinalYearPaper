@@ -160,6 +160,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     _add_run_args(p_lat)
     p_lat.set_defaults(limit=96)
     p_lat.add_argument("--checkpoint", default=None, help="Also time the adapter.")
+    p_lat.add_argument("--codebook", choices=tuple(CODEBOOKS), default="ascii", help="Adapter inference mask.")
     p_lat.add_argument("--conditions", type=_condition_list, default=list(CONDITIONS))
     p_lat.add_argument("--out", default=None)
 
@@ -237,6 +238,7 @@ def main() -> None:
             conditions=args.conditions,
             n=args.limit,
             out_path=args.out,
+            codebook=args.codebook,
         )
     elif args.command == "summarize":
         summarize_runs(args.run_dir)

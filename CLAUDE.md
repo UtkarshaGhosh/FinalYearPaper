@@ -2,7 +2,7 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** Major Revision required before submission (see Section 6 tracker).
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; reviewer points A-J remain (Section 6).
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
@@ -10,22 +10,23 @@
 - `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`, word by word; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`.
 - `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase0/<llm>_<precision>/`.
 - `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner.
-- `paper/`: `main.tex` (`pdfLaTeX`-strict) and `paper/Images/fig2_outcomes.png`. **Missing:** `fig2_architecture.png` (so `main.tex` does not compile); `main.pdf` is a 2-byte stub.
+- `paper/`: `main.tex` (`pdfLaTeX`-strict, compiles), `main.pdf`, and `Images/fig2_{architecture,outcomes}.png`. `paper` recomputes `results/phase0/paper_numbers.json` and both figures; edit numbers in `main.tex` only from that file, `hubness_ce_hi_ipa_seed*.json`, `latency_bs8.json` and the training logs.
 
 Run these checks after code edits before declaring work complete:
 - Offline sanity test: `python src/phonetic_prompt_decoding_pipeline.py self-test`
-- Full table & Figure 2 reproduction: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
+- Paper numbers and figures: `python src/phonetic_prompt_decoding_pipeline.py paper`
+- First-draft tables: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
 - Fertility audit: `python src/phonetic_prompt_decoding_pipeline.py fertility`
 - Hubness, k=1 on the published log: `python src/phonetic_prompt_decoding_pipeline.py hubness`
 
 ## 3. Architecture & Compute Constraints
 - **Frozen LLM:** `Qwen/Qwen1.5-4B-Chat` (`d_q=2560`, `|V|=151,936`, 32 layers, 100% frozen).
 - **Phonetic Encoder:** `bert-base-multilingual-cased` (`d_m=768`, `L_ipa=96`; layers 1–10 frozen, 11–12 trainable).
-- **Adapter (`CrossAttentivePhoneticAdapter`):** Linear interpolation prior + 36 learnable queries (`36x768`) -> 8-head cross-attention -> LayerNorm MLP (`768->1024->2560`) -> L2 norm.
-- **Training:** Scaled cosine CE (`tau=20.0`) directly against normalized frozen Qwen input embeddings `E` (zero LLM backprop). Active class weight `1.0`; padding/EOS weight `w_pad=0.05`. Hardware: single T4 (15 GB, FP16), 7.64 min, <2.5 GB VRAM, 15 epochs (loss `7.0649 -> 5.4797`).
-- **Inference:** English ASCII codebook mask -> cosine `argmax` snapping -> CTC consecutive dedup (max 24 tokens) -> ChatML Embedding Sandwich.
+- **Adapter (`CrossAttentivePhoneticAdapter`, variant in `checkpoint_probe.json`):** interpolation prior (96 -> 36) added to 36 learned queries -> one post-norm decoder layer (8 heads, FFN 2048, ReLU, IPA padding hidden) -> `Linear 768->1024, GELU, LayerNorm, Linear 1024->2560` -> L2 norm. 25.5M trainable parameters. The code's `DEFAULT_VARIANT` differs: pass `--variant` and `--pad-target eos`.
+- **Training:** scaled cosine CE (`tau=20.0`) over all 151,936 normalized input embeddings, position by position, padded with `<|im_end|>` (`w_pad=0.05`), lr 4e-4, 15 epochs, T4: 9.4 min, 4.26 GB, loss `5.25 / 5.24 / 5.27` (seeds 42/43/44).
+- **Inference:** mask `letters_quote_min2` (76,252 tokens, no digits) -> cosine `argmax` -> merge adjacent repeats (max 24) -> ChatML. Default setting has no system message; the instructed one uses `INSTRUCTIONS["keywords"]` for every condition.
 
-## 4. Verified Baseline Metrics (Matched N=500 Split)
+## 4. First-Draft Metrics (superseded; the paper now uses `results/phase0/paper_numbers.json`)
 - **Token Fertility (Qwen BPE mean):** EN `16.86` (`1.00x`) | Devanagari `66.30` (`3.93x`) | Raw IPA `57.41` (`3.40x`) | ITRANS `33.93` (`2.01x`) | OpusMT `14.53` (`0.86x`) | Snapped prefix `8.87` (`0.53x`). Upfront mBERT IPA input: `37.49` (`2.22x`).
 - **Outcomes (Active [95% Wilson CI] / Abstention / Drift / Collapse | Verif. Acc. n=20):**
   - B1 Devanagari: `3.80% [2.5, 5.9] / 0.20% / 95.60% / 0.40%` | `10.0%` (2/20)
@@ -55,8 +56,8 @@ Run these checks after code edits before declaring work complete:
 - [ ] **I (Rec. 4):** Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 0 (integrity fixes) — experiments complete; paper text not yet updated
-Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper numbers are untouched.
+### Phase 0 (integrity fixes) — complete; paper updated
+Direction: analysis paper on fertility vs. hubness across frozen LLMs.
 - [x] One pinned G2P for all splits: Epitran 1.36.0 `hin-Deva`, word by word, punctuation kept. Raw-IPA fertility `58.87` (`3.49x`); mBERT input `39.01` (`2.31x`).
 - [x] B1-EN / B3-EN ("Answer in English."); Hindi replies to raw B1/B3 are `hindi_response`. Published B1 rescored: `95.20%` Hindi response, `0.40%` drift.
 - [x] Matched hubness, k=1, population = 89,853 ASCII-mask ids: published log `S_N1 = 225.63`; gold tokens at equal n `123.64`; train-frequency-matched `121.63 [114.6, 128.4]`. So about half of the skew is ordinary English token frequency. Gold tokens match the frequency baseline at k = 5 (`70.63` vs `70.95`) and k = 10 (`63.26` vs `64.32`). Report: `results/phase0/qwen1.5-4b-chat_fp16/hubness_published_log.json`.
@@ -89,7 +90,12 @@ Direction: analysis paper on fertility vs. hubness across frozen LLMs. Paper num
 - [x] Dataset provenance (from the authors' notebooks, checked): English = first 5,000 rows of `tatsu-lab/alpaca`, instruction plus input (5,000/5,000 identical); Hindi = `facebook/nllb-200-distilled-600M` (stated in the notebook, not re-run); splits = `train_test_split(random_state=42)`, 4000/500/500 (order reproduced exactly). No English prompt is shared between train and val/test. Use for reviewer point A.
 - [ ] The uploaded notebooks are earlier experiments (frozen mBERT, no cross-attention; InfoNCE, MSE and causal losses). Neither trains the published checkpoint. At test time they convert Hindi with a rule-based G2P that differs from the Epitran training data. The probe finds the published log closest to `hi_ipa_legacy`, not to that G2P.
 - [x] B3 rerun (CPU, BF16, same inputs as published): `36.60% [32.5, 40.9] / 6.40% / 56.20% / 0.80%`, 3/20 verifiable; revised scoring `56.00%` Hindi response, `0.20%` drift. Log in `results/phase0/qwen1.5-4b-chat_cpu-bf16/`. The original log is still missing.
-- [ ] Add `fig2_architecture.png`, drawn for the identified architecture, not the one in Section 3.
+- [x] `fig2_architecture.png` drawn for the identified architecture (`src/ppd/figures.py`).
+- [x] Final adapters, traced slots: 50-51% of slots want `<|im_end|>` before the mask; every `'Human'` (269-385 per seed) and 51-58% of `' the'` come from them. Dropping them (offline) raises content F1 `18.7 -> 20.4` but leaves `S_N1` at 212-218. Without the mask as well: all-token F1 `36.7`, content F1 `20.5`.
+- [x] Multi-k, final adapters vs frequency-matched: k=5 `112-120` vs `76`; k=10 `76-80` vs `80` (no excess).
+- [x] Shuffled control for mBERT cosine: adapter `0.541` matched, `0.462` with unrelated prompts; B4 `0.832 / 0.500`.
+- [x] First-draft claims removed from the results because no log supports them: 188.07 min causal baseline, 78.6% soft-prompt abstention, 7.64 min / <2.5 GB. A1 also differed in training, so it does not isolate the mask.
+- [ ] Author input still needed: real e-mail address, funding, competing interests, contributions, AI-assistance statement. The title says "LLMs" but only one is studied.
 
 Known issues to handle in the text:
 - The published baselines truncated inputs at 256 tokens, cutting the assistant header off 6 B1 and 3 B2 prompts. New runs allow 1024.

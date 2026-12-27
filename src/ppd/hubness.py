@@ -88,6 +88,13 @@ def compute_multi_k_hubness(
 BASELINE_DRAWS = 200
 
 
+def target_pad_id(meta: Dict[str, Any], tokenizer) -> Optional[int]:
+    """Token that filled empty target slots in training; not always the tokenizer's pad token."""
+    if meta.get("checkpoint_config", {}).get("pad_target") == "eos":
+        return tokenizer.eos_token_id
+    return meta.get("pad_token_id", tokenizer.pad_token_id)
+
+
 def skewness(counts: np.ndarray) -> float:
     """Population skewness E[(N - mu)^3] / sigma^3 of an occurrence vector."""
     sigma = counts.std()
@@ -317,7 +324,7 @@ def run_hubness_report(
     masked = [[s[0] for s in r["slot_topk_ids"]] for r in records] if has_slots else None
     top_ids = [int(i) for i in np.argsort(-full["emitted"], kind="stable")[:10]]
     human = [int(i) for i in range(len(tokenizer)) if mask[i] and tokenizer.decode([i]).strip() == "Human"]
-    pad_id = meta.get("pad_token_id", tokenizer.pad_token_id)
+    pad_id = target_pad_id(meta, tokenizer)
     report["provenance"] = [
         token_provenance(t, tokenizer.decode([t]), emitted, gold, unmasked, masked, pad_id)
         for t in dict.fromkeys(top_ids + human)

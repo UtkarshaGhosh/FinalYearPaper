@@ -6,42 +6,26 @@ Code, matched `N = 500` evaluation logs, diagnostic tools, and `pdfLaTeX` manusc
 
 ## Overview
 
-Byte-Pair Encoding (BPE) tokenizers heavily penalize non-Latin scripts: on our 500-prompt Hindi benchmark, native Devanagari requires **66.30 tokens/prompt** on frozen `Qwen/Qwen1.5-4B-Chat` versus **16.86 tokens** for parallel English (**3.93x token fertility penalty**).
+On 500 Hindi prompts, `Qwen/Qwen1.5-4B-Chat` needs **66.30 tokens per Devanagari prompt** against **16.86** for parallel English (**3.93x**). This repository asks whether shortening the input helps a frozen LLM, and what limits a small non-autoregressive **phonetic-to-lexical prompt decoder** that reads IPA and predicts English prompt tokens (9.4 min of training on one T4, 4.26 GB, no backpropagation through the LLM).
 
-This repository implements and diagnoses a lightweight, non-autoregressive (NAR) **Cross-Attentive Phonetic Adapter** trained directly against Qwen's frozen embedding matrix (`7.64 min`, `<2.5 GB VRAM` on a single 15 GB T4 GPU, zero LLM backpropagation) to bypass Devanagari tokenization.
+![Outcome classes in both prompt settings](paper/Images/fig2_outcomes.png)
 
-![Unified Outcome Distribution](paper/Images/fig2_outcomes.png)
+## Key Findings (500 test prompts, frozen `Qwen1.5-4B-Chat`)
 
-## Key Findings (Matched N = 500 Test Split, Frozen `Qwen1.5-4B-Chat`)
-
-### 1. Token Fertility Audit
-| Input Representation (Tokenizer) | Mean Tokens | Median | Ratio vs. EN |
-| :--- | :---: | :---: | :---: |
-| English Reference (Qwen BPE) | 16.86 | 13.0 | 1.00x |
-| Native Devanagari (Qwen BPE) | 66.30 | 57.0 | 3.93x |
-| Raw IPA String (Qwen BPE) | 57.41 | 49.0 | 3.40x |
-| Romanized ITRANS (Qwen BPE) | 33.93 | 28.0 | 2.01x |
-| Translate-Test OpusMT (Qwen BPE) | 14.53 | 12.0 | 0.86x |
-| Raw IPA Front-End (mBERT Encoder) | 37.49 | 32.0 | 2.22x |
-| **Snapped Prefix (Ours, Qwen Input)** | **8.87** | **9.0** | **0.53x** |
-
-### 2. Unified Outcomes & Verifiable Accuracy
-| Condition (`N = 500`) | Active English [95% Wilson CI] | Abstention | Script / Lang Drift | Collapse | Verif. Acc. (`n = 20`) |
+| Condition | Tokens vs. EN | Active, default (%) | Active, instructed (%) | On-topic*, instructed (%) | Verifiable, instructed |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| B1: Native Devanagari (Direct BPE) | 3.80% [2.5, 5.9] | 0.20% | 95.60% | 0.40% | 10.0% (2/20) |
-| B2: Raw IPA Text (No Adapter) | 20.40% [17.1, 24.2] | 63.20% | 15.60% | 0.80% | 5.0% (1/20) |
-| B3: Romanized Hindi (ITRANS Bypass) | 36.40% [32.3, 40.7] | 6.40% | 56.60% | 0.60% | 15.0% (3/20) |
-| A1: Unmasked Quantized (No Mask) | 0.20% [0.0, 1.1] | 95.40% | 4.40% | 0.00% | 0.0% (0/20) |
-| **Ours: Masked Direct Lexical** | **43.60% [39.3, 48.0]** | **54.40%** | **0.00%\*** | **2.00%** | **0.0% (0/20)** |
-| B4: Translate-Test (`opus-mt-hi-en`, 76M) | 82.40% [78.8, 85.5] | 16.60% | 0.20% | 0.80% | 55.0% (11/20) |
+| B1: Devanagari | 3.93x | 3.8 (95.4 reply in Hindi) | 96.4 | 91.0 | 6/20 |
+| B2: Raw IPA | 3.49x | 27.4 | 89.6 | 15.8 | 1/20 |
+| B3: Romanized (ITRANS) | 2.01x | 37.6 | 96.8 | 46.4 | 1/20 |
+| B4: Translate-test (`opus-mt-hi-en`) | 0.86x | 82.4 | 91.2 | 71.4 | 8/20 |
+| Adapter, mean of 3 seeds | 0.50x | 43.3 (SD 4.7) | 50.7 (SD 4.8) | 18.7 | 0/20 |
 
-*\*Zero non-ASCII token drift is largely enforced by construction of the English ASCII codebook mask.*
+*\*Exploratory proxy: active replies that share a content word with the English prompt. "Instructed" gives every condition the same system message.*
 
-### 3. Core Diagnostic Discovery: Intra-English Function-Word Hubness
-Although ASCII codebook masking eliminates cross-lingual script drift and recovers **46.00%** of leading action verbs, fine-grained diagnostics isolate why fixed-slot NAR snapping drops rare entities and trails external translation:
-- **Prompt Reconstruction:** All-Token F1 `30.80%` | Content-Word F1 (no stop-words) `18.46%` | mBERT Semantic Cosine `0.5264`
-- **Radovanović Occurrence Skewness ($S_{N_1}$):** `293.40`
-- **Top-10 Token Share:** `64.45%` of all emitted tokens across only `142` unique tokens (`' the'`: 1,276; `' of'`: 345; `'Human'`: 329; `' and'`: 159; `"',"`: 156).
+- **Fertility does not predict usefulness.** The longest input works best once English is requested; the shortest loses most of the content (content-word F1 18.7%, translation 59.5%).
+- **Hubness needs a reference.** `S_N1` is 201-212 over three seeds, but English token frequency alone gives about 147.
+- **`Human` is masked padding.** Half of all slots correctly predict "empty", but the mask turns them into words.
+- **The mask excludes digits**, so 18 of the 20 verifiable items cannot be copied. "Zero drift" is largely a property of the mask.
 
 ## Repository Structure
 
@@ -58,7 +42,7 @@ phonetic-prompt-decoding/
 │   └── test_500.json                           # 500 held-out test pairs
 ├── src/
 │   ├── phonetic_prompt_decoding_pipeline.py    # CLI entry point
-│   └── ppd/                                    # g2p, data, model, train, metrics, eval, timing, hubness, report, cli
+│   └── ppd/                                    # g2p, data, model, train, metrics, eval, timing, hubness, report, paper, figures, cli
 ├── notebooks/
 │   └── t4_runner.ipynb                         # Colab T4: train, evaluate, save JSON
 ├── results/
@@ -71,7 +55,7 @@ phonetic-prompt-decoding/
 └── paper/
     ├── main.tex                                # pdfLaTeX-compatible manuscript
     └── Images/
-        └── fig2_outcomes.png                   # fig2_architecture.png still has to be added
+        └── fig2_architecture.png, fig2_outcomes.png
 ```
 
 ## Setup & Reproduction
@@ -84,7 +68,10 @@ uv pip install -r requirements.txt
 # 1. Offline verification (no GPU or dataset required)
 python src/phonetic_prompt_decoding_pipeline.py self-test
 
-# 2. Reproduce unified N=500 tables, Wilson 95% CIs, fidelity, and Figure 2
+# 2. Recompute the paper's scores, tests and both figures from the Phase 0 logs (about 2 min on a CPU)
+python src/phonetic_prompt_decoding_pipeline.py paper
+
+# 2b. Recompute the first-draft tables from the original logs
 python src/phonetic_prompt_decoding_pipeline.py reproduce
 
 # 3. Token fertility audit on data/test_500.json
@@ -94,7 +81,8 @@ python src/phonetic_prompt_decoding_pipeline.py fertility
 python src/phonetic_prompt_decoding_pipeline.py curate-natural
 
 # 5. Essential 2: Train adapter with CE, IDF-weighted CE, or InfoNCE (GPU)
-python src/phonetic_prompt_decoding_pipeline.py train --loss ce --seed 42
+python src/phonetic_prompt_decoding_pipeline.py train --loss ce --seed 42 --pad-target eos \
+  --variant results/phase0/qwen1.5-4b-chat_fp16/checkpoint_probe.json   # the architecture in the paper
 python src/phonetic_prompt_decoding_pipeline.py train --loss idf_ce --save-path adapter_idf.pth --seed 42
 python src/phonetic_prompt_decoding_pipeline.py train --loss infonce --save-path adapter_infonce.pth --seed 42
 
@@ -110,7 +98,7 @@ python src/phonetic_prompt_decoding_pipeline.py latency --checkpoint direct_alig
 python src/phonetic_prompt_decoding_pipeline.py regen-ipa
 ```
 
-Published numbers and checkpoints trained before Phase 0 use `hi_ipa_legacy`; new runs use `hi_ipa` (Epitran 1.36.0, `hin-Deva`, word by word). Two published inputs are missing from the repository: the raw B3 log and `fig2_architecture.png`.
+The paper uses `hi_ipa` (Epitran 1.36.0, `hin-Deva`, word by word). First-draft numbers and older checkpoints use `hi_ipa_legacy`; the first-draft B3 log is missing and was replaced by a rerun.
 
 ## Model Checkpoints
 Adapter checkpoints (`*.pth`) are excluded from Git history to avoid repository bloat and are published under **GitHub Releases**.
@@ -119,8 +107,8 @@ Adapter checkpoints (`*.pth`) are excluded from Git history to avoid repository 
 - [x] Unified `N = 500` evaluation across B1–B4, A1, and Ours with Wilson 95% CIs
 - [x] Token fertility audit, Content-Word F1, and Radovanović $S_{N_1}$ hubness calculation
 - [x] CLI pipeline (`src/phonetic_prompt_decoding_pipeline.py`, modules in `src/ppd/`)
-- [x] **Phase 0:** single pinned G2P, EN-instruction baselines, matched hubness references, latency parity tooling (GPU runs pending)
+- [x] **Phase 0:** single pinned G2P, EN-instruction baselines, matched hubness references, latency parity, three seeds, equal-instruction runs; paper rewritten from these logs
 - [ ] **Essential 1:** Natural Hindi evaluation (`aya_dataset` & `aya_evaluation_suite`), 5-way drift breakdown, and `data/DATASET_CARD.md`
-- [ ] **Essential 2:** Controlled hubness mitigation (`idf_ce` & `infonce`) and multi-$k$ ($k \in \{1, 5, 10\}$) skewness analysis
+- [ ] **Essential 2:** Controlled hubness mitigation (`idf_ce` & `infonce`); multi-$k$ skewness analysis is done
 - [ ] **Essential 3:** Expand verifiable evaluation to 100–200 items, add BERTScore, and complete `results/human_eval_50.csv`
-- [ ] **Recommended 4 & 5:** 3-seed variance, second LLM family, IndicTrans2 baseline, and end-to-end latency profiling
+- [ ] **Recommended 4 & 5:** second LLM family and IndicTrans2 baseline (3 seeds and latency are done)

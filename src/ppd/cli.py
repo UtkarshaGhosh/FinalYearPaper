@@ -7,7 +7,6 @@ import os
 
 from .config import (
     DEFAULT_DATA_DIR,
-    DEFAULT_FIG_PATH,
     CODEBOOKS,
     DEFAULT_LLM,
     PAD_TARGETS,
@@ -30,6 +29,7 @@ from .eval import (
     run_unified_baselines,
 )
 from .hubness import run_hubness_report
+from .paper import write_paper_assets
 from .probe import probe_checkpoint
 from .report import reproduce_all_tables_and_fig, run_fertility_audit, summarize_runs
 from .selftest import run_self_test
@@ -86,14 +86,16 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
     sub.add_parser("self-test", help="Run fast offline verification of G2P, CI, drift, and hubness.")
 
-    p_rep = sub.add_parser("reproduce", help="Reproduce N=500 tables, Wilson CIs, fidelity, and Figure 2.")
+    p_rep = sub.add_parser("reproduce", help="Recompute the first-draft tables from the original logs.")
     p_rep.add_argument("--results-dir", default=DEFAULT_RESULTS_DIR)
-    p_rep.add_argument("--fig-path", default=DEFAULT_FIG_PATH)
+    p_rep.add_argument("--fig-path", default=None, help="Also draw the first-draft figure here.")
     p_rep.add_argument("--export-human-csv", action="store_true")
     p_rep.add_argument(
         "--b3-from-paper", action="store_true",
         help="If the B3 log is missing, draw its published percentages in Figure 2, labelled as such.",
     )
+
+    sub.add_parser("paper", help="Recompute every logged number in the paper and redraw its two figures.")
 
     p_sum = sub.add_parser("summarize", help="Tabulate every new-format run in a directory.")
     p_sum.add_argument("run_dir")
@@ -255,5 +257,7 @@ def main() -> None:
         )
     elif args.command == "summarize":
         summarize_runs(args.run_dir)
+    elif args.command == "paper":
+        write_paper_assets()
     elif args.command == "hubness":
         run_hubness_report(args.results, args.data_dir, args.llm, args.ks, args.embeddings, args.out, codebook=args.codebook)

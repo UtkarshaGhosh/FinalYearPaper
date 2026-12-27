@@ -97,6 +97,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_hub.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
     p_hub.add_argument("--ks", type=int, nargs="+", default=[1, 5, 10], choices=range(1, 11), metavar="K")
     p_hub.add_argument("--embeddings", action="store_true", help="Load the LLM's embedding matrix (needed for k > 1).")
+    p_hub.add_argument("--codebook", choices=tuple(CODEBOOKS), default=None, help="Default: the mask the log records, else ascii.")
     p_hub.add_argument("--out", default=None)
 
     p_fert = sub.add_parser("fertility", help="Run Qwen BPE + mBERT token fertility audit.")
@@ -240,4 +241,4 @@ def main() -> None:
     elif args.command == "summarize":
         summarize_runs(args.run_dir)
     elif args.command == "hubness":
-        run_hubness_report(args.results, args.data_dir, args.llm, args.ks, args.embeddings, args.out)
+        run_hubness_report(args.results, args.data_dir, args.llm, args.ks, args.embeddings, args.out, codebook=args.codebook)

@@ -221,11 +221,12 @@ def run_hubness_report(
     out_path: Optional[str] = None,
     tokenizer=None,
     vocab_size: Optional[int] = None,
+    codebook: Optional[str] = None,
 ) -> Dict[str, Any]:
     """
     Compare hubness of emitted tokens with the gold references they should equal.
 
-    Population: only ids the ASCII mask can emit (the full vocabulary inflates S_N
+    Population: only ids the run's mask can emit (the full vocabulary inflates S_N
     with entries that can never occur). Gold and training tokens outside the mask
     are dropped and counted. k = 1 needs just a tokenizer; k > 1 needs
     `with_embeddings` and, for the adapter row, a log with `slot_topk_ids`.
@@ -261,7 +262,8 @@ def run_hubness_report(
 
         norm_emb = F.normalize(load_input_embeddings(llm), p=2, dim=-1)
         vocab_size = norm_emb.shape[0]
-    mask = build_ascii_codebook_mask(tokenizer, vocab_size).numpy()
+    codebook = codebook or meta.get("codebook") or "ascii"
+    mask = build_ascii_codebook_mask(tokenizer, vocab_size, codebook).numpy()
     codebook_ids = np.flatnonzero(mask)
 
     flat = {
@@ -275,7 +277,7 @@ def run_hubness_report(
     report: Dict[str, Any] = {
         "results": results_path,
         "llm": llm,
-        "population": "ids permitted by the ASCII mask",
+        "population": f"ids permitted by the '{codebook}' mask",
         "population_size": int(mask.sum()),
         "vocab_size": vocab_size,
         "emitted_ids": "logged" if exact else "re-tokenized from snapped_keywords (approximate)",

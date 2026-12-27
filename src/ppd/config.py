@@ -27,7 +27,8 @@ DEFAULT_MAX_IPA_LEN = 96
 DEFAULT_NUM_SLOTS = 36
 # Inference masks: allowed characters, and minimum length without surrounding space.
 # "ascii" is the documented mask. The published log contains no digits and no
-# one-character tokens, so it used a stricter one; `probe-checkpoint` tests these.
+# one-character tokens, so it used a stricter one. "letters_quote_min2" reproduces it;
+# the other *_min2 letter masks do so equally well.
 _ASCII_CHARS = r"A-Za-z0-9\s.,!?;:'\"()\-/+*=_%"
 CODEBOOKS = {
     "ascii": (_ASCII_CHARS, 1),

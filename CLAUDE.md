@@ -2,12 +2,12 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM) is planned, not started** (Section 6). It covers most of the open reviewer points A-J.
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and awaits the author's review; no model has been run** (Section 6). It covers most of the open reviewer points A-J.
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
-- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (first-draft tables), `paper` (paper numbers), `figures`, `probe` (checkpoint identification), `selftest`, `cli`, `config`.
-- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`, word by word; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`.
+- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (first-draft tables), `paper` (paper numbers), `figures`, `probe` (checkpoint identification), `verifiable` (150-prompt set and checkers), `grading` (blind sheets), `drift` (reply language), `stats`, `selftest`, `cli`, `config`.
+- `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`, word by word; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`. Phase 1 test sets, sources and limits: `data/DATASET_CARD.md`. Change the Hindi in `verifiable_150.json` only through `verifiable apply-review`.
 - `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase0/<llm>_<precision>/`.
 - `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner.
 - `paper/`: `main.tex` (`pdfLaTeX`-strict, compiles), `main.pdf`, and `Images/fig2_{architecture,outcomes}.png`. `paper` recomputes `results/phase0/paper_numbers.json` and both figures; edit numbers in `main.tex` only from that file, `hubness_ce_hi_ipa_seed*.json`, `latency_bs8.json` and the training logs.
@@ -18,6 +18,7 @@ Run these checks after code edits before declaring work complete:
 - First-draft tables: `python src/phonetic_prompt_decoding_pipeline.py reproduce`
 - Fertility audit: `python src/phonetic_prompt_decoding_pipeline.py fertility`
 - Hubness, k=1 on the published log: `python src/phonetic_prompt_decoding_pipeline.py hubness`
+- Verifiable set, checkers and overlap: `python src/phonetic_prompt_decoding_pipeline.py verifiable check`
 
 ## 3. Architecture & Compute Constraints
 - **Frozen LLM:** `Qwen/Qwen1.5-4B-Chat` (`d_q=2560`, `|V|=151,936`, 32 layers, 100% frozen).
@@ -45,18 +46,18 @@ Run these checks after code edits before declaring work complete:
 5. **LaTeX & Git Hygiene:** Keep `paper/main.tex` 100% `pdfLaTeX`-safe (ASCII only, no `fontspec`, forward slashes `/` in paths, `%` escaped as `\%`). Never commit `.pth`, `.bin`, or `.safetensors` weights.
 
 ## 6. Major Revision Tracker (Reviewer Points A–J)
-- [ ] **A (Essential 1):** (translation placeholder replaced; rest in Phase 1, step 1) add `data/DATASET_CARD.md`; evaluate on Natural Hindi (`aya_dataset` + `aya_evaluation_suite`).
-- [ ] **B (Essential 1 & 3):** (separation done in the paper; grading in Phase 1, step 1) Separate prompt reconstruction vs. downstream accuracy; add BERTScore/E5 + graded `results/human_eval_50.csv`.
+- [ ] **A (Essential 1):** (translation placeholder replaced; `data/DATASET_CARD.md` and the Aya set done; model runs in Phase 1, step 5) Evaluate on Natural Hindi (`aya_dataset` + `aya_evaluation_suite`).
+- [ ] **B (Essential 1 & 3):** (separation done in the paper; blind sheets built, no grades yet) Separate prompt reconstruction vs. downstream accuracy; add BERTScore/E5 + graded `results/human_eval_50.csv`.
 - [ ] **C (Essential 2):** (k = 1, 5, 10 done in Phase 0; losses in Phase 1, step 4) Formalize `S_Nk` across `k in {1,5,10}` vs. random/frequency baselines; run `--loss idf_ce` and `--loss infonce`.
 - [ ] **D (Rec. 5):** (latency done in Phase 0; IndicTrans2 deferred) Full end-to-end latency/throughput/VRAM comparison (including mBERT cost); add IndicTrans2 and a Hindi-capable LLM.
-- [ ] **E (Essential 1):** (not scheduled yet) Report 5-way drift breakdown (non-Latin, Hinglish, English lexical validity, lang-ID, semantic fidelity).
+- [ ] **E (Essential 1):** (language ID, Romanized Hindi, second script and known English words measured on all Phase 0 logs with `drift`; semantic fidelity is only word overlap so far; not in the paper yet) Report 5-way drift breakdown (non-Latin, Hinglish, English lexical validity, lang-ID, semantic fidelity).
 - [ ] **F (Manuscript):** (documented in the paper; slot ablation deferred) Document slot alignment, pad/EOS, 36->24 cutoff, CTC difference, tied/untied Qwen embeddings, `tau=20`, and `24/36/48` slot ablation.
 - [ ] **G (Rec. 4):** (seeds done in Phase 0; losses in Phase 1, step 4; rest deferred) Complete unified N=500 ablation matrix (no mask, no CTC, no L2, frozen mBERT 11–12, no cross-attn, slots, losses, seeds).
-- [ ] **H (Essential 3):** (seeds and McNemar done in Phase 0; prompts in Phase 1, step 1) Expand verifiable test set to 100–200 prompts; run 3+ seeds; add paired statistical tests (McNemar / bootstrap).
+- [ ] **H (Essential 3):** (seeds and McNemar done in Phase 0; 150 prompts written, Hindi unchecked) Expand verifiable test set to 100–200 prompts; run 3+ seeds; add paired statistical tests (McNemar / bootstrap).
 - [ ] **I (Rec. 4):** (Phase 1, step 5) Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** (Airavata and Muller et al. corrected, availability added; declarations need the author) Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 1 (cross-LLM fertility vs. hubness) — planned, not started
+### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, awaiting review
 **Question:** does the Qwen1.5 result hold for other frozen LLMs? There, prompt length did not predict usefulness, and about 70% of the k = 1 skew was ordinary token frequency.
 
 **Models.** Mean tokens on `test_500.json` (English / Devanagari / `hi_ipa`), measured from the tokenizers:
@@ -73,15 +74,36 @@ Run these checks after code edits before declaring work complete:
 Llama and Gemma were measured on the ungated `unsloth/` copies; the official repositories are gated and the author must accept their licences. `Qwen2.5-3B-Instruct` has the same mean token counts as Qwen1.5, so it adds no fertility contrast. `ai4bharat/Airavata` (6.9B, gated) would need `--quant 4bit` on a T4; decide last.
 
 **Steps, in order:**
-- [ ] **1. Evaluation first (A, B, H).** 150 new verifiable prompts in English and Hindi, with no overlap with the splits; 200 natural Hindi prompts from Aya (`curate-natural`); a blind grading sheet for two Hindi readers. Write the main metrics (verifiable accuracy, human grades) and the analysis here **before** any run. Active rate and the on-topic proxy become secondary.
+- [ ] **1. Evaluation first (A, B, E, H).** Built: `verifiable_150.json`, the Aya set, `grading` with a pilot sheet, `drift`, the dataset card and the analysis plan below. Open: two readers check the 150 Hindi prompts and grade the pilot; the author approves the plan.
 - [ ] **2. Cross-model code.** Chat format (Gemma-2 may not accept a system message), Qwen3 thinking off, `hi_ipa` unchanged. The token mask decodes single tokens, which can lose the leading space on SentencePiece tokenizers: check it on each one. Gemma may scale its embeddings. **Gate:** greedy replies from token ids and from `inputs_embeds` must match for each model, with the repetition penalty made equal.
 - [ ] **3. Separate hubness from frequency.** Add controlled noise to the correct embeddings and measure where they land, per model, against the frequency-matched reference. No training.
 - [ ] **4. Decoder fixes on Qwen1.5 (C, G).** Allow empty slots and digits, then `idf_ce` and `infonce`. Choose on `val_500.json` only, then freeze the setup for every model.
 - [ ] **5. Run the models (I).** B1-B4, B1-EN, B3-EN, default and instructed prompts, adapter seeds 42/43/44. Llama first; review it with the author before running the rest.
 - [ ] **6. Update the paper,** whichever way the results go.
 
+**Analysis plan (written 2026-12-28, before any Phase 1 run; the author has not approved it yet).** Change it only before the first run, and record later changes as deviations.
+- **Main metrics, per model:**
+  1. *Verifiable accuracy:* share of the 150 prompts answered correctly by `verifiable score`, in English or Hindi. Unlike the Phase 0 `n=20` score, it does not require the reply to be `active`, because "85" is a full answer.
+  2. *Human grade:* mean 0-2 score of two blind readers on 50 prompts drawn with seed 42 from the Aya set, after dropping prompts a reader marks as making no request. The two grades are averaged; originals are never edited.
+- **Main setting:** `--instruction keywords` for every condition, 64 new tokens, greedy. The default prompt is secondary.
+- **Conditions:** B1, B2, B3, B4 and the adapter (seeds 42/43/44, averaged within each prompt). Readers grade adapter seed 42 only. Proposed for step 2: B0, the English prompt itself, as each model's ceiling (verifiable set only; Aya has no English).
+- **Main comparisons, per model and metric:** adapter vs B3, adapter vs B4, B1 vs B3, B1 vs B4. Holm correction over these four; alpha 0.05, two-sided.
+- **Tests:** exact McNemar for two single runs; paired bootstrap over prompts (10,000 draws) when the adapter's seeds are averaged and for grades. Report every difference with a 95% interval, and Wilson intervals for shares.
+- **Fertility question:** per model, list each condition's mean input tokens beside its two main metrics. Across models this is described, not tested: too few models.
+- **Agreement:** quadratic-weighted kappa and exact agreement. If kappa is below 0.6 on the pilot, clarify the instructions and grade a new pilot before the main sheet. If it is below 0.6 on the main sheet, say so and treat the grades as weak evidence.
+- **References:** shuffled accuracy (each prompt scored with replies to other prompts of its category) beside every accuracy; frequency-matched hubness as in Phase 0.
+- **Secondary:** accuracy per category and on the 101 prompts without digits, language classes from `drift`, active rate, on-topic proxy, prompt F1, hubness, latency. No claims from these alone.
+- **Checker audit:** before reading any accuracy, hand-check 50 random replies with the condition hidden. Fix a checker only for a clear error, for all conditions at once, and record it.
+- **Power:** with 150 prompts and 25-35% of pairs disagreeing, a 15-point difference is found 70-89% of the time and a 10-point one only 28-40% (simulated McNemar at 0.05/4). A null result is therefore not evidence of equality.
+
+**Reply language in the Phase 0 logs** (`results/phase1/language_phase0_logs.json`, GlotLID v4; recall on `val_500` text of known language: English 99.2%, Hindi 99.6%, our Romanized Hindi 96.8%):
+- Adapter, all masked runs: 92.6-98.8% English, 0% Hindi or Romanized Hindi, at most 0.4% another language, the rest undetermined (mostly replies of one or two words). This supports "no Hindi drift" for this model; it does not show that replies are useful.
+- Raw B3: 63.4% Romanized Hindi. 42 of its 188 `active` replies are Romanized Hindi, so its 37.6% active rate is too high by about 8 points. B3-EN: 15 of 417. Paper comparisons of the adapter with raw B3's active rate need this caveat.
+- Raw B2: 13.4% another language (often Turkish, Azerbaijani, or copied IPA) and 12.8% undetermined.
+- Limits: the identifier's rules were corrected once after reading Phase 0 replies (English lists had been called "other language"). Natural Hinglish recall is not measured, only our own romanization.
+
 **Phase 1 rules:**
-- Work goes to `revision/phase1` once the author approves that branch. New logs go to `results/phase1/<llm>_<precision>/` (`default_run_dir` still writes to `phase0`); Phase 0 logs are never overwritten.
+- Work goes to `revision/phase1` (approved). New logs go to `results/phase1/<llm>_<precision>/` (`default_run_dir` still writes to `phase0`); Phase 0 logs are never overwritten.
 - Never tune on `test_500.json` or on the new evaluation sets.
 - Give every condition the same instruction, and report frequency-matched and shuffled references.
 - Do not compare raw `S_Nk` across models: vocabulary and mask sizes differ. Compare each model with its own matched reference.

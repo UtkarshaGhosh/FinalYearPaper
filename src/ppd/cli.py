@@ -17,6 +17,7 @@ from .config import (
     QUANT_CHOICES,
 )
 from .data import curate_natural_hindi, regenerate_ipa
+from .drift import run_drift_report
 from .eval import (
     CONDITIONS,
     DEFAULT_BATCH_SIZE,
@@ -28,12 +29,14 @@ from .eval import (
     run_latency,
     run_unified_baselines,
 )
+from .grading import export_sheets, score_sheets
 from .hubness import run_hubness_report
 from .paper import write_paper_assets
 from .probe import probe_checkpoint
 from .report import reproduce_all_tables_and_fig, run_fertility_audit, summarize_runs
 from .selftest import run_self_test
 from .train import train_adapter
+from .verifiable import apply_hindi_review, export_hindi_review, print_check, score_runs
 
 IPA_FIELDS = ("hi_ipa", "hi_ipa_legacy")
 
@@ -76,6 +79,78 @@ def _condition_list(value: str) -> list:
     if unknown or not names:
         raise argparse.ArgumentTypeError(f"choose from {', '.join(CONDITIONS)}")
     return names
+
+
+def _named_run(text: str) -> tuple:
+    """NAME=log.json, or NAME=a.json,b.json for several seeds of one condition."""
+    name, sep, paths = text.partition("=")
+    if not (name and sep and paths):
+        raise argparse.ArgumentTypeError("write NAME=path.json")
+    return name, paths.split(",")
+
+
+def _pair(text: str) -> tuple:
+    a, sep, b = text.partition(":")
+    if not (a and sep and b):
+        raise argparse.ArgumentTypeError("write A:B")
+    return a, b
+
+
+def _add_phase1_commands(sub) -> None:
+    p_ver = sub.add_parser("verifiable", help="Check, review and score data/verifiable_150.json.")
+    ver = p_ver.add_subparsers(dest="action", required=True)
+    v = ver.add_parser("check", help="Test every checker and audit overlap with the splits.")
+    v.add_argument("--extra", nargs="*", default=["natural_hindi_aya_200.json", "human_edited_dolly_hi_200.json"])
+    v = ver.add_parser("export-review", help="Write the CSV in which a Hindi reader checks the prompts.")
+    v.add_argument("--out", required=True)
+    v = ver.add_parser("apply-review", help="Copy a finished review CSV into the set.")
+    v.add_argument("csv")
+    v.add_argument("--reader", required=True, help="Initials or a code, stored in the set.")
+    v = ver.add_parser("score", help="Accuracy per condition and the planned paired tests.")
+    v.add_argument("--run", type=_named_run, action="append", required=True, metavar="NAME=LOG[,LOG]")
+    v.add_argument("--compare", type=_pair, action="append", default=[], metavar="A:B")
+    v.add_argument("--out", required=True)
+    for v in ver.choices.values():
+        v.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+
+    p_grade = sub.add_parser("grading", help="Blind grading sheets for two readers.")
+    grade = p_grade.add_subparsers(dest="action", required=True)
+    g = grade.add_parser("export", help="Write two shuffled sheets and a separate key.")
+    g.add_argument("--run", type=_named_run, action="append", required=True, metavar="NAME=LOG")
+    g.add_argument("--dataset", required=True)
+    g.add_argument("--n", type=int, required=True, help="Number of prompts to sample.")
+    g.add_argument("--sheet-dir", required=True)
+    g.add_argument("--key", required=True, help="Must be outside --sheet-dir.")
+    g.add_argument("--seed", type=int, default=42)
+    g = grade.add_parser("score", help="Agreement and mean grade per run.")
+    g.add_argument("sheets", nargs=2)
+    g.add_argument("--key", required=True)
+    g.add_argument("--out", required=True)
+
+    p_drift = sub.add_parser("drift", help="Five-way reply language with GlotLID (781 MB download).")
+    p_drift.add_argument("logs", nargs="+")
+    p_drift.add_argument("--out", required=True)
+    p_drift.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+
+
+def _run_phase1_command(args: argparse.Namespace) -> None:
+    if args.command == "drift":
+        run_drift_report(args.logs, args.out, args.data_dir)
+    elif args.command == "grading" and args.action == "export":
+        runs = dict(args.run)
+        if len(runs) != len(args.run) or any(len(p) != 1 for p in runs.values()):
+            raise SystemExit("grading export needs one log per distinct run name")
+        export_sheets({k: p[0] for k, p in runs.items()}, args.dataset, args.n, args.sheet_dir, args.key, args.seed)
+    elif args.command == "grading":
+        score_sheets(*args.sheets, args.key, args.out)
+    elif args.action == "check":
+        print_check(args.data_dir, args.extra)
+    elif args.action == "export-review":
+        export_hindi_review(args.out, args.data_dir)
+    elif args.action == "apply-review":
+        apply_hindi_review(args.csv, args.reader, args.data_dir)
+    else:
+        score_runs(dict(args.run), args.compare, args.out, args.data_dir)
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
@@ -175,12 +250,15 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_lat.add_argument("--conditions", type=_condition_list, default=list(CONDITIONS))
     p_lat.add_argument("--out", default=None)
 
+    _add_phase1_commands(sub)
     return parser
 
 
 def main() -> None:
     args = build_arg_parser().parse_args()
-    if args.command == "self-test":
+    if args.command in ("verifiable", "grading", "drift"):
+        _run_phase1_command(args)
+    elif args.command == "self-test":
         run_self_test()
     elif args.command == "reproduce":
         reproduce_all_tables_and_fig(args.results_dir, args.fig_path, args.export_human_csv, args.b3_from_paper)

@@ -1,0 +1,539 @@
+{
+ "dataset": "data/test_500.json",
+ "seed": 42,
+ "runs": {
+  "B1": "results/phase0/qwen1.5-4b-chat_fp16/unified_500_b1_devanagari_keywords.json",
+  "B2": "results/phase0/qwen1.5-4b-chat_fp16/unified_500_b2_raw_ipa_keywords.json",
+  "B3": "results/phase0/qwen1.5-4b-chat_fp16/unified_500_b3_romanized_keywords.json",
+  "B4": "results/phase0/qwen1.5-4b-chat_fp16/unified_500_b4_translate_test_keywords.json",
+  "adapter": "results/phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed42_keywords.json"
+ },
+ "prompts": 15,
+ "items": {
+  "G0001": {
+   "prompt_id": "alpaca_724",
+   "runs": [
+    "B3"
+   ],
+   "sha": "8466d9cb69a117d8"
+  },
+  "G0002": {
+   "prompt_id": "alpaca_3501",
+   "runs": [
+    "B2"
+   ],
+   "sha": "4a46f2d36887fde5"
+  },
+  "G0003": {
+   "prompt_id": "alpaca_376",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "1acfa85a01feb54c"
+  },
+  "G0004": {
+   "prompt_id": "alpaca_927",
+   "runs": [
+    "B4"
+   ],
+   "sha": "19b412e9c34d3872"
+  },
+  "G0005": {
+   "prompt_id": "alpaca_3574",
+   "runs": [
+    "B4"
+   ],
+   "sha": "fe8d7b55777095b1"
+  },
+  "G0006": {
+   "prompt_id": "alpaca_4749",
+   "runs": [
+    "B1"
+   ],
+   "sha": "6874453768cd78b8"
+  },
+  "G0007": {
+   "prompt_id": "alpaca_1871",
+   "runs": [
+    "B1"
+   ],
+   "sha": "f720c6b99b24af4c"
+  },
+  "G0008": {
+   "prompt_id": "alpaca_2297",
+   "runs": [
+    "B3"
+   ],
+   "sha": "db4b2a3014aaec6d"
+  },
+  "G0009": {
+   "prompt_id": "alpaca_376",
+   "runs": [
+    "B2"
+   ],
+   "sha": "d427f2025dcc1600"
+  },
+  "G0010": {
+   "prompt_id": "alpaca_3653",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "e51f034adf9df6c5"
+  },
+  "G0011": {
+   "prompt_id": "alpaca_2312",
+   "runs": [
+    "B3"
+   ],
+   "sha": "a4a3b90fa4ef605b"
+  },
+  "G0012": {
+   "prompt_id": "alpaca_2297",
+   "runs": [
+    "B1"
+   ],
+   "sha": "4cd0b2ebb6c6d4f0"
+  },
+  "G0013": {
+   "prompt_id": "alpaca_3501",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "b0de80bb9123c565"
+  },
+  "G0014": {
+   "prompt_id": "alpaca_376",
+   "runs": [
+    "B1"
+   ],
+   "sha": "42d8591b09c867e9"
+  },
+  "G0015": {
+   "prompt_id": "alpaca_2925",
+   "runs": [
+    "B2"
+   ],
+   "sha": "2dcc266964b0c6df"
+  },
+  "G0016": {
+   "prompt_id": "alpaca_2925",
+   "runs": [
+    "B4"
+   ],
+   "sha": "419e38bf897c0bf5"
+  },
+  "G0017": {
+   "prompt_id": "alpaca_2417",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "265c20d94b967e1f"
+  },
+  "G0018": {
+   "prompt_id": "alpaca_724",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "a77cdbfef7607f3f"
+  },
+  "G0019": {
+   "prompt_id": "alpaca_2312",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "5219b6b9d1f861c0"
+  },
+  "G0020": {
+   "prompt_id": "alpaca_1592",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "52012ad363590739"
+  },
+  "G0021": {
+   "prompt_id": "alpaca_4502",
+   "runs": [
+    "B4"
+   ],
+   "sha": "364a99c367a654bd"
+  },
+  "G0022": {
+   "prompt_id": "alpaca_3653",
+   "runs": [
+    "B3"
+   ],
+   "sha": "ce02d605a834879d"
+  },
+  "G0023": {
+   "prompt_id": "alpaca_2297",
+   "runs": [
+    "B4"
+   ],
+   "sha": "ff7cfb2d1285ffc0"
+  },
+  "G0024": {
+   "prompt_id": "alpaca_1871",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "fc612d4b58592ef2"
+  },
+  "G0025": {
+   "prompt_id": "alpaca_2925",
+   "runs": [
+    "B3"
+   ],
+   "sha": "6048038d2cecf5f0"
+  },
+  "G0026": {
+   "prompt_id": "alpaca_1592",
+   "runs": [
+    "B2"
+   ],
+   "sha": "480e148044813453"
+  },
+  "G0027": {
+   "prompt_id": "alpaca_1592",
+   "runs": [
+    "B4"
+   ],
+   "sha": "66d1f245b2d96e3c"
+  },
+  "G0028": {
+   "prompt_id": "alpaca_2297",
+   "runs": [
+    "B2"
+   ],
+   "sha": "928ad31d12a24d16"
+  },
+  "G0029": {
+   "prompt_id": "alpaca_291",
+   "runs": [
+    "B3"
+   ],
+   "sha": "5becfa87377e8d4b"
+  },
+  "G0030": {
+   "prompt_id": "alpaca_3653",
+   "runs": [
+    "B1"
+   ],
+   "sha": "e2cf405a0c4ff292"
+  },
+  "G0031": {
+   "prompt_id": "alpaca_3653",
+   "runs": [
+    "B4"
+   ],
+   "sha": "9e2ebe3e03f8d674"
+  },
+  "G0032": {
+   "prompt_id": "alpaca_2312",
+   "runs": [
+    "B1"
+   ],
+   "sha": "37f5f09747e82c38"
+  },
+  "G0033": {
+   "prompt_id": "alpaca_3501",
+   "runs": [
+    "B3"
+   ],
+   "sha": "0174f68037395195"
+  },
+  "G0034": {
+   "prompt_id": "alpaca_1871",
+   "runs": [
+    "B4"
+   ],
+   "sha": "fb54011e63e442ec"
+  },
+  "G0035": {
+   "prompt_id": "alpaca_4502",
+   "runs": [
+    "B1"
+   ],
+   "sha": "6bbb725b5725eae2"
+  },
+  "G0036": {
+   "prompt_id": "alpaca_2297",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "049127d855937cac"
+  },
+  "G0037": {
+   "prompt_id": "alpaca_4749",
+   "runs": [
+    "B3"
+   ],
+   "sha": "86e332887d6e24e4"
+  },
+  "G0038": {
+   "prompt_id": "alpaca_376",
+   "runs": [
+    "B3"
+   ],
+   "sha": "8ab0ccd77d00af38"
+  },
+  "G0039": {
+   "prompt_id": "alpaca_927",
+   "runs": [
+    "B3"
+   ],
+   "sha": "3d43d182f6c61eb9"
+  },
+  "G0040": {
+   "prompt_id": "alpaca_4502",
+   "runs": [
+    "B3"
+   ],
+   "sha": "fdebb86e2e4c5a13"
+  },
+  "G0041": {
+   "prompt_id": "alpaca_291",
+   "runs": [
+    "B4"
+   ],
+   "sha": "94df1e2703569cfc"
+  },
+  "G0042": {
+   "prompt_id": "alpaca_2925",
+   "runs": [
+    "B1"
+   ],
+   "sha": "bcf1b46cef1c1db9"
+  },
+  "G0043": {
+   "prompt_id": "alpaca_1871",
+   "runs": [
+    "B2"
+   ],
+   "sha": "9d4a44b89289617e"
+  },
+  "G0044": {
+   "prompt_id": "alpaca_2312",
+   "runs": [
+    "B2"
+   ],
+   "sha": "410436494934fc53"
+  },
+  "G0045": {
+   "prompt_id": "alpaca_2417",
+   "runs": [
+    "B2"
+   ],
+   "sha": "9ea41b2173139925"
+  },
+  "G0046": {
+   "prompt_id": "alpaca_4749",
+   "runs": [
+    "B2"
+   ],
+   "sha": "08b935950604038b"
+  },
+  "G0047": {
+   "prompt_id": "alpaca_376",
+   "runs": [
+    "B4"
+   ],
+   "sha": "158501c2c7da5a41"
+  },
+  "G0048": {
+   "prompt_id": "alpaca_2312",
+   "runs": [
+    "B4"
+   ],
+   "sha": "779113ab745081c9"
+  },
+  "G0049": {
+   "prompt_id": "alpaca_4502",
+   "runs": [
+    "B2"
+   ],
+   "sha": "a33c7b067dbc5531"
+  },
+  "G0050": {
+   "prompt_id": "alpaca_4502",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "fdc6840c1ae2e1e5"
+  },
+  "G0051": {
+   "prompt_id": "alpaca_3501",
+   "runs": [
+    "B1"
+   ],
+   "sha": "e8b1f826caa211dc"
+  },
+  "G0052": {
+   "prompt_id": "alpaca_927",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "46b84e8d108aaa92"
+  },
+  "G0053": {
+   "prompt_id": "alpaca_4749",
+   "runs": [
+    "B4"
+   ],
+   "sha": "2b2cf633d5607d1b"
+  },
+  "G0054": {
+   "prompt_id": "alpaca_291",
+   "runs": [
+    "B2"
+   ],
+   "sha": "47d5b2fa66d8c988"
+  },
+  "G0055": {
+   "prompt_id": "alpaca_3574",
+   "runs": [
+    "B3"
+   ],
+   "sha": "49bfff105db0427b"
+  },
+  "G0056": {
+   "prompt_id": "alpaca_724",
+   "runs": [
+    "B2"
+   ],
+   "sha": "83a1a540e636d604"
+  },
+  "G0057": {
+   "prompt_id": "alpaca_3501",
+   "runs": [
+    "B4"
+   ],
+   "sha": "29146fa725da8dfb"
+  },
+  "G0058": {
+   "prompt_id": "alpaca_3653",
+   "runs": [
+    "B2"
+   ],
+   "sha": "742f8b93320f5d00"
+  },
+  "G0059": {
+   "prompt_id": "alpaca_291",
+   "runs": [
+    "B1"
+   ],
+   "sha": "67043eda56f962ef"
+  },
+  "G0060": {
+   "prompt_id": "alpaca_927",
+   "runs": [
+    "B1"
+   ],
+   "sha": "c671ad2babf42ecf"
+  },
+  "G0061": {
+   "prompt_id": "alpaca_2417",
+   "runs": [
+    "B4"
+   ],
+   "sha": "6491b31bcc3b4ab8"
+  },
+  "G0062": {
+   "prompt_id": "alpaca_724",
+   "runs": [
+    "B1"
+   ],
+   "sha": "037e734447a79746"
+  },
+  "G0063": {
+   "prompt_id": "alpaca_1592",
+   "runs": [
+    "B1"
+   ],
+   "sha": "e60495d38f622ea3"
+  },
+  "G0064": {
+   "prompt_id": "alpaca_2417",
+   "runs": [
+    "B1"
+   ],
+   "sha": "af5563089fa039ce"
+  },
+  "G0065": {
+   "prompt_id": "alpaca_2925",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "c848cb5368ccf329"
+  },
+  "G0066": {
+   "prompt_id": "alpaca_1592",
+   "runs": [
+    "B3"
+   ],
+   "sha": "7d7de2d2640500d6"
+  },
+  "G0067": {
+   "prompt_id": "alpaca_3574",
+   "runs": [
+    "B2"
+   ],
+   "sha": "cb1f80331b5774d2"
+  },
+  "G0068": {
+   "prompt_id": "alpaca_927",
+   "runs": [
+    "B2"
+   ],
+   "sha": "de5bb7afa3544317"
+  },
+  "G0069": {
+   "prompt_id": "alpaca_4749",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "c1c4a7ba50adc9ad"
+  },
+  "G0070": {
+   "prompt_id": "alpaca_2417",
+   "runs": [
+    "B3"
+   ],
+   "sha": "35eedf59fbc214e9"
+  },
+  "G0071": {
+   "prompt_id": "alpaca_1871",
+   "runs": [
+    "B3"
+   ],
+   "sha": "bd4a44ed59cb5f52"
+  },
+  "G0072": {
+   "prompt_id": "alpaca_3574",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "eb1b1331b83996fc"
+  },
+  "G0073": {
+   "prompt_id": "alpaca_3574",
+   "runs": [
+    "B1"
+   ],
+   "sha": "411940f0ae75b7b7"
+  },
+  "G0074": {
+   "prompt_id": "alpaca_724",
+   "runs": [
+    "B4"
+   ],
+   "sha": "81a360e1eef7040e"
+  },
+  "G0075": {
+   "prompt_id": "alpaca_291",
+   "runs": [
+    "adapter"
+   ],
+   "sha": "6984a4826d98ffc7"
+  }
+ }
+}

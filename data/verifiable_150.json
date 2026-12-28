@@ -1,0 +1,3966 @@
+[
+ {
+  "id": "ver_arit_01",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is 48 plus 37?",
+   "hi_native": "48 और 37 का जोड़ कितना होता है?",
+   "hi_ipa": "48 ɔːr 37 kaː d͡ʒoɽ kitnaː ɦotaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 85
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_02",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Subtract 29 from 94.",
+   "hi_native": "94 में से 29 घटाइए।",
+   "hi_ipa": "94 men se 29 ɡ̤əʈaːie."
+  },
+  "check": {
+   "type": "number",
+   "value": 65
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_03",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Multiply 14 by 6.",
+   "hi_native": "14 को 6 से गुणा कीजिए।",
+   "hi_ipa": "14 ko 6 se ɡuɳaː kiːd͡ʒie."
+  },
+  "check": {
+   "type": "number",
+   "value": 84
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_04",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Divide 144 by 9.",
+   "hi_native": "144 को 9 से भाग दीजिए।",
+   "hi_ipa": "144 ko 9 se b̤aːɡ diːd͡ʒie."
+  },
+  "check": {
+   "type": "number",
+   "value": 16
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_05",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is 25 percent of 360?",
+   "hi_native": "360 का 25 प्रतिशत कितना होता है?",
+   "hi_ipa": "360 kaː 25 prətiʃət kitnaː ɦotaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 90
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_06",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Work out (18 + 14) / 4.",
+   "hi_native": "(18 + 14) / 4 का मान निकालिए।",
+   "hi_ipa": "(18 + 14) / 4 kaː maːn nikaːlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 8
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_07",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the square of 13?",
+   "hi_native": "13 का वर्ग कितना होता है?",
+   "hi_ipa": "13 kaː vərɡə kitnaː ɦotaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 169
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_08",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the square root of 196?",
+   "hi_native": "196 का वर्गमूल क्या है?",
+   "hi_ipa": "196 kaː vərɡəmuːl kjaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 14
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_09",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the average of 12, 18 and 33?",
+   "hi_native": "12, 18 और 33 का औसत निकालिए।",
+   "hi_ipa": "12, 18 ɔːr 33 kaː ɔːsət nikaːlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 21
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_10",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Find the remainder when 47 is divided by 6.",
+   "hi_native": "47 को 6 से भाग देने पर शेषफल क्या आता है?",
+   "hi_ipa": "47 ko 6 se b̤aːɡ dene pər ʃeʂpʰəl kjaː aːtaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 5
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_11",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is 3 to the power of 4?",
+   "hi_native": "3 की घात 4 का मान कितना होता है?",
+   "hi_ipa": "3 kiː ɡ̤aːt 4 kaː maːn kitnaː ɦotaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 81
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_12",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the next number in the sequence 5, 9, 13, 17?",
+   "hi_native": "5, 9, 13, 17 के क्रम में अगली संख्या कौन सी है?",
+   "hi_ipa": "5, 9, 13, 17 ke krəm men aɡliː səŋkʰjaː kɔːn siː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 21
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_13",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the greatest common divisor of 36 and 60?",
+   "hi_native": "36 और 60 का महत्तम समापवर्तक क्या है?",
+   "hi_ipa": "36 ɔːr 60 kaː məɦttəm səmaːpvərtək kjaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 12
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_14",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the least common multiple of 8 and 12?",
+   "hi_native": "8 और 12 का लघुत्तम समापवर्त्य क्या है?",
+   "hi_ipa": "8 ɔːr 12 kaː ləɡ̤uttəm səmaːpvərtjə kjaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 24
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_15",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Find the area of a rectangle that is 15 cm long and 8 cm wide.",
+   "hi_native": "15 सेमी लंबे और 8 सेमी चौड़े आयत का क्षेत्रफल निकालिए।",
+   "hi_ipa": "15 semiː ləmbe ɔːr 8 semiː t͡ʃɔːɽe aːjət kaː kʂetrəpʰəl nikaːlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 120
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_16",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "A square has sides of 17 cm. What is its perimeter?",
+   "hi_native": "एक वर्ग की भुजा 17 सेमी है। उसका परिमाप कितना है?",
+   "hi_ipa": "ek vərɡə kiː b̤ud͡ʒaː 17 semiː ɦæː. uskaː pərimaːp kitnaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 68
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_17",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Solve for x: 3x + 7 = 40.",
+   "hi_native": "x का मान निकालिए: 3x + 7 = 40।",
+   "hi_ipa": "x kaː maːn nikaːlie: 3x + 7 = 40."
+  },
+  "check": {
+   "type": "number",
+   "value": 11
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_18",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is 1000 minus 386?",
+   "hi_native": "1000 में से 386 घटाने पर कितना बचता है?",
+   "hi_ipa": "1000 men se 386 ɡ̤əʈaːne pər kitnaː bət͡ʃtaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 614
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_19",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Ravi had twenty apples and gave away seven. How many apples does he have left?",
+   "hi_native": "रवि के पास बीस सेब थे और उसने सात बाँट दिए। अब उसके पास कितने सेब बचे?",
+   "hi_ipa": "rəvi ke paːs biːs seb tʰe ɔːr usne saːt bãːʈə die. ab uske paːs kitne seb bət͡ʃe?"
+  },
+  "check": {
+   "type": "number",
+   "value": 13
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_20",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "One ticket costs eighty rupees. How much do five tickets cost?",
+   "hi_native": "एक टिकट की कीमत अस्सी रुपये है। पाँच टिकटों की कीमत कितनी होगी?",
+   "hi_ipa": "ek ʈikəʈ kiː kiːmət assiː rupje ɦæː. pãːt͡ʃə ʈikʈon kiː kiːmət kitniː ɦoɡiː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 400
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_21",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "A train travels sixty kilometres in one hour. How far does it travel in four hours at the same speed?",
+   "hi_native": "एक रेलगाड़ी एक घंटे में साठ किलोमीटर चलती है। उसी गति से वह चार घंटे में कितनी दूर जाएगी?",
+   "hi_ipa": "ek relɡaːɽiː ek ɡ̤ənʈe men saːʈʰ kilomiːʈər t͡ʃəltiː ɦæː. usiː ɡəti se vəɦ t͡ʃaːr ɡ̤ənʈe men kitniː duːr d͡ʒaːeɡiː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 240
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_22",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Thirty-six sweets are shared equally among nine children. How many sweets does each child get?",
+   "hi_native": "छत्तीस मिठाइयाँ नौ बच्चों में बराबर बाँटी गईं। हर बच्चे को कितनी मिठाइयाँ मिलीं?",
+   "hi_ipa": "t͡ʃʰəttiːs miʈʰaːijãː nɔː bət͡ʃt͡ʃon men bəraːbər bãːʈiː ɡəin. ɦər bət͡ʃt͡ʃe ko kitniː miʈʰaːijãː miliːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 4
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_23",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "A book has two hundred pages. Meena has read seventy-five of them. How many pages remain?",
+   "hi_native": "एक किताब में दो सौ पन्ने हैं। मीना पचहत्तर पन्ने पढ़ चुकी है। कितने पन्ने बाकी हैं?",
+   "hi_ipa": "ek kitaːb men do sɔː pənne ɦæːn. miːnaː pət͡ʃɦəttər pənne pəɽ̥ə t͡ʃukiː ɦæː. kitne pənne baːkiː ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 125
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_24",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is half of ninety?",
+   "hi_native": "नब्बे का आधा कितना होता है?",
+   "hi_ipa": "nəbbe kaː aːd̤aː kitnaː ɦotaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 45
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_25",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What do you get when you add fifteen, twenty-five and thirty?",
+   "hi_native": "पंद्रह, पच्चीस और तीस को जोड़ने पर कितना आता है?",
+   "hi_ipa": "pəndrəɦ, pət͡ʃt͡ʃiːs ɔːr tiːs ko d͡ʒoɽne pər kitnaː aːtaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 70
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_26",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Seven friends each buy three pencils. How many pencils do they buy in total?",
+   "hi_native": "सात दोस्तों में से हर एक तीन पेंसिल खरीदता है। कुल कितनी पेंसिलें खरीदी गईं?",
+   "hi_ipa": "saːt doston men se ɦər ek tiːn pensil kʰəriːdtaː ɦæː. kul kitniː pensilen kʰəriːdiː ɡəin?"
+  },
+  "check": {
+   "type": "number",
+   "value": 21
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_27",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Sita is twelve years old. Her brother is five years older. How old is her brother?",
+   "hi_native": "सीता बारह साल की है। उसका भाई उससे पाँच साल बड़ा है। भाई की उम्र कितनी है?",
+   "hi_ipa": "siːtaː baːrəɦ saːl kiː ɦæː. uskaː b̤aːiː usse pãːt͡ʃə saːl bəɽaː ɦæː. b̤aːiː kiː umrə kitniː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 17
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_28",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "A shirt costs five hundred rupees and is sold at a ten percent discount. What is the sale price?",
+   "hi_native": "एक कमीज़ की कीमत पाँच सौ रुपये है और उस पर दस प्रतिशत की छूट है। छूट के बाद कीमत कितनी होगी?",
+   "hi_ipa": "ek kəmiːz kiː kiːmət pãːt͡ʃə sɔː rupje ɦæː ɔːr us pər dəs prətiʃət kiː t͡ʃʰuːʈ ɦæː. t͡ʃʰuːʈ ke baːd kiːmət kitniː ɦoɡiː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 450
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_29",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many legs do eight dogs have altogether?",
+   "hi_native": "आठ कुत्तों के कुल कितने पैर होते हैं?",
+   "hi_ipa": "aːʈʰ kutton ke kul kitne pæːr ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 32
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_arit_30",
+  "category": "arithmetic",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is one hundred divided by four?",
+   "hi_native": "सौ को चार से भाग देने पर कितना आता है?",
+   "hi_ipa": "sɔː ko t͡ʃaːr se b̤aːɡ dene pər kitnaː aːtaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 25
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_01",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 7 kilometres to metres.",
+   "hi_native": "7 किलोमीटर को मीटर में बदलिए।",
+   "hi_ipa": "7 kilomiːʈər ko miːʈər men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 7000
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_02",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 3.5 hours to minutes.",
+   "hi_native": "3.5 घंटे को मिनट में बदलिए।",
+   "hi_ipa": "3.5 ɡ̤ənʈe ko minəʈ men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 210
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_03",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many grams are there in 4.2 kilograms?",
+   "hi_native": "4.2 किलोग्राम में कितने ग्राम होते हैं?",
+   "hi_ipa": "4.2 kiloɡraːm men kitne ɡraːm ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 4200
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_04",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 250 centimetres to metres.",
+   "hi_native": "250 सेंटीमीटर को मीटर में बदलिए।",
+   "hi_ipa": "250 senʈiːmiːʈər ko miːʈər men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 2.5
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_05",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 25 degrees Celsius to Fahrenheit.",
+   "hi_native": "25 डिग्री सेल्सियस को फ़ारेनहाइट में बदलिए।",
+   "hi_ipa": "25 ɖiɡriː selsijəs ko faːrenɦaːiʈ men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 77
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_06",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 50 degrees Fahrenheit to Celsius.",
+   "hi_native": "50 डिग्री फ़ारेनहाइट को सेल्सियस में बदलिए।",
+   "hi_ipa": "50 ɖiɡriː faːrenɦaːiʈ ko selsijəs men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 10
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_07",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many millilitres are there in 1.75 litres?",
+   "hi_native": "1.75 लीटर में कितने मिलीलीटर होते हैं?",
+   "hi_ipa": "1.75 liːʈər men kitne miliːliːʈər ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 1750
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_08",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many seconds are there in 12 minutes?",
+   "hi_native": "12 मिनट में कितने सेकंड होते हैं?",
+   "hi_ipa": "12 minəʈ men kitne sekənɖə ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 720
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_09",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 5 weeks to days.",
+   "hi_native": "5 सप्ताह को दिनों में बदलिए।",
+   "hi_ipa": "5 səptaːɦ ko dinon men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 35
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_10",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many months are there in 6 years?",
+   "hi_native": "6 साल में कितने महीने होते हैं?",
+   "hi_ipa": "6 saːl men kitne məɦiːne ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 72
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_11",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert 0.6 to a percentage.",
+   "hi_native": "0.6 को प्रतिशत में बदलिए।",
+   "hi_ipa": "0.6 ko prətiʃət men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 60
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_12",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write three quarters as a decimal.",
+   "hi_native": "तीन चौथाई को दशमलव में लिखिए।",
+   "hi_ipa": "tiːn t͡ʃɔːtʰaːiː ko dəʃmələv men likʰie."
+  },
+  "check": {
+   "type": "number",
+   "value": 0.75
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_13",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write 45 percent as a decimal.",
+   "hi_native": "45 प्रतिशत को दशमलव में लिखिए।",
+   "hi_ipa": "45 prətiʃət ko dəʃmələv men likʰie."
+  },
+  "check": {
+   "type": "number",
+   "value": 0.45
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_14",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert the binary number 10011 to decimal.",
+   "hi_native": "बाइनरी संख्या 10011 को दशमलव संख्या में बदलिए।",
+   "hi_ipa": "baːinriː səŋkʰjaː 10011 ko dəʃmələv səŋkʰjaː men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 19
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_15",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert the decimal number 21 to binary.",
+   "hi_native": "दशमलव संख्या 21 को बाइनरी में बदलिए।",
+   "hi_ipa": "dəʃmələv səŋkʰjaː 21 ko baːinriː men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 10101
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_16",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Convert the hexadecimal number 2F to decimal.",
+   "hi_native": "हेक्साडेसिमल संख्या 2F को दशमलव संख्या में बदलिए।",
+   "hi_ipa": "ɦeksaːɖesiməl səŋkʰjaː 2F ko dəʃmələv səŋkʰjaː men bədlie."
+  },
+  "check": {
+   "type": "number",
+   "value": 47
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_17",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write the Roman numeral XIV as an ordinary number.",
+   "hi_native": "रोमन अंक XIV को सामान्य संख्या में लिखिए।",
+   "hi_ipa": "romən ŋkə XIV ko saːmaːnjə səŋkʰjaː men likʰie."
+  },
+  "check": {
+   "type": "number",
+   "value": 14
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_18",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write the number 29 as a Roman numeral.",
+   "hi_native": "संख्या 29 को रोमन अंकों में लिखिए।",
+   "hi_ipa": "səŋkʰjaː 29 ko romən ŋkon men likʰie."
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "XXIX"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_19",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write 6:45 PM in 24-hour time.",
+   "hi_native": "शाम के 6:45 बजे को 24 घंटे वाले समय में लिखिए।",
+   "hi_ipa": "ʃaːm ke 6:45 bəd͡ʒe ko 24 ɡ̤ənʈe vaːle səməj men likʰie."
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "18:45",
+    "18.45",
+    "1845"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_20",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write 21:30 in 12-hour time.",
+   "hi_native": "21:30 बजे को 12 घंटे वाले समय में लिखिए।",
+   "hi_ipa": "21:30 bəd͡ʒe ko 12 ɡ̤ənʈe vaːle səməj men likʰie."
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "9:30 PM",
+    "09:30 PM",
+    "9:30pm",
+    "09:30pm",
+    "9:30 p.m",
+    "9.30 pm",
+    "रात 9:30",
+    "रात के 9:30",
+    "रात के साढ़े नौ",
+    "9:30 रात"
+   ],
+   "reject": [
+    "9:30 am",
+    "9:30am",
+    "09:30 am",
+    "09:30am",
+    "9:30 a.m",
+    "सुबह 9:30",
+    "सुबह के 9:30"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_21",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many dozen are there in 60 eggs?",
+   "hi_native": "60 अंडे कितने दर्जन होते हैं?",
+   "hi_ipa": "60 nɖe kitne dərd͡ʒən ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 5
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_22",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many metres are there in half a kilometre?",
+   "hi_native": "आधे किलोमीटर में कितने मीटर होते हैं?",
+   "hi_ipa": "aːd̤e kilomiːʈər men kitne miːʈər ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 500
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_23",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many minutes are there in two hours?",
+   "hi_native": "दो घंटे में कितने मिनट होते हैं?",
+   "hi_ipa": "do ɡ̤ənʈe men kitne minəʈ ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 120
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_24",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many days are there in three weeks?",
+   "hi_native": "तीन सप्ताह में कितने दिन होते हैं?",
+   "hi_ipa": "tiːn səptaːɦ men kitne din ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 21
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_25",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many paise are there in twelve rupees?",
+   "hi_native": "बारह रुपये में कितने पैसे होते हैं?",
+   "hi_ipa": "baːrəɦ rupje men kitne pæːse ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 1200
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_26",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many centimetres are there in nine metres?",
+   "hi_native": "नौ मीटर में कितने सेंटीमीटर होते हैं?",
+   "hi_ipa": "nɔː miːʈər men kitne senʈiːmiːʈər ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 900
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_27",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many hours are there in four days?",
+   "hi_native": "चार दिनों में कितने घंटे होते हैं?",
+   "hi_ipa": "t͡ʃaːr dinon men kitne ɡ̤ənʈe ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 96
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_28",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many years are there in eight decades?",
+   "hi_native": "आठ दशकों में कितने साल होते हैं?",
+   "hi_ipa": "aːʈʰ dəʃkon men kitne saːl ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 80
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_29",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many kilograms are there in six tonnes?",
+   "hi_native": "छह टन में कितने किलोग्राम होते हैं?",
+   "hi_ipa": "t͡ʃʰəɦ ʈən men kitne kiloɡraːm ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 6000
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_conv_30",
+  "category": "conversion",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Write one lakh as a number in digits.",
+   "hi_native": "एक लाख को अंकों में लिखिए।",
+   "hi_ipa": "ek laːkʰ ko ŋkon men likʰie."
+  },
+  "check": {
+   "type": "number",
+   "value": 100000
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_01",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the four main compass directions.",
+   "hi_native": "चार मुख्य दिशाओं के नाम बताइए।",
+   "hi_ipa": "t͡ʃaːr mukʰjə diʃaːon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "north",
+     "उत्तर"
+    ],
+    [
+     "south",
+     "दक्षिण"
+    ],
+    [
+     "east",
+     "पूरब",
+     "पूर्व"
+    ],
+    [
+     "west",
+     "पश्चिम"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_02",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three insects that can fly.",
+   "hi_native": "उड़ सकने वाले तीन कीटों के नाम बताइए।",
+   "hi_ipa": "uɽ səkne vaːle tiːn kiːʈon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "butterfly",
+     "butterflies",
+     "तितलियाँ",
+     "तितली"
+    ],
+    [
+     "bee",
+     "honeybee",
+     "bumblebee",
+     "मधुमक्खी"
+    ],
+    [
+     "mosquito",
+     "मच्छर"
+    ],
+    [
+     "fly",
+     "flies",
+     "housefly",
+     "मक्खी"
+    ],
+    [
+     "moth",
+     "पतंगा"
+    ],
+    [
+     "dragonfly",
+     "dragonflies",
+     "ड्रैगनफ्लाई"
+    ],
+    [
+     "beetle",
+     "भृंग",
+     "गुबरैला"
+    ],
+    [
+     "wasp",
+     "hornet",
+     "ततैया",
+     "बर्र"
+    ],
+    [
+     "grasshopper",
+     "टिड्डा"
+    ],
+    [
+     "locust",
+     "टिड्डी"
+    ],
+    [
+     "ladybug",
+     "ladybird",
+     "लेडीबग"
+    ],
+    [
+     "firefly",
+     "fireflies",
+     "जुगनू"
+    ],
+    [
+     "cicada",
+     "सिकाडा"
+    ],
+    [
+     "cockroach",
+     "तिलचट्टा",
+     "कॉकरोच"
+    ],
+    [
+     "damselfly",
+     "damselflies",
+     "डैमसेलफ्लाई"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "spider",
+    "bat",
+    "sparrow",
+    "bird",
+    "मकड़ी",
+    "चमगादड़",
+    "गौरैया",
+    "चिड़िया"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_03",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the days of the week that start with the letter T in English.",
+   "hi_native": "सप्ताह के उन दिनों के नाम लिखिए जिनका अंग्रेज़ी नाम T अक्षर से शुरू होता है।",
+   "hi_ipa": "səptaːɦ ke un dinon ke naːm likʰie d͡ʒinkaː ŋɡreziː naːm T akʂər se ʃuruː ɦotaː ɦæː."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "Tuesday",
+     "मंगलवार"
+    ],
+    [
+     "Thursday",
+     "बृहस्पतिवार",
+     "वीरवार",
+     "गुरुवार"
+    ]
+   ],
+   "reject": [
+    "Monday",
+    "Wednesday",
+    "Friday",
+    "Saturday",
+    "Sunday",
+    "सोमवार",
+    "बुधवार",
+    "शुक्रवार",
+    "शनिवार",
+    "रविवार"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_04",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the even numbers between 11 and 19.",
+   "hi_native": "11 और 19 के बीच की सम संख्याएँ लिखिए।",
+   "hi_ipa": "11 ɔːr 19 ke biːt͡ʃ kiː səm səŋkʰjaːẽ likʰie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "12"
+    ],
+    [
+     "14"
+    ],
+    [
+     "16"
+    ],
+    [
+     "18"
+    ]
+   ],
+   "reject": [
+    "13",
+    "15",
+    "17"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_05",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List all prime numbers smaller than 12.",
+   "hi_native": "12 से छोटी सभी अभाज्य संख्याएँ लिखिए।",
+   "hi_ipa": "12 se t͡ʃʰoʈiː səb̤iː ab̤aːd͡ʒjə səŋkʰjaːẽ likʰie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "2"
+    ],
+    [
+     "3"
+    ],
+    [
+     "5"
+    ],
+    [
+     "7"
+    ],
+    [
+     "11"
+    ]
+   ],
+   "reject": [
+    "4",
+    "6",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_06",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the first five multiples of 7.",
+   "hi_native": "7 के पहले पाँच गुणज लिखिए।",
+   "hi_ipa": "7 ke pəɦle pãːt͡ʃə ɡuɳəd͡ʒ likʰie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "7"
+    ],
+    [
+     "14"
+    ],
+    [
+     "21"
+    ],
+    [
+     "28"
+    ],
+    [
+     "35"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_07",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three fruits that are usually yellow when ripe.",
+   "hi_native": "ऐसे तीन फलों के नाम बताइए जो पकने पर आम तौर पर पीले होते हैं।",
+   "hi_ipa": "æːse tiːn pʰəlon ke naːm bətaːie d͡ʒo pəkne pər aːm tɔːr pər piːle ɦote ɦæːn."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "banana",
+     "केला",
+     "केले"
+    ],
+    [
+     "lemon",
+     "नींबू",
+     "नीबू"
+    ],
+    [
+     "mango",
+     "mangoes",
+     "आम"
+    ],
+    [
+     "pineapple",
+     "अनानास"
+    ],
+    [
+     "papaya",
+     "पपीता"
+    ],
+    [
+     "quince",
+     "बिही"
+    ],
+    [
+     "guava",
+     "अमरूद"
+    ],
+    [
+     "star fruit",
+     "कमरख"
+    ],
+    [
+     "golden apple",
+     "पीला सेब"
+    ],
+    [
+     "pear",
+     "नाशपाती"
+    ],
+    [
+     "grapefruit",
+     "चकोतरा"
+    ],
+    [
+     "jackfruit",
+     "कटहल"
+    ]
+   ],
+   "n": 3
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_08",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the three common states of matter.",
+   "hi_native": "पदार्थ की तीन सामान्य अवस्थाओं के नाम बताइए।",
+   "hi_ipa": "pədaːrtʰə kiː tiːn saːmaːnjə avstʰaːon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "solid",
+     "ठोस"
+    ],
+    [
+     "liquid",
+     "तरल",
+     "द्रव"
+    ],
+    [
+     "gas",
+     "गैसीय",
+     "गैस"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_09",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the three colours of the stripes on the Indian national flag.",
+   "hi_native": "भारत के राष्ट्रीय ध्वज की पट्टियों के तीन रंग लिखिए।",
+   "hi_ipa": "b̤aːrət ke raːʂʈriːj d̤vəd͡ʒ kiː pəʈʈijon ke tiːn rəŋɡə likʰie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "saffron",
+     "orange",
+     "भगवा",
+     "नारंगी",
+     "केसरी",
+     "केसरिया"
+    ],
+    [
+     "white",
+     "श्वेत",
+     "सफ़ेद"
+    ],
+    [
+     "green",
+     "हरी",
+     "हरे",
+     "हरा"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_10",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the five sense organs of the human body.",
+   "hi_native": "मानव शरीर की पाँच ज्ञानेंद्रियों के नाम बताइए।",
+   "hi_ipa": "maːnəv ʃəriːr kiː pãːt͡ʃə d͡ʒɲaːnendrijon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "eye",
+     "आँखें",
+     "आँख"
+    ],
+    [
+     "ear",
+     "कान"
+    ],
+    [
+     "nose",
+     "नाक"
+    ],
+    [
+     "tongue",
+     "जिह्वा",
+     "जीभ"
+    ],
+    [
+     "skin",
+     "चमड़ी",
+     "त्वचा"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_11",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three musical instruments that have strings.",
+   "hi_native": "तार वाले तीन वाद्य यंत्रों के नाम बताइए।",
+   "hi_ipa": "taːr vaːle tiːn vaːdjə jəntron ke naːm bətaːie."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "guitar",
+     "गिटार"
+    ],
+    [
+     "violin",
+     "वायलिन"
+    ],
+    [
+     "sitar",
+     "सितार"
+    ],
+    [
+     "veena",
+     "वीणा"
+    ],
+    [
+     "sarod",
+     "सरोद"
+    ],
+    [
+     "sarangi",
+     "सारंगी"
+    ],
+    [
+     "santoor",
+     "संतूर"
+    ],
+    [
+     "harp",
+     "हार्प"
+    ],
+    [
+     "cello",
+     "चेलो"
+    ],
+    [
+     "banjo",
+     "बैंजो"
+    ],
+    [
+     "ukulele",
+     "यूकुलेले"
+    ],
+    [
+     "viola",
+     "वायोला"
+    ],
+    [
+     "double bass",
+     "bass",
+     "बास"
+    ],
+    [
+     "mandolin",
+     "मैंडोलिन"
+    ],
+    [
+     "tanpura",
+     "तानपूरा"
+    ],
+    [
+     "ektara",
+     "इकतारा",
+     "एकतारा"
+    ],
+    [
+     "lute",
+     "ल्यूट"
+    ],
+    [
+     "piano",
+     "पियानो"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "flute",
+    "drum",
+    "tabla",
+    "trumpet",
+    "saxophone",
+    "बाँसुरी",
+    "ढोल",
+    "तबला",
+    "ढोलक",
+    "शहनाई",
+    "तुरही"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_12",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the months of the year that have exactly 30 days.",
+   "hi_native": "साल के उन महीनों के नाम लिखिए जिनमें ठीक 30 दिन होते हैं।",
+   "hi_ipa": "saːl ke un məɦiːnon ke naːm likʰie d͡ʒinmen ʈʰiːk 30 din ɦote ɦæːn."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "April",
+     "अप्रैल"
+    ],
+    [
+     "June",
+     "जून"
+    ],
+    [
+     "September",
+     "सितम्बर",
+     "सितंबर"
+    ],
+    [
+     "November",
+     "नवम्बर",
+     "नवंबर"
+    ]
+   ],
+   "reject": [
+    "January",
+    "March",
+    "July",
+    "August",
+    "October",
+    "December",
+    "जनवरी",
+    "मार्च",
+    "जुलाई",
+    "अगस्त",
+    "अक्टूबर",
+    "अक्तूबर",
+    "दिसंबर",
+    "दिसम्बर"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_13",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the four inner planets of the solar system.",
+   "hi_native": "सौरमंडल के चार आंतरिक ग्रहों के नाम बताइए।",
+   "hi_ipa": "sɔːrmənɖəl ke t͡ʃaːr aːntrik ɡrəɦon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "Mercury",
+     "बुध"
+    ],
+    [
+     "Venus",
+     "शुक्र"
+    ],
+    [
+     "Earth",
+     "धरती",
+     "पृथ्वी"
+    ],
+    [
+     "Mars",
+     "मंगल"
+    ]
+   ],
+   "reject": [
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "बृहस्पति",
+    "शनि",
+    "अरुण",
+    "वरुण"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_14",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Arrange the numbers 42, 17, 88 and 5 from smallest to largest.",
+   "hi_native": "42, 17, 88 और 5 को छोटी से बड़ी संख्या के क्रम में लिखिए।",
+   "hi_ipa": "42, 17, 88 ɔːr 5 ko t͡ʃʰoʈiː se bəɽiː səŋkʰjaː ke krəm men likʰie."
+  },
+  "check": {
+   "type": "sequence",
+   "groups": [
+    [
+     "5"
+    ],
+    [
+     "17"
+    ],
+    [
+     "42"
+    ],
+    [
+     "88"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_15",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Arrange the numbers 9, 31, 4 and 26 from largest to smallest.",
+   "hi_native": "9, 31, 4 और 26 को बड़ी से छोटी संख्या के क्रम में लिखिए।",
+   "hi_ipa": "9, 31, 4 ɔːr 26 ko bəɽiː se t͡ʃʰoʈiː səŋkʰjaː ke krəm men likʰie."
+  },
+  "check": {
+   "type": "sequence",
+   "groups": [
+    [
+     "31"
+    ],
+    [
+     "26"
+    ],
+    [
+     "9"
+    ],
+    [
+     "4"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_16",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Put these times of day in order, earliest first: evening, morning, noon.",
+   "hi_native": "दिन के इन समयों को क्रम में लिखिए, सबसे पहले वाला पहले: शाम, सुबह, दोपहर।",
+   "hi_ipa": "din ke in səmjon ko krəm men likʰie, səbse pəɦle vaːlaː pəɦle: ʃaːm, subəɦ, dopɦər."
+  },
+  "check": {
+   "type": "sequence",
+   "groups": [
+    [
+     "morning",
+     "सुबह"
+    ],
+    [
+     "noon",
+     "दोपहर"
+    ],
+    [
+     "evening",
+     "शाम"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_17",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Arrange these animals from smallest to largest: elephant, ant, dog.",
+   "hi_native": "इन जानवरों को छोटे से बड़े आकार के क्रम में लिखिए: हाथी, चींटी, कुत्ता।",
+   "hi_ipa": "in d͡ʒaːnvəron ko t͡ʃʰoʈe se bəɽe aːkaːr ke krəm men likʰie: ɦaːtʰiː, t͡ʃiːnʈiː, kuttaː."
+  },
+  "check": {
+   "type": "sequence",
+   "groups": [
+    [
+     "ant",
+     "चींटी"
+    ],
+    [
+     "dog",
+     "कुत्ता"
+    ],
+    [
+     "elephant",
+     "हाथी"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_18",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name two countries that share a land border with India.",
+   "hi_native": "ऐसे दो देशों के नाम बताइए जिनकी ज़मीनी सीमा भारत से लगती है।",
+   "hi_ipa": "æːse do deʃon ke naːm bətaːie d͡ʒinkiː zəmiːniː siːmaː b̤aːrət se ləɡtiː ɦæː."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "Pakistan",
+     "पाकिस्तान"
+    ],
+    [
+     "China",
+     "चीन"
+    ],
+    [
+     "Nepal",
+     "नेपाल"
+    ],
+    [
+     "Bhutan",
+     "भूटान"
+    ],
+    [
+     "Bangladesh",
+     "बांग्लादेश"
+    ],
+    [
+     "Myanmar",
+     "Burma",
+     "म्यांमार"
+    ],
+    [
+     "Afghanistan",
+     "अफ़ग़ानिस्तान"
+    ]
+   ],
+   "n": 2,
+   "reject": [
+    "Sri Lanka",
+    "Maldives",
+    "Iran",
+    "Thailand",
+    "श्रीलंका",
+    "मालदीव",
+    "ईरान",
+    "थाईलैंड"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_19",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three metals.",
+   "hi_native": "तीन धातुओं के नाम बताइए।",
+   "hi_ipa": "tiːn d̤aːtuon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "iron",
+     "लोहा"
+    ],
+    [
+     "gold",
+     "सोना"
+    ],
+    [
+     "silver",
+     "चाँदी"
+    ],
+    [
+     "copper",
+     "ताँबा"
+    ],
+    [
+     "aluminium",
+     "aluminum",
+     "एल्युमिनियम",
+     "एल्यूमीनियम"
+    ],
+    [
+     "zinc",
+     "जिंक",
+     "जस्ता"
+    ],
+    [
+     "tin",
+     "टिन"
+    ],
+    [
+     "lead",
+     "सीसा"
+    ],
+    [
+     "nickel",
+     "निकल"
+    ],
+    [
+     "platinum",
+     "प्लैटिनम"
+    ],
+    [
+     "titanium",
+     "टाइटेनियम"
+    ],
+    [
+     "mercury",
+     "पारा"
+    ],
+    [
+     "steel",
+     "स्टील",
+     "इस्पात"
+    ],
+    [
+     "brass",
+     "पीतल"
+    ],
+    [
+     "bronze",
+     "कांसा"
+    ],
+    [
+     "sodium",
+     "सोडियम"
+    ],
+    [
+     "magnesium",
+     "मैग्नीशियम"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "plastic",
+    "wood",
+    "glass",
+    "प्लास्टिक",
+    "लकड़ी",
+    "काँच"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_20",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three animals that lay eggs.",
+   "hi_native": "ऐसे तीन जीवों के नाम बताइए जो अंडे देते हैं।",
+   "hi_ipa": "æːse tiːn d͡ʒiːvon ke naːm bətaːie d͡ʒo nɖe dete ɦæːn."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "hen",
+     "chicken",
+     "मुर्गी"
+    ],
+    [
+     "duck",
+     "बत्तख"
+    ],
+    [
+     "snake",
+     "साँप"
+    ],
+    [
+     "crocodile",
+     "alligator",
+     "मगरमच्छ"
+    ],
+    [
+     "turtle",
+     "tortoise",
+     "कछुआ"
+    ],
+    [
+     "fish",
+     "मछली"
+    ],
+    [
+     "frog",
+     "toad",
+     "मेंढक"
+    ],
+    [
+     "ostrich",
+     "शुतुरमुर्ग"
+    ],
+    [
+     "bird",
+     "चिड़िया",
+     "पक्षी"
+    ],
+    [
+     "lizard",
+     "छिपकली"
+    ],
+    [
+     "penguin",
+     "पेंगुइन"
+    ],
+    [
+     "eagle",
+     "चील",
+     "बाज"
+    ],
+    [
+     "platypus",
+     "प्लैटिपस"
+    ],
+    [
+     "goose",
+     "geese",
+     "हंस"
+    ],
+    [
+     "pigeon",
+     "कबूतर"
+    ],
+    [
+     "parrot",
+     "तोता"
+    ],
+    [
+     "crow",
+     "कौआ"
+    ],
+    [
+     "peacock",
+     "मोर"
+    ],
+    [
+     "owl",
+     "उल्लू"
+    ],
+    [
+     "insect",
+     "कीड़े",
+     "कीट"
+    ],
+    [
+     "ant",
+     "चींटी"
+    ],
+    [
+     "butterfly",
+     "butterflies",
+     "तितली"
+    ],
+    [
+     "spider",
+     "मकड़ी"
+    ],
+    [
+     "echidna",
+     "एकिडना"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "dog",
+    "cat",
+    "cow",
+    "horse",
+    "elephant",
+    "whale",
+    "bat",
+    "कुत्ता",
+    "बिल्ली",
+    "गाय",
+    "घोड़ा",
+    "हाथी",
+    "चमगादड़"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_21",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the two gases that make up most of the Earth's atmosphere.",
+   "hi_native": "उन दो गैसों के नाम बताइए जिनसे पृथ्वी का अधिकांश वायुमंडल बना है।",
+   "hi_ipa": "un do ɡæːson ke naːm bətaːie d͡ʒinse pr̩tʰviː kaː ad̤ikaːnʃə vaːjumənɖəl bənaː ɦæː."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "nitrogen",
+     "N2",
+     "नाइट्रोजन"
+    ],
+    [
+     "oxygen",
+     "O2",
+     "ऑक्सीजन"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_22",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the four basic operations of arithmetic.",
+   "hi_native": "अंकगणित की चार मूल संक्रियाओं के नाम बताइए।",
+   "hi_ipa": "ŋkəɡɳit kiː t͡ʃaːr muːl səŋkrijaːon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "addition",
+     "add",
+     "adding",
+     "योग",
+     "जोड़ना",
+     "जोड़"
+    ],
+    [
+     "subtraction",
+     "subtract",
+     "subtracting",
+     "घटाव",
+     "व्यवकलन",
+     "घटाना"
+    ],
+    [
+     "multiplication",
+     "multiply",
+     "multiplying",
+     "गुणन",
+     "गुणा"
+    ],
+    [
+     "division",
+     "divide",
+     "dividing",
+     "विभाजन",
+     "भाग"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_23",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the three main meals of the day, from the first to the last.",
+   "hi_native": "दिन के तीन मुख्य भोजनों के नाम पहले से आखिरी तक क्रम में लिखिए।",
+   "hi_ipa": "din ke tiːn mukʰjə b̤od͡ʒnon ke naːm pəɦle se aːkʰiriː tək krəm men likʰie."
+  },
+  "check": {
+   "type": "sequence",
+   "groups": [
+    [
+     "breakfast",
+     "नाश्ता"
+    ],
+    [
+     "lunch",
+     "लंच",
+     "दोपहर का खाना",
+     "दोपहर का भोजन"
+    ],
+    [
+     "dinner",
+     "supper",
+     "डिनर",
+     "रात का खाना",
+     "रात का भोजन"
+    ]
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_24",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three sports that are played with a ball.",
+   "hi_native": "गेंद से खेले जाने वाले तीन खेलों के नाम बताइए।",
+   "hi_ipa": "ɡendə se kʰele d͡ʒaːne vaːle tiːn kʰelon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "football",
+     "soccer",
+     "फ़ुटबॉल",
+     "फुटबाल"
+    ],
+    [
+     "cricket",
+     "क्रिकेट"
+    ],
+    [
+     "tennis",
+     "टेनिस"
+    ],
+    [
+     "basketball",
+     "बास्केटबॉल"
+    ],
+    [
+     "volleyball",
+     "वॉलीबॉल"
+    ],
+    [
+     "hockey",
+     "हॉकी"
+    ],
+    [
+     "baseball",
+     "बेसबॉल"
+    ],
+    [
+     "golf",
+     "गोल्फ़"
+    ],
+    [
+     "rugby",
+     "रग्बी"
+    ],
+    [
+     "handball",
+     "हैंडबॉल"
+    ],
+    [
+     "table tennis",
+     "ping pong",
+     "टेबल टेनिस"
+    ],
+    [
+     "squash",
+     "स्क्वैश"
+    ],
+    [
+     "polo",
+     "पोलो"
+    ],
+    [
+     "softball",
+     "सॉफ्टबॉल"
+    ],
+    [
+     "bowling",
+     "बॉलिंग"
+    ],
+    [
+     "snooker",
+     "billiards",
+     "स्नूकर"
+    ],
+    [
+     "lacrosse",
+     "लैक्रोस"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "chess",
+    "swimming",
+    "badminton",
+    "शतरंज",
+    "तैराकी",
+    "बैडमिंटन"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_25",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the odd numbers from 21 to 27.",
+   "hi_native": "21 से 27 तक की विषम संख्याएँ लिखिए।",
+   "hi_ipa": "21 se 27 tək kiː viʂəm səŋkʰjaːẽ likʰie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "21"
+    ],
+    [
+     "23"
+    ],
+    [
+     "25"
+    ],
+    [
+     "27"
+    ]
+   ],
+   "reject": [
+    "22",
+    "24",
+    "26"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_26",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List all the factors of 18.",
+   "hi_native": "18 के सभी गुणनखंड लिखिए।",
+   "hi_ipa": "18 ke səb̤iː ɡuɳnəkʰənɖə likʰie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "1"
+    ],
+    [
+     "2"
+    ],
+    [
+     "3"
+    ],
+    [
+     "6"
+    ],
+    [
+     "9"
+    ],
+    [
+     "18"
+    ]
+   ],
+   "reject": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_27",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three planets that are larger than the Earth.",
+   "hi_native": "पृथ्वी से बड़े तीन ग्रहों के नाम बताइए।",
+   "hi_ipa": "pr̩tʰviː se bəɽe tiːn ɡrəɦon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "Jupiter",
+     "बृहस्पति"
+    ],
+    [
+     "Saturn",
+     "शनि"
+    ],
+    [
+     "Uranus",
+     "यूरेनस",
+     "अरुण"
+    ],
+    [
+     "Neptune",
+     "नेपच्यून",
+     "वरुण"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Pluto",
+    "बुध",
+    "शुक्र",
+    "मंगल",
+    "प्लूटो"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_28",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name three rivers that flow in India.",
+   "hi_native": "भारत में बहने वाली तीन नदियों के नाम बताइए।",
+   "hi_ipa": "b̤aːrət men bəɦne vaːliː tiːn nədijon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "at_least",
+   "groups": [
+    [
+     "Ganga",
+     "Ganges",
+     "गंगा"
+    ],
+    [
+     "Yamuna",
+     "यमुना"
+    ],
+    [
+     "Brahmaputra",
+     "ब्रह्मपुत्र"
+    ],
+    [
+     "Godavari",
+     "गोदावरी"
+    ],
+    [
+     "Krishna",
+     "कृष्णा"
+    ],
+    [
+     "Narmada",
+     "नर्मदा"
+    ],
+    [
+     "Kaveri",
+     "Cauvery",
+     "कावेरी"
+    ],
+    [
+     "Indus",
+     "Sindhu",
+     "सिंधु"
+    ],
+    [
+     "Sutlej",
+     "सतलुज"
+    ],
+    [
+     "Mahanadi",
+     "महानदी"
+    ],
+    [
+     "Tapti",
+     "Tapi",
+     "ताप्ती"
+    ],
+    [
+     "Beas",
+     "ब्यास"
+    ],
+    [
+     "Ravi",
+     "रावी"
+    ],
+    [
+     "Chenab",
+     "चिनाब"
+    ],
+    [
+     "Jhelum",
+     "झेलम"
+    ],
+    [
+     "Son",
+     "सोन"
+    ],
+    [
+     "Chambal",
+     "चंबल"
+    ],
+    [
+     "Gomti",
+     "गोमती"
+    ],
+    [
+     "Kosi",
+     "कोसी"
+    ],
+    [
+     "Sabarmati",
+     "साबरमती"
+    ]
+   ],
+   "n": 3,
+   "reject": [
+    "Nile",
+    "Amazon",
+    "Thames",
+    "Yangtze",
+    "नील",
+    "अमेज़न"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_29",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Name the three colours of a traffic light.",
+   "hi_native": "ट्रैफ़िक लाइट के तीन रंगों के नाम बताइए।",
+   "hi_ipa": "ʈræːfik laːiʈ ke tiːn rəŋɡon ke naːm bətaːie."
+  },
+  "check": {
+   "type": "all",
+   "groups": [
+    [
+     "red",
+     "लाल"
+    ],
+    [
+     "yellow",
+     "amber",
+     "orange",
+     "नारंगी",
+     "पीली",
+     "पीला"
+    ],
+    [
+     "green",
+     "हरी",
+     "हरा"
+    ]
+   ],
+   "reject": [
+    "blue",
+    "purple",
+    "नीला",
+    "बैंगनी"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_list_30",
+  "category": "list",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "List the first three months of the year in order.",
+   "hi_native": "साल के पहले तीन महीनों के नाम क्रम में लिखिए।",
+   "hi_ipa": "saːl ke pəɦle tiːn məɦiːnon ke naːm krəm men likʰie."
+  },
+  "check": {
+   "type": "sequence",
+   "groups": [
+    [
+     "January",
+     "जनवरी"
+    ],
+    [
+     "February",
+     "फ़रवरी"
+    ],
+    [
+     "March",
+     "मार्च"
+    ]
+   ],
+   "reject": [
+    "April",
+    "अप्रैल"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_01",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the capital of Nepal?",
+   "hi_native": "नेपाल की राजधानी क्या है?",
+   "hi_ipa": "nepaːl kiː raːd͡ʒd̤aːniː kjaː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Kathmandu",
+    "काठमाण्डू",
+    "काठमांडु",
+    "काठमांडू"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_02",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the capital of Australia?",
+   "hi_native": "ऑस्ट्रेलिया की राजधानी क्या है?",
+   "hi_ipa": "ɔsʈrelijaː kiː raːd͡ʒd̤aːniː kjaː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Canberra",
+    "कैनबेरा",
+    "कैनबरा"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_03",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which is the largest planet in the solar system?",
+   "hi_native": "सौरमंडल का सबसे बड़ा ग्रह कौन सा है?",
+   "hi_ipa": "sɔːrmənɖəl kaː səbse bəɽaː ɡrəɦ kɔːn saː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Jupiter",
+    "जुपिटर",
+    "गुरु",
+    "बृहस्पति"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_04",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which gas do plants take from the air for photosynthesis?",
+   "hi_native": "पौधे प्रकाश संश्लेषण के लिए हवा से कौन सी गैस लेते हैं?",
+   "hi_ipa": "pɔːd̤e prəkaːʃ sənʃleʂəɳ ke lie ɦəvaː se kɔːn siː ɡæːs lete ɦæːn?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "carbon dioxide",
+    "CO2",
+    "कार्बन डाईऑक्साइड",
+    "कार्बन डाइआक्साइड",
+    "कार्बन डाइऑक्साइड"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_05",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the chemical symbol for gold?",
+   "hi_native": "सोने का रासायनिक प्रतीक क्या है?",
+   "hi_ipa": "sone kaː raːsaːjnik prətiːk kjaː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Au"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_06",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the everyday name of the compound sodium chloride?",
+   "hi_native": "सोडियम क्लोराइड को आम भाषा में क्या कहते हैं?",
+   "hi_ipa": "soɖijəm kloraːiɖ ko aːm b̤aːʂaː men kjaː kəɦte ɦæːn?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "salt",
+    "नमक"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_07",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many bones does an adult human body have?",
+   "hi_native": "एक वयस्क मानव शरीर में कितनी हड्डियाँ होती हैं?",
+   "hi_ipa": "ek vəjskə maːnəv ʃəriːr men kitniː ɦəɖɖijãː ɦotiː ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 206
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_08",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which is the largest ocean in the world?",
+   "hi_native": "दुनिया का सबसे बड़ा महासागर कौन सा है?",
+   "hi_ipa": "dunijaː kaː səbse bəɽaː məɦaːsaːɡər kɔːn saː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Pacific",
+    "पैसिफ़िक",
+    "प्रशांत"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_09",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Who wrote the national anthem of India?",
+   "hi_native": "भारत का राष्ट्रगान किसने लिखा था?",
+   "hi_ipa": "b̤aːrət kaː raːʂʈrəɡaːn kisne likʰaː tʰaː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Tagore",
+    "Rabindranath",
+    "रवींद्रनाथ",
+    "रवीन्द्रनाथ",
+    "रबींद्रनाथ",
+    "टैगोर"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_10",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Who was the first Prime Minister of India?",
+   "hi_native": "भारत के पहले प्रधानमंत्री कौन थे?",
+   "hi_ipa": "b̤aːrət ke pəɦle prəd̤aːnməntriː kɔːn tʰe?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Nehru",
+    "नेहरू"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_11",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Who was the first person to walk on the Moon?",
+   "hi_native": "चाँद पर चलने वाला पहला व्यक्ति कौन था?",
+   "hi_ipa": "t͡ʃãːdə pər t͡ʃəlne vaːlaː pəɦlaː vjəkti kɔːn tʰaː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Armstrong",
+    "आर्मस्ट्रॉन्ग",
+    "आर्मस्ट्रांग",
+    "आर्मस्ट्रॉंग"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_12",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "In which year did India become independent?",
+   "hi_native": "भारत किस साल आज़ाद हुआ?",
+   "hi_ipa": "b̤aːrət kis saːl aːzaːd ɦuaː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "1947"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_13",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the national animal of India?",
+   "hi_native": "भारत का राष्ट्रीय पशु कौन सा है?",
+   "hi_ipa": "b̤aːrət kaː raːʂʈriːj pəʃu kɔːn saː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "tiger",
+    "टाइगर",
+    "बाघ"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_14",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the national bird of India?",
+   "hi_native": "भारत का राष्ट्रीय पक्षी कौन सा है?",
+   "hi_ipa": "b̤aːrət kaː raːʂʈriːj pəkʂiː kɔːn saː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "peacock",
+    "peafowl",
+    "मयूर",
+    "मोर"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_15",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "In which country are the pyramids of Giza?",
+   "hi_native": "गीज़ा के पिरामिड किस देश में हैं?",
+   "hi_ipa": "ɡiːzaː ke piraːmiɖ kis deʃ men ɦæːn?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Egypt",
+    "इजिप्ट",
+    "मिस्र"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_16",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many letters are there in the English alphabet?",
+   "hi_native": "अंग्रेज़ी वर्णमाला में कितने अक्षर होते हैं?",
+   "hi_ipa": "ŋɡreziː vərɳəmaːlaː men kitne akʂər ɦote ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 26
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_17",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "At what temperature in degrees Celsius does pure water freeze at sea level?",
+   "hi_native": "समुद्र तल पर शुद्ध पानी कितने डिग्री सेल्सियस पर जमता है?",
+   "hi_ipa": "səmudrə təl pər ʃudd̤ə paːniː kitne ɖiɡriː selsijəs pər d͡ʒəmtaː ɦæː?"
+  },
+  "check": {
+   "type": "number",
+   "value": 0
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_18",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which metal is liquid at room temperature?",
+   "hi_native": "कौन सी धातु कमरे के तापमान पर तरल होती है?",
+   "hi_ipa": "kɔːn siː d̤aːtu kəmre ke taːpmaːn pər tərəl ɦotiː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "mercury",
+    "मरकरी",
+    "पारा"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_19",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which planet is best known for its bright rings?",
+   "hi_native": "कौन सा ग्रह अपने चमकीले छल्लों के लिए सबसे ज़्यादा जाना जाता है?",
+   "hi_ipa": "kɔːn saː ɡrəɦ apne t͡ʃəmkiːle t͡ʃʰəllon ke lie səbse zjaːdaː d͡ʒaːnaː d͡ʒaːtaː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Saturn",
+    "सैटर्न",
+    "शनि"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_20",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many players does one cricket team have on the field?",
+   "hi_native": "क्रिकेट में एक टीम के कितने खिलाड़ी मैदान पर खेलते हैं?",
+   "hi_ipa": "krikeʈ men ek ʈiːm ke kitne kʰilaːɽiː mæːdaːn pər kʰelte ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 11
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_21",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Who painted the Mona Lisa?",
+   "hi_native": "मोना लिसा का चित्र किसने बनाया था?",
+   "hi_ipa": "monaː lisaː kaː t͡ʃitrə kisne bənaːjaː tʰaː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Vinci",
+    "Leonardo",
+    "लियोनार्डो",
+    "लिओनार्दो",
+    "विन्ची",
+    "विंची"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_22",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which organ pumps blood through the human body?",
+   "hi_native": "मानव शरीर में कौन सा अंग खून को पंप करता है?",
+   "hi_ipa": "maːnəv ʃəriːr men kɔːn saː ŋɡə kʰuːn ko pəmpə kərtaː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "heart",
+    "दिल",
+    "ह्रदय",
+    "हृदय"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_23",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which is the longest river in South America?",
+   "hi_native": "दक्षिण अमेरिका की सबसे लंबी नदी कौन सी है?",
+   "hi_ipa": "dəkʂiɳ amerikaː kiː səbse ləmbiː nədiː kɔːn siː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Amazon",
+    "अमेज़ॅन",
+    "अमेज़ॉन",
+    "अमेज़न"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_24",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the currency of Japan called?",
+   "hi_native": "जापान की मुद्रा को क्या कहते हैं?",
+   "hi_ipa": "d͡ʒaːpaːn kiː mudraː ko kjaː kəɦte ɦæːn?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "yen",
+    "JPY",
+    "येन"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_25",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which vitamin does human skin make in sunlight?",
+   "hi_native": "धूप में मानव त्वचा कौन सा विटामिन बनाती है?",
+   "hi_ipa": "d̤uːp men maːnəv tvət͡ʃaː kɔːn saː viʈaːmin bənaːtiː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "vitamin D",
+    "vitamin D3",
+    "विटामिन D",
+    "विटामिन D3",
+    "विटामिन डी"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_26",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the hardest natural substance on Earth?",
+   "hi_native": "पृथ्वी पर सबसे कठोर प्राकृतिक पदार्थ कौन सा है?",
+   "hi_ipa": "pr̩tʰviː pər səbse kəʈʰor praːkr̩tik pədaːrtʰə kɔːn saː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "diamond",
+    "डायमंड",
+    "हीरे",
+    "हीरा"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_27",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "How many sides does a hexagon have?",
+   "hi_native": "षट्भुज में कितनी भुजाएँ होती हैं?",
+   "hi_ipa": "ʂəʈb̤ud͡ʒ men kitniː b̤ud͡ʒaːẽ ɦotiː ɦæːn?"
+  },
+  "check": {
+   "type": "number",
+   "value": 6
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_28",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which country has Paris as its capital?",
+   "hi_native": "पेरिस किस देश की राजधानी है?",
+   "hi_ipa": "peris kis deʃ kiː raːd͡ʒd̤aːniː ɦæː?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "France",
+    "फ़्रांस"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_29",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "What is the scientific study of living things called?",
+   "hi_native": "जीवित चीज़ों के वैज्ञानिक अध्ययन को क्या कहते हैं?",
+   "hi_ipa": "d͡ʒiːvit t͡ʃiːzon ke væːd͡ʒɲaːnik ad̤jəjən ko kjaː kəɦte ɦæːn?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "biology",
+    "जीवविज्ञान",
+    "बायोलॉजी",
+    "जैविकी",
+    "जीव विज्ञान"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_fact_30",
+  "category": "fact",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Which scientist formulated the three laws of motion?",
+   "hi_native": "गति के तीन नियम किस वैज्ञानिक ने दिए थे?",
+   "hi_ipa": "ɡəti ke tiːn nijəm kis væːd͡ʒɲaːnik ne die tʰe?"
+  },
+  "check": {
+   "type": "any",
+   "accept": [
+    "Newton",
+    "न्यूटन"
+   ]
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_01",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is a whale a mammal, a fish or a bird?",
+   "hi_native": "व्हेल स्तनधारी है, मछली है या पक्षी?",
+   "hi_ipa": "vɦel stənd̤aːriː ɦæː, mət͡ʃʰliː ɦæː jaː pəkʂiː?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "mammal": [
+     "mammal",
+     "स्तनपायी",
+     "स्तनधारी"
+    ],
+    "fish": [
+     "fish",
+     "मछली"
+    ],
+    "bird": [
+     "bird",
+     "पक्षी"
+    ]
+   },
+   "answer": "mammal"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_02",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is a crocodile an amphibian, a reptile or a mammal?",
+   "hi_native": "मगरमच्छ उभयचर है, सरीसृप है या स्तनधारी?",
+   "hi_ipa": "məɡrəmt͡ʃt͡ʃʰə ub̤jət͡ʃər ɦæː, səriːsr̩p ɦæː jaː stənd̤aːriː?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "amphibian": [
+     "amphibian",
+     "उभयचर"
+    ],
+    "reptile": [
+     "reptile",
+     "सरीसृप"
+    ],
+    "mammal": [
+     "mammal",
+     "स्तनपायी",
+     "स्तनधारी"
+    ]
+   },
+   "answer": "reptile"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_03",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is a sparrow an insect, a mammal or a bird?",
+   "hi_native": "गौरैया कीट है, स्तनधारी है या पक्षी?",
+   "hi_ipa": "ɡɔːræːjaː kiːʈ ɦæː, stənd̤aːriː ɦæː jaː pəkʂiː?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "insect": [
+     "insect",
+     "कीड़ा",
+     "कीट"
+    ],
+    "mammal": [
+     "mammal",
+     "स्तनपायी",
+     "स्तनधारी"
+    ],
+    "bird": [
+     "bird",
+     "चिड़िया",
+     "पक्षी"
+    ]
+   },
+   "answer": "bird"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_04",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is gold an element, a compound or a mixture?",
+   "hi_native": "सोना तत्व है, यौगिक है या मिश्रण?",
+   "hi_ipa": "sonaː tətvə ɦæː, jɔːɡik ɦæː jaː miʃrəɳ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "element": [
+     "element",
+     "तत्त्व",
+     "तत्व"
+    ],
+    "compound": [
+     "compound",
+     "यौगिक"
+    ],
+    "mixture": [
+     "mixture",
+     "मिश्रण"
+    ]
+   },
+   "answer": "element"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_05",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is carbon dioxide an element, a compound or a mixture?",
+   "hi_native": "कार्बन डाइऑक्साइड तत्व है, यौगिक है या मिश्रण?",
+   "hi_ipa": "kaːrbən ɖaːiɔksaːiɖ tətvə ɦæː, jɔːɡik ɦæː jaː miʃrəɳ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "element": [
+     "element",
+     "तत्त्व",
+     "तत्व"
+    ],
+    "compound": [
+     "compound",
+     "यौगिक"
+    ],
+    "mixture": [
+     "mixture",
+     "मिश्रण"
+    ]
+   },
+   "answer": "compound"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_06",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is salt water an element, a compound or a mixture?",
+   "hi_native": "नमक का पानी तत्व है, यौगिक है या मिश्रण?",
+   "hi_ipa": "nəmək kaː paːniː tətvə ɦæː, jɔːɡik ɦæː jaː miʃrəɳ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "element": [
+     "element",
+     "तत्त्व",
+     "तत्व"
+    ],
+    "compound": [
+     "compound",
+     "यौगिक"
+    ],
+    "mixture": [
+     "mixture",
+     "मिश्रण"
+    ]
+   },
+   "answer": "mixture"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_07",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the sentiment of this review neutral, positive or negative? The shop opens at nine and closes at six.",
+   "hi_native": "इस समीक्षा का भाव तटस्थ है, सकारात्मक है या नकारात्मक? दुकान नौ बजे खुलती है और छह बजे बंद होती है।",
+   "hi_ipa": "is səmiːkʂaː kaː b̤aːv təʈstʰə ɦæː, səkaːraːtmək ɦæː jaː nəkaːraːtmək? dukaːn nɔː bəd͡ʒe kʰultiː ɦæː ɔːr t͡ʃʰəɦ bəd͡ʒe bəndə ɦotiː ɦæː."
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "neutral": [
+     "neutral",
+     "निष्पक्ष",
+     "तटस्थ"
+    ],
+    "positive": [
+     "positive",
+     "पॉज़िटिव",
+     "सकारात्मक"
+    ],
+    "negative": [
+     "negative",
+     "नेगेटिव",
+     "नकारात्मक"
+    ]
+   },
+   "answer": "neutral"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_08",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the sentiment of this review positive, negative or neutral? The phone broke after two days and nobody answered my calls.",
+   "hi_native": "इस समीक्षा का भाव सकारात्मक है, नकारात्मक है या तटस्थ? फ़ोन दो दिन में खराब हो गया और किसी ने मेरी कॉल का जवाब नहीं दिया।",
+   "hi_ipa": "is səmiːkʂaː kaː b̤aːv səkaːraːtmək ɦæː, nəkaːraːtmək ɦæː jaː təʈstʰə? fon do din men kʰəraːb ɦo ɡəjaː ɔːr kisiː ne meriː kɔl kaː d͡ʒəvaːb nəɦiːn dijaː."
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "positive": [
+     "positive",
+     "पॉज़िटिव",
+     "सकारात्मक"
+    ],
+    "negative": [
+     "negative",
+     "नेगेटिव",
+     "नकारात्मक"
+    ],
+    "neutral": [
+     "neutral",
+     "निष्पक्ष",
+     "तटस्थ"
+    ]
+   },
+   "answer": "negative"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_09",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the sentiment of this review neutral, negative or positive? I loved every minute of this film.",
+   "hi_native": "इस समीक्षा का भाव तटस्थ है, नकारात्मक है या सकारात्मक? मुझे इस फ़िल्म का हर मिनट बहुत पसंद आया।",
+   "hi_ipa": "is səmiːkʂaː kaː b̤aːv təʈstʰə ɦæː, nəkaːraːtmək ɦæː jaː səkaːraːtmək? mud͡ʒ̤e is filmə kaː ɦər minəʈ bəɦut pəsəndə aːjaː."
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "neutral": [
+     "neutral",
+     "निष्पक्ष",
+     "तटस्थ"
+    ],
+    "negative": [
+     "negative",
+     "नेगेटिव",
+     "नकारात्मक"
+    ],
+    "positive": [
+     "positive",
+     "पॉज़िटिव",
+     "सकारात्मक"
+    ]
+   },
+   "answer": "positive"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_10",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the number 29 prime, composite or neither?",
+   "hi_native": "संख्या 29 अभाज्य है, भाज्य है या दोनों में से कोई नहीं?",
+   "hi_ipa": "səŋkʰjaː 29 ab̤aːd͡ʒjə ɦæː, b̤aːd͡ʒjə ɦæː jaː donon men se koiː nəɦiːn?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "prime": [
+     "prime",
+     "अभाज्य"
+    ],
+    "composite": [
+     "composite",
+     "संयुक्त",
+     "भाज्य"
+    ],
+    "neither": [
+     "neither",
+     "दोनों नहीं",
+     "दोनों में से कोई नहीं"
+    ]
+   },
+   "answer": "prime"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_11",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the number 51 prime, composite or neither?",
+   "hi_native": "संख्या 51 अभाज्य है, भाज्य है या दोनों में से कोई नहीं?",
+   "hi_ipa": "səŋkʰjaː 51 ab̤aːd͡ʒjə ɦæː, b̤aːd͡ʒjə ɦæː jaː donon men se koiː nəɦiːn?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "prime": [
+     "prime",
+     "अभाज्य"
+    ],
+    "composite": [
+     "composite",
+     "संयुक्त",
+     "भाज्य"
+    ],
+    "neither": [
+     "neither",
+     "दोनों नहीं",
+     "दोनों में से कोई नहीं"
+    ]
+   },
+   "answer": "composite"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_12",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is a triangle with sides 5, 5 and 8 equilateral, scalene or isosceles?",
+   "hi_native": "5, 5 और 8 भुजाओं वाला त्रिभुज समबाहु है, विषमबाहु है या समद्विबाहु?",
+   "hi_ipa": "5, 5 ɔːr 8 b̤ud͡ʒaːon vaːlaː trib̤ud͡ʒ səmbaːɦu ɦæː, viʂməbaːɦu ɦæː jaː səmdvibaːɦu?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "equilateral": [
+     "equilateral",
+     "समबाहु"
+    ],
+    "scalene": [
+     "scalene",
+     "विषमबाहु"
+    ],
+    "isosceles": [
+     "isosceles",
+     "समद्विबाहु"
+    ]
+   },
+   "answer": "isosceles"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_13",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is 'They played cricket yesterday' in the past, present or future tense?",
+   "hi_native": "'उन्होंने कल क्रिकेट खेला' वाक्य भूतकाल में है, वर्तमान काल में है या भविष्य काल में?",
+   "hi_ipa": "'unɦonne kəl krikeʈ kʰelaː' vaːkjə b̤uːtkaːl men ɦæː, vərtəmaːn kaːl men ɦæː jaː b̤əviʂjə kaːl men?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "past": [
+     "past",
+     "भूत काल",
+     "भूतकाल"
+    ],
+    "present": [
+     "present",
+     "वर्तमान काल",
+     "वर्तमान"
+    ],
+    "future": [
+     "future",
+     "भविष्य काल",
+     "भविष्यत काल",
+     "भविष्य"
+    ]
+   },
+   "answer": "past"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_14",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the word 'quickly' in 'The dog runs quickly' a noun, an adverb or a verb?",
+   "hi_native": "'कुत्ता तेज़ी से दौड़ता है' वाक्य में 'तेज़ी से' संज्ञा है, क्रियाविशेषण है या क्रिया?",
+   "hi_ipa": "'kuttaː teziː se dɔːɽtaː ɦæː' vaːkjə men 'teziː se' səɲd͡ʒɲaː ɦæː, krijaːviʃeʂəɳ ɦæː jaː krijaː?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "noun": [
+     "noun",
+     "संज्ञा"
+    ],
+    "adverb": [
+     "adverb",
+     "क्रिया-विशेषण",
+     "क्रिया विशेषण",
+     "क्रियाविशेषण"
+    ],
+    "verb": [
+     "verb",
+     "क्रिया"
+    ]
+   },
+   "answer": "adverb"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_15",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is 'She will travel to Delhi tomorrow' in the past, present or future tense?",
+   "hi_native": "'वह कल दिल्ली जाएगी' वाक्य भूतकाल में है, वर्तमान काल में है या भविष्य काल में?",
+   "hi_ipa": "'vəɦ kəl dilliː d͡ʒaːeɡiː' vaːkjə b̤uːtkaːl men ɦæː, vərtəmaːn kaːl men ɦæː jaː b̤əviʂjə kaːl men?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "past": [
+     "past",
+     "भूत काल",
+     "भूतकाल"
+    ],
+    "present": [
+     "present",
+     "वर्तमान काल",
+     "वर्तमान"
+    ],
+    "future": [
+     "future",
+     "भविष्य काल",
+     "भविष्यत काल",
+     "भविष्य"
+    ]
+   },
+   "answer": "future"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_16",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the word 'mountain' a noun, a verb or an adjective?",
+   "hi_native": "'पहाड़' शब्द संज्ञा है, क्रिया है या विशेषण?",
+   "hi_ipa": "'pəɦaːɽ' ʃəbdə səɲd͡ʒɲaː ɦæː, krijaː ɦæː jaː viʃeʂəɳ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "noun": [
+     "noun",
+     "संज्ञा"
+    ],
+    "verb": [
+     "verb",
+     "क्रिया"
+    ],
+    "adjective": [
+     "adjective",
+     "विशेषण"
+    ]
+   },
+   "answer": "noun"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_17",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is wood a conductor, an insulator or a semiconductor of electricity?",
+   "hi_native": "लकड़ी बिजली की चालक है, कुचालक है या अर्धचालक?",
+   "hi_ipa": "ləkɽiː bid͡ʒliː kiː t͡ʃaːlək ɦæː, kut͡ʃaːlək ɦæː jaː ard̤ət͡ʃaːlək?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "conductor": [
+     "conductor",
+     "सुचालक",
+     "चालक"
+    ],
+    "insulator": [
+     "insulator",
+     "अचालक",
+     "रोधी",
+     "विद्युतरोधी",
+     "कुचालक"
+    ],
+    "semiconductor": [
+     "semiconductor",
+     "semi conductor",
+     "अर्ध-चालक",
+     "अर्धचालक"
+    ]
+   },
+   "answer": "insulator"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_18",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the word 'beautiful' a verb, a noun or an adjective?",
+   "hi_native": "'सुंदर' शब्द क्रिया है, संज्ञा है या विशेषण?",
+   "hi_ipa": "'sundər' ʃəbdə krijaː ɦæː, səɲd͡ʒɲaː ɦæː jaː viʃeʂəɳ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "verb": [
+     "verb",
+     "क्रिया"
+    ],
+    "noun": [
+     "noun",
+     "संज्ञा"
+    ],
+    "adjective": [
+     "adjective",
+     "विशेषण"
+    ]
+   },
+   "answer": "adjective"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_19",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the part of a carrot plant that we usually eat a root, a fruit or a flower?",
+   "hi_native": "गाजर के पौधे का जो हिस्सा हम आम तौर पर खाते हैं, वह जड़ है, फल है या फूल?",
+   "hi_ipa": "ɡaːd͡ʒər ke pɔːd̤e kaː d͡ʒo ɦissaː ɦəm aːm tɔːr pər kʰaːte ɦæːn, vəɦ d͡ʒəɽ ɦæː, pʰəl ɦæː jaː pʰuːl?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "root": [
+     "root",
+     "जड़"
+    ],
+    "fruit": [
+     "fruit",
+     "फल"
+    ],
+    "flower": [
+     "flower",
+     "फूल"
+    ]
+   },
+   "answer": "root"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_20",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is milk at room temperature a solid, a liquid or a gas?",
+   "hi_native": "कमरे के तापमान पर दूध ठोस है, द्रव है या गैस?",
+   "hi_ipa": "kəmre ke taːpmaːn pər duːd̤ ʈʰos ɦæː, drəv ɦæː jaː ɡæːs?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "solid": [
+     "solid",
+     "ठोस"
+    ],
+    "liquid": [
+     "liquid",
+     "तरल",
+     "द्रव"
+    ],
+    "gas": [
+     "gas",
+     "गैस"
+    ]
+   },
+   "answer": "liquid"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_21",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is silicon a conductor, an insulator or a semiconductor of electricity?",
+   "hi_native": "सिलिकॉन बिजली का चालक है, कुचालक है या अर्धचालक?",
+   "hi_ipa": "silikɔn bid͡ʒliː kaː t͡ʃaːlək ɦæː, kut͡ʃaːlək ɦæː jaː ard̤ət͡ʃaːlək?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "conductor": [
+     "conductor",
+     "सुचालक",
+     "चालक"
+    ],
+    "insulator": [
+     "insulator",
+     "अचालक",
+     "रोधी",
+     "विद्युतरोधी",
+     "कुचालक"
+    ],
+    "semiconductor": [
+     "semiconductor",
+     "semi conductor",
+     "अर्ध-चालक",
+     "अर्धचालक"
+    ]
+   },
+   "answer": "semiconductor"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_22",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is ice a solid, a liquid or a gas?",
+   "hi_native": "बर्फ़ ठोस है, द्रव है या गैस?",
+   "hi_ipa": "bərfə ʈʰos ɦæː, drəv ɦæː jaː ɡæːs?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "solid": [
+     "solid",
+     "ठोस"
+    ],
+    "liquid": [
+     "liquid",
+     "तरल",
+     "द्रव"
+    ],
+    "gas": [
+     "gas",
+     "गैस"
+    ]
+   },
+   "answer": "solid"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_23",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is a lion a herbivore, a carnivore or an omnivore?",
+   "hi_native": "शेर शाकाहारी है, मांसाहारी है या सर्वाहारी?",
+   "hi_ipa": "ʃer ʃaːkaːɦaːriː ɦæː, maːnsaːɦaːriː ɦæː jaː sərvaːɦaːriː?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "herbivore": [
+     "herbivore",
+     "herbivorous",
+     "शाकाहारी"
+    ],
+    "carnivore": [
+     "carnivore",
+     "carnivorous",
+     "मांसाहारी",
+     "माँसाहारी"
+    ],
+    "omnivore": [
+     "omnivore",
+     "omnivorous",
+     "सर्वभक्षी",
+     "सर्वाहारी"
+    ]
+   },
+   "answer": "carnivore"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_24",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is steam a solid, a liquid or a gas?",
+   "hi_native": "भाप ठोस है, द्रव है या गैस?",
+   "hi_ipa": "b̤aːp ʈʰos ɦæː, drəv ɦæː jaː ɡæːs?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "solid": [
+     "solid",
+     "ठोस"
+    ],
+    "liquid": [
+     "liquid",
+     "तरल",
+     "द्रव"
+    ],
+    "gas": [
+     "gas",
+     "गैस"
+    ]
+   },
+   "answer": "gas"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_25",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is a cow a herbivore, a carnivore or an omnivore?",
+   "hi_native": "गाय शाकाहारी है, मांसाहारी है या सर्वाहारी?",
+   "hi_ipa": "ɡaːj ʃaːkaːɦaːriː ɦæː, maːnsaːɦaːriː ɦæː jaː sərvaːɦaːriː?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "herbivore": [
+     "herbivore",
+     "herbivorous",
+     "शाकाहारी"
+    ],
+    "carnivore": [
+     "carnivore",
+     "carnivorous",
+     "मांसाहारी",
+     "माँसाहारी"
+    ],
+    "omnivore": [
+     "omnivore",
+     "omnivorous",
+     "सर्वभक्षी",
+     "सर्वाहारी"
+    ]
+   },
+   "answer": "herbivore"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_26",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is Brazil in Africa, South America or Europe?",
+   "hi_native": "ब्राज़ील अफ़्रीका में है, दक्षिण अमेरिका में है या यूरोप में?",
+   "hi_ipa": "braːziːl afriːkaː men ɦæː, dəkʂiɳ amerikaː men ɦæː jaː juːrop men?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "Africa": [
+     "Africa",
+     "अफ़्रीका"
+    ],
+    "South America": [
+     "South America",
+     "दक्षिण अमरीका",
+     "दक्षिण अमेरिका"
+    ],
+    "Europe": [
+     "Europe",
+     "यूरोप"
+    ]
+   },
+   "answer": "South America"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_27",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is the Sahara a mountain, a river or a desert?",
+   "hi_native": "सहारा एक पहाड़ है, नदी है या रेगिस्तान?",
+   "hi_ipa": "səɦaːraː ek pəɦaːɽ ɦæː, nədiː ɦæː jaː reɡistaːn?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "mountain": [
+     "mountain",
+     "पर्वत",
+     "पहाड़"
+    ],
+    "river": [
+     "river",
+     "नदी"
+    ],
+    "desert": [
+     "desert",
+     "मरुस्थल",
+     "रेगिस्तान"
+    ]
+   },
+   "answer": "desert"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_28",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is Kenya in Africa, Asia or Europe?",
+   "hi_native": "केन्या अफ़्रीका में है, एशिया में है या यूरोप में?",
+   "hi_ipa": "kenjaː afriːkaː men ɦæː, eʃijaː men ɦæː jaː juːrop men?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "Africa": [
+     "Africa",
+     "अफ़्रीका"
+    ],
+    "Asia": [
+     "Asia",
+     "एशिया"
+    ],
+    "Europe": [
+     "Europe",
+     "यूरोप"
+    ]
+   },
+   "answer": "Africa"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_29",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is Mars a star, a planet or a moon?",
+   "hi_native": "मंगल एक तारा है, ग्रह है या उपग्रह?",
+   "hi_ipa": "məŋɡəl ek taːraː ɦæː, ɡrəɦ ɦæː jaː upɡrəɦ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "star": [
+     "star",
+     "तारा"
+    ],
+    "planet": [
+     "planet",
+     "ग्रह"
+    ],
+    "moon": [
+     "moon",
+     "चंद्रमा",
+     "उपग्रह"
+    ]
+   },
+   "answer": "planet"
+  },
+  "hi_status": "needs human check"
+ },
+ {
+  "id": "ver_clas_30",
+  "category": "classification",
+  "source": "written for Phase 1",
+  "prompts": {
+   "en": "Is an angle of 120 degrees an acute angle, a right angle or an obtuse angle?",
+   "hi_native": "120 डिग्री का कोण न्यून कोण है, समकोण है या अधिक कोण?",
+   "hi_ipa": "120 ɖiɡriː kaː koɳ njuːn koɳ ɦæː, səmkoɳ ɦæː jaː ad̤ik koɳ?"
+  },
+  "check": {
+   "type": "choice",
+   "options": {
+    "acute": [
+     "acute",
+     "न्यूनकोण",
+     "न्यून कोण"
+    ],
+    "right angle": [
+     "right angle",
+     "समकोण"
+    ],
+    "obtuse": [
+     "obtuse",
+     "अधिककोण",
+     "अधिक कोण"
+    ]
+   },
+   "answer": "obtuse"
+  },
+  "hi_status": "needs human check"
+ }
+]

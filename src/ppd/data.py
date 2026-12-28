@@ -14,6 +14,9 @@ from .g2p import EPITRAN_CODE, EPITRAN_VERSION, devanagari_to_ipa
 
 SPLIT_FILES = ("train_4k.json", "val_500.json", "test_500.json")
 MANIFEST_FILE = "g2p_manifest.json"
+# Dataset revisions behind the committed natural-Hindi files.
+AYA_DATASET_REVISION = "f9ea04583f02a8f86404ff6c58bf75fe637df8a2"
+AYA_SUITE_REVISION = "e69f652e99144bf9e5019caa6c940fa1e9a24ba3"
 
 def load_split(path: str) -> List[Dict[str, Any]]:
     """Load JSON split supporting standard list-of-dicts schema (`item['prompts']`)."""
@@ -143,7 +146,7 @@ def curate_natural_hindi(data_dir: str = DEFAULT_DATA_DIR, n_aya: int = 200, see
 
     # Track 1: Pure Native Human-Written Hindi (CohereLabs/aya_dataset)
     print("Streaming CohereLabs/aya_dataset (hin, original-annotations)...")
-    aya_stream = load_dataset("CohereLabs/aya_dataset", split="train", streaming=True)
+    aya_stream = load_dataset("CohereLabs/aya_dataset", split="train", streaming=True, revision=AYA_DATASET_REVISION)
     candidates, seen = [], set()
     for row in aya_stream:
         if row.get("language_code") != "hin":
@@ -195,14 +198,14 @@ def curate_natural_hindi(data_dir: str = DEFAULT_DATA_DIR, n_aya: int = 200, see
     print(f"Saved {csv_out}")
 
     # Track 2: Human-Edited Parallel Hindi-English (CohereLabs/aya_evaluation_suite)
-    configs = get_dataset_config_names("CohereLabs/aya_evaluation_suite")
+    configs = get_dataset_config_names("CohereLabs/aya_evaluation_suite", revision=AYA_SUITE_REVISION)
     print("Detected aya_evaluation_suite configs:", configs)
     dolly_hi: List[Dict[str, Any]] = []
     try:
         cfg_edit = [c for c in configs if "human_edited" in c or "human-edited" in c][0]
         cfg_mt = [c for c in configs if "machine_translated" in c or "machine-translated" in c][0]
-        ds_edit = load_dataset("CohereLabs/aya_evaluation_suite", cfg_edit, split="test")
-        ds_mt = load_dataset("CohereLabs/aya_evaluation_suite", cfg_mt, split="test")
+        ds_edit = load_dataset("CohereLabs/aya_evaluation_suite", cfg_edit, split="test", revision=AYA_SUITE_REVISION)
+        ds_mt = load_dataset("CohereLabs/aya_evaluation_suite", cfg_mt, split="test", revision=AYA_SUITE_REVISION)
 
         en_by_sid = {
             r["source_id"]: (r.get("inputs") or "").strip()

@@ -277,7 +277,9 @@ def run_unified_baselines(
     differ between conditions.
     """
     results_dir = results_dir or default_run_dir(llm, quant)
-    rows = [get_prompt_fields(r, ipa_field) for r in load_split(dataset_path)[:limit]]
+    items = load_split(dataset_path)[:limit]
+    ids = [r.get("id") for r in items]
+    rows = [get_prompt_fields(r, ipa_field) for r in items]
     en_list = [r[0] for r in rows]
     hi_list = [r[1] for r in rows]
 
@@ -348,6 +350,7 @@ def run_unified_baselines(
             continue
         records = [
             {
+                "id": item_id,
                 "prompt_en": en,
                 "input": prompt,
                 "generated": out,
@@ -355,7 +358,7 @@ def run_unified_baselines(
                 "outcome_revised": classify_outcome_revised(out, cond.hindi_ok),
                 "truncated": cut,
             }
-            for en, prompt, out, cut in zip(en_list, prompts, outs, truncated)
+            for item_id, en, prompt, out, cut in zip(ids, en_list, prompts, outs, truncated)
         ]
         write_run(os.path.join(results_dir, f"unified_{len(prompts)}_{tag}.json"), meta, records)
     return metas
@@ -459,7 +462,8 @@ def evaluate_adapter_checkpoint(
     adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device, variant)
     blocked = ~build_ascii_codebook_mask(tok, vocab_size, codebook).to(device)
 
-    rows = [get_prompt_fields(r, ipa_field) for r in load_split(dataset_path)[:limit]]
+    items = load_split(dataset_path)[:limit]
+    rows = [get_prompt_fields(r, ipa_field) for r in items]
     prefix, suffix = chat_sandwich(tok, llm, instruction)
     with torch.no_grad():
         prefix_emb, suffix_emb = (
@@ -531,6 +535,7 @@ def evaluate_adapter_checkpoint(
         return meta
     records = [
         {
+            "id": item.get("id"),
             "prompt_en": r[0],
             "snapped_keywords": tok.decode(slot["snapped_ids"], skip_special_tokens=True).strip(),
             "generated": out.strip(),
@@ -539,7 +544,7 @@ def evaluate_adapter_checkpoint(
             "drift_5way": analyze_five_way_drift(out, r[0]),
             **slot,
         }
-        for r, slot, out in zip(rows, slots, outs)
+        for item, r, slot, out in zip(items, rows, slots, outs)
     ]
     write_run(out_path, meta, records)
     return meta

@@ -1,0 +1,1199 @@
+{
+ "identifier": "cis-lmu/glotlid/model_v4.bin@239893c93463",
+ "rules": {
+  "min_words": 3,
+  "min_confidence": 0.5,
+  "zipf_known": 3.0
+ },
+ "validation_val_500": {
+  "english": {
+   "n": 500,
+   "recall_pct": 99.2,
+   "classes": {
+    "english": 496,
+    "undetermined": 3,
+    "other_language": 1
+   }
+  },
+  "hindi": {
+   "n": 500,
+   "recall_pct": 99.6,
+   "classes": {
+    "hindi": 498,
+    "undetermined": 2
+   }
+  },
+  "romanized_hindi": {
+   "n": 500,
+   "recall_pct": 96.8,
+   "classes": {
+    "romanized_hindi": 484,
+    "undetermined": 15,
+    "other_language": 1
+   }
+  }
+ },
+ "logs": {
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b1_devanagari.json": {
+   "n": 500,
+   "pct": {
+    "english": 1.6,
+    "hindi": 95.4,
+    "romanized_hindi": 0.0,
+    "other_language": 0.2,
+    "undetermined": 2.8
+   },
+   "ci95": {
+    "english": [
+     0.8,
+     3.1
+    ],
+    "hindi": [
+     93.2,
+     96.9
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     1.1
+    ],
+    "undetermined": [
+     1.7,
+     4.6
+    ]
+   },
+   "mixed_script_pct": 11.4,
+   "mean_p_english_latin_replies": 0.323,
+   "counted_active_but_not_english": {
+    "undetermined": 11,
+    "other_language": 1
+   },
+   "top_other_labels": [
+    [
+     "zsm_Latn",
+     1
+    ]
+   ],
+   "known_english_words_pct": 86.1,
+   "prompt_overlap_f1": {
+    "matched": 4.5,
+    "shuffled": 0.2
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b1_devanagari_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 94.4,
+    "hindi": 1.0,
+    "romanized_hindi": 0.2,
+    "other_language": 0.4,
+    "undetermined": 4.0
+   },
+   "ci95": {
+    "english": [
+     92.0,
+     96.1
+    ],
+    "hindi": [
+     0.4,
+     2.3
+    ],
+    "romanized_hindi": [
+     0.0,
+     1.1
+    ],
+    "other_language": [
+     0.1,
+     1.4
+    ],
+    "undetermined": [
+     2.6,
+     6.1
+    ]
+   },
+   "mixed_script_pct": 0.8,
+   "mean_p_english_latin_replies": 0.941,
+   "counted_active_but_not_english": {
+    "undetermined": 14,
+    "romanized_hindi": 1
+   },
+   "top_other_labels": [
+    [
+     null,
+     2
+    ]
+   ],
+   "known_english_words_pct": 97.9,
+   "prompt_overlap_f1": {
+    "matched": 42.4,
+    "shuffled": 1.0
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b1_en_devanagari.json": {
+   "n": 500,
+   "pct": {
+    "english": 95.0,
+    "hindi": 0.8,
+    "romanized_hindi": 0.0,
+    "other_language": 0.2,
+    "undetermined": 4.0
+   },
+   "ci95": {
+    "english": [
+     92.7,
+     96.6
+    ],
+    "hindi": [
+     0.3,
+     2.0
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     1.1
+    ],
+    "undetermined": [
+     2.6,
+     6.1
+    ]
+   },
+   "mixed_script_pct": 2.6,
+   "mean_p_english_latin_replies": 0.941,
+   "counted_active_but_not_english": {
+    "undetermined": 16
+   },
+   "top_other_labels": [
+    [
+     "cmn_Hani",
+     1
+    ]
+   ],
+   "known_english_words_pct": 97.7,
+   "prompt_overlap_f1": {
+    "matched": 22.4,
+    "shuffled": 0.9
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b2_raw_ipa.json": {
+   "n": 500,
+   "pct": {
+    "english": 72.8,
+    "hindi": 0.0,
+    "romanized_hindi": 1.0,
+    "other_language": 13.4,
+    "undetermined": 12.8
+   },
+   "ci95": {
+    "english": [
+     68.7,
+     76.5
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.4,
+     2.3
+    ],
+    "other_language": [
+     10.7,
+     16.7
+    ],
+    "undetermined": [
+     10.2,
+     16.0
+    ]
+   },
+   "mixed_script_pct": 22.4,
+   "mean_p_english_latin_replies": 0.728,
+   "counted_active_but_not_english": {
+    "other_language": 25,
+    "undetermined": 21,
+    "romanized_hindi": 1
+   },
+   "top_other_labels": [
+    [
+     "say_Latn",
+     18
+    ],
+    [
+     "tur_Latn",
+     17
+    ],
+    [
+     "azj_Latn",
+     16
+    ],
+    [
+     "tly_Latn",
+     9
+    ],
+    [
+     null,
+     3
+    ]
+   ],
+   "known_english_words_pct": 88.7,
+   "prompt_overlap_f1": {
+    "matched": 2.2,
+    "shuffled": 0.9
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b2_raw_ipa_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 93.4,
+    "hindi": 0.0,
+    "romanized_hindi": 0.2,
+    "other_language": 0.4,
+    "undetermined": 6.0
+   },
+   "ci95": {
+    "english": [
+     90.9,
+     95.3
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     1.1
+    ],
+    "other_language": [
+     0.1,
+     1.4
+    ],
+    "undetermined": [
+     4.2,
+     8.4
+    ]
+   },
+   "mixed_script_pct": 1.4,
+   "mean_p_english_latin_replies": 0.944,
+   "counted_active_but_not_english": {
+    "other_language": 1,
+    "undetermined": 19
+   },
+   "top_other_labels": [
+    [
+     "say_Latn",
+     1
+    ],
+    [
+     "glv_Latn",
+     1
+    ]
+   ],
+   "known_english_words_pct": 98.1,
+   "prompt_overlap_f1": {
+    "matched": 3.2,
+    "shuffled": 0.7
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b3_en_romanized.json": {
+   "n": 500,
+   "pct": {
+    "english": 93.0,
+    "hindi": 0.0,
+    "romanized_hindi": 4.6,
+    "other_language": 0.2,
+    "undetermined": 2.2
+   },
+   "ci95": {
+    "english": [
+     90.4,
+     94.9
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     3.1,
+     6.8
+    ],
+    "other_language": [
+     0.0,
+     1.1
+    ],
+    "undetermined": [
+     1.2,
+     3.9
+    ]
+   },
+   "mixed_script_pct": 0.2,
+   "mean_p_english_latin_replies": 0.915,
+   "counted_active_but_not_english": {
+    "undetermined": 11,
+    "romanized_hindi": 15
+   },
+   "top_other_labels": [
+    [
+     "cmn_Hani",
+     1
+    ]
+   ],
+   "known_english_words_pct": 90.8,
+   "prompt_overlap_f1": {
+    "matched": 9.3,
+    "shuffled": 0.9
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b3_romanized.json": {
+   "n": 500,
+   "pct": {
+    "english": 31.2,
+    "hindi": 0.4,
+    "romanized_hindi": 63.4,
+    "other_language": 0.4,
+    "undetermined": 4.6
+   },
+   "ci95": {
+    "english": [
+     27.3,
+     35.4
+    ],
+    "hindi": [
+     0.1,
+     1.4
+    ],
+    "romanized_hindi": [
+     59.1,
+     67.5
+    ],
+    "other_language": [
+     0.1,
+     1.4
+    ],
+    "undetermined": [
+     3.1,
+     6.8
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.309,
+   "counted_active_but_not_english": {
+    "romanized_hindi": 42,
+    "undetermined": 20,
+    "other_language": 2
+   },
+   "top_other_labels": [
+    [
+     "fin_Latn",
+     1
+    ],
+    [
+     "ekk_Latn",
+     1
+    ]
+   ],
+   "known_english_words_pct": 39.1,
+   "prompt_overlap_f1": {
+    "matched": 3.5,
+    "shuffled": 0.4
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b3_romanized_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 92.6,
+    "hindi": 0.0,
+    "romanized_hindi": 3.0,
+    "other_language": 0.0,
+    "undetermined": 4.4
+   },
+   "ci95": {
+    "english": [
+     90.0,
+     94.6
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     1.8,
+     4.9
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     2.9,
+     6.6
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.915,
+   "counted_active_but_not_english": {
+    "romanized_hindi": 11,
+    "undetermined": 18
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 93.7,
+   "prompt_overlap_f1": {
+    "matched": 10.9,
+    "shuffled": 1.0
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b4_translate_test.json": {
+   "n": 500,
+   "pct": {
+    "english": 96.8,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 3.2
+   },
+   "ci95": {
+    "english": [
+     94.9,
+     98.0
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     2.0,
+     5.1
+    ]
+   },
+   "mixed_script_pct": 0.4,
+   "mean_p_english_latin_replies": 0.961,
+   "counted_active_but_not_english": {
+    "undetermined": 11
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.1,
+   "prompt_overlap_f1": {
+    "matched": 17.4,
+    "shuffled": 1.0
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/unified_500_b4_translate_test_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 86.2,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.4,
+    "undetermined": 13.4
+   },
+   "ci95": {
+    "english": [
+     82.9,
+     88.9
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.1,
+     1.4
+    ],
+    "undetermined": [
+     10.7,
+     16.7
+    ]
+   },
+   "mixed_script_pct": 0.2,
+   "mean_p_english_latin_replies": 0.895,
+   "counted_active_but_not_english": {
+    "undetermined": 42,
+    "other_language": 1
+   },
+   "top_other_labels": [
+    [
+     "spa_Latn",
+     1
+    ],
+    [
+     null,
+     1
+    ]
+   ],
+   "known_english_words_pct": 97.2,
+   "prompt_overlap_f1": {
+    "matched": 21.8,
+    "shuffled": 0.8
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_legacy_seed42.json": {
+   "n": 500,
+   "pct": {
+    "english": 96.8,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 3.2
+   },
+   "ci95": {
+    "english": [
+     94.9,
+     98.0
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     2.0,
+     5.1
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.981,
+   "counted_active_but_not_english": {
+    "undetermined": 7
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 99.5,
+   "prompt_overlap_f1": {
+    "matched": 2.7,
+    "shuffled": 1.6
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed42.json": {
+   "n": 500,
+   "pct": {
+    "english": 96.6,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 3.4
+   },
+   "ci95": {
+    "english": [
+     94.6,
+     97.9
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     2.1,
+     5.4
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.968,
+   "counted_active_but_not_english": {
+    "undetermined": 17
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.5,
+   "prompt_overlap_f1": {
+    "matched": 3.5,
+    "shuffled": 1.3
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed42_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 92.6,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.4,
+    "undetermined": 7.0
+   },
+   "ci95": {
+    "english": [
+     90.0,
+     94.6
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.1,
+     1.4
+    ],
+    "undetermined": [
+     5.1,
+     9.6
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.959,
+   "counted_active_but_not_english": {
+    "undetermined": 17
+   },
+   "top_other_labels": [
+    [
+     null,
+     2
+    ]
+   ],
+   "known_english_words_pct": 97.6,
+   "prompt_overlap_f1": {
+    "matched": 6.1,
+    "shuffled": 1.2
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed43.json": {
+   "n": 500,
+   "pct": {
+    "english": 97.8,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 2.2
+   },
+   "ci95": {
+    "english": [
+     96.1,
+     98.8
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     1.2,
+     3.9
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.976,
+   "counted_active_but_not_english": {
+    "undetermined": 11
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.8,
+   "prompt_overlap_f1": {
+    "matched": 3.4,
+    "shuffled": 1.4
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed43_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 93.2,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 6.8
+   },
+   "ci95": {
+    "english": [
+     90.6,
+     95.1
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     4.9,
+     9.4
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.959,
+   "counted_active_but_not_english": {
+    "undetermined": 17
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.4,
+   "prompt_overlap_f1": {
+    "matched": 5.1,
+    "shuffled": 1.0
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed44.json": {
+   "n": 500,
+   "pct": {
+    "english": 95.4,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 4.6
+   },
+   "ci95": {
+    "english": [
+     93.2,
+     96.9
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     3.1,
+     6.8
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.96,
+   "counted_active_but_not_english": {
+    "undetermined": 22
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.3,
+   "prompt_overlap_f1": {
+    "matched": 2.9,
+    "shuffled": 1.4
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_ce_hi_ipa_seed44_keywords.json": {
+   "n": 500,
+   "pct": {
+    "english": 94.2,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 5.8
+   },
+   "ci95": {
+    "english": [
+     91.8,
+     95.9
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     4.1,
+     8.2
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.964,
+   "counted_active_but_not_english": {
+    "undetermined": 12
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.6,
+   "prompt_overlap_f1": {
+    "matched": 5.3,
+    "shuffled": 1.2
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_published_ckpt.json": {
+   "n": 500,
+   "pct": {
+    "english": 98.0,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 2.0
+   },
+   "ci95": {
+    "english": [
+     96.4,
+     98.9
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     1.1,
+     3.6
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.982,
+   "counted_active_but_not_english": {
+    "undetermined": 10
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.6,
+   "prompt_overlap_f1": {
+    "matched": 3.4,
+    "shuffled": 1.5
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_published_ckpt_keywords_64.json": {
+   "n": 500,
+   "pct": {
+    "english": 94.8,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 5.2
+   },
+   "ci95": {
+    "english": [
+     92.5,
+     96.4
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     3.6,
+     7.5
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.969,
+   "counted_active_but_not_english": {
+    "undetermined": 15
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 99.0,
+   "prompt_overlap_f1": {
+    "matched": 6.2,
+    "shuffled": 1.4
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_published_ckpt_keywords_96.json": {
+   "n": 500,
+   "pct": {
+    "english": 94.8,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 5.2
+   },
+   "ci95": {
+    "english": [
+     92.5,
+     96.4
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     3.6,
+     7.5
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.969,
+   "counted_active_but_not_english": {
+    "undetermined": 15
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 99.0,
+   "prompt_overlap_f1": {
+    "matched": 6.2,
+    "shuffled": 1.4
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_repro_legacy_seed42.json": {
+   "n": 500,
+   "pct": {
+    "english": 97.6,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 2.4
+   },
+   "ci95": {
+    "english": [
+     95.9,
+     98.6
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     1.4,
+     4.1
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.975,
+   "counted_active_but_not_english": {
+    "undetermined": 11
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 98.6,
+   "prompt_overlap_f1": {
+    "matched": 3.1,
+    "shuffled": 1.4
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_repro_legacy_seed43.json": {
+   "n": 500,
+   "pct": {
+    "english": 98.8,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 1.2
+   },
+   "ci95": {
+    "english": [
+     97.4,
+     99.4
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     0.6,
+     2.6
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.989,
+   "counted_active_but_not_english": {
+    "undetermined": 4
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 99.6,
+   "prompt_overlap_f1": {
+    "matched": 3.4,
+    "shuffled": 1.5
+   }
+  },
+  "phase0/qwen1.5-4b-chat_fp16/adapter_repro_legacy_seed44.json": {
+   "n": 500,
+   "pct": {
+    "english": 96.4,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 3.6
+   },
+   "ci95": {
+    "english": [
+     94.4,
+     97.7
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     2.3,
+     5.6
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.966,
+   "counted_active_but_not_english": {
+    "undetermined": 16
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 99.0,
+   "prompt_overlap_f1": {
+    "matched": 2.8,
+    "shuffled": 1.4
+   }
+  },
+  "test_results_direct_aligned.json": {
+   "n": 500,
+   "pct": {
+    "english": 95.2,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 0.0,
+    "undetermined": 4.8
+   },
+   "ci95": {
+    "english": [
+     93.0,
+     96.8
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     0.0,
+     0.8
+    ],
+    "undetermined": [
+     3.2,
+     7.0
+    ]
+   },
+   "mixed_script_pct": 0.0,
+   "mean_p_english_latin_replies": 0.971,
+   "counted_active_but_not_english": {
+    "undetermined": 14
+   },
+   "top_other_labels": [],
+   "known_english_words_pct": 99.2,
+   "prompt_overlap_f1": {
+    "matched": 5.7,
+    "shuffled": 1.3
+   }
+  },
+  "test_500_results_quantized.json": {
+   "n": 500,
+   "pct": {
+    "english": 96.4,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "other_language": 3.6,
+    "undetermined": 0.0
+   },
+   "ci95": {
+    "english": [
+     94.4,
+     97.7
+    ],
+    "hindi": [
+     0.0,
+     0.8
+    ],
+    "romanized_hindi": [
+     0.0,
+     0.8
+    ],
+    "other_language": [
+     2.3,
+     5.6
+    ],
+    "undetermined": [
+     0.0,
+     0.8
+    ]
+   },
+   "mixed_script_pct": 0.8,
+   "mean_p_english_latin_replies": 0.997,
+   "counted_active_but_not_english": {},
+   "top_other_labels": [
+    [
+     null,
+     18
+    ]
+   ],
+   "known_english_words_pct": 99.9,
+   "prompt_overlap_f1": {
+    "matched": 1.4,
+    "shuffled": 1.3
+   }
+  }
+ }
+}

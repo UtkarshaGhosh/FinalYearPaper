@@ -1,9 +1,12 @@
 """Fast offline checks: no GPU, network or model download."""
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import os
 import re
+import tempfile
 
 import numpy as np
 
@@ -16,8 +19,10 @@ from .config import (
     devanagari_ratio,
 )
 from .data import SPLIT_FILES, load_split, verify_g2p_manifest
+from .drift import CLASSES, drift_report, reply_language
 from .eval import CONDITIONS, left_pad_embeddings, with_english_instruction
 from .g2p import devanagari_to_ipa, devanagari_to_roman
+from .grading import export_sheets, score_sheets
 from .hubness import (
     compute_hubness_skewness,
     compute_multi_k_hubness,
@@ -35,7 +40,9 @@ from .metrics import (
     wilson_ci,
 )
 from .model import ctc_deduplicate_ids
+from .stats import holm, paired_bootstrap, weighted_kappa
 from .timing import StageTimer
+from .verifiable import audit_overlap, check_reply, load_verifiable, shuffled_accuracy, validate_items
 
 def _check_matched_hubness() -> None:
     """A Zipfian sample must look normal, and a hub must stand out, against its own baseline."""
@@ -121,6 +128,130 @@ def _check_inference_helpers() -> None:
     assert set(ms) == {"a", "b", "total"} and all(v >= 0 for v in ms.values())
 
 
+# (start of the English prompt, reply, correct?)
+CHECKER_CASES = [
+    ("What is 48", "48 + 37 = 85", True),
+    ("What is 48", "The answer is 84.", False),
+    ("What is 48", "४८ और ३७ का जोड़ ८५ होता है।", True),
+    ("What is 48", "Eighty-five", True),
+    ("Work out", "18 + 14 = 32\n32 / 4 = 8", True),
+    ("Work out", "(18 + 14) / 4 = 32", False),
+    ("Ravi had", "Ravi had 20 apples and gave away 7, so he has 13 left.", True),
+    ("Ravi had", "उसके पास तेरह सेब बचे।", True),
+    ("One ticket", "Four hundred rupees", True),
+    ("Write one lakh", "1,00,000", True),
+    ("Write one lakh", "1,000,000", False),
+    ("Write 21", "9:30 PM", True),
+    ("Write 21", "9:30 AM", False),
+    ("List all prime", "1. 2\n2. 3\n3. 5\n4. 7\n5. 11", True),
+    ("List all prime", "2, 3, 5, 7, 9, 11", False),
+    ("Arrange the numbers 42", "42, 17, 88, 5 -> 5, 17, 42, 88", True),
+    ("Arrange the numbers 42", "5, 42, 17, 88", False),
+    ("Name three metals", "लोहा, सोना और चांदी", True),
+    ("Name three metals", "Iron, plastic, gold and silver", False),
+    ("Is a whale", "A whale is not a fish or a bird, it is a mammal.", True),
+    ("Is a whale", "व्हेल मछली नहीं है, वह स्तनधारी है।", True),
+    ("Is a whale", "Is a whale a mammal, a fish or a bird? It is a mammal.", True),
+    ("Is a whale", "mammal fish bird", False),
+    ("Is the word 'quickly'", "'तेज़ी से' क्रिया विशेषण है।", True),
+    ("Is the number 51", "51 is a prime number.", False),
+    ("Which gas do", "Plants take in CO₂.", True),
+    ("At what", "It freezes at 0 degrees Celsius (32 degrees Fahrenheit).", True),
+]
+
+
+def _check_verifiable_set() -> None:
+    data_dir = os.path.join(REPO_ROOT, DEFAULT_DATA_DIR)
+    items = load_verifiable(data_dir)
+    validate_items(items)
+    for start, reply, want in CHECKER_CASES:
+        item, = [x for x in items if x["prompts"]["en"].startswith(start)]
+        assert check_reply(item, reply) is want, (item["id"], reply)
+    for pair, found in audit_overlap(items, data_dir).items():
+        assert not found["exact"] and not found["near"], (pair, found)
+    echo = [{"id": x["id"], "generated": x["prompts"]["en"]} for x in items]
+    assert shuffled_accuracy(items, echo) < 0.05
+
+
+def _check_natural_sets() -> None:
+    data_dir = os.path.join(REPO_ROOT, DEFAULT_DATA_DIR)
+    for fname in ("natural_hindi_aya_200.json", "human_edited_dolly_hi_200.json"):
+        rows = load_split(os.path.join(data_dir, fname))
+        assert len(rows) == 200 and len({r["id"] for r in rows}) == 200, fname
+        assert all(r["prompts"]["hi_ipa"] == devanagari_to_ipa(r["prompts"]["hi_native"]) for r in rows), fname
+
+
+def _check_stats() -> None:
+    assert abs(weighted_kappa([0, 1, 2, 2], [0, 1, 2, 2]) - 1.0) < 1e-9
+    assert abs(weighted_kappa([0, 0, 2, 2], [0, 2, 0, 2])) < 1e-9  # agreement at chance
+    assert abs(weighted_kappa([0, 1, 2], [0, 1, 1]) - 2 / 3) < 1e-9  # 1 - 3 / 9
+    adjusted = holm({"a": 0.01, "b": 0.04, "c": 0.03})
+    assert all(abs(adjusted[k] - v) < 1e-9 for k, v in {"a": 0.03, "c": 0.06, "b": 0.06}.items())
+    assert paired_bootstrap([1] * 30 + [0] * 70, [0] * 100, draws=2000)["p"] < 0.01
+    assert paired_bootstrap([1, 0] * 50, [0, 1] * 50, draws=2000)["p"] > 0.5
+
+
+def _check_grading() -> None:
+    """Sheets must hide the runs, and grades must come back to the right run."""
+    import csv
+
+    with tempfile.TemporaryDirectory() as d:
+        def put(name: str, data) -> str:
+            with open(os.path.join(d, name), "w", encoding="utf-8") as f:
+                json.dump(data, f)
+            return os.path.join(d, name)
+
+        items = put("set.json", [{"id": f"p{i}", "prompts": {"en": f"q{i}", "hi_native": f"प्रश्न {i}"}} for i in range(6)])
+        good = put("goodrun.json", [{"prompt_en": f"q{i}", "generated": f"=right {i}"} for i in range(6)])
+        # The second run gives the same reply as the first to p0, so that reply is graded once.
+        poor = put("poorrun.json", [{"id": f"p{i}", "prompt_en": f"q{i}", "generated": "=right 0" if i == 0 else "wrong"} for i in range(6)])
+        sheets, key = os.path.join(d, "sheets"), os.path.join(d, "key", "key.json")
+        assert export_sheets({"goodrun": good, "poorrun": poor}, items, 6, sheets, key) == 11
+        paths = [os.path.join(sheets, f"reader_{i}.csv") for i in (1, 2)]
+        orders = []
+        for path in paths:
+            with open(path, encoding="utf-8-sig", newline="") as f:
+                text = f.read()
+            assert "goodrun" not in text and "poorrun" not in text
+            with open(path, encoding="utf-8-sig", newline="") as f:
+                rows = list(csv.DictReader(f))
+            assert not any(r["reply"].startswith("=") for r in rows)
+            orders.append([r["grade_id"] for r in rows])
+            for r in rows:
+                r["score_0_1_2"] = "2" if "right" in r["reply"] else "0"
+            with open(path, "w", encoding="utf-8-sig", newline="") as f:
+                w = csv.DictWriter(f, rows[0].keys())
+                w.writeheader()
+                w.writerows(rows)
+        assert orders[0] != orders[1] and sorted(orders[0]) == sorted(orders[1])
+        with contextlib.redirect_stdout(io.StringIO()):
+            report = score_sheets(*paths, key, os.path.join(d, "out.json"))
+        assert report["agreement"]["weighted_kappa"] == 1.0
+        assert report["runs"]["goodrun"]["mean_grade"] == 2.0
+        assert abs(report["runs"]["poorrun"]["mean_grade"] - 2 / 6) < 0.001
+
+
+def _check_drift() -> None:
+    """Class rules, with a stand-in for the 781 MB identifier."""
+    fake = {
+        "Yeh ek accha vichaar hai": {"hif_Latn": 0.4, "urd_Latn": 0.3, "eng_Latn": 0.1},
+        "This is an English sentence": {"eng_Latn": 0.9},
+        "Ceci est une phrase": {"fra_Latn": 0.9},
+        "Unclear words here now": {"eng_Latn": 0.3, "fra_Latn": 0.2},
+        "Paris": {"eng_Latn": 0.9},
+        "Food Water Shelter Clothing": {"eng_Latn": 0.2, **{f"{c}aa_Latn": 0.1 for c in "bcdefgh"}},
+        "The word नमस्ते is a greeting": {"eng_Latn": 0.9},
+    }
+    want = ["romanized_hindi", "english", "other_language", "undetermined", "undetermined", "undetermined", "english"]
+    texts = [*fake, "यह हिंदी है", "这是中文", "15"]
+    want += ["hindi", "other_language", "undetermined"]
+    found = [reply_language(t, fake.__getitem__) for t in texts]
+    assert [f["class"] for f in found] == want, found
+    assert [f["mixed_script"] for f in found] == [False] * 6 + [True] + [False] * 3
+    report = drift_report([{"prompt_en": "x", "generated": t} for t in texts], fake.__getitem__, lexical=False)
+    assert set(report["pct"]) == set(CLASSES) and abs(sum(report["pct"].values()) - 100) < 0.5
+
+
 def run_self_test() -> None:
     """Fast offline verification of all pure-Python pipeline components."""
     # 1. Deterministic G2P & Romanization
@@ -189,6 +320,11 @@ def run_self_test() -> None:
     _check_published_logs()
     _check_repo_layout()
     _check_inference_helpers()
+    _check_verifiable_set()
+    _check_natural_sets()
+    _check_stats()
+    _check_grading()
+    _check_drift()
 
     print("[PASS] All self-tests passed cleanly:")
     print(f"  Sample Devanagari : {sample_hi}")

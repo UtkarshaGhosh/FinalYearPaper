@@ -9,7 +9,7 @@ import numpy as np
 
 from .config import DEFAULT_DATA_DIR, DEFAULT_LLM, DEFAULT_NUM_SLOTS, QWEN_VOCAB_SIZE, load_input_embeddings
 from .data import get_prompt_fields, load_split
-from .model import build_ascii_codebook_mask
+from .model import build_ascii_codebook_mask, token_text
 
 def compute_hubness_skewness(
     emitted_token_ids: Sequence[int],
@@ -323,10 +323,10 @@ def run_hubness_report(
     unmasked = [r["slot_unmasked_ids"] for r in records] if has_slots else None
     masked = [[s[0] for s in r["slot_topk_ids"]] for r in records] if has_slots else None
     top_ids = [int(i) for i in np.argsort(-full["emitted"], kind="stable")[:10]]
-    human = [int(i) for i in range(len(tokenizer)) if mask[i] and tokenizer.decode([i]).strip() == "Human"]
+    human = [int(i) for i in range(len(tokenizer)) if mask[i] and token_text(tokenizer, i).strip() == "Human"]
     pad_id = target_pad_id(meta, tokenizer)
     report["provenance"] = [
-        token_provenance(t, tokenizer.decode([t]), emitted, gold, unmasked, masked, pad_id)
+        token_provenance(t, token_text(tokenizer, t), emitted, gold, unmasked, masked, pad_id)
         for t in dict.fromkeys(top_ids + human)
     ]
     train_slots = slots * len(gold["train_4k"])
@@ -337,7 +337,7 @@ def run_hubness_report(
         order = np.argsort(-sims)
         rank = {int(codebook_ids[j]): i + 1 for i, j in enumerate(order)}
         report["ascii_neighbours_of_pad"] = [
-            {"text": tokenizer.decode([int(codebook_ids[j])]), "cosine": round(float(sims[j]), 4)} for j in order[:10]
+            {"text": token_text(tokenizer, int(codebook_ids[j])), "cosine": round(float(sims[j]), 4)} for j in order[:10]
         ]
         for p in report["provenance"]:
             p["rank_as_pad_neighbour"] = rank.get(p["token_id"])

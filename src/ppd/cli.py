@@ -17,6 +17,7 @@ from .config import (
     QUANT_CHOICES,
 )
 from .data import curate_natural_hindi, regenerate_ipa
+from .crossmodel import audit_tokenizers, run_gate
 from .drift import run_drift_report
 from .eval import (
     CONDITIONS,
@@ -47,7 +48,7 @@ def _add_llm(p: argparse.ArgumentParser) -> None:
 
 def _add_run_args(p: argparse.ArgumentParser) -> None:
     _add_llm(p)
-    p.add_argument("--quant", choices=QUANT_CHOICES, default="none", help="none = FP16; others need bitsandbytes.")
+    p.add_argument("--quant", choices=QUANT_CHOICES, default="none", help="none = FP16; bf16 for models that overflow in FP16; 8bit/4bit need bitsandbytes.")
     p.add_argument("--dataset", default=DEFAULT_TEST)
     p.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE, help="Shared by every stage and condition.")
     p.add_argument("--limit", type=int, default=None, help="Use only the first N prompts.")
@@ -71,6 +72,7 @@ def _add_variant_arg(p: argparse.ArgumentParser) -> None:
 def _add_prompt_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--instruction", choices=tuple(INSTRUCTIONS), default="none", help="System instruction for Qwen.")
     p.add_argument("--max-new-tokens", type=int, default=DEFAULT_NEW_TOKENS)
+    p.add_argument("--repetition-penalty", type=float, default=None, help="Default: the model's own. Phase 1 uses 1.0.")
 
 
 def _condition_list(value: str) -> list:
@@ -127,6 +129,20 @@ def _add_phase1_commands(sub) -> None:
     g.add_argument("--key", required=True)
     g.add_argument("--out", required=True)
 
+    p_tok = sub.add_parser("tokenizer-audit", help="Chat format, lost spaces and mask coverage per model (no GPU).")
+    p_tok.add_argument("llms", nargs="+")
+    p_tok.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+    p_tok.add_argument("--out", required=True)
+
+    p_gate = sub.add_parser("gate", help="Do token ids and inputs_embeds give the same greedy replies?")
+    _add_llm(p_gate)
+    p_gate.add_argument("--quant", choices=QUANT_CHOICES, default="none")
+    p_gate.add_argument("--n", type=int, default=16, help="Prompts from val_500, each in English and Hindi.")
+    p_gate.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE)
+    p_gate.add_argument("--max-new-tokens", type=int, default=32)
+    p_gate.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+    p_gate.add_argument("--out", default=None, help="Default: results/phase1/<llm>_<precision>/gate.json")
+
     p_drift = sub.add_parser("drift", help="Five-way reply language with GlotLID (781 MB download).")
     p_drift.add_argument("logs", nargs="+")
     p_drift.add_argument("--out", required=True)
@@ -134,7 +150,13 @@ def _add_phase1_commands(sub) -> None:
 
 
 def _run_phase1_command(args: argparse.Namespace) -> None:
-    if args.command == "drift":
+    if args.command == "tokenizer-audit":
+        audit_tokenizers(args.llms, args.out, args.data_dir)
+    elif args.command == "gate":
+        ok = run_gate(args.llm, args.quant, args.n, args.batch_size, args.max_new_tokens, args.data_dir, args.out)
+        if not ok:
+            raise SystemExit("GATE FAILED")
+    elif args.command == "drift":
         run_drift_report(args.logs, args.out, args.data_dir)
     elif args.command == "grading" and args.action == "export":
         runs = dict(args.run)
@@ -215,19 +237,19 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p_tr.add_argument("--no-l2", action="store_true")
     p_tr.add_argument("--seed", type=int, default=42)
 
-    p_base = sub.add_parser("baselines", help="Run text baselines (B1, B1-EN, B2, B3, B3-EN, B4) on GPU.")
+    p_base = sub.add_parser("baselines", help="Run text baselines (B0, B1, B1-EN, B2, B3, B3-EN, B4) on GPU.")
     _add_run_args(p_base)
     p_base.add_argument("--conditions", type=_condition_list, default=list(CONDITIONS), help="Comma-separated subset.")
     _add_prompt_args(p_base)
     p_base.add_argument("--ipa-field", choices=IPA_FIELDS, default="hi_ipa")
     p_base.add_argument("--max-input-tokens", type=int, default=DEFAULT_MAX_INPUT_TOKENS)
-    p_base.add_argument("--results-dir", default=None, help="Default: results/phase0/<llm>_<precision>/")
+    p_base.add_argument("--results-dir", default=None, help="Default: results/phase1/<llm>_<precision>/")
 
     p_eval = sub.add_parser("eval-adapter", help="Evaluate a trained adapter checkpoint on GPU.")
     _add_run_args(p_eval)
     p_eval.add_argument("--checkpoint", required=True)
     p_eval.add_argument("--ipa-field", choices=IPA_FIELDS, default=None, help="Default: what the checkpoint used.")
-    p_eval.add_argument("--out", default=None, help="Default: results/phase0/<llm>_<precision>/adapter_direct_aligned.json")
+    p_eval.add_argument("--out", default=None, help="Default: results/phase1/<llm>_<precision>/adapter_<set>_<checkpoint>.json")
     _add_variant_arg(p_eval)
     _add_prompt_args(p_eval)
     p_eval.add_argument("--codebook", choices=tuple(CODEBOOKS), default="ascii", help="Inference mask.")
@@ -256,7 +278,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
 def main() -> None:
     args = build_arg_parser().parse_args()
-    if args.command in ("verifiable", "grading", "drift"):
+    if args.command in ("verifiable", "grading", "drift", "gate", "tokenizer-audit"):
         _run_phase1_command(args)
     elif args.command == "self-test":
         run_self_test()
@@ -300,6 +322,7 @@ def main() -> None:
             limit=args.limit,
             instruction=args.instruction,
             max_new_tokens=args.max_new_tokens,
+            repetition_penalty=args.repetition_penalty,
         )
     elif args.command == "eval-adapter":
         evaluate_adapter_checkpoint(
@@ -318,6 +341,7 @@ def main() -> None:
             codebook=args.codebook,
             instruction=args.instruction,
             max_new_tokens=args.max_new_tokens,
+            repetition_penalty=args.repetition_penalty,
         )
     elif args.command == "probe-checkpoint":
         probe_checkpoint(args.checkpoint, args.published, args.dataset, args.out, args.limit)

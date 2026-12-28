@@ -6,6 +6,21 @@ from typing import Any, Dict, List, Optional, Sequence
 
 from .config import CODEBOOKS, DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, DEFAULT_VARIANT, MBERT_MODEL_NAME, QWEN_EMBED_DIM
 
+_BYTE_PIECE = re.compile(r"<0x[0-9A-Fa-f]{2}>")
+
+
+def token_text(tok, tid: int) -> str:
+    """
+    Text of one token as it reads inside a sentence. SentencePiece decoders may drop the
+    leading space of a lone token (Phi-3 does), so it is read from the vocabulary piece.
+    """
+    text = tok.decode([tid], skip_special_tokens=False)
+    piece = tok.convert_ids_to_tokens(tid)
+    if isinstance(piece, str) and piece.startswith("\u2581") and not text.startswith(" "):
+        return piece.replace("\u2581", " ")
+    return text
+
+
 def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int, codebook: str = "ascii"):
     """
     Build a principled, zero-leakage binary English ASCII mask M in {0,1}^{|V|}.
@@ -23,7 +38,10 @@ def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int, codebook: str = "
     for tid in range(limit):
         if tid in special_ids:
             continue
-        piece = qwen_tokenizer.decode([tid], skip_special_tokens=False)
+        # Raw-byte fallbacks such as <0x41> duplicate letters; the tokenizers never use them for ASCII.
+        if _BYTE_PIECE.fullmatch(str(qwen_tokenizer.convert_ids_to_tokens(tid))):
+            continue
+        piece = token_text(qwen_tokenizer, tid)
         if piece and valid_re.match(piece) and len(piece.strip()) >= min_chars:
             mask[tid] = True
     return mask

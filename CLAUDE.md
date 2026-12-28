@@ -2,14 +2,14 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and awaits the author's review; no model has been run** (Section 6). It covers most of the open reviewer points A-J.
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and its plan approved; step 2 code is done and waits for the T4 gate; no Phase 1 model has been run** (Section 6). It covers most of the open reviewer points A-J.
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
-- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (first-draft tables), `paper` (paper numbers), `figures`, `probe` (checkpoint identification), `verifiable` (150-prompt set and checkers), `grading` (blind sheets), `drift` (reply language), `stats`, `selftest`, `cli`, `config`.
+- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (first-draft tables), `paper` (paper numbers), `figures`, `probe` (checkpoint identification), `verifiable` (150-prompt set and checkers), `grading` (blind sheets), `drift` (reply language), `crossmodel` (tokenizer audit, gate), `stats`, `selftest`, `cli`, `config`.
 - `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`, word by word; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`. Phase 1 test sets, sources and limits: `data/DATASET_CARD.md`. Change the Hindi in `verifiable_150.json` only through `verifiable apply-review`.
-- `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase0/<llm>_<precision>/`.
-- `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner.
+- `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase1/<llm>_<precision>/`; existing logs are skipped or refused, never overwritten.
+- `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner (Phase 0 branch and folders). `notebooks/phase1_gate.ipynb`: the step 2 gate.
 - `paper/`: `main.tex` (`pdfLaTeX`-strict, compiles), `main.pdf`, and `Images/fig2_{architecture,outcomes}.png`. `paper` recomputes `results/phase0/paper_numbers.json` and both figures; edit numbers in `main.tex` only from that file, `hubness_ce_hi_ipa_seed*.json`, `latency_bs8.json` and the training logs.
 
 Run these checks after code edits before declaring work complete:
@@ -57,7 +57,7 @@ Run these checks after code edits before declaring work complete:
 - [ ] **I (Rec. 4):** (Phase 1, step 5) Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** (Airavata and Muller et al. corrected, availability added; declarations need the author) Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, awaiting review
+### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, plan approved; step 2 awaits the gate
 **Question:** does the Qwen1.5 result hold for other frozen LLMs? There, prompt length did not predict usefulness, and about 70% of the k = 1 skew was ordinary token frequency.
 
 **Models.** Mean tokens on `test_500.json` (English / Devanagari / `hi_ipa`), measured from the tokenizers:
@@ -74,19 +74,23 @@ Run these checks after code edits before declaring work complete:
 Llama and Gemma were measured on the ungated `unsloth/` copies; the official repositories are gated and the author must accept their licences. `Qwen2.5-3B-Instruct` has the same mean token counts as Qwen1.5, so it adds no fertility contrast. `ai4bharat/Airavata` (6.9B, gated) would need `--quant 4bit` on a T4; decide last.
 
 **Steps, in order:**
-- [ ] **1. Evaluation first (A, B, E, H).** Built: `verifiable_150.json`, the Aya set, `grading` with a pilot sheet, `drift`, the dataset card and the analysis plan below. Open: two readers check the 150 Hindi prompts and grade the pilot; the author approves the plan.
-- [ ] **2. Cross-model code.** Chat format (Gemma-2 may not accept a system message), Qwen3 thinking off, `hi_ipa` unchanged. The token mask decodes single tokens, which can lose the leading space on SentencePiece tokenizers: check it on each one. Gemma may scale its embeddings. **Gate:** greedy replies from token ids and from `inputs_embeds` must match for each model, with the repetition penalty made equal.
+- [ ] **1. Evaluation first (A, B, E, H).** Built: `verifiable_150.json`, the Aya set, `grading` with a pilot sheet, `drift`, the dataset card and the analysis plan below. The author approved the plan. Open: two readers check the 150 Hindi prompts and grade the pilot.
+- [ ] **2. Cross-model code.** Code done; **the gate has not been run on any real model.** `gate --llm <id>` (T4) feeds the same `val_500` prompts as token ids and as `inputs_embeds`, with repetition penalty 1.0, and passes only if all greedy replies are identical, all first-token scores are finite, and at most 10% are empty. It passes on tiny random Qwen3, Llama, Gemma-2 and Phi models. Findings (`results/phase1/tokenizer_audit.json`; Llama and Gemma from the `unsloth/` copies):
+  - Llama's template inserts today's date; it is fixed to `26 Jul 2024`. Gemma-2 has no system role, so its instruction opens the user turn. Qwen3 gets an empty thinking block.
+  - Gemma-2 scales its embeddings inside its embedding layer (transformers 5), which our code calls, so nothing extra is needed. It may overflow in FP16: if the gate reports non-finite scores, use `--quant bf16` for all of its runs.
+  - Decoding a token alone loses its leading space only on Phi (72% of gold tokens); `token_text` restores it. Masks do not depend on it, and Qwen1.5 masks are unchanged.
+  - `letters_quote_min2` blocks 23-24% of the training target tokens on every model (full stops, commas, `' a'`, digits); the `ascii` mask blocks about 3%. Relevant to step 4.
 - [ ] **3. Separate hubness from frequency.** Add controlled noise to the correct embeddings and measure where they land, per model, against the frequency-matched reference. No training.
 - [ ] **4. Decoder fixes on Qwen1.5 (C, G).** Allow empty slots and digits, then `idf_ce` and `infonce`. Choose on `val_500.json` only, then freeze the setup for every model.
-- [ ] **5. Run the models (I).** B1-B4, B1-EN, B3-EN, default and instructed prompts, adapter seeds 42/43/44. Llama first; review it with the author before running the rest.
+- [ ] **5. Run the models (I).** B0 (sets with English), B1-B4, B1-EN, B3-EN, default and instructed prompts, adapter seeds 42/43/44. Llama first; review it with the author before running the rest.
 - [ ] **6. Update the paper,** whichever way the results go.
 
-**Analysis plan (written 2026-12-28, before any Phase 1 run; the author has not approved it yet).** Change it only before the first run, and record later changes as deviations.
+**Analysis plan (written 2026-12-28, before any Phase 1 run; approved by the author, with B0).** Change it only before the first run, and record later changes as deviations.
 - **Main metrics, per model:**
   1. *Verifiable accuracy:* share of the 150 prompts answered correctly by `verifiable score`, in English or Hindi. Unlike the Phase 0 `n=20` score, it does not require the reply to be `active`, because "85" is a full answer.
   2. *Human grade:* mean 0-2 score of two blind readers on 50 prompts drawn with seed 42 from the Aya set, after dropping prompts a reader marks as making no request. The two grades are averaged; originals are never edited.
-- **Main setting:** `--instruction keywords` for every condition, 64 new tokens, greedy. The default prompt is secondary.
-- **Conditions:** B1, B2, B3, B4 and the adapter (seeds 42/43/44, averaged within each prompt). Readers grade adapter seed 42 only. Proposed for step 2: B0, the English prompt itself, as each model's ceiling (verifiable set only; Aya has no English).
+- **Main setting:** `--instruction keywords` for every condition, 64 new tokens, greedy. The default prompt is secondary. Added in step 2, still before any run: `--repetition-penalty 1.0` everywhere. Qwen1.5 defaults to 1.1, which penalizes text prompts but cannot see the adapter's embeddings; so Phase 0 logs cannot be mixed with Phase 1 logs, and Qwen1.5 must be rerun.
+- **Conditions:** B1, B2, B3, B4 and the adapter (seeds 42/43/44, averaged within each prompt). Readers grade adapter seed 42 only. B0, the English prompt itself, is a reference for what each model can do (verifiable set only; Aya has no English). It enters no test.
 - **Main comparisons, per model and metric:** adapter vs B3, adapter vs B4, B1 vs B3, B1 vs B4. Holm correction over these four; alpha 0.05, two-sided.
 - **Tests:** exact McNemar for two single runs; paired bootstrap over prompts (10,000 draws) when the adapter's seeds are averaged and for grades. Report every difference with a 95% interval, and Wilson intervals for shares.
 - **Fertility question:** per model, list each condition's mean input tokens beside its two main metrics. Across models this is described, not tested: too few models.
@@ -103,7 +107,7 @@ Llama and Gemma were measured on the ungated `unsloth/` copies; the official rep
 - Limits: the identifier's rules were corrected once after reading Phase 0 replies (English lists had been called "other language"). Natural Hinglish recall is not measured, only our own romanization.
 
 **Phase 1 rules:**
-- Work goes to `revision/phase1` (approved). New logs go to `results/phase1/<llm>_<precision>/` (`default_run_dir` still writes to `phase0`); Phase 0 logs are never overwritten.
+- Work goes to `revision/phase1` (approved). New logs go to `results/phase1/<llm>_<precision>/`; Phase 0 logs are never overwritten.
 - Never tune on `test_500.json` or on the new evaluation sets.
 - Give every condition the same instruction, and report frequency-matched and shuffled references.
 - Do not compare raw `S_Nk` across models: vocabulary and mask sizes differ. Compare each model with its own matched reference.

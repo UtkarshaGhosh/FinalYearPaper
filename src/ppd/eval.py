@@ -55,14 +55,20 @@ INSTRUCTIONS = {
 }
 
 
+# Llama's template writes today's date into every prompt, so replies would change from day
+# to day. This is the fallback date in its own template.
+TEMPLATE_DATE = "26 Jul 2024"
+
+
 class Condition(NamedTuple):
     tag: str
-    source: str  # "hi", "ipa", "roman" or "mt"
+    source: str  # "en", "hi", "ipa", "roman" or "mt"
     ask_english: bool = False
     hindi_ok: bool = False  # raw Hindi input: a Hindi reply is not drift
 
 
 CONDITIONS: Dict[str, Condition] = {
+    "b0": Condition("b0_english", "en"),  # ceiling: the English prompt itself
     "b1": Condition("b1_devanagari", "hi", hindi_ok=True),
     "b1_en": Condition("b1_en_devanagari", "hi", ask_english=True),
     "b2": Condition("b2_raw_ipa", "ipa"),
@@ -92,7 +98,9 @@ def left_pad_embeddings(seqs: Sequence[Any]):
 def chat_sandwich(tok, llm: str, instruction: str = "none") -> Tuple[str, str]:
     """
     Text before and after the user message. The published ChatML strings are kept
-    for the default LLM; other models use their own chat template.
+    for the default LLM; other models use their own chat template, with a fixed date
+    (Llama) and thinking off (Qwen3). Models without a system role (Gemma-2) get the
+    instruction at the start of the user message.
     """
     system = INSTRUCTIONS[instruction]
     if llm == DEFAULT_LLM:
@@ -100,11 +108,29 @@ def chat_sandwich(tok, llm: str, instruction: str = "none") -> Tuple[str, str]:
             return f"<|im_start|>system\n{system}\n<|im_end|>\n<|im_start|>user\n", "\n" + CHATML_SUFFIX
         return CHATML_PREFIX, CHATML_SUFFIX
     slot = "USERPROMPTSLOT"
-    messages = [{"role": "system", "content": system}] if system else []
-    messages.append({"role": "user", "content": slot})
-    text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+    options = dict(tokenize=False, add_generation_prompt=True, enable_thinking=False, date_string=TEMPLATE_DATE)
+    messages = [{"role": "user", "content": slot}]
+    if system:
+        try:
+            text = tok.apply_chat_template([{"role": "system", "content": system}, *messages], **options)
+        except Exception as exc:  # the template itself raises, as a jinja2 TemplateError
+            if "system" not in str(exc).lower():
+                raise
+            text = tok.apply_chat_template([{"role": "user", "content": f"{system}\n\n{slot}"}], **options)
+        if system not in text:
+            raise ValueError(f"the chat template of {llm} drops the instruction")
+    else:
+        text = tok.apply_chat_template(messages, **options)
     prefix, suffix = text.split(slot)
     return prefix, suffix
+
+
+def run_name(dataset_path: str, n: int) -> str:
+    """`500` for the Phase 0 test set, the file name for others, so that sets of equal size do not collide."""
+    stem = os.path.splitext(os.path.basename(dataset_path))[0]
+    if stem == "test_500":
+        return str(n)
+    return stem if stem.endswith(f"_{n}") else f"{stem}_{n}"
 
 
 def _load_tokenizer(name: str):
@@ -127,6 +153,7 @@ def _generate_all(
     max_new_tokens: int,
     fixed_length: bool,
     desc: str,
+    repetition_penalty: Optional[float] = None,
 ) -> Tuple[List[str], List[int], List[int]]:
     """Greedy decoding of prompts [0, n). Returns texts, input lengths, new-token counts."""
     import torch
@@ -138,7 +165,9 @@ def _generate_all(
     n_new: List[int] = []
     eos = model.generation_config.eos_token_id
     stop_ids = set(eos if isinstance(eos, (list, tuple)) else [eos]) | {tok.pad_token_id}
-    extra = {"min_new_tokens": max_new_tokens} if fixed_length else {}
+    extra: Dict[str, Any] = {"min_new_tokens": max_new_tokens} if fixed_length else {}
+    if repetition_penalty is not None:
+        extra["repetition_penalty"] = repetition_penalty
     with torch.no_grad():
         for lo in tqdm(range(0, n, batch_size), desc=desc):
             inputs = make_inputs(lo, min(lo + batch_size, n))
@@ -195,7 +224,7 @@ def _versions() -> Dict[str, str]:
     return {"torch": torch.__version__, "transformers": transformers.__version__, "gpu": gpu}
 
 
-def _run_meta(model, tag: str, llm: str, quant: str, batch_size: int, n_in, n_new, timer, **extra) -> Dict[str, Any]:
+def _run_meta(model, tag: str, llm: str, quant: str, batch_size: int, n_in, n_new, timer, repetition_penalty=None, **extra) -> Dict[str, Any]:
     import torch
 
     n = len(n_in)
@@ -203,12 +232,13 @@ def _run_meta(model, tag: str, llm: str, quant: str, batch_size: int, n_in, n_ne
     return {
         "condition": tag,
         "llm": llm,
+        "llm_revision": getattr(model.config, "_commit_hash", None),
         "quant": quant,
         "n": n,
         "dtype": str(model.dtype),
         "batch_size": batch_size,
-        # Not overridden: with inputs_embeds it cannot see the prompt, for text it can.
-        "repetition_penalty": getattr(gen_cfg, "repetition_penalty", None),
+        # Above 1.0 it penalizes text prompts but not inputs_embeds, which it cannot see.
+        "repetition_penalty": repetition_penalty or getattr(gen_cfg, "repetition_penalty", None),
         "mean_input_tokens": round(float(np.mean(n_in)), 2),
         "mean_new_tokens": round(float(np.mean(n_new)), 2),
         "latency_ms_per_prompt": timer.ms_per_prompt(n),
@@ -268,13 +298,15 @@ def run_unified_baselines(
     fixed_length: bool = False,
     instruction: str = "none",
     max_new_tokens: int = DEFAULT_NEW_TOKENS,
+    repetition_penalty: Optional[float] = None,
 ) -> List[Dict[str, Any]]:
     """
     Evaluate text-input conditions on one split and return their run metadata.
 
     With `fixed_length` every prompt decodes exactly DEFAULT_NEW_TOKENS tokens and
     no outputs are written: that is the latency mode, where answer length must not
-    differ between conditions.
+    differ between conditions. Conditions whose log already exists are skipped, so an
+    interrupted run can be restarted and no log is overwritten.
     """
     results_dir = results_dir or default_run_dir(llm, quant)
     items = load_split(dataset_path)[:limit]
@@ -283,8 +315,25 @@ def run_unified_baselines(
     en_list = [r[0] for r in rows]
     hi_list = [r[1] for r in rows]
 
+    def tag_of(name: str) -> str:
+        return CONDITIONS[name].tag if instruction == "none" else f"{CONDITIONS[name].tag}_{instruction}"
+
+    def log_path(name: str) -> str:
+        return os.path.join(results_dir, f"unified_{run_name(dataset_path, len(rows))}_{tag_of(name)}.json")
+
+    if not all(en_list):
+        conditions = [c for c in conditions if CONDITIONS[c].source != "en"]
+        print(f"{dataset_path} has no English prompts: B0 is not run")
+    if not fixed_length:
+        done = [c for c in conditions if os.path.exists(log_path(c))]
+        for c in done:
+            print(f"[Skip] {log_path(c)} exists")
+        conditions = [c for c in conditions if c not in done]
+    if not conditions:
+        return []
+
     # Text preprocessing is timed live; stored IPA is what the model sees.
-    sources: Dict[str, List[str]] = {"hi": hi_list, "ipa": [r[2] for r in rows]}
+    sources: Dict[str, List[str]] = {"en": en_list, "hi": hi_list, "ipa": [r[2] for r in rows]}
     timers = {name: StageTimer() for name in conditions}
     needed = {CONDITIONS[c].source for c in conditions}
     if "ipa" in needed:
@@ -310,15 +359,9 @@ def run_unified_baselines(
         prompts = sources[cond.source]
         if cond.ask_english:
             prompts = [with_english_instruction(p) for p in prompts]
-        if instruction == "none":
-            formatted = [
-                tok.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True)
-                for p in prompts
-            ]
-        else:
-            prefix, suffix = chat_sandwich(tok, llm, instruction)
-            formatted = [prefix + p + suffix for p in prompts]
-        tag = cond.tag if instruction == "none" else f"{cond.tag}_{instruction}"
+        prefix, suffix = chat_sandwich(tok, llm, instruction)
+        formatted = [prefix + p + suffix for p in prompts]
+        tag = tag_of(name)
         truncated = [
             len(ids) > max_input_tokens for ids in tok(formatted, add_special_tokens=False)["input_ids"]
         ]
@@ -330,17 +373,17 @@ def run_unified_baselines(
         _generate_all(
             model, tok, min(batch_size, len(prompts)),
             _text_inputs(tok, model.device, formatted, warm, max_input_tokens),
-            warm, batch_size, 8, False, f"{cond.tag} warm-up",
+            warm, batch_size, 8, False, f"{cond.tag} warm-up", repetition_penalty,
         )
         timer = timers[name]
         outs, n_in, n_new = _generate_all(
             model, tok, len(prompts),
             _text_inputs(tok, model.device, formatted, timer, max_input_tokens),
-            timer, batch_size, max_new_tokens, fixed_length, tag,
+            timer, batch_size, max_new_tokens, fixed_length, tag, repetition_penalty,
         )
         meta = _run_meta(
             model, tag, llm, quant, batch_size, n_in, n_new, timer,
-            hindi_ok=cond.hindi_ok, dataset=dataset_path, fixed_length=fixed_length,
+            repetition_penalty=repetition_penalty, hindi_ok=cond.hindi_ok, dataset=dataset_path, fixed_length=fixed_length,
             instruction=instruction, max_new_tokens=max_new_tokens,
             max_input_tokens=max_input_tokens, truncated_prompts=sum(truncated),
             ipa_field=ipa_field if cond.source == "ipa" else None,
@@ -360,7 +403,7 @@ def run_unified_baselines(
             }
             for item_id, en, prompt, out, cut in zip(ids, en_list, prompts, outs, truncated)
         ]
-        write_run(os.path.join(results_dir, f"unified_{len(prompts)}_{tag}.json"), meta, records)
+        write_run(log_path(name), meta, records)
     return metas
 
 
@@ -439,6 +482,7 @@ def evaluate_adapter_checkpoint(
     codebook: str = "ascii",
     instruction: str = "none",
     max_new_tokens: int = DEFAULT_NEW_TOKENS,
+    repetition_penalty: Optional[float] = None,
 ) -> Dict[str, Any]:
     """
     Evaluate an adapter through the embedding sandwich and return run metadata.
@@ -451,7 +495,13 @@ def evaluate_adapter_checkpoint(
     import torch.nn.functional as F
     from transformers import AutoTokenizer
 
-    out_path = out_path or os.path.join(default_run_dir(llm, quant), "adapter_direct_aligned.json")
+    if out_path is None:
+        ckpt_name = os.path.splitext(os.path.basename(checkpoint_path))[0]
+        suffix = "" if instruction == "none" else f"_{instruction}"
+        name = f"adapter_{run_name(dataset_path, len(load_split(dataset_path)[:limit]))}_{ckpt_name}{suffix}.json"
+        out_path = os.path.join(default_run_dir(llm, quant), name)
+    if not fixed_length and os.path.exists(out_path):
+        raise FileExistsError(f"{out_path} exists; logs are never overwritten")
     device = get_device()
     mbert_tok = AutoTokenizer.from_pretrained(MBERT_MODEL_NAME)
     tok = _load_tokenizer(llm)
@@ -512,7 +562,8 @@ def evaluate_adapter_checkpoint(
     _reset_peak()
     warm = StageTimer()
     _generate_all(
-        model, tok, min(batch_size, len(rows)), adapter_inputs(warm, []), warm, batch_size, 8, False, "adapter warm-up"
+        model, tok, min(batch_size, len(rows)), adapter_inputs(warm, []), warm, batch_size, 8, False, "adapter warm-up",
+        repetition_penalty,
     )
     timer = StageTimer()
     reset_g2p_cache()
@@ -521,11 +572,12 @@ def evaluate_adapter_checkpoint(
             devanagari_to_ipa(r[1])
     slots: List[Dict[str, Any]] = []
     outs, n_in, n_new = _generate_all(
-        model, tok, len(rows), adapter_inputs(timer, slots), timer, batch_size, max_new_tokens, fixed_length, "adapter"
+        model, tok, len(rows), adapter_inputs(timer, slots), timer, batch_size, max_new_tokens, fixed_length, "adapter",
+        repetition_penalty,
     )
     meta = _run_meta(
         model, "adapter" if instruction == "none" else f"adapter_{instruction}", llm, quant, batch_size, n_in, n_new, timer,
-        instruction=instruction, max_new_tokens=max_new_tokens,
+        repetition_penalty=repetition_penalty, instruction=instruction, max_new_tokens=max_new_tokens,
         hindi_ok=False, dataset=dataset_path, fixed_length=fixed_length, ipa_field=ipa_field,
         g2p=G2P_ID if ipa_field == "hi_ipa" else "legacy",
         checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant, codebook=codebook if use_mask else None,

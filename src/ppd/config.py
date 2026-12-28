@@ -15,7 +15,7 @@ DEFAULT_FIG_PATH = os.path.join("paper", "Images", "fig2_outcomes.png")
 
 QWEN_MODEL_NAME = "Qwen/Qwen1.5-4B-Chat"
 DEFAULT_LLM = QWEN_MODEL_NAME
-QUANT_CHOICES = ("none", "8bit", "4bit")
+QUANT_CHOICES = ("none", "bf16", "8bit", "4bit")
 MBERT_MODEL_NAME = "bert-base-multilingual-cased"
 OPUS_MT_MODEL_NAME = "Helsinki-NLP/opus-mt-hi-en"
 
@@ -129,17 +129,18 @@ def run_slug(llm: str, quant: str = "none") -> str:
 
 
 def default_run_dir(llm: str, quant: str = "none") -> str:
-    """New runs go here so they never overwrite the published logs in `results/`."""
-    return os.path.join(DEFAULT_RESULTS_DIR, "phase0", run_slug(llm, quant))
+    """New runs go here so they never overwrite the published or Phase 0 logs."""
+    return os.path.join(DEFAULT_RESULTS_DIR, "phase1", run_slug(llm, quant))
 
 
 def load_llm(llm: str, quant: str = "none"):
-    """Load a frozen causal LM in FP16, or in 8-/4-bit through bitsandbytes."""
+    """Load a frozen causal LM in FP16, in BF16 (for models that overflow in FP16), or in 8-/4-bit."""
     import torch
     from transformers import AutoModelForCausalLM
 
-    if quant == "none":
-        model = AutoModelForCausalLM.from_pretrained(llm, **{_dtype_key(AutoModelForCausalLM): half_precision()}, device_map="auto")
+    if quant in ("none", "bf16"):
+        dtype = half_precision() if quant == "none" else torch.bfloat16
+        model = AutoModelForCausalLM.from_pretrained(llm, **{_dtype_key(AutoModelForCausalLM): dtype}, device_map="auto")
     elif quant in QUANT_CHOICES:
         from transformers import BitsAndBytesConfig
 

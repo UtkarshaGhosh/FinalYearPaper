@@ -112,7 +112,7 @@ def _check_inference_helpers() -> None:
     assert with_english_instruction("7 + 3 \n") == "7 + 3\n\nAnswer in English."
     assert {c for c, v in CONDITIONS.items() if v.hindi_ok} == {"b1", "b3"}
     assert {c for c, v in CONDITIONS.items() if v.ask_english} == {"b1_en", "b3_en"}
-    assert default_run_dir("Qwen/Qwen1.5-4B-Chat", "4bit").endswith(os.path.join("phase0", "qwen1.5-4b-chat_4bit"))
+    assert default_run_dir("Qwen/Qwen1.5-4B-Chat", "4bit").endswith(os.path.join("phase1", "qwen1.5-4b-chat_4bit"))
     try:
         import torch
     except ImportError:
@@ -126,6 +126,52 @@ def _check_inference_helpers() -> None:
             pass
     ms = timer.ms_per_prompt(2)
     assert set(ms) == {"a", "b", "total"} and all(v >= 0 for v in ms.values())
+
+
+def _check_gate() -> None:
+    """The gate must pass Gemma-2, which scales its embeddings, and catch a model fed unscaled ones."""
+    try:
+        import torch
+        from transformers import Gemma2Config, Gemma2ForCausalLM
+    except ImportError:
+        print("[SKIP] torch or transformers is not installed: gate not run")
+        return
+    from types import SimpleNamespace
+
+    from .crossmodel import compare_paths
+
+    torch.manual_seed(0)
+    model = Gemma2ForCausalLM(Gemma2Config(
+        vocab_size=200, hidden_size=16, intermediate_size=32, num_hidden_layers=2, num_attention_heads=2,
+        num_key_value_heads=2, head_dim=8, query_pre_attn_scalar=8,
+    )).eval()
+    tok, prompts = SimpleNamespace(pad_token_id=0), [[5, 6, 7], [8, 9, 10, 11, 12], [20, 30]]
+    assert all(r["same"] and r["finite"] for r in compare_paths(model, tok, prompts, 2, 6))
+    layer = model.get_input_embeddings()
+    model.get_input_embeddings = lambda: (lambda ids: -layer.weight[ids])  # wrong scale and sign
+    assert not all(r["same"] for r in compare_paths(model, tok, prompts, 2, 6))
+
+
+def _check_chat_formats() -> None:
+    """Instruction in the system role, or in the user turn when the template refuses one."""
+    from .eval import INSTRUCTIONS, chat_sandwich, run_name
+
+    class Tok:
+        def __init__(self, system_ok: bool) -> None:
+            self.system_ok = system_ok
+
+        def apply_chat_template(self, messages, tokenize, add_generation_prompt, enable_thinking, date_string):
+            assert enable_thinking is False and date_string
+            if messages[0]["role"] == "system" and not self.system_ok:
+                raise ValueError("System role not supported")
+            return "".join(f"<{m['role']}>{m['content']}</>" for m in messages) + "<model>"
+
+    text = INSTRUCTIONS["keywords"]
+    assert chat_sandwich(Tok(True), "x/y", "keywords") == (f"<system>{text}</><user>", "</><model>")
+    assert chat_sandwich(Tok(False), "x/y", "keywords") == (f"<user>{text}\n\n", "</><model>")
+    assert chat_sandwich(Tok(False), "x/y") == ("<user>", "</><model>")
+    assert run_name("data/test_500.json", 500) == "500"
+    assert run_name("data/verifiable_150.json", 150) == "verifiable_150"
 
 
 # (start of the English prompt, reply, correct?)
@@ -325,6 +371,8 @@ def run_self_test() -> None:
     _check_stats()
     _check_grading()
     _check_drift()
+    _check_chat_formats()
+    _check_gate()
 
     print("[PASS] All self-tests passed cleanly:")
     print(f"  Sample Devanagari : {sample_hi}")

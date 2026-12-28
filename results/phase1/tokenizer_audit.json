@@ -1,0 +1,517 @@
+{
+ "Qwen/Qwen1.5-4B-Chat": {
+  "revision": null,
+  "vocab_size": 151936,
+  "tokenizer_len": 151646,
+  "tied_embeddings": false,
+  "pad": "<|endoftext|>",
+  "eos": "<|im_end|>",
+  "chat": {
+   "none": [
+    "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n",
+    "<|im_end|>\n<|im_start|>assistant\n"
+   ],
+   "keywords": [
+    "<|im_start|>system\nYou are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter and may contain slightly unordered English keywords. Infer the intended task from the keywords and answer directly in English. Never apologize or ask for clarification.\n<|im_end|>\n<|im_start|>user\n",
+    "\n<|im_end|>\n<|im_start|>assistant\n"
+   ]
+  },
+  "gold_tokens_losing_space_when_decoded_alone_pct": 0.0,
+  "round_trip_ok_pct": 100.0,
+  "prompts_tokenized_differently_in_parts": {
+   "of": 1000,
+   "none": 0,
+   "keywords": 408
+  },
+  "masks": {
+   "ascii": {
+    "tokens": 89853,
+    "train_gold_covered_pct": 97.24,
+    "most_blocked": [
+     [
+      " ",
+      1156
+     ],
+     [
+      "\n",
+      122
+     ],
+     [
+      " [",
+      59
+     ],
+     [
+      " \n",
+      39
+     ],
+     [
+      "]",
+      38
+     ],
+     [
+      " “",
+      32
+     ],
+     [
+      " $",
+      31
+     ],
+     [
+      " <",
+      26
+     ]
+    ]
+   },
+   "letters_quote_min2": {
+    "tokens": 76252,
+    "train_gold_covered_pct": 76.47,
+    "most_blocked": [
+     [
+      ".",
+      3565
+     ],
+     [
+      " a",
+      2938
+     ],
+     [
+      ",",
+      1230
+     ],
+     [
+      " ",
+      1156
+     ],
+     [
+      "1",
+      445
+     ],
+     [
+      "0",
+      415
+     ],
+     [
+      ":",
+      409
+     ],
+     [
+      "?",
+      343
+     ]
+    ]
+   }
+  }
+ },
+ "Qwen/Qwen3-4B": {
+  "revision": null,
+  "vocab_size": 151936,
+  "tokenizer_len": 151669,
+  "tied_embeddings": true,
+  "pad": "<|endoftext|>",
+  "eos": "<|im_end|>",
+  "chat": {
+   "none": [
+    "<|im_start|>user\n",
+    "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+   ],
+   "keywords": [
+    "<|im_start|>system\nYou are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter and may contain slightly unordered English keywords. Infer the intended task from the keywords and answer directly in English. Never apologize or ask for clarification.<|im_end|>\n<|im_start|>user\n",
+    "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+   ]
+  },
+  "gold_tokens_losing_space_when_decoded_alone_pct": 0.0,
+  "round_trip_ok_pct": 100.0,
+  "prompts_tokenized_differently_in_parts": {
+   "of": 1000,
+   "none": 0,
+   "keywords": 0
+  },
+  "masks": {
+   "ascii": {
+    "tokens": 89853,
+    "train_gold_covered_pct": 97.24,
+    "most_blocked": [
+     [
+      " ",
+      1156
+     ],
+     [
+      "\n",
+      122
+     ],
+     [
+      " [",
+      59
+     ],
+     [
+      " \n",
+      39
+     ],
+     [
+      "]",
+      38
+     ],
+     [
+      " “",
+      32
+     ],
+     [
+      " $",
+      31
+     ],
+     [
+      " <",
+      26
+     ]
+    ]
+   },
+   "letters_quote_min2": {
+    "tokens": 76252,
+    "train_gold_covered_pct": 76.47,
+    "most_blocked": [
+     [
+      ".",
+      3565
+     ],
+     [
+      " a",
+      2938
+     ],
+     [
+      ",",
+      1230
+     ],
+     [
+      " ",
+      1156
+     ],
+     [
+      "1",
+      445
+     ],
+     [
+      "0",
+      415
+     ],
+     [
+      ":",
+      409
+     ],
+     [
+      "?",
+      343
+     ]
+    ]
+   }
+  }
+ },
+ "unsloth/Llama-3.2-3B-Instruct": {
+  "revision": null,
+  "vocab_size": 128256,
+  "tokenizer_len": 128256,
+  "tied_embeddings": true,
+  "pad": "<|finetune_right_pad_id|>",
+  "eos": "<|eot_id|>",
+  "chat": {
+   "none": [
+    "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\n<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n",
+    "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+   ],
+   "keywords": [
+    "<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\nCutting Knowledge Date: December 2023\nToday Date: 26 Jul 2024\n\nYou are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter and may contain slightly unordered English keywords. Infer the intended task from the keywords and answer directly in English. Never apologize or ask for clarification.<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n",
+    "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+   ]
+  },
+  "gold_tokens_losing_space_when_decoded_alone_pct": 0.0,
+  "round_trip_ok_pct": 100.0,
+  "prompts_tokenized_differently_in_parts": {
+   "of": 1000,
+   "none": 0,
+   "keywords": 0
+  },
+  "masks": {
+   "ascii": {
+    "tokens": 93359,
+    "train_gold_covered_pct": 97.18,
+    "most_blocked": [
+     [
+      " ",
+      1171
+     ],
+     [
+      "\n",
+      124
+     ],
+     [
+      " [",
+      59
+     ],
+     [
+      "]",
+      40
+     ],
+     [
+      " \n",
+      39
+     ],
+     [
+      " $",
+      33
+     ],
+     [
+      " “",
+      32
+     ],
+     [
+      " <",
+      26
+     ]
+    ]
+   },
+   "letters_quote_min2": {
+    "tokens": 78554,
+    "train_gold_covered_pct": 77.22,
+    "most_blocked": [
+     [
+      ".",
+      3570
+     ],
+     [
+      " a",
+      2940
+     ],
+     [
+      ",",
+      1241
+     ],
+     [
+      " ",
+      1171
+     ],
+     [
+      ":",
+      412
+     ],
+     [
+      "?",
+      343
+     ],
+     [
+      " \"",
+      292
+     ],
+     [
+      "5",
+      181
+     ]
+    ]
+   }
+  }
+ },
+ "unsloth/gemma-2-2b-it": {
+  "revision": null,
+  "vocab_size": 256000,
+  "tokenizer_len": 256000,
+  "tied_embeddings": true,
+  "pad": "<pad>",
+  "eos": "<eos>",
+  "chat": {
+   "none": [
+    "<bos><start_of_turn>user\n",
+    "<end_of_turn>\n<start_of_turn>model\n"
+   ],
+   "keywords": [
+    "<bos><start_of_turn>user\nYou are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter and may contain slightly unordered English keywords. Infer the intended task from the keywords and answer directly in English. Never apologize or ask for clarification.\n\n",
+    "<end_of_turn>\n<start_of_turn>model\n"
+   ]
+  },
+  "gold_tokens_losing_space_when_decoded_alone_pct": 0.0,
+  "round_trip_ok_pct": 99.9,
+  "prompts_tokenized_differently_in_parts": {
+   "of": 1000,
+   "none": 0,
+   "keywords": 0
+  },
+  "masks": {
+   "ascii": {
+    "tokens": 170774,
+    "train_gold_covered_pct": 96.99,
+    "most_blocked": [
+     [
+      " ",
+      1188
+     ],
+     [
+      "\n",
+      230
+     ],
+     [
+      " [",
+      60
+     ],
+     [
+      "\n\n",
+      42
+     ],
+     [
+      "]",
+      38
+     ],
+     [
+      " $",
+      33
+     ],
+     [
+      " “",
+      32
+     ],
+     [
+      "’",
+      27
+     ]
+    ]
+   },
+   "letters_quote_min2": {
+    "tokens": 168951,
+    "train_gold_covered_pct": 75.72,
+    "most_blocked": [
+     [
+      ".",
+      3668
+     ],
+     [
+      " a",
+      2939
+     ],
+     [
+      ",",
+      1241
+     ],
+     [
+      " ",
+      1188
+     ],
+     [
+      "1",
+      444
+     ],
+     [
+      ":",
+      438
+     ],
+     [
+      "0",
+      413
+     ],
+     [
+      "?",
+      352
+     ]
+    ]
+   }
+  }
+ },
+ "microsoft/Phi-3.5-mini-instruct": {
+  "revision": null,
+  "vocab_size": 32064,
+  "tokenizer_len": 32011,
+  "tied_embeddings": false,
+  "pad": "<|endoftext|>",
+  "eos": "<|endoftext|>",
+  "chat": {
+   "none": [
+    "<|user|>\n",
+    "<|end|>\n<|assistant|>\n"
+   ],
+   "keywords": [
+    "<|system|>\nYou are an expert task execution engine. The user prompt is reconstructed from a phonetic adapter and may contain slightly unordered English keywords. Infer the intended task from the keywords and answer directly in English. Never apologize or ask for clarification.<|end|>\n<|user|>\n",
+    "<|end|>\n<|assistant|>\n"
+   ]
+  },
+  "gold_tokens_losing_space_when_decoded_alone_pct": 72.1,
+  "round_trip_ok_pct": 100.0,
+  "prompts_tokenized_differently_in_parts": {
+   "of": 1000,
+   "none": 0,
+   "keywords": 0
+  },
+  "masks": {
+   "ascii": {
+    "tokens": 24515,
+    "train_gold_covered_pct": 97.28,
+    "most_blocked": [
+     [
+      " ",
+      1181
+     ],
+     [
+      "\n",
+      295
+     ],
+     [
+      " [",
+      60
+     ],
+     [
+      "]",
+      37
+     ],
+     [
+      " “",
+      32
+     ],
+     [
+      " $",
+      30
+     ],
+     [
+      "’",
+      30
+     ],
+     [
+      " <",
+      26
+     ]
+    ]
+   },
+   "letters_quote_min2": {
+    "tokens": 23991,
+    "train_gold_covered_pct": 76.53,
+    "most_blocked": [
+     [
+      ".",
+      3602
+     ],
+     [
+      " a",
+      2932
+     ],
+     [
+      ",",
+      1205
+     ],
+     [
+      " ",
+      1181
+     ],
+     [
+      "1",
+      438
+     ],
+     [
+      ":",
+      434
+     ],
+     [
+      "0",
+      398
+     ],
+     [
+      "?",
+      355
+     ]
+    ]
+   }
+  }
+ }
+}

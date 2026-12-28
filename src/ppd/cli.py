@@ -72,7 +72,7 @@ def _add_variant_arg(p: argparse.ArgumentParser) -> None:
 def _add_prompt_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--instruction", choices=tuple(INSTRUCTIONS), default="none", help="System instruction for Qwen.")
     p.add_argument("--max-new-tokens", type=int, default=DEFAULT_NEW_TOKENS)
-    p.add_argument("--repetition-penalty", type=float, default=None, help="Default: the model's own. Phase 1 uses 1.0.")
+    p.add_argument("--repetition-penalty", type=float, default=None, help="Default: the model's own, as in Phase 1.")
 
 
 def _condition_list(value: str) -> list:

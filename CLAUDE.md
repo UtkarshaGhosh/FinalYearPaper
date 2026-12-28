@@ -2,11 +2,11 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; reviewer points A-J remain (Section 6).
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM) is planned, not started** (Section 6). It covers most of the open reviewer points A-J.
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
-- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (tables, Figure 2), `selftest`, `cli`, `config`.
+- `src/phonetic_prompt_decoding_pipeline.py`: CLI entry point. Code is in `src/ppd/`: `g2p`, `data`, `model`, `train`, `metrics` (scoring), `eval` (baselines, adapter, latency), `timing`, `hubness`, `report` (first-draft tables), `paper` (paper numbers), `figures`, `probe` (checkpoint identification), `selftest`, `cli`, `config`.
 - `data/`: `train_4k.json`, `val_500.json`, `test_500.json` (schema: `item["prompts"]` with keys `en`, `hi_native`, `hi_ipa`, `hi_ipa_legacy` — NOT `hi`), `g2p_manifest.json`. `hi_ipa` is Epitran 1.36.0 `hin-Deva`, word by word; published numbers and older checkpoints used `hi_ipa_legacy`. Edit splits only through `regen-ipa`.
 - `results/`: published `N=500` logs, never overwritten. **Missing:** `unified_500_b3_romanized.json`, `human_eval_50.csv`. New runs go to `results/phase0/<llm>_<precision>/`.
 - `notebooks/t4_runner.ipynb`: Colab T4 train/eval runner.
@@ -45,16 +45,52 @@ Run these checks after code edits before declaring work complete:
 5. **LaTeX & Git Hygiene:** Keep `paper/main.tex` 100% `pdfLaTeX`-safe (ASCII only, no `fontspec`, forward slashes `/` in paths, `%` escaped as `\%`). Never commit `.pth`, `.bin`, or `.safetensors` weights.
 
 ## 6. Major Revision Tracker (Reviewer Points A–J)
-- [ ] **A (Essential 1):** Replace Section 4 translation placeholder; add `data/DATASET_CARD.md`; evaluate on Natural Hindi (`aya_dataset` + `aya_evaluation_suite`).
-- [ ] **B (Essential 1 & 3):** Separate prompt reconstruction vs. downstream accuracy; add BERTScore/E5 + graded `results/human_eval_50.csv`.
-- [ ] **C (Essential 2):** (k=1 done in Phase 0) Formalize `S_Nk` across `k in {1,5,10}` vs. random/frequency baselines; run `--loss idf_ce` and `--loss infonce`.
-- [ ] **D (Rec. 5):** (tooling done in Phase 0) Full end-to-end latency/throughput/VRAM comparison (including mBERT cost); add IndicTrans2 and a Hindi-capable LLM.
-- [ ] **E (Essential 1):** Report 5-way drift breakdown (non-Latin, Hinglish, English lexical validity, lang-ID, semantic fidelity).
-- [ ] **F (Manuscript):** Document slot alignment, pad/EOS, 36->24 cutoff, CTC difference, tied/untied Qwen embeddings, `tau=20`, and `24/36/48` slot ablation.
-- [ ] **G (Rec. 4):** Complete unified N=500 ablation matrix (no mask, no CTC, no L2, frozen mBERT 11–12, no cross-attn, slots, losses, seeds).
-- [ ] **H (Essential 3):** Expand verifiable test set to 100–200 prompts; run 3+ seeds; add paired statistical tests (McNemar / bootstrap).
-- [ ] **I (Rec. 4):** Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
-- [ ] **J (Manuscript):** Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
+- [ ] **A (Essential 1):** (translation placeholder replaced; rest in Phase 1, step 1) add `data/DATASET_CARD.md`; evaluate on Natural Hindi (`aya_dataset` + `aya_evaluation_suite`).
+- [ ] **B (Essential 1 & 3):** (separation done in the paper; grading in Phase 1, step 1) Separate prompt reconstruction vs. downstream accuracy; add BERTScore/E5 + graded `results/human_eval_50.csv`.
+- [ ] **C (Essential 2):** (k = 1, 5, 10 done in Phase 0; losses in Phase 1, step 4) Formalize `S_Nk` across `k in {1,5,10}` vs. random/frequency baselines; run `--loss idf_ce` and `--loss infonce`.
+- [ ] **D (Rec. 5):** (latency done in Phase 0; IndicTrans2 deferred) Full end-to-end latency/throughput/VRAM comparison (including mBERT cost); add IndicTrans2 and a Hindi-capable LLM.
+- [ ] **E (Essential 1):** (not scheduled yet) Report 5-way drift breakdown (non-Latin, Hinglish, English lexical validity, lang-ID, semantic fidelity).
+- [ ] **F (Manuscript):** (documented in the paper; slot ablation deferred) Document slot alignment, pad/EOS, 36->24 cutoff, CTC difference, tied/untied Qwen embeddings, `tau=20`, and `24/36/48` slot ablation.
+- [ ] **G (Rec. 4):** (seeds done in Phase 0; losses in Phase 1, step 4; rest deferred) Complete unified N=500 ablation matrix (no mask, no CTC, no L2, frozen mBERT 11–12, no cross-attn, slots, losses, seeds).
+- [ ] **H (Essential 3):** (seeds and McNemar done in Phase 0; prompts in Phase 1, step 1) Expand verifiable test set to 100–200 prompts; run 3+ seeds; add paired statistical tests (McNemar / bootstrap).
+- [ ] **I (Rec. 4):** (Phase 1, step 5) Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
+- [ ] **J (Manuscript):** (Airavata and Muller et al. corrected, availability added; declarations need the author) Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
+
+### Phase 1 (cross-LLM fertility vs. hubness) — planned, not started
+**Question:** does the Qwen1.5 result hold for other frozen LLMs? There, prompt length did not predict usefulness, and about 70% of the k = 1 skew was ordinary token frequency.
+
+**Models.** Mean tokens on `test_500.json` (English / Devanagari / `hi_ipa`), measured from the tokenizers:
+
+| Model | Tokens | Devanagari ratio | Role |
+| :--- | :---: | :---: | :--- |
+| `Qwen/Qwen1.5-4B-Chat` | 16.9 / 66.3 / 58.9 | 3.93x | done in Phase 0 |
+| `Qwen/Qwen3-4B` | 16.9 / 66.3 / 58.9 | 3.93x | same fertility, newer model |
+| `meta-llama/Llama-3.2-3B-Instruct` | 16.6 / 37.2 / 73.7 | 2.24x | medium fertility; first new run |
+| `google/gemma-2-2b-it` | 16.6 / 26.9 / 53.3 | 1.62x | low fertility |
+| `microsoft/Phi-3.5-mini-instruct` | 18.8 / 79.3 / 60.8 | 4.21x | optional, high fertility |
+| `sarvamai/sarvam-1` | 19.1 / 18.9 / 85.9 | 0.99x | embedding analysis only (believed to be a base model; verify) |
+
+Llama and Gemma were measured on the ungated `unsloth/` copies; the official repositories are gated and the author must accept their licences. `Qwen2.5-3B-Instruct` has the same mean token counts as Qwen1.5, so it adds no fertility contrast. `ai4bharat/Airavata` (6.9B, gated) would need `--quant 4bit` on a T4; decide last.
+
+**Steps, in order:**
+- [ ] **1. Evaluation first (A, B, H).** 150 new verifiable prompts in English and Hindi, with no overlap with the splits; 200 natural Hindi prompts from Aya (`curate-natural`); a blind grading sheet for two Hindi readers. Write the main metrics (verifiable accuracy, human grades) and the analysis here **before** any run. Active rate and the on-topic proxy become secondary.
+- [ ] **2. Cross-model code.** Chat format (Gemma-2 may not accept a system message), Qwen3 thinking off, `hi_ipa` unchanged. The token mask decodes single tokens, which can lose the leading space on SentencePiece tokenizers: check it on each one. Gemma may scale its embeddings. **Gate:** greedy replies from token ids and from `inputs_embeds` must match for each model, with the repetition penalty made equal.
+- [ ] **3. Separate hubness from frequency.** Add controlled noise to the correct embeddings and measure where they land, per model, against the frequency-matched reference. No training.
+- [ ] **4. Decoder fixes on Qwen1.5 (C, G).** Allow empty slots and digits, then `idf_ce` and `infonce`. Choose on `val_500.json` only, then freeze the setup for every model.
+- [ ] **5. Run the models (I).** B1-B4, B1-EN, B3-EN, default and instructed prompts, adapter seeds 42/43/44. Llama first; review it with the author before running the rest.
+- [ ] **6. Update the paper,** whichever way the results go.
+
+**Phase 1 rules:**
+- Work goes to `revision/phase1` once the author approves that branch. New logs go to `results/phase1/<llm>_<precision>/` (`default_run_dir` still writes to `phase0`); Phase 0 logs are never overwritten.
+- Never tune on `test_500.json` or on the new evaluation sets.
+- Give every condition the same instruction, and report frequency-matched and shuffled references.
+- Do not compare raw `S_Nk` across models: vocabulary and mask sizes differ. Compare each model with its own matched reference.
+- A handful of models can show a pattern, not a general law. Say so in the paper.
+- The author runs GPU work in Colab from supplied cells: about 2 h of T4 per new model (estimate from the Qwen1.5 logs), plus the new sets and step 4.
+
+**Needed from the author:** Llama and Gemma licences, two Hindi readers (ideally one who is not the author) who also check the new Hindi prompts, and the declarations listed under Phase 0.
+
+**Deferred:** IndicTrans2, the 24/36/48 slot comparison, the full ablation matrix.
 
 ### Phase 0 (integrity fixes) — complete; paper updated
 Direction: analysis paper on fertility vs. hubness across frozen LLMs.
@@ -72,13 +108,13 @@ Direction: analysis paper on fertility vs. hubness across frozen LLMs.
   - Padding won 48% of slots before the mask, mostly becoming `'.'`. `'Human'` is never emitted by this checkpoint, so its origin in the published one is still unproven.
   - Latency at 64 forced tokens (ms/prompt): B1-EN 508.5, B4 510.4, B3-EN 480.6, adapter 478.6. Decoding is about 90% of every total, so fertility savings only show in prefill (51.3 vs 13.8 ms).
 - [x] Neither the old IPA nor another seed reproduces it. Final train loss / active / content-word F1: legacy IPA seed 42 `6.01 / 15.60% / 11.41%`; new IPA seed 43 `5.94 / 20.80% / 11.36%`; new IPA seed 42 `6.23 / 9.20% / 5.59%` (published `5.48 / 43.60% / 18.46%`). A model that ignores its input reaches about `6.63`.
-- [ ] **The published checkpoint is not the architecture in this repo or in Section 3.** `direct_aligned_ipa_adapter.pth` (2026-11-18) has cross-attention feed-forward width 2048 (not 3072) and projector `Linear -> activation -> LayerNorm(1024) -> Linear` (not `LayerNorm -> Linear -> GELU -> Dropout -> Linear`). mBERT layers 11-12 were trained, as stated. Section 3 must be corrected.
+- [x] **The published checkpoint was not the architecture first documented.** `direct_aligned_ipa_adapter.pth` (2026-11-18) has cross-attention feed-forward width 2048 (not 3072) and projector `Linear -> activation -> LayerNorm(1024) -> Linear` (not `LayerNorm -> Linear -> GELU -> Dropout -> Linear`). mBERT layers 11-12 were trained, as stated. Section 3 and the paper are corrected.
 - [x] **Published run identified** (`results/phase0/qwen1.5-4b-chat_fp16/checkpoint_probe.json`). The original checkpoint reproduces 494 of 500 published snapped prompts exactly; the other 6 differ by one or two tokens. Setup: ReLU, post-norm, FFN 2048, projector `Linear -> GELU -> LayerNorm -> Linear`, prior added to queries, IPA padding hidden, `hi_ipa_legacy`, 96 tokens, targets padded with `<|im_end|>`, cosine argmax, CTC dedup. Learning rate, seed and training code remain unknown.
-- [ ] **Its inference mask is not the documented one.** It allows letters and `. , '` in tokens of at least two characters, and no double quotes or parentheses (`--codebook letters_quote_min2`; whether `! ? : ; - /` were allowed cannot be told from the log). So the published model could not emit a digit, a lone comma or full stop, or `' a'`: 95 of 500 gold prompts and 18 of the 20 verifiable ones contain digits. Same checkpoint, all-token / content F1: published mask `30.8 / 18.5`, documented mask `33.8 / 17.0`. Fix Section 3 and report the mask as an ablation (G).
+- [x] **Its inference mask was not the documented one.** It allows letters and `. , '` in tokens of at least two characters, and no double quotes or parentheses (`--codebook letters_quote_min2`; whether `! ? : ; - /` were allowed cannot be told from the log). So the published model could not emit a digit, a lone comma or full stop, or `' a'`: 95 of 500 gold prompts and 18 of the 20 verifiable ones contain digits. Same checkpoint, all-token / content F1: published mask `30.8 / 18.5`, documented mask `33.8 / 17.0`. Section 3 and the paper are corrected; the paper reports the mask as an offline ablation.
 - [x] Padding: 8,984 of 18,000 slots want `<|im_end|>` before the mask, against 9,991 true padding slots; the predicted prompt length correlates 0.90 with the true one. The published decoder snapped these slots to junk (`'Human'`, `"',"`) instead of dropping them. Dropping them gives F1 `32.4 / 19.3` and removes `'Human'`. Offline reconstruction only; downstream effect not measured.
 - [x] Matched hubness with the true mask (population 76,252): emitted `S_N1 = 207.85`; gold at equal n `151.39 [143.9, 158.3]`; train-frequency-matched `147.43 [135.9, 158.8]`. About 71% of the skew is ordinary English token frequency; use this instead of the 225.63 figures above (`results/phase0/qwen1.5-4b-chat_fp16/hubness_published_log_true_mask.json`).
 - [x] Training reproduces (identified setup, `hi_ipa_legacy`, lr 4e-4, T4). Final train loss `5.45 / 5.89 / 5.41` for seeds 42 / 43 / 44 (published `5.48`); content F1 `17.4 / 13.2 / 18.5` (published `18.5`). Seed variance is large.
-- [ ] **The published 43.60% used a different prompt from the paper's and the baselines'.** With the documented ChatML prompt the original checkpoint gives `28.00% [24.2, 32.1] / 72.00% / 0.00% / 0.00%`, 0/20, although 494 snapped prompts are identical (paired McNemar on those: 120 vs 44, p = 2e-9). 126 published replies say "intended task" and 71 say "keyword", while no run made with the documented prompt says "intended task"; 24 replies exceed 70 tokens (max 99) against the stated limit of 64. The user has since supplied the instruction (`INSTRUCTIONS["keywords"]` in `src/ppd/eval.py`: infer the task from keywords, answer in English, never apologize or ask for clarification). With it, 6 of 12 sampled replies match the published ones word for word on a CPU (BF16), against at most 1 without its line breaks. The published limit was 96 new tokens (21 replies stop at exactly 96), not 64. Telling the model never to apologize also lowers measured abstention directly, since abstention is detected from apologies. B1-B3 did not have it, so 43.60% vs 36.40% (B3) is not a fair comparison: under the same prompt the adapter is below B3. Active rate with the documented prompt, seeds 42 / 43 / 44: `39.20 / 19.80 / 42.80%`.
+- [x] **The published 43.60% used a different prompt from the paper's and the baselines'.** With the documented ChatML prompt the original checkpoint gives `28.00% [24.2, 32.1] / 72.00% / 0.00% / 0.00%`, 0/20, although 494 snapped prompts are identical (paired McNemar on those: 120 vs 44, p = 2e-9). 126 published replies say "intended task" and 71 say "keyword", while no run made with the documented prompt says "intended task"; 24 replies exceed 70 tokens (max 99) against the stated limit of 64. The user has since supplied the instruction (`INSTRUCTIONS["keywords"]` in `src/ppd/eval.py`: infer the task from keywords, answer in English, never apologize or ask for clarification). With it, 6 of 12 sampled replies match the published ones word for word on a CPU (BF16), against at most 1 without its line breaks. The published limit was 96 new tokens (21 replies stop at exactly 96), not 64. Telling the model never to apologize also lowers measured abstention directly, since abstention is detected from apologies. B1-B3 did not have it, so 43.60% vs 36.40% (B3) is not a fair comparison: under the same prompt the adapter is below B3. Active rate with the documented prompt, seeds 42 / 43 / 44: `39.20 / 19.80 / 42.80%`.
 - [ ] Active rate is a weak proxy for quality: the original checkpoint and seed 44 have the same content F1 (18.45 vs 18.47) but 28.0% vs 42.8% active.
 - [x] **43.60% is confirmed as a result of the undocumented instruction.** With it, the original checkpoint gives `44.40% [40.1, 48.8] / 53.40% / 0.00% / 2.20%` at 64 and at 96 tokens (vs published on the same prompts: McNemar p = 0.48); without it, 28.00%.
 - [x] **Under equal instructions the adapter loses to every baseline** (`--instruction keywords`, 64 tokens; active / verifiable): B1 `96.40%`, 6/20; B2 `89.60%`, 1/20; B3 `96.80%`, 1/20; B4 `91.20%`, 8/20; adapter seeds 42/43/44 `55.20 / 51.20 / 45.60%`, 0/20 (each vs B3: p < 1e-50). Paper must state the instruction and report both prompts.

@@ -173,7 +173,9 @@ def _check_noise() -> None:
     for kind in ("isotropic", "vocabulary", "centre", "average"):
         cosine = lab.calibrate(targets, kind, 0.5)
         found = summarize_wins(targets, lab.snap(targets, kind, cosine), counts)
-        assert 40 < found["hit_pct"] < 60, (kind, found["hit_pct"])
+        # A fixed pull flips every copy of a word at once, so the rate can overshoot by the top word's share.
+        slack = 3 + (100 * np.bincount(targets).max() / len(targets) if kind in lab.towards else 0)
+        assert 47 < found["hit_pct"] < 50 + slack, (kind, found["hit_pct"], slack)
     assert found["_wrong"].argmax() == 7 and found["errors_on_their_top10_pct"] > 80, found
 
 

@@ -152,6 +152,31 @@ def _check_gate() -> None:
     assert not all(r["same"] for r in compare_paths(model, tok, prompts, 2, 6))
 
 
+def _check_noise() -> None:
+    """No noise changes nothing; a token at the centre of the vocabulary must absorb hedged errors."""
+    try:
+        import torch
+    except ImportError:
+        print("[SKIP] torch is not installed: noise test not run")
+        return
+    from .noise import NoiseLab, summarize_wins
+
+    gen = torch.Generator().manual_seed(0)
+    emb = torch.randn(1500, 48, generator=gen) + 0.5
+    emb[7] = 1.0  # the common direction itself: a planted hub
+    counts = 1.0 / np.arange(1, 1501)
+    counts[7] = 0.0
+    lab = NoiseLab(emb, counts)
+    targets = lab.rng.choice(1500, size=2000, p=counts / counts.sum())
+    clean = summarize_wins(targets, lab.snap(targets, "isotropic", 1.0), counts)
+    assert clean["hit_pct"] == 100.0 and clean["excess"] == 1.0
+    for kind in ("isotropic", "vocabulary", "centre", "average"):
+        cosine = lab.calibrate(targets, kind, 0.5)
+        found = summarize_wins(targets, lab.snap(targets, kind, cosine), counts)
+        assert 40 < found["hit_pct"] < 60, (kind, found["hit_pct"])
+    assert found["_wrong"].argmax() == 7 and found["errors_on_their_top10_pct"] > 80, found
+
+
 def _check_chat_formats() -> None:
     """Instruction in the system role, or in the user turn when the template refuses one."""
     from .eval import INSTRUCTIONS, chat_sandwich, run_name
@@ -373,6 +398,7 @@ def run_self_test() -> None:
     _check_drift()
     _check_chat_formats()
     _check_gate()
+    _check_noise()
 
     print("[PASS] All self-tests passed cleanly:")
     print(f"  Sample Devanagari : {sample_hi}")

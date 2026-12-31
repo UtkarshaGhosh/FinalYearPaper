@@ -32,6 +32,7 @@ from .eval import (
 )
 from .grading import export_sheets, score_sheets
 from .hubness import run_hubness_report
+from .noise import run_noise_report
 from .paper import write_paper_assets
 from .probe import probe_checkpoint
 from .report import reproduce_all_tables_and_fig, run_fertility_audit, summarize_runs
@@ -134,6 +135,15 @@ def _add_phase1_commands(sub) -> None:
     p_tok.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
     p_tok.add_argument("--out", required=True)
 
+    p_noise = sub.add_parser("noise", help="Hubness of noisy correct embeddings against word frequency (no training).")
+    _add_llm(p_noise)
+    p_noise.add_argument("--codebook", choices=tuple(CODEBOOKS), default="letters_quote_min2")
+    p_noise.add_argument("--n", type=int, default=5000, help="Queries per noise draw.")
+    p_noise.add_argument("--draws", type=int, default=5)
+    p_noise.add_argument("--adapter-log", nargs="*", default=[], help="Compare with these adapter runs on test_500.")
+    p_noise.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+    p_noise.add_argument("--out", default=None, help="Default: results/phase1/noise/<llm>.json")
+
     p_gate = sub.add_parser("gate", help="Do token ids and inputs_embeds give the same greedy replies?")
     _add_llm(p_gate)
     p_gate.add_argument("--quant", choices=QUANT_CHOICES, default="none")
@@ -152,6 +162,8 @@ def _add_phase1_commands(sub) -> None:
 def _run_phase1_command(args: argparse.Namespace) -> None:
     if args.command == "tokenizer-audit":
         audit_tokenizers(args.llms, args.out, args.data_dir)
+    elif args.command == "noise":
+        run_noise_report(args.llm, args.out, args.codebook, args.n, args.draws, args.adapter_log, args.data_dir)
     elif args.command == "gate":
         ok = run_gate(args.llm, args.quant, args.n, args.batch_size, args.max_new_tokens, args.data_dir, args.out)
         if not ok:
@@ -278,7 +290,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
 def main() -> None:
     args = build_arg_parser().parse_args()
-    if args.command in ("verifiable", "grading", "drift", "gate", "tokenizer-audit"):
+    if args.command in ("verifiable", "grading", "drift", "gate", "noise", "tokenizer-audit"):
         _run_phase1_command(args)
     elif args.command == "self-test":
         run_self_test()

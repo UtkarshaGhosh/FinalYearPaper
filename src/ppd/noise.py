@@ -116,17 +116,20 @@ def _merge(runs: List[Dict[str, Any]], names: Sequence[str]) -> Dict[str, Any]:
     return out
 
 
-def adapter_slots(path: str, gold: Sequence[Sequence[int]], position: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:
+def adapter_slots(
+    path: str, gold: Sequence[Sequence[int]], position: np.ndarray, empty_id: Optional[int] = None
+) -> Tuple[np.ndarray, np.ndarray]:
     """
     (target, winner) of every real slot of an adapter log, as indices into the mask.
     Padding slots and slots whose target the mask forbids are left out: no decoder could
     get them right, and Phase 0 showed that padding creates hubs of its own.
+    A real slot left empty counts as its best word.
     """
     records = load_split(path)
     if len(records) != len(gold):
         raise ValueError(f"{path}: {len(records)} records for {len(gold)} prompts")
     pairs = [
-        (position[t], position[slot[0]])
+        (position[t], position[slot[slot[0] == empty_id]])
         for r, ids in zip(records, gold) for t, slot in zip(ids, r["slot_topk_ids"]) if position[t] >= 0
     ]
     targets, wins = (np.array(x, dtype=np.int64) for x in zip(*pairs))
@@ -193,7 +196,7 @@ def run_noise_report(
             meta = json.load(f)["meta"]
         if meta["llm"] != llm or meta["codebook"] != codebook:
             raise ValueError(f"{path} used {meta['llm']} with mask {meta['codebook']}")
-        targets, wins = adapter_slots(path, gold, position)
+        targets, wins = adapter_slots(path, gold, position, meta.get("empty_token_id"))
         entry = {"adapter": _merge([summarize_wins(targets, wins, counts)], names)}
         hit = float(np.mean(targets == wins))
         for kind in KINDS:

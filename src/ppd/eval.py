@@ -29,7 +29,7 @@ from .config import (
 from .data import get_prompt_fields, load_split
 from .g2p import G2P_ID, devanagari_to_ipa, devanagari_to_roman, reset_g2p_cache
 from .metrics import analyze_five_way_drift, classify_outcome, classify_outcome_revised
-from .model import build_adapter_model, build_ascii_codebook_mask, ctc_deduplicate_ids
+from .model import build_adapter_model, build_ascii_codebook_mask, ctc_deduplicate_ids, digit_token_ids, empty_token_id
 from .timing import StageTimer, cuda_sync, first_token_clock
 
 DEFAULT_TEST = os.path.join(DEFAULT_DATA_DIR, "test_500.json")
@@ -459,6 +459,9 @@ def _load_adapter(
         variant=variant,
     )
     missing, unexpected = adapter.load_state_dict(state, strict=False)
+    if wrapped and ckpt.get("trained_only"):  # frozen mBERT layers keep their public weights
+        trained = {k for k, p in adapter.named_parameters() if p.requires_grad}
+        missing = [k for k in missing if k in trained]
     # position_ids buffers come and go between transformers versions; weights must not.
     bad = [k for k in [*missing, *unexpected] if not k.endswith("position_ids")]
     if bad:
@@ -484,13 +487,16 @@ def evaluate_adapter_checkpoint(
     instruction: str = "none",
     max_new_tokens: int = DEFAULT_NEW_TOKENS,
     repetition_penalty: Optional[float] = None,
+    allow_empty: bool = False,
+    keep_digits: bool = False,
 ) -> Dict[str, Any]:
     """
     Evaluate an adapter through the embedding sandwich and return run metadata.
 
     Records also hold what the hubness report needs: the top-k codebook ids per
     slot, and each slot's argmax before masking (which shows where the adapter
-    wanted to emit padding but the ASCII mask forbade it).
+    wanted to emit padding but the ASCII mask forbade it). With `allow_empty` the
+    padding token may win a slot and is dropped; `keep_digits` never merges repeated digits.
     """
     import torch
     import torch.nn.functional as F
@@ -512,6 +518,11 @@ def evaluate_adapter_checkpoint(
     vocab_size, qwen_dim = norm_emb.shape
     adapter, cfg, ipa_field = _load_adapter(checkpoint_path, llm, ipa_field, qwen_dim, device, variant)
     blocked = ~build_ascii_codebook_mask(tok, vocab_size, codebook).to(device)
+
+    empty_id = empty_token_id(tok, cfg)
+    if allow_empty:
+        blocked[empty_id] = False
+    digits = digit_token_ids(tok, vocab_size) if keep_digits else ()
 
     items = load_split(dataset_path)[:limit]
     rows = [get_prompt_fields(r, ipa_field) for r in items]
@@ -539,12 +550,15 @@ def evaluate_adapter_checkpoint(
                 if not use_mask:
                     unmasked = raw
                 snapped = []
-                for ids in raw.tolist():
+                fallback = sims[:, 0].clone()  # used only when every slot is empty
+                fallback[:, empty_id] = -1e9
+                fallback = fallback.argmax(dim=-1).tolist()
+                for i, ids in enumerate(raw.tolist()):
                     if use_ctc:
-                        keep = ctc_deduplicate_ids(ids, tok.pad_token_id, tok.eos_token_id, max_tokens=max_injected)
+                        keep = ctc_deduplicate_ids(ids, tok.pad_token_id, tok.eos_token_id, max_injected, digits)
                     else:
                         keep = ids[:max_injected]
-                    snapped.append(keep or [ids[0]])
+                    snapped.append(keep or [fallback[i]])
                 batch, mask = left_pad_embeddings([
                     torch.cat([prefix_emb, emb_layer(torch.tensor(ids, device=model.device)), suffix_emb])
                     for ids in snapped
@@ -583,6 +597,7 @@ def evaluate_adapter_checkpoint(
         g2p=G2P_ID if ipa_field == "hi_ipa" else "legacy",
         checkpoint=os.path.basename(checkpoint_path), checkpoint_config=cfg, variant=variant, codebook=codebook if use_mask else None,
         use_mask=use_mask, use_ctc=use_ctc, max_injected=max_injected, pad_token_id=tok.pad_token_id,
+        allow_empty=allow_empty, keep_digits=keep_digits, empty_token_id=empty_id,
     )
     if fixed_length:
         return meta

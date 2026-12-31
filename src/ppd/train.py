@@ -35,24 +35,22 @@ def compute_train_idf_weights(
 ):
     """
     Compute Inverse Document Frequency (IDF) class weights strictly on train_4k
-    to suppress high-frequency function-word hubs (' the', ' of', 'Human').
+    to suppress high-frequency function-word hubs (' the', ' of'). The mean weight of a
+    training token is 1, so empty slots weigh the same share of the loss as under `ce`.
     """
     import torch
 
     doc_freq = np.zeros(vocab_size, dtype=np.float64)
+    occurrences = np.zeros(vocab_size, dtype=np.float64)
     n_docs = len(train_rows)
     for row in train_rows:
         en, _, _ = get_prompt_fields(row)
-        tids = set(qwen_tokenizer.encode(en, add_special_tokens=False)[:max_slots])
-        for tid in tids:
-            if 0 <= tid < vocab_size:
-                doc_freq[tid] += 1.0
+        tids = qwen_tokenizer.encode(en, add_special_tokens=False)[:max_slots]
+        np.add.at(occurrences, tids, 1.0)
+        doc_freq[list(set(tids))] += 1.0
 
-    # Smooth IDF normalized around mean ~ 1.0 over observed tokens
     idf = np.log((n_docs + 1.0) / (doc_freq + 1.0)) + 1.0
-    observed = doc_freq > 0
-    if observed.any():
-        idf = idf / idf[observed].mean()
+    idf /= np.average(idf, weights=occurrences)
     weights = torch.tensor(idf, dtype=torch.float32)
     weights[pad_token_id] = pad_weight
     return weights
@@ -83,7 +81,8 @@ def train_adapter(
     transformer layers). Supports:
       - `ce`      : uniform active-token cross-entropy (w_pad = 0.05)
       - `idf_ce`  : train-only IDF-weighted cross-entropy (Essential 2)
-      - `infonce` : contrastive InfoNCE over ASCII codebook / in-batch targets (Essential 2)
+      - `infonce` : contrastive InfoNCE against in-batch targets + random ASCII tokens (Essential 2)
+    All three give empty slots weight w_pad, so each can learn to leave a slot empty.
     """
     import torch
     import torch.nn.functional as F
@@ -91,6 +90,8 @@ def train_adapter(
     from tqdm.auto import tqdm
     from transformers import AutoTokenizer
 
+    if os.path.exists(save_path):
+        raise FileExistsError(f"{save_path} exists; choose another --save-path")
     set_seed(seed)
     device = get_device()
 
@@ -196,24 +197,18 @@ def train_adapter(
                         weight=class_weights,
                     )
                 elif loss_type == "infonce":
-                    # Contrastive InfoNCE over non-padding slots against positive + sampled ASCII negatives
-                    flat_h = h_norm.float().view(-1, qwen_dim)
-                    flat_y = targets.view(-1)
-                    active = flat_y != pad_id
-                    if active.sum() == 0:
-                        continue
-                    q_vec = flat_h[active]
-                    pos_ids = flat_y[active]
+                    q_vec = h_norm.float().view(-1, qwen_dim)
+                    pos_ids = targets.view(-1)
                     # Combine in-batch unique target tokens + 2048 random ASCII negatives
                     ascii_ids = torch.nonzero(ascii_mask, as_tuple=False).squeeze(-1)
                     neg_idx = ascii_ids[torch.randint(0, ascii_ids.numel(), (2048,), device=device)]
                     cand_ids = torch.unique(torch.cat([pos_ids, neg_idx]))
                     cand_emb = norm_emb[cand_ids]  # (C, D)
 
-                    sim = tau * torch.matmul(q_vec, cand_emb.t())  # (N_act, C)
+                    sim = tau * torch.matmul(q_vec, cand_emb.t())  # (B * S, C)
                     # Map each pos_id to its column index in cand_ids
                     pos_col = torch.searchsorted(cand_ids, pos_ids)
-                    loss = F.cross_entropy(sim, pos_col)
+                    loss = F.cross_entropy(sim, pos_col, weight=class_weights[cand_ids])
                 else:
                     raise ValueError(f"Unsupported loss_type: {loss_type}")
 
@@ -245,7 +240,9 @@ def train_adapter(
     peak_gb = (torch.cuda.max_memory_allocated() / (1024**3)) if torch.cuda.is_available() else 0.0
 
     ckpt = {
-        "state_dict": adapter.state_dict(),
+        # The frozen mBERT layers are public and unchanged, so only trained weights are stored.
+        "state_dict": {k: p.detach().cpu() for k, p in adapter.named_parameters() if p.requires_grad},
+        "trained_only": True,
         "config": {
             "llm": llm,
             "ipa_field": ipa_field,

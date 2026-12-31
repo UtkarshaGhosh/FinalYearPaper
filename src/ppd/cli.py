@@ -32,6 +32,7 @@ from .eval import (
 )
 from .grading import export_sheets, score_sheets
 from .hubness import run_hubness_report
+from .decoder import compare_decoders, export_slots
 from .noise import run_noise_report
 from .paper import write_paper_assets
 from .probe import probe_checkpoint
@@ -144,6 +145,16 @@ def _add_phase1_commands(sub) -> None:
     p_noise.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
     p_noise.add_argument("--out", default=None, help="Default: results/phase1/noise/<llm>.json")
 
+    p_slots = sub.add_parser("decoder-slots", help="Store a checkpoint's slot winners on val_500 (no LLM is loaded).")
+    _add_llm(p_slots)
+    p_slots.add_argument("--checkpoint", nargs="+", required=True)
+    p_slots.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+
+    p_cmp = sub.add_parser("decoder-compare", help="Score decoder setups and losses on val_500 and apply the selection rule.")
+    p_cmp.add_argument("runs", nargs="+", help="Files written by decoder-slots.")
+    p_cmp.add_argument("--data-dir", default=DEFAULT_DATA_DIR)
+    p_cmp.add_argument("--out", default=None)
+
     p_gate = sub.add_parser("gate", help="Do token ids and inputs_embeds give the same greedy replies?")
     _add_llm(p_gate)
     p_gate.add_argument("--quant", choices=QUANT_CHOICES, default="none")
@@ -164,6 +175,11 @@ def _run_phase1_command(args: argparse.Namespace) -> None:
         audit_tokenizers(args.llms, args.out, args.data_dir)
     elif args.command == "noise":
         run_noise_report(args.llm, args.out, args.codebook, args.n, args.draws, args.adapter_log, args.data_dir)
+    elif args.command == "decoder-slots":
+        for checkpoint in args.checkpoint:
+            export_slots(checkpoint, None, args.llm, args.data_dir)
+    elif args.command == "decoder-compare":
+        compare_decoders(args.runs, args.out, args.data_dir)
     elif args.command == "gate":
         ok = run_gate(args.llm, args.quant, args.n, args.batch_size, args.max_new_tokens, args.data_dir, args.out)
         if not ok:
@@ -266,6 +282,8 @@ def build_arg_parser() -> argparse.ArgumentParser:
     _add_prompt_args(p_eval)
     p_eval.add_argument("--codebook", choices=tuple(CODEBOOKS), default="ascii", help="Inference mask.")
     p_eval.add_argument("--no-mask", action="store_true")
+    p_eval.add_argument("--allow-empty", action="store_true", help="Let slots stay empty instead of forcing a word.")
+    p_eval.add_argument("--keep-digits", action="store_true", help="Never merge repeated digits.")
     p_eval.add_argument("--no-ctc", action="store_true")
     p_eval.add_argument("--max-injected", type=int, default=DEFAULT_MAX_INJECTED)
 
@@ -290,7 +308,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
 def main() -> None:
     args = build_arg_parser().parse_args()
-    if args.command in ("verifiable", "grading", "drift", "gate", "noise", "tokenizer-audit"):
+    if args.command in ("verifiable", "grading", "drift", "gate", "noise", "tokenizer-audit", "decoder-slots", "decoder-compare"):
         _run_phase1_command(args)
     elif args.command == "self-test":
         run_self_test()
@@ -354,6 +372,8 @@ def main() -> None:
             instruction=args.instruction,
             max_new_tokens=args.max_new_tokens,
             repetition_penalty=args.repetition_penalty,
+            allow_empty=args.allow_empty,
+            keep_digits=args.keep_digits,
         )
     elif args.command == "probe-checkpoint":
         probe_checkpoint(args.checkpoint, args.published, args.dataset, args.out, args.limit)

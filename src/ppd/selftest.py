@@ -152,6 +152,44 @@ def _check_gate() -> None:
     assert not all(r["same"] for r in compare_paths(model, tok, prompts, 2, 6))
 
 
+def _check_decoder() -> None:
+    """Empty slots, repeated digits and the 24-token limit, on hand-made slots."""
+    from .decoder import Setup, decode_ids
+
+    empty, one, zero, word, junk = 9, 1, 0, 5, 7
+    slots = {
+        "letters_quote_min2": [word, word, junk, junk, junk, junk],
+        "letters_quote_min2+empty": [word, word, junk, junk, empty, empty],
+        "ascii": [word, word, one, zero, zero, junk],
+        "ascii+empty": [word, word, one, zero, zero, empty],
+    }
+
+    def run(**kw):
+        return decode_ids(slots, Setup(**kw), empty, {zero, one})
+
+    assert run() == [word, junk] == run(allow_empty=True)
+    assert run(codebook="ascii") == [word, one, zero, junk]
+    assert run(codebook="ascii", allow_empty=True) == [word, one, zero]
+    assert run(codebook="ascii", allow_empty=True, keep_digits=True) == [word, one, zero, zero]
+    assert run(codebook="ascii", allow_empty=True, keep_digits=True, max_injected=2) == [word, one]
+    slots["ascii+empty"] = [empty] * 6
+    assert run(codebook="ascii", allow_empty=True) == [word]
+
+    class Tok:
+        def encode(self, text, add_special_tokens=False):
+            return [int(t) for t in text.split()]
+
+    try:
+        import torch  # noqa: F401
+    except ImportError:
+        return
+    from .train import compute_train_idf_weights
+
+    rows = [{"prompts": {"en": t, "hi_native": "", "hi_ipa": ""}} for t in ("0 1 1", "0 2", "0 3")]
+    w = compute_train_idf_weights(rows, Tok(), 10, empty)
+    assert w[0] < w[1] and abs(float(w[[0, 1, 1, 0, 2, 0, 3]].mean()) - 1) < 1e-5 and abs(float(w[empty]) - 0.05) < 1e-6
+
+
 def _check_noise() -> None:
     """No noise changes nothing; a token at the centre of the vocabulary must absorb hedged errors."""
     try:
@@ -401,6 +439,7 @@ def run_self_test() -> None:
     _check_chat_formats()
     _check_gate()
     _check_noise()
+    _check_decoder()
 
     print("[PASS] All self-tests passed cleanly:")
     print(f"  Sample Devanagari : {sample_hi}")

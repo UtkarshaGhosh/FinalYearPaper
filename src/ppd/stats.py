@@ -6,18 +6,23 @@ from typing import Any, Dict, Sequence
 import numpy as np
 
 
-def paired_bootstrap(a: Sequence[float], b: Sequence[float], draws: int = 10_000, seed: int = 0) -> Dict[str, float]:
+def paired_bootstrap(
+    a: Sequence[float], b: Sequence[float], draws: int = 10_000, seed: int = 0, level: float = 95.0
+) -> Dict[str, float]:
     """
     Mean of a - b over the same prompts, resampling prompts.
 
     `a` and `b` hold one value per prompt; average adapter seeds within a prompt
-    first. The p-value is two-sided, from resamples centred on zero difference.
+    first. `lo`/`hi` bound the `level`% interval. The p-value is two-sided, from resamples centred on zero difference.
     """
     d = np.asarray(a, float) - np.asarray(b, float)
     means = d[np.random.default_rng(seed).integers(0, len(d), (draws, len(d)))].mean(axis=1)
     lo, hi = np.percentile(means, [2.5, 97.5])
+    tail = (100 - level) / 2
+    lo_level, hi_level = np.percentile(means, [tail, 100 - tail])
     extreme = int(np.sum(np.abs(means - d.mean()) >= abs(d.mean()) - 1e-12))
-    return {"diff": float(d.mean()), "lo95": float(lo), "hi95": float(hi), "p": (extreme + 1) / (draws + 1)}
+    return {"diff": float(d.mean()), "lo95": float(lo), "hi95": float(hi), "lo": float(lo_level), "hi": float(hi_level),
+            "p": (extreme + 1) / (draws + 1)}
 
 
 def holm(p_values: Dict[str, float]) -> Dict[str, float]:

@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import re
-from typing import Any, Dict, List, Optional, Sequence
+from typing import Any, Collection, Dict, List, Optional, Sequence, Set
 
 from .config import CODEBOOKS, DEFAULT_MAX_INJECTED, DEFAULT_NUM_SLOTS, DEFAULT_VARIANT, MBERT_MODEL_NAME, QWEN_EMBED_DIM
 
@@ -47,15 +47,27 @@ def build_ascii_codebook_mask(qwen_tokenizer, vocab_size: int, codebook: str = "
     return mask
 
 
+def digit_token_ids(tok, vocab_size: int) -> Set[int]:
+    return {i for i in range(min(vocab_size, len(tok))) if re.fullmatch(r"\s*[0-9]+", token_text(tok, i))}
+
+
+def empty_token_id(tok, config: Dict[str, Any]) -> int:
+    """The token that filled unused target slots when this checkpoint was trained."""
+    eos = config.get("pad_target") == "eos" or tok.pad_token_id is None
+    return tok.eos_token_id if eos else tok.pad_token_id
+
+
 def ctc_deduplicate_ids(
     token_ids: Sequence[int],
     pad_token_id: Optional[int] = None,
     eos_token_id: Optional[int] = None,
     max_tokens: int = DEFAULT_MAX_INJECTED,
+    keep_repeats: Collection[int] = (),
 ) -> List[int]:
     """
     CTC-style consecutive duplicate collapse (y_t != y_{t-1}) with optional
-    pad/EOS stripping and truncation to `max_tokens`.
+    pad/EOS stripping and truncation to `max_tokens`. Tokens in `keep_repeats` are never
+    merged: "100" is the tokens 1, 0, 0 in some vocabularies.
     """
     deduped: List[int] = []
     prev = None
@@ -65,7 +77,7 @@ def ctc_deduplicate_ids(
         if tid_int in skip_ids:
             prev = tid_int
             continue
-        if tid_int != prev:
+        if tid_int != prev or tid_int in keep_repeats:
             deduped.append(tid_int)
             prev = tid_int
         if len(deduped) >= max_tokens:

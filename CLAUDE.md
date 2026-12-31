@@ -112,6 +112,7 @@ Llama and Gemma were measured on the ungated `unsloth/` copies; the official rep
 - Give every condition the same instruction, and report frequency-matched and shuffled references.
 - Do not compare raw `S_Nk` across models: vocabulary and mask sizes differ. Compare each model with its own matched reference.
 - A handful of models can show a pattern, not a general law. Say so in the paper.
+- Every Colab cell that produces results must end by zipping and downloading its result files (`files.download`), so nothing is lost when the session ends.
 - The author runs GPU work in Colab from supplied cells: about 2 h of T4 per new model (estimate from the Qwen1.5 logs), plus the new sets and step 4.
 
 **Needed from the author:** Llama and Gemma licences, two Hindi readers (ideally one who is not the author) who also check the new Hindi prompts, and the declarations listed under Phase 0.

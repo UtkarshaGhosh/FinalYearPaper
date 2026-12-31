@@ -1,0 +1,2486 @@
+{
+ "llm": "google/gemma-2-2b-it",
+ "revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+ "codebook": "letters_quote_min2",
+ "allowed_tokens": 168951,
+ "training_tokens_seen": 7239,
+ "n": 5000,
+ "draws": 5,
+ "device": "cuda",
+ "chance_common_words_pct": 0.06,
+ "noise": {
+  "training_frequency": {
+   "isotropic": {
+    "hit_90": {
+     "cosine": 0.1133,
+     "hit_pct": 89.66,
+     "S_N": 224.55,
+     "S_N_reference": 225.36,
+     "excess": 1.0,
+     "unique": 1959.2,
+     "unique_reference": 1736.2,
+     "top10_pct": 23.16,
+     "top10_reference_pct": 24.34,
+     "errors_on_common_words_pct": 11.42,
+     "errors_on_training_words_pct": 34.91,
+     "errors_on_their_top10_pct": 8.24,
+     "S_N_range": [
+      218.5,
+      232.9
+     ],
+     "top_errors": [
+      [
+       " in",
+       31
+      ],
+      [
+       " for",
+       26
+      ],
+      [
+       "following",
+       17
+      ],
+      [
+       " of",
+       15
+      ],
+      [
+       " an",
+       15
+      ],
+      [
+       " at",
+       15
+      ],
+      [
+       " and",
+       14
+      ],
+      [
+       " on",
+       14
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.0989,
+     "hit_pct": 71.06,
+     "S_N": 216.04,
+     "S_N_reference": 225.64,
+     "excess": 0.96,
+     "unique": 2400.8,
+     "unique_reference": 1745.6,
+     "top10_pct": 19.77,
+     "top10_reference_pct": 24.64,
+     "errors_on_common_words_pct": 9.89,
+     "errors_on_training_words_pct": 32.19,
+     "errors_on_their_top10_pct": 5.37,
+     "S_N_range": [
+      203.5,
+      231.0
+     ],
+     "top_errors": [
+      [
+       " in",
+       54
+      ],
+      [
+       " for",
+       41
+      ],
+      [
+       " on",
+       40
+      ],
+      [
+       " to",
+       37
+      ],
+      [
+       " and",
+       34
+      ],
+      [
+       " at",
+       34
+      ],
+      [
+       " an",
+       30
+      ],
+      [
+       " as",
+       30
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.0913,
+     "hit_pct": 50.6,
+     "S_N": 201.95,
+     "S_N_reference": 220.2,
+     "excess": 0.92,
+     "unique": 2941.2,
+     "unique_reference": 1743.6,
+     "top10_pct": 15.56,
+     "top10_reference_pct": 24.24,
+     "errors_on_common_words_pct": 7.8,
+     "errors_on_training_words_pct": 29.23,
+     "errors_on_their_top10_pct": 3.71,
+     "S_N_range": [
+      187.5,
+      217.7
+     ],
+     "top_errors": [
+      [
+       " in",
+       58
+      ],
+      [
+       " to",
+       57
+      ],
+      [
+       " and",
+       44
+      ],
+      [
+       " an",
+       43
+      ],
+      [
+       " on",
+       38
+      ],
+      [
+       " as",
+       36
+      ],
+      [
+       " for",
+       35
+      ],
+      [
+       " this",
+       35
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.0852,
+     "hit_pct": 28.94,
+     "S_N": 175.95,
+     "S_N_reference": 218.04,
+     "excess": 0.81,
+     "unique": 3539.8,
+     "unique_reference": 1728.0,
+     "top10_pct": 10.67,
+     "top10_reference_pct": 25.37,
+     "errors_on_common_words_pct": 6.5,
+     "errors_on_training_words_pct": 27.74,
+     "errors_on_their_top10_pct": 2.91,
+     "S_N_range": [
+      164.9,
+      187.6
+     ],
+     "top_errors": [
+      [
+       " in",
+       57
+      ],
+      [
+       " for",
+       55
+      ],
+      [
+       " on",
+       52
+      ],
+      [
+       " at",
+       50
+      ],
+      [
+       " and",
+       49
+      ],
+      [
+       " as",
+       48
+      ],
+      [
+       " an",
+       46
+      ],
+      [
+       " to",
+       45
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.0784,
+     "hit_pct": 9.35,
+     "S_N": 89.3,
+     "S_N_reference": 223.0,
+     "excess": 0.4,
+     "unique": 4139.0,
+     "unique_reference": 1743.0,
+     "top10_pct": 4.82,
+     "top10_reference_pct": 24.32,
+     "errors_on_common_words_pct": 4.57,
+     "errors_on_training_words_pct": 26.38,
+     "errors_on_their_top10_pct": 1.93,
+     "S_N_range": [
+      79.0,
+      100.8
+     ],
+     "top_errors": [
+      [
+       " on",
+       44
+      ],
+      [
+       " it",
+       43
+      ],
+      [
+       " and",
+       42
+      ],
+      [
+       " an",
+       41
+      ],
+      [
+       " as",
+       41
+      ],
+      [
+       " at",
+       41
+      ],
+      [
+       " in",
+       37
+      ],
+      [
+       " from",
+       34
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 6.0,
+     "S_N_reference": 218.45,
+     "excess": 0.03,
+     "unique": 4870.4,
+     "unique_reference": 1753.0,
+     "top10_pct": 0.43,
+     "top10_reference_pct": 24.28,
+     "errors_on_common_words_pct": 0.26,
+     "errors_on_training_words_pct": 10.82,
+     "errors_on_their_top10_pct": 0.43,
+     "S_N_range": [
+      6.0,
+      6.0
+     ],
+     "top_errors": [
+      [
+       " essentially",
+       5
+      ],
+      [
+       " es",
+       4
+      ],
+      [
+       "ize",
+       4
+      ],
+      [
+       "pro",
+       4
+      ],
+      [
+       "try",
+       4
+      ],
+      [
+       " every",
+       4
+      ],
+      [
+       " down",
+       4
+      ],
+      [
+       " house",
+       4
+      ]
+     ]
+    }
+   },
+   "vocabulary": {
+    "hit_90": {
+     "cosine": 0.3093,
+     "hit_pct": 90.36,
+     "S_N": 215.59,
+     "S_N_reference": 219.47,
+     "excess": 0.98,
+     "unique": 1895.0,
+     "unique_reference": 1734.2,
+     "top10_pct": 24.63,
+     "top10_reference_pct": 24.32,
+     "errors_on_common_words_pct": 13.17,
+     "errors_on_training_words_pct": 28.35,
+     "errors_on_their_top10_pct": 21.11,
+     "S_N_range": [
+      199.7,
+      229.9
+     ],
+     "top_errors": [
+      [
+       " in",
+       268
+      ],
+      [
+       "following",
+       40
+      ],
+      [
+       "given",
+       29
+      ],
+      [
+       " photolibrary",
+       26
+      ],
+      [
+       "EnglishChoose",
+       22
+      ],
+      [
+       " Sentence",
+       20
+      ],
+      [
+       " What",
+       19
+      ],
+      [
+       " nahil",
+       19
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.2073,
+     "hit_pct": 71.51,
+     "S_N": 203.19,
+     "S_N_reference": 219.59,
+     "excess": 0.93,
+     "unique": 2046.6,
+     "unique_reference": 1730.6,
+     "top10_pct": 26.9,
+     "top10_reference_pct": 24.96,
+     "errors_on_common_words_pct": 23.43,
+     "errors_on_training_words_pct": 40.34,
+     "errors_on_their_top10_pct": 26.32,
+     "S_N_range": [
+      196.5,
+      212.6
+     ],
+     "top_errors": [
+      [
+       " in",
+       958
+      ],
+      [
+       " the",
+       170
+      ],
+      [
+       " and",
+       153
+      ],
+      [
+       "in",
+       125
+      ],
+      [
+       " The",
+       107
+      ],
+      [
+       " de",
+       89
+      ],
+      [
+       " is",
+       77
+      ],
+      [
+       " photolibrary",
+       57
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.1606,
+     "hit_pct": 50.35,
+     "S_N": 201.76,
+     "S_N_reference": 222.4,
+     "excess": 0.91,
+     "unique": 2315.4,
+     "unique_reference": 1741.4,
+     "top10_pct": 25.63,
+     "top10_reference_pct": 24.64,
+     "errors_on_common_words_pct": 20.7,
+     "errors_on_training_words_pct": 39.28,
+     "errors_on_their_top10_pct": 22.95,
+     "S_N_range": [
+      197.9,
+      209.3
+     ],
+     "top_errors": [
+      [
+       " in",
+       1204
+      ],
+      [
+       " the",
+       326
+      ],
+      [
+       " and",
+       254
+      ],
+      [
+       "in",
+       209
+      ],
+      [
+       " de",
+       189
+      ],
+      [
+       " The",
+       182
+      ],
+      [
+       " is",
+       140
+      ],
+      [
+       "The",
+       139
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.1328,
+     "hit_pct": 30.08,
+     "S_N": 190.01,
+     "S_N_reference": 222.11,
+     "excess": 0.86,
+     "unique": 2647.2,
+     "unique_reference": 1756.6,
+     "top10_pct": 21.59,
+     "top10_reference_pct": 24.33,
+     "errors_on_common_words_pct": 16.68,
+     "errors_on_training_words_pct": 35.08,
+     "errors_on_their_top10_pct": 18.0,
+     "S_N_range": [
+      181.1,
+      198.1
+     ],
+     "top_errors": [
+      [
+       " in",
+       1113
+      ],
+      [
+       " the",
+       377
+      ],
+      [
+       " and",
+       325
+      ],
+      [
+       "in",
+       265
+      ],
+      [
+       " The",
+       233
+      ],
+      [
+       " de",
+       197
+      ],
+      [
+       " is",
+       179
+      ],
+      [
+       "The",
+       171
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.1089,
+     "hit_pct": 10.36,
+     "S_N": 179.32,
+     "S_N_reference": 221.04,
+     "excess": 0.81,
+     "unique": 3063.2,
+     "unique_reference": 1744.8,
+     "top10_pct": 15.73,
+     "top10_reference_pct": 24.56,
+     "errors_on_common_words_pct": 13.33,
+     "errors_on_training_words_pct": 31.73,
+     "errors_on_their_top10_pct": 14.04,
+     "S_N_range": [
+      171.6,
+      193.3
+     ],
+     "top_errors": [
+      [
+       " in",
+       992
+      ],
+      [
+       " the",
+       444
+      ],
+      [
+       "in",
+       306
+      ],
+      [
+       " and",
+       292
+      ],
+      [
+       " The",
+       242
+      ],
+      [
+       " is",
+       191
+      ],
+      [
+       "The",
+       190
+      ],
+      [
+       " de",
+       185
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 184.03,
+     "S_N_reference": 218.17,
+     "excess": 0.85,
+     "unique": 3496.2,
+     "unique_reference": 1739.2,
+     "top10_pct": 10.27,
+     "top10_reference_pct": 24.78,
+     "errors_on_common_words_pct": 9.34,
+     "errors_on_training_words_pct": 25.26,
+     "errors_on_their_top10_pct": 10.27,
+     "S_N_range": [
+      165.6,
+      203.3
+     ],
+     "top_errors": [
+      [
+       " in",
+       845
+      ],
+      [
+       " the",
+       356
+      ],
+      [
+       " and",
+       262
+      ],
+      [
+       "in",
+       226
+      ],
+      [
+       " The",
+       194
+      ],
+      [
+       "The",
+       142
+      ],
+      [
+       "is",
+       136
+      ],
+      [
+       " is",
+       129
+      ]
+     ]
+    }
+   },
+   "centre": {
+    "hit_90": {
+     "cosine": 0.8601,
+     "hit_pct": 89.84,
+     "S_N": 221.64,
+     "S_N_reference": 221.72,
+     "excess": 1.0,
+     "unique": 1740.4,
+     "unique_reference": 1750.4,
+     "top10_pct": 24.02,
+     "top10_reference_pct": 24.02,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 12.36,
+     "errors_on_their_top10_pct": 24.55,
+     "S_N_range": [
+      215.1,
+      227.2
+     ],
+     "top_errors": [
+      [
+       "following",
+       331
+      ],
+      [
+       "learning",
+       34
+      ],
+      [
+       "customer",
+       33
+      ],
+      [
+       "technology",
+       28
+      ],
+      [
+       "different",
+       28
+      ],
+      [
+       "artificial",
+       28
+      ],
+      [
+       "concept",
+       26
+      ],
+      [
+       "NdEx",
+       24
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.8159,
+     "hit_pct": 67.85,
+     "S_N": 206.22,
+     "S_N_reference": 217.08,
+     "excess": 0.95,
+     "unique": 1596.4,
+     "unique_reference": 1746.2,
+     "top10_pct": 25.61,
+     "top10_reference_pct": 24.54,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 12.37,
+     "errors_on_their_top10_pct": 26.04,
+     "S_N_range": [
+      193.7,
+      229.3
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       529
+      ],
+      [
+       "following",
+       357
+      ],
+      [
+       " Sentence",
+       314
+      ],
+      [
+       " Generate",
+       205
+      ],
+      [
+       "given",
+       203
+      ],
+      [
+       "isOraColElement",
+       164
+      ],
+      [
+       "isGridAdvEx",
+       115
+      ],
+      [
+       " WORD",
+       67
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.7668,
+     "hit_pct": 50.26,
+     "S_N": 188.73,
+     "S_N_reference": 224.82,
+     "excess": 0.84,
+     "unique": 1326.6,
+     "unique_reference": 1732.8,
+     "top10_pct": 30.93,
+     "top10_reference_pct": 24.5,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 9.32,
+     "errors_on_their_top10_pct": 30.66,
+     "S_N_range": [
+      181.9,
+      201.5
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       1562
+      ],
+      [
+       "isGridAdvEx",
+       502
+      ],
+      [
+       "isOraColElement",
+       403
+      ],
+      [
+       "following",
+       339
+      ],
+      [
+       " Sentence",
+       316
+      ],
+      [
+       "given",
+       215
+      ],
+      [
+       " Generate",
+       194
+      ],
+      [
+       " Words",
+       101
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.571,
+     "hit_pct": 30.21,
+     "S_N": 337.81,
+     "S_N_reference": 217.75,
+     "excess": 1.55,
+     "unique": 501.0,
+     "unique_reference": 1747.2,
+     "top10_pct": 61.76,
+     "top10_reference_pct": 24.45,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.42,
+     "errors_on_their_top10_pct": 67.37,
+     "S_N_range": [
+      333.4,
+      341.5
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       7732
+      ],
+      [
+       "AnswerStep",
+       1203
+      ],
+      [
+       "isOraColElement",
+       856
+      ],
+      [
+       "isGridAdvEx",
+       759
+      ],
+      [
+       " FOLLOWING",
+       347
+      ],
+      [
+       " linkCC",
+       224
+      ],
+      [
+       " GIVEN",
+       221
+      ],
+      [
+       " ABOUT",
+       153
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.4282,
+     "hit_pct": 10.27,
+     "S_N": 359.87,
+     "S_N_reference": 223.9,
+     "excess": 1.61,
+     "unique": 53.8,
+     "unique_reference": 1759.0,
+     "top10_pct": 91.21,
+     "top10_reference_pct": 24.41,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.1,
+     "errors_on_their_top10_pct": 94.61,
+     "S_N_range": [
+      358.0,
+      362.4
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       12650
+      ],
+      [
+       "AnswerStep",
+       2671
+      ],
+      [
+       "theilen",
+       2240
+      ],
+      [
+       "isOraColElement",
+       998
+      ],
+      [
+       "traueranzeige",
+       980
+      ],
+      [
+       "isGridAdvEx",
+       794
+      ],
+      [
+       " untuk",
+       389
+      ],
+      [
+       " linkCC",
+       238
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 384.62,
+     "S_N_reference": 227.29,
+     "excess": 1.69,
+     "unique": 7.6,
+     "unique_reference": 1746.8,
+     "top10_pct": 100.0,
+     "top10_reference_pct": 24.18,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.0,
+     "errors_on_their_top10_pct": 100.0,
+     "S_N_range": [
+      383.1,
+      386.6
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       19861
+      ],
+      [
+       "AnswerStep",
+       4594
+      ],
+      [
+       "isOraColElement",
+       298
+      ],
+      [
+       "isGridAdvEx",
+       215
+      ],
+      [
+       " linkCC",
+       10
+      ],
+      [
+       "lxtask",
+       10
+      ],
+      [
+       "Diwed",
+       6
+      ],
+      [
+       "traueranzeige",
+       3
+      ]
+     ]
+    }
+   },
+   "average": {
+    "hit_90": {
+     "cosine": 0.7712,
+     "hit_pct": 91.28,
+     "S_N": 337.25,
+     "S_N_reference": 219.61,
+     "excess": 1.54,
+     "unique": 1725.8,
+     "unique_reference": 1751.8,
+     "top10_pct": 29.42,
+     "top10_reference_pct": 24.16,
+     "errors_on_common_words_pct": 85.12,
+     "errors_on_training_words_pct": 98.09,
+     "errors_on_their_top10_pct": 95.45,
+     "S_N_range": [
+      331.9,
+      344.8
+     ],
+     "top_errors": [
+      [
+       " the",
+       1840
+      ],
+      [
+       " What",
+       84
+      ],
+      [
+       " How",
+       38
+      ],
+      [
+       " Come",
+       28
+      ],
+      [
+       " Make",
+       26
+      ],
+      [
+       " In",
+       15
+      ],
+      [
+       " based",
+       12
+      ],
+      [
+       " Pro",
+       10
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.7136,
+     "hit_pct": 70.48,
+     "S_N": 405.64,
+     "S_N_reference": 224.56,
+     "excess": 1.81,
+     "unique": 1614.6,
+     "unique_reference": 1746.4,
+     "top10_pct": 41.57,
+     "top10_reference_pct": 24.24,
+     "errors_on_common_words_pct": 92.29,
+     "errors_on_training_words_pct": 99.08,
+     "errors_on_their_top10_pct": 95.2,
+     "S_N_range": [
+      405.3,
+      406.3
+     ],
+     "top_errors": [
+      [
+       " the",
+       6602
+      ],
+      [
+       " in",
+       126
+      ],
+      [
+       " What",
+       109
+      ],
+      [
+       " design",
+       40
+      ],
+      [
+       " give",
+       40
+      ],
+      [
+       " How",
+       38
+      ],
+      [
+       " Come",
+       21
+      ],
+      [
+       " make",
+       19
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.6724,
+     "hit_pct": 50.37,
+     "S_N": 382.03,
+     "S_N_reference": 217.78,
+     "excess": 1.76,
+     "unique": 1459.0,
+     "unique_reference": 1736.6,
+     "top10_pct": 51.0,
+     "top10_reference_pct": 24.81,
+     "errors_on_common_words_pct": 94.43,
+     "errors_on_training_words_pct": 99.54,
+     "errors_on_their_top10_pct": 96.18,
+     "S_N_range": [
+      377.3,
+      384.6
+     ],
+     "top_errors": [
+      [
+       " the",
+       9382
+      ],
+      [
+       " in",
+       2177
+      ],
+      [
+       " What",
+       105
+      ],
+      [
+       " given",
+       67
+      ],
+      [
+       " How",
+       46
+      ],
+      [
+       " provide",
+       42
+      ],
+      [
+       " come",
+       28
+      ],
+      [
+       " give",
+       26
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.6143,
+     "hit_pct": 29.29,
+     "S_N": 398.75,
+     "S_N_reference": 229.33,
+     "excess": 1.74,
+     "unique": 991.2,
+     "unique_reference": 1756.2,
+     "top10_pct": 71.62,
+     "top10_reference_pct": 24.49,
+     "errors_on_common_words_pct": 96.55,
+     "errors_on_training_words_pct": 99.83,
+     "errors_on_their_top10_pct": 97.14,
+     "S_N_range": [
+      397.6,
+      400.1
+     ],
+     "top_errors": [
+      [
+       " the",
+       14756
+      ],
+      [
+       " in",
+       2157
+      ],
+      [
+       " given",
+       64
+      ],
+      [
+       " give",
+       36
+      ],
+      [
+       " provide",
+       34
+      ],
+      [
+       " design",
+       29
+      ],
+      [
+       " make",
+       26
+      ],
+      [
+       " come",
+       23
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.5454,
+     "hit_pct": 9.69,
+     "S_N": 404.41,
+     "S_N_reference": 227.99,
+     "excess": 1.78,
+     "unique": 443.6,
+     "unique_reference": 1742.0,
+     "top10_pct": 89.35,
+     "top10_reference_pct": 24.77,
+     "errors_on_common_words_pct": 97.59,
+     "errors_on_training_words_pct": 99.75,
+     "errors_on_their_top10_pct": 98.3,
+     "S_N_range": [
+      403.7,
+      405.2
+     ],
+     "top_errors": [
+      [
+       " the",
+       19867
+      ],
+      [
+       " in",
+       2142
+      ],
+      [
+       " provide",
+       40
+      ],
+      [
+       " give",
+       33
+      ],
+      [
+       " come",
+       30
+      ],
+      [
+       " design",
+       26
+      ],
+      [
+       " artificial",
+       12
+      ],
+      [
+       " which",
+       9
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 404.62,
+     "S_N_reference": 216.17,
+     "excess": 1.87,
+     "unique": 3.0,
+     "unique_reference": 1722.6,
+     "top10_pct": 100.0,
+     "top10_reference_pct": 24.58,
+     "errors_on_common_words_pct": 100.0,
+     "errors_on_training_words_pct": 100.0,
+     "errors_on_their_top10_pct": 100.0,
+     "S_N_range": [
+      404.0,
+      405.1
+     ],
+     "top_errors": [
+      [
+       " the",
+       22464
+      ],
+      [
+       " of",
+       2387
+      ],
+      [
+       " in",
+       149
+      ]
+     ]
+    }
+   }
+  },
+  "uniform": {
+   "isotropic": {
+    "hit_90": {
+     "cosine": 0.1133,
+     "hit_pct": 74.19,
+     "S_N": 5.83,
+     "S_N_reference": 5.84,
+     "excess": 1.0,
+     "unique": 4924.0,
+     "unique_reference": 4921.4,
+     "top10_pct": 0.42,
+     "top10_reference_pct": 0.44,
+     "errors_on_common_words_pct": 0.03,
+     "errors_on_training_words_pct": 2.36,
+     "errors_on_their_top10_pct": 1.33,
+     "S_N_range": [
+      5.8,
+      5.9
+     ],
+     "top_errors": [
+      [
+       " AKS",
+       3
+      ],
+      [
+       " Socks",
+       3
+      ],
+      [
+       " juft",
+       3
+      ],
+      [
+       "Outbound",
+       3
+      ],
+      [
+       " yyr",
+       3
+      ],
+      [
+       "Dax",
+       3
+      ],
+      [
+       "Organ",
+       2
+      ],
+      [
+       " Anth",
+       2
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.0989,
+     "hit_pct": 36.62,
+     "S_N": 5.82,
+     "S_N_reference": 5.82,
+     "excess": 1.0,
+     "unique": 4926.8,
+     "unique_reference": 4926.6,
+     "top10_pct": 0.42,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.02,
+     "errors_on_training_words_pct": 2.92,
+     "errors_on_their_top10_pct": 0.63,
+     "S_N_range": [
+      5.8,
+      5.8
+     ],
+     "top_errors": [
+      [
+       " snee",
+       4
+      ],
+      [
+       "COLORS",
+       4
+      ],
+      [
+       "NOWLED",
+       3
+      ],
+      [
+       "imenta",
+       3
+      ],
+      [
+       "cisco",
+       3
+      ],
+      [
+       "worden",
+       3
+      ],
+      [
+       " mali",
+       3
+      ],
+      [
+       " tolerate",
+       3
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.0913,
+     "hit_pct": 17.26,
+     "S_N": 5.83,
+     "S_N_reference": 5.81,
+     "excess": 1.0,
+     "unique": 4923.8,
+     "unique_reference": 4927.2,
+     "top10_pct": 0.42,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 0.02,
+     "errors_on_training_words_pct": 3.59,
+     "errors_on_their_top10_pct": 0.5,
+     "S_N_range": [
+      5.8,
+      5.9
+     ],
+     "top_errors": [
+      [
+       "istry",
+       3
+      ],
+      [
+       "Hy",
+       3
+      ],
+      [
+       "King",
+       3
+      ],
+      [
+       "intent",
+       3
+      ],
+      [
+       " Visit",
+       3
+      ],
+      [
+       " Bil",
+       3
+      ],
+      [
+       " admission",
+       3
+      ],
+      [
+       " informat",
+       3
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.0852,
+     "hit_pct": 6.42,
+     "S_N": 5.82,
+     "S_N_reference": 5.84,
+     "excess": 1.0,
+     "unique": 4928.0,
+     "unique_reference": 4919.8,
+     "top10_pct": 0.44,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.05,
+     "errors_on_training_words_pct": 3.81,
+     "errors_on_their_top10_pct": 0.45,
+     "S_N_range": [
+      5.8,
+      5.8
+     ],
+     "top_errors": [
+      [
+       "geom",
+       4
+      ],
+      [
+       "ysis",
+       3
+      ],
+      [
+       " han",
+       3
+      ],
+      [
+       " Power",
+       3
+      ],
+      [
+       " serve",
+       3
+      ],
+      [
+       " proxy",
+       3
+      ],
+      [
+       " sweats",
+       3
+      ],
+      [
+       "cando",
+       3
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.0784,
+     "hit_pct": 1.44,
+     "S_N": 5.84,
+     "S_N_reference": 5.81,
+     "excess": 1.0,
+     "unique": 4919.6,
+     "unique_reference": 4926.6,
+     "top10_pct": 0.42,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 0.04,
+     "errors_on_training_words_pct": 4.57,
+     "errors_on_their_top10_pct": 0.43,
+     "S_N_range": [
+      5.8,
+      5.9
+     ],
+     "top_errors": [
+      [
+       " permu",
+       4
+      ],
+      [
+       "Decrypt",
+       4
+      ],
+      [
+       "Frontend",
+       4
+      ],
+      [
+       " oratory",
+       4
+      ],
+      [
+       "ris",
+       3
+      ],
+      [
+       "idas",
+       3
+      ],
+      [
+       "part",
+       3
+      ],
+      [
+       "ulate",
+       3
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 6.02,
+     "S_N_reference": 5.85,
+     "excess": 1.03,
+     "unique": 4872.2,
+     "unique_reference": 4919.2,
+     "top10_pct": 0.48,
+     "top10_reference_pct": 0.44,
+     "errors_on_common_words_pct": 0.32,
+     "errors_on_training_words_pct": 11.5,
+     "errors_on_their_top10_pct": 0.48,
+     "S_N_range": [
+      6.0,
+      6.0
+     ],
+     "top_errors": [
+      [
+       "ff",
+       5
+      ],
+      [
+       " points",
+       5
+      ],
+      [
+       " beyond",
+       5
+      ],
+      [
+       "DC",
+       5
+      ],
+      [
+       "of",
+       4
+      ],
+      [
+       " has",
+       4
+      ],
+      [
+       "AL",
+       4
+      ],
+      [
+       " she",
+       4
+      ]
+     ]
+    }
+   },
+   "vocabulary": {
+    "hit_90": {
+     "cosine": 0.3093,
+     "hit_pct": 89.59,
+     "S_N": 39.0,
+     "S_N_reference": 5.81,
+     "excess": 6.72,
+     "unique": 4620.2,
+     "unique_reference": 4927.6,
+     "top10_pct": 3.36,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 0.47,
+     "errors_on_training_words_pct": 3.77,
+     "errors_on_their_top10_pct": 32.24,
+     "S_N_range": [
+      33.0,
+      45.5
+     ],
+     "top_errors": [
+      [
+       " photolibrary",
+       142
+      ],
+      [
+       "EnglishChoose",
+       126
+      ],
+      [
+       "bildtitel",
+       80
+      ],
+      [
+       " nahil",
+       75
+      ],
+      [
+       "isGridAdvEx",
+       74
+      ],
+      [
+       "NdEx",
+       70
+      ],
+      [
+       " imagui",
+       70
+      ],
+      [
+       " coachTry",
+       63
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.2073,
+     "hit_pct": 68.42,
+     "S_N": 47.43,
+     "S_N_reference": 5.8,
+     "excess": 8.18,
+     "unique": 4255.0,
+     "unique_reference": 4930.2,
+     "top10_pct": 4.36,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 3.47,
+     "errors_on_training_words_pct": 9.16,
+     "errors_on_their_top10_pct": 13.8,
+     "S_N_range": [
+      43.1,
+      54.8
+     ],
+     "top_errors": [
+      [
+       " photolibrary",
+       178
+      ],
+      [
+       " in",
+       151
+      ],
+      [
+       "EnglishChoose",
+       128
+      ],
+      [
+       " Shakspeare",
+       113
+      ],
+      [
+       " imagui",
+       87
+      ],
+      [
+       " feroit",
+       86
+      ],
+      [
+       "bildtitel",
+       85
+      ],
+      [
+       "isGridAdvEx",
+       85
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.1606,
+     "hit_pct": 44.26,
+     "S_N": 82.07,
+     "S_N_reference": 5.8,
+     "excess": 14.15,
+     "unique": 4006.8,
+     "unique_reference": 4928.0,
+     "top10_pct": 5.22,
+     "top10_reference_pct": 0.4,
+     "errors_on_common_words_pct": 5.55,
+     "errors_on_training_words_pct": 13.32,
+     "errors_on_their_top10_pct": 9.36,
+     "S_N_range": [
+      66.8,
+      93.7
+     ],
+     "top_errors": [
+      [
+       " in",
+       335
+      ],
+      [
+       " photolibrary",
+       206
+      ],
+      [
+       " the",
+       126
+      ],
+      [
+       "EnglishChoose",
+       111
+      ],
+      [
+       " Shakspeare",
+       104
+      ],
+      [
+       "bildtitel",
+       94
+      ],
+      [
+       " feroit",
+       89
+      ],
+      [
+       " The",
+       74
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.1328,
+     "hit_pct": 23.5,
+     "S_N": 101.12,
+     "S_N_reference": 5.81,
+     "excess": 17.39,
+     "unique": 3874.8,
+     "unique_reference": 4925.4,
+     "top10_pct": 5.96,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 5.91,
+     "errors_on_training_words_pct": 15.11,
+     "errors_on_their_top10_pct": 7.79,
+     "S_N_range": [
+      82.8,
+      115.0
+     ],
+     "top_errors": [
+      [
+       " in",
+       414
+      ],
+      [
+       " the",
+       210
+      ],
+      [
+       " photolibrary",
+       196
+      ],
+      [
+       " The",
+       106
+      ],
+      [
+       "in",
+       98
+      ],
+      [
+       " feroit",
+       94
+      ],
+      [
+       " Shakspeare",
+       88
+      ],
+      [
+       " and",
+       86
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.1089,
+     "hit_pct": 5.98,
+     "S_N": 121.23,
+     "S_N_reference": 5.78,
+     "excess": 20.98,
+     "unique": 3692.4,
+     "unique_reference": 4935.2,
+     "top10_pct": 6.92,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 6.16,
+     "errors_on_training_words_pct": 17.2,
+     "errors_on_their_top10_pct": 7.36,
+     "S_N_range": [
+      107.6,
+      135.4
+     ],
+     "top_errors": [
+      [
+       " in",
+       502
+      ],
+      [
+       " the",
+       262
+      ],
+      [
+       " photolibrary",
+       193
+      ],
+      [
+       " The",
+       148
+      ],
+      [
+       "in",
+       119
+      ],
+      [
+       " and",
+       113
+      ],
+      [
+       " Shakspeare",
+       105
+      ],
+      [
+       "The",
+       95
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 195.08,
+     "S_N_reference": 5.81,
+     "excess": 33.57,
+     "unique": 3448.4,
+     "unique_reference": 4927.0,
+     "top10_pct": 10.93,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 10.49,
+     "errors_on_training_words_pct": 26.1,
+     "errors_on_their_top10_pct": 10.93,
+     "S_N_range": [
+      185.0,
+      216.1
+     ],
+     "top_errors": [
+      [
+       " in",
+       921
+      ],
+      [
+       " the",
+       418
+      ],
+      [
+       " and",
+       235
+      ],
+      [
+       " The",
+       201
+      ],
+      [
+       "in",
+       187
+      ],
+      [
+       " de",
+       174
+      ],
+      [
+       " is",
+       158
+      ],
+      [
+       "The",
+       155
+      ]
+     ]
+    }
+   },
+   "centre": {
+    "hit_90": {
+     "cosine": 0.8601,
+     "hit_pct": 94.06,
+     "S_N": 344.81,
+     "S_N_reference": 5.8,
+     "excess": 59.42,
+     "unique": 4708.8,
+     "unique_reference": 4930.0,
+     "top10_pct": 4.81,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.88,
+     "errors_on_their_top10_pct": 78.78,
+     "S_N_range": [
+      323.7,
+      360.6
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       1018
+      ],
+      [
+       "isOraColElement",
+       68
+      ],
+      [
+       "isGridAdvEx",
+       43
+      ],
+      [
+       " coachTry",
+       5
+      ],
+      [
+       "EnglishChoose",
+       3
+      ],
+      [
+       "AnswerStep",
+       3
+      ],
+      [
+       " Composition",
+       2
+      ],
+      [
+       " Changing",
+       2
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.8159,
+     "hit_pct": 49.44,
+     "S_N": 393.49,
+     "S_N_reference": 5.81,
+     "excess": 67.67,
+     "unique": 2627.4,
+     "unique_reference": 4927.6,
+     "top10_pct": 46.92,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.25,
+     "errors_on_their_top10_pct": 92.81,
+     "S_N_range": [
+      391.0,
+      395.6
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       9164
+      ],
+      [
+       "isOraColElement",
+       1365
+      ],
+      [
+       "isGridAdvEx",
+       850
+      ],
+      [
+       "AnswerStep",
+       226
+      ],
+      [
+       " linkCC",
+       37
+      ],
+      [
+       "EnglishChoose",
+       28
+      ],
+      [
+       "isOra",
+       22
+      ],
+      [
+       "lxtask",
+       14
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.7668,
+     "hit_pct": 11.02,
+     "S_N": 390.71,
+     "S_N_reference": 5.8,
+     "excess": 67.38,
+     "unique": 801.4,
+     "unique_reference": 4931.0,
+     "top10_pct": 83.91,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.09,
+     "errors_on_their_top10_pct": 94.3,
+     "S_N_range": [
+      390.2,
+      391.3
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       15803
+      ],
+      [
+       "isOraColElement",
+       2431
+      ],
+      [
+       "isGridAdvEx",
+       1653
+      ],
+      [
+       "AnswerStep",
+       867
+      ],
+      [
+       " linkCC",
+       115
+      ],
+      [
+       "lxtask",
+       40
+      ],
+      [
+       "EnglishChoose",
+       24
+      ],
+      [
+       "Diwed",
+       20
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.571,
+     "hit_pct": 0.18,
+     "S_N": 409.82,
+     "S_N_reference": 5.82,
+     "excess": 70.39,
+     "unique": 60.4,
+     "unique_reference": 4926.0,
+     "top10_pct": 98.99,
+     "top10_reference_pct": 0.43,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.0,
+     "errors_on_their_top10_pct": 99.17,
+     "S_N_range": [
+      409.7,
+      409.9
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       22959
+      ],
+      [
+       "isOraColElement",
+       819
+      ],
+      [
+       "AnswerStep",
+       502
+      ],
+      [
+       "isGridAdvEx",
+       359
+      ],
+      [
+       "Ruju",
+       34
+      ],
+      [
+       " linkCC",
+       31
+      ],
+      [
+       "Diwed",
+       18
+      ],
+      [
+       "traueranzeige",
+       9
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.4282,
+     "hit_pct": 0.0,
+     "S_N": 410.78,
+     "S_N_reference": 5.83,
+     "excess": 70.45,
+     "unique": 12.0,
+     "unique_reference": 4921.4,
+     "top10_pct": 99.96,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.0,
+     "errors_on_their_top10_pct": 99.96,
+     "S_N_range": [
+      410.7,
+      410.8
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       24113
+      ],
+      [
+       "isOraColElement",
+       332
+      ],
+      [
+       "AnswerStep",
+       281
+      ],
+      [
+       "isGridAdvEx",
+       210
+      ],
+      [
+       "Ruju",
+       13
+      ],
+      [
+       " linkCC",
+       11
+      ],
+      [
+       "lxtask",
+       6
+      ],
+      [
+       "Diwed",
+       5
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 383.16,
+     "S_N_reference": 5.81,
+     "excess": 65.91,
+     "unique": 17.0,
+     "unique_reference": 4927.4,
+     "top10_pct": 99.74,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 0.0,
+     "errors_on_training_words_pct": 0.0,
+     "errors_on_their_top10_pct": 99.74,
+     "S_N_range": [
+      380.8,
+      384.9
+     ],
+     "top_errors": [
+      [
+       "NdEx",
+       17261
+      ],
+      [
+       "isOraColElement",
+       2864
+      ],
+      [
+       "isGridAdvEx",
+       2064
+      ],
+      [
+       "AnswerStep",
+       1741
+      ],
+      [
+       " linkCC",
+       399
+      ],
+      [
+       "lxtask",
+       274
+      ],
+      [
+       "Diwed",
+       131
+      ],
+      [
+       "traueranzeige",
+       80
+      ]
+     ]
+    }
+   },
+   "average": {
+    "hit_90": {
+     "cosine": 0.7712,
+     "hit_pct": 99.04,
+     "S_N": 5.83,
+     "S_N_reference": 5.82,
+     "excess": 1.0,
+     "unique": 4923.2,
+     "unique_reference": 4924.4,
+     "top10_pct": 0.42,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 2.68,
+     "errors_on_training_words_pct": 65.78,
+     "errors_on_their_top10_pct": 24.45,
+     "S_N_range": [
+      5.8,
+      5.9
+     ],
+     "top_errors": [
+      [
+       " rate",
+       3
+      ],
+      [
+       " normal",
+       3
+      ],
+      [
+       " contract",
+       3
+      ],
+      [
+       " semi",
+       3
+      ],
+      [
+       " for",
+       2
+      ],
+      [
+       " back",
+       2
+      ],
+      [
+       " much",
+       2
+      ],
+      [
+       " Not",
+       2
+      ]
+     ]
+    },
+    "hit_70": {
+     "cosine": 0.7136,
+     "hit_pct": 97.82,
+     "S_N": 5.94,
+     "S_N_reference": 5.82,
+     "excess": 1.02,
+     "unique": 4917.2,
+     "unique_reference": 4925.0,
+     "top10_pct": 0.45,
+     "top10_reference_pct": 0.41,
+     "errors_on_common_words_pct": 7.38,
+     "errors_on_training_words_pct": 70.24,
+     "errors_on_their_top10_pct": 14.17,
+     "S_N_range": [
+      5.8,
+      6.3
+     ],
+     "top_errors": [
+      [
+       " the",
+       18
+      ],
+      [
+       " Home",
+       4
+      ],
+      [
+       " about",
+       3
+      ],
+      [
+       " action",
+       3
+      ],
+      [
+       " taking",
+       3
+      ],
+      [
+       " instead",
+       3
+      ],
+      [
+       " scale",
+       3
+      ],
+      [
+       " fundamental",
+       3
+      ]
+     ]
+    },
+    "hit_50": {
+     "cosine": 0.6724,
+     "hit_pct": 96.25,
+     "S_N": 18.52,
+     "S_N_reference": 5.8,
+     "excess": 3.19,
+     "unique": 4900.2,
+     "unique_reference": 4930.0,
+     "top10_pct": 0.85,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 14.93,
+     "errors_on_training_words_pct": 69.14,
+     "errors_on_their_top10_pct": 20.21,
+     "S_N_range": [
+      8.5,
+      29.2
+     ],
+     "top_errors": [
+      [
+       " the",
+       115
+      ],
+      [
+       " some",
+       4
+      ],
+      [
+       " few",
+       4
+      ],
+      [
+       " physical",
+       4
+      ],
+      [
+       " adult",
+       4
+      ],
+      [
+       " consider",
+       3
+      ],
+      [
+       " mean",
+       3
+      ],
+      [
+       " lower",
+       3
+      ]
+     ]
+    },
+    "hit_30": {
+     "cosine": 0.6143,
+     "hit_pct": 91.51,
+     "S_N": 332.22,
+     "S_N_reference": 5.81,
+     "excess": 57.16,
+     "unique": 4744.4,
+     "unique_reference": 4927.8,
+     "top10_pct": 3.95,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 43.89,
+     "errors_on_training_words_pct": 79.77,
+     "errors_on_their_top10_pct": 46.13,
+     "S_N_range": [
+      324.5,
+      337.4
+     ],
+     "top_errors": [
+      [
+       " the",
+       891
+      ],
+      [
+       " both",
+       5
+      ],
+      [
+       " different",
+       4
+      ],
+      [
+       " event",
+       4
+      ],
+      [
+       " limited",
+       4
+      ],
+      [
+       " visual",
+       4
+      ],
+      [
+       " in",
+       3
+      ],
+      [
+       " has",
+       3
+      ]
+     ]
+    },
+    "hit_10": {
+     "cosine": 0.5454,
+     "hit_pct": 67.07,
+     "S_N": 409.72,
+     "S_N_reference": 5.82,
+     "excess": 70.43,
+     "unique": 3617.4,
+     "unique_reference": 4925.6,
+     "top10_pct": 26.82,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 80.92,
+     "errors_on_training_words_pct": 92.53,
+     "errors_on_their_top10_pct": 81.41,
+     "S_N_range": [
+      409.6,
+      409.8
+     ],
+     "top_errors": [
+      [
+       " the",
+       6606
+      ],
+      [
+       " some",
+       5
+      ],
+      [
+       " transfer",
+       5
+      ],
+      [
+       " new",
+       4
+      ],
+      [
+       " after",
+       4
+      ],
+      [
+       " using",
+       4
+      ],
+      [
+       " program",
+       4
+      ],
+      [
+       " exactly",
+       4
+      ]
+     ]
+    },
+    "pure_noise": {
+     "cosine": 0.0,
+     "hit_pct": 0.0,
+     "S_N": 411.03,
+     "S_N_reference": 5.8,
+     "excess": 70.84,
+     "unique": 1.2,
+     "unique_reference": 4930.2,
+     "top10_pct": 100.0,
+     "top10_reference_pct": 0.42,
+     "errors_on_common_words_pct": 100.0,
+     "errors_on_training_words_pct": 100.0,
+     "errors_on_their_top10_pct": 100.0,
+     "S_N_range": [
+      411.0,
+      411.0
+     ],
+     "top_errors": [
+      [
+       " the",
+       24999
+      ],
+      [
+       " in",
+       1
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "adapter": {}
+}

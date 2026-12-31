@@ -2,7 +2,7 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and its plan approved; step 2 is done (gate passed on four models); no scored Phase 1 run yet** (Section 6). It covers most of the open reviewer points A-J.
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and its plan approved; steps 2 and 3 are done; no scored Phase 1 run yet** (Section 6). It covers most of the open reviewer points A-J.
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
@@ -57,7 +57,7 @@ Run these checks after code edits before declaring work complete:
 - [ ] **I (Rec. 4):** (Phase 1, step 5) Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** (Airavata and Muller et al. corrected, availability added; declarations need the author) Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, plan approved; step 2 done
+### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, plan approved; steps 2 and 3 done
 **Question:** does the Qwen1.5 result hold for other frozen LLMs? There, prompt length did not predict usefulness, and about 70% of the k = 1 skew was ordinary token frequency.
 
 **Models.** Mean tokens on `test_500.json` (English / Devanagari / `hi_ipa`), measured from the tokenizers:
@@ -80,7 +80,11 @@ Llama and Gemma were measured on the ungated `unsloth/` copies; the official rep
   - Gemma-2 scales its embeddings inside its embedding layer (transformers 5), which our code calls, so nothing extra is needed. FP16 passed the gate; `--quant bf16` remains as a fallback.
   - Decoding a token alone loses its leading space only on Phi (72% of gold tokens); `token_text` restores it. Masks do not depend on it, and Qwen1.5 masks are unchanged.
   - `letters_quote_min2` blocks 23-24% of the training target tokens on every model (full stops, commas, `' a'`, digits); the `ascii` mask blocks about 3%. Relevant to step 4.
-- [ ] **3. Separate hubness from frequency.** Code done (`noise --llm <id>`, `src/ppd/noise.py`); full runs pending on T4. Correct embeddings are moved to a set cosine and snapped to the mask, with random, vocabulary-shaped, centre-directed and average-word noise at matched hit rates; the queried tokens are the reference. For Qwen1.5 it also uses the adapter's own target slots (padding and forbidden targets removed; `test_500`, analysis only). No training.
+- [x] **3. Separate hubness from frequency** (`noise --llm <id>`, `src/ppd/noise.py`; logs in `results/phase1/noise/`, T4, 5 x 5,000 queries per level, `letters_quote_min2`). Correct embeddings are moved to a set cosine and snapped to the mask at calibrated hit rates; the queried tokens are the reference. No training. Hit rates are calibrated on frequency-drawn words, so evenly drawn words have other rates at the same level: read `hit_pct`.
+  - **Adapter, Qwen1.5 only** (6,125 real slots of `test_500`, analysis only; padding and forbidden targets removed; hit rate 19-20%). `S_N1` over reference: adapter `1.53 / 1.58 / 1.56` (seeds 42/43/44), random noise `0.68-0.70`, vocabulary-shaped `0.71-0.79`, centre pull `1.42`, average-word pull `1.78`. Errors on the 100 most common words: adapter `95-97%`, random and vocabulary-shaped about `1%`, centre `0%`, average-word `100%`. The pattern matches hedging towards frequent words. It is not proof of the cause: the average-word pull is built from frequency, so it lands on `' the'` almost by design.
+  - **The embedding tables differ.** Evenly drawn words, vocabulary-shaped noise at `hit_50`, `S_N1` against its reference: Qwen1.5 `4.1` vs `3.9` (no hubs); Qwen3 `39.5` vs `3.9`; Gemma-2 `82.1` vs `5.8`; Llama `114.2` vs `3.9`. Actual hit rates 48 / 38 / 44 / 44%. The hubs of the last three include common words (`' in'`, `' the'`, `' and'`) and rare junk tokens. So "the hubs come from the decoder, not the space" is supported for Qwen1.5 only. On the others, common-word hubs can come from the space too: rerun `noise` with `--adapter-log` for each new adapter (step 5).
+  - Purely random noise makes no hubs on any model. Pulling towards the centre makes hubs of odd tokens on every model once errors are frequent.
+  - Qwen1.5 is also the only one of the four with untied input and output embeddings. That is a possible reason, not tested.
 - [ ] **4. Decoder fixes on Qwen1.5 (C, G).** Allow empty slots and digits, then `idf_ce` and `infonce`. Choose on `val_500.json` only, then freeze the setup for every model.
 - [ ] **5. Run the models (I).** B0 (sets with English), B1-B4, B1-EN, B3-EN, default and instructed prompts, adapter seeds 42/43/44. Llama first; review it with the author before running the rest.
 - [ ] **6. Update the paper,** whichever way the results go.

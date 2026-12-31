@@ -21,6 +21,7 @@ from .config import (
     DEFAULT_NUM_SLOTS,
     MBERT_MODEL_NAME,
     OPUS_MT_MODEL_NAME,
+    cached_revision,
     default_run_dir,
     get_device,
     load_llm,
@@ -232,7 +233,7 @@ def _run_meta(model, tag: str, llm: str, quant: str, batch_size: int, n_in, n_ne
     return {
         "condition": tag,
         "llm": llm,
-        "llm_revision": getattr(model.config, "_commit_hash", None),
+        "llm_revision": cached_revision(llm),
         "quant": quant,
         "n": n,
         "dtype": str(model.dtype),

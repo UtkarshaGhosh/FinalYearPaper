@@ -133,6 +133,16 @@ def default_run_dir(llm: str, quant: str = "none") -> str:
     return os.path.join(DEFAULT_RESULTS_DIR, "phase1", run_slug(llm, quant))
 
 
+def cached_revision(llm: str):
+    """Commit of the downloaded model, read from the cache path; None for a local folder."""
+    from huggingface_hub import try_to_load_from_cache
+
+    if os.path.isdir(llm):
+        return None
+    path = try_to_load_from_cache(llm, "config.json")
+    return os.path.basename(os.path.dirname(path)) if isinstance(path, str) else None
+
+
 def load_llm(llm: str, quant: str = "none"):
     """Load a frozen causal LM in FP16, in BF16 (for models that overflow in FP16), or in 8-/4-bit."""
     import torch

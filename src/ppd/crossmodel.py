@@ -15,7 +15,7 @@ from typing import Any, Dict, List, Optional, Sequence
 
 import numpy as np
 
-from .config import CODEBOOKS, DEFAULT_DATA_DIR, DEFAULT_NUM_SLOTS, default_run_dir
+from .config import CODEBOOKS, DEFAULT_DATA_DIR, DEFAULT_NUM_SLOTS, cached_revision, default_run_dir
 from .data import get_prompt_fields, load_split
 from .eval import INSTRUCTIONS, _load_tokenizer, _versions, chat_sandwich, left_pad_embeddings
 from .model import build_ascii_codebook_mask, token_text
@@ -69,7 +69,7 @@ def audit_one(llm: str, train_en: Sequence[str], val: Sequence[Sequence[str]]) -
         i: sum(e["whole"] != e["parts"] for e in split_encoding(tok, llm, i, prompts)) for i in INSTRUCTIONS
     }
     return {
-        "revision": getattr(cfg, "_commit_hash", None),
+        "revision": cached_revision(llm),
         "vocab_size": vocab, "tokenizer_len": len(tok), "tied_embeddings": bool(cfg.tie_word_embeddings),
         "pad": tok.pad_token, "eos": tok.eos_token,
         "chat": {i: list(chat_sandwich(tok, llm, i)) for i in INSTRUCTIONS},
@@ -140,7 +140,7 @@ def run_gate(
     val = [get_prompt_fields(r) for r in load_split(os.path.join(data_dir, "val_500.json"))[:n]]
     prompts = [text for row in val for text in row[:2]]
     report: Dict[str, Any] = {
-        "llm": llm, "quant": quant, "dtype": str(model.dtype), "revision": getattr(model.config, "_commit_hash", None),
+        "llm": llm, "quant": quant, "dtype": str(model.dtype), "revision": cached_revision(llm),
         **_versions(), "prompts": len(prompts), "max_new_tokens": max_new_tokens, "settings": {},
     }
     for instruction in INSTRUCTIONS:

@@ -2,7 +2,7 @@
 
 ## 1. Project Identity & Framing
 - **Paper:** *Masked Phonetic-to-Lexical Prompt Decoding on Micro-Compute: A Diagnostic Study of Token Fertility and Hubness in Frozen Multilingual LLMs*
-- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and its plan approved; step 2 code is done and waits for the T4 gate; no Phase 1 model has been run** (Section 6). It covers most of the open reviewer points A-J.
+- **Status:** `paper/main.tex` rewritten from the Phase 0 logs; **Phase 1 (cross-LLM): step 1 is built and its plan approved; step 2 is done (gate passed on four models); no scored Phase 1 run yet** (Section 6). It covers most of the open reviewer points A-J.
 - **Framing Rule:** Always frame the adapter honestly as a **non-autoregressive (NAR) phonetic-to-lexical prompt decoder** in a diagnostic study—never as a pure continuous latent projector or an NMT replacement.
 
 ## 2. Repo Layout & Verification Commands
@@ -57,7 +57,7 @@ Run these checks after code edits before declaring work complete:
 - [ ] **I (Rec. 4):** (Phase 1, step 5) Validate on a newer Qwen model + another family (Llama or Gemma) + an Indic LLM.
 - [ ] **J (Manuscript):** (Airavata and Muller et al. corrected, availability added; declarations need the author) Audit citations/DOIs; add venue declarations (data/code availability, funding, COI, contributions).
 
-### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, plan approved; step 2 awaits the gate
+### Phase 1 (cross-LLM fertility vs. hubness) — step 1 built, plan approved; step 2 done
 **Question:** does the Qwen1.5 result hold for other frozen LLMs? There, prompt length did not predict usefulness, and about 70% of the k = 1 skew was ordinary token frequency.
 
 **Models.** Mean tokens on `test_500.json` (English / Devanagari / `hi_ipa`), measured from the tokenizers:
@@ -75,9 +75,9 @@ Llama and Gemma were measured on the ungated `unsloth/` copies; the official rep
 
 **Steps, in order:**
 - [ ] **1. Evaluation first (A, B, E, H).** Built: `verifiable_150.json`, the Aya set, `grading` with a pilot sheet, `drift`, the dataset card and the analysis plan below. The author approved the plan. Open: two readers check the 150 Hindi prompts and grade the pilot.
-- [ ] **2. Cross-model code.** Code done; **the gate has not been run on any real model.** `gate --llm <id>` (T4) feeds the same `val_500` prompts as token ids and as `inputs_embeds`, with repetition penalty 1.0, and passes only if all greedy replies are identical, all first-token scores are finite, and at most 10% are empty. It passes on tiny random Qwen3, Llama, Gemma-2 and Phi models. Findings (`results/phase1/tokenizer_audit.json`; Llama and Gemma from the `unsloth/` copies):
+- [x] **2. Cross-model code.** **The gate passed on all four models** (T4, FP16, transformers 5.24.1): Qwen3-4B, Gemma-2-2B, Qwen1.5-4B and Llama-3.2-3B each gave 32/32 identical replies with and without the instruction, all finite, none empty. Only the Llama file is in the repo; the other three are known from pasted output. Those files lack the model revision; later runs log it. Llama sometimes answers Hindi prompts in Hindi despite the English instruction: report `drift` beside accuracy. `gate --llm <id>` (T4) feeds the same `val_500` prompts as token ids and as `inputs_embeds`, with repetition penalty 1.0, and passes only if all greedy replies are identical, all first-token scores are finite, and at most 10% are empty. Phi was tested only with random weights. Gemma did not overflow in FP16. Findings (`results/phase1/tokenizer_audit.json`; Llama and Gemma from the `unsloth/` copies):
   - Llama's template inserts today's date; it is fixed to `26 Jul 2024`. Gemma-2 has no system role, so its instruction opens the user turn. Qwen3 gets an empty thinking block.
-  - Gemma-2 scales its embeddings inside its embedding layer (transformers 5), which our code calls, so nothing extra is needed. It may overflow in FP16: if the gate reports non-finite scores, use `--quant bf16` for all of its runs.
+  - Gemma-2 scales its embeddings inside its embedding layer (transformers 5), which our code calls, so nothing extra is needed. FP16 passed the gate; `--quant bf16` remains as a fallback.
   - Decoding a token alone loses its leading space only on Phi (72% of gold tokens); `token_text` restores it. Masks do not depend on it, and Qwen1.5 masks are unchanged.
   - `letters_quote_min2` blocks 23-24% of the training target tokens on every model (full stops, commas, `' a'`, digits); the `ascii` mask blocks about 3%. Relevant to step 4.
 - [ ] **3. Separate hubness from frequency.** Add controlled noise to the correct embeddings and measure where they land, per model, against the frequency-matched reference. No training.

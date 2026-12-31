@@ -1,0 +1,78 @@
+{
+ "llm": "meta-llama/Llama-3.2-3B-Instruct",
+ "quant": "none",
+ "dtype": "torch.float16",
+ "revision": null,
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "gpu": "Tesla T4",
+ "prompts": 32,
+ "max_new_tokens": 32,
+ "settings": {
+  "none": {
+   "identical": 32,
+   "finite": 32,
+   "empty_replies": 0,
+   "mismatches": [],
+   "samples": [
+    {
+     "prompt": "Generate a list of 5 ways to motivate yourself",
+     "reply": "Here are 5 ways to motivate yourself:\n\n1. **Set Clear Goals**: Setting specific, achievable, and measurable goals can help you stay focused and motivated."
+    },
+    {
+     "prompt": "खुद को प्रेरित करने के 5 तरीकों की सूची बनाएं",
+     "reply": "खुद को प्रेरित करने के कई तरीके हैं, जिनमें से कुछ इस प्रकार हैं"
+    },
+    {
+     "prompt": "Convert the following phrase in upper case. I love technology",
+     "reply": "I LOVE TECHNOLOGY"
+    },
+    {
+     "prompt": "निम्नलिखित वाक्यांश को बड़े अक्षर में परिवर्तित करें. मुझे प्रौद्योगिकी पसंद है",
+     "reply": "आपका वाक्यांश \"मुझे प्रौद्योगिकी पसंद है\" बड़े अक्षर में पर"
+    },
+    {
+     "prompt": "Which of the following sentences is correct? He goed to the store.\nHe went to the store.",
+     "reply": "The correct sentence is:\n\nHe went to the store.\n\nThe verb \"went\" is in the past tense, which is the correct form to use when describing an"
+    },
+    {
+     "prompt": "निम्नलिखित में से कौन सा वाक्य सही है? वह दुकान पर गया। वह दुकान पर गया।",
+     "reply": "दोनों वाक्य समान हैं और सही हैं। यह वाक्य \"वह दुकान पर गया\" के र"
+    }
+   ]
+  },
+  "keywords": {
+   "identical": 32,
+   "finite": 32,
+   "empty_replies": 0,
+   "mismatches": [],
+   "samples": [
+    {
+     "prompt": "Generate a list of 5 ways to motivate yourself",
+     "reply": "Here are 5 ways to motivate yourself:\n\n1. **Set Clear Goals**: Write down specific, measurable, achievable, relevant, and time-bound (SMART)"
+    },
+    {
+     "prompt": "खुद को प्रेरित करने के 5 तरीकों की सूची बनाएं",
+     "reply": "यहाँ खुद को प्रेरित करने के 5 तरीके हैं:\n\n1. **लक्ष्य निर्ध"
+    },
+    {
+     "prompt": "Convert the following phrase in upper case. I love technology",
+     "reply": "I LOVE TECHNOLOGY"
+    },
+    {
+     "prompt": "निम्नलिखित वाक्यांश को बड़े अक्षर में परिवर्तित करें. मुझे प्रौद्योगिकी पसंद है",
+     "reply": "आपका वाक्यांश है: \"मुझे प्रौद्योगिकी पसंद है\"\n\nयह वाक्यां"
+    },
+    {
+     "prompt": "Which of the following sentences is correct? He goed to the store.\nHe went to the store.",
+     "reply": "The correct sentence is \"He went to the store.\""
+    },
+    {
+     "prompt": "निम्नलिखित में से कौन सा वाक्य सही है? वह दुकान पर गया। वह दुकान पर गया।",
+     "reply": "दोनों वाक्य समान हैं और सही हैं।"
+    }
+   ]
+  }
+ },
+ "passed": true
+}
